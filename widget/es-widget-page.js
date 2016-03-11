@@ -62,8 +62,8 @@ function es_submit_requests(url, parameters)
 	http_req.onreadystatechange = eemail_submitresults;
 	http_req.open('POST', url, true);
 	http_req.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
-	http_req.setRequestHeader("Content-length", parameters.length);
-	http_req.setRequestHeader("Connection", "close");
+	// http_req.setRequestHeader("Content-length", parameters.length);
+	// http_req.setRequestHeader("Connection", "close");
 	http_req.send(parameters);
 }
 
@@ -85,7 +85,7 @@ function eemail_submitresults()
 				else if((http_req.responseText).trim() == "subscribed-pending-doubleoptin")
 				{
 					alert(es_widget_page_notices.es_success_notice);
-					document.getElementById("es_msg_pg").innerHTML = "Subscribed successfully.";
+					document.getElementById("es_msg_pg").innerHTML = es_widget_notices.es_success_message;
 					document.getElementById("es_txt_email_pg").value="";
 					document.getElementById("es_txt_name_pg").value="";
 				}
