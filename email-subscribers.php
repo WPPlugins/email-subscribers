@@ -3,7 +3,7 @@
  * Plugin Name: Email Subscribers
  * Plugin URI: http://www.storeapps.org/
  * Description: Email subscribers plugin has options to send newsletters to subscribers. It has a separate page with HTML editor to create a HTML newsletter. Also have options to send notification email to subscribers when new posts are published to your blog. Separate page available to include and exclude categories to send notifications.
- * Version: 3.1.1
+ * Version: 3.1.2
  * Author: Store Apps
  * Author URI: http://www.storeapps.org/
  * Donate link: http://www.storeapps.org/
@@ -21,6 +21,7 @@ require_once(dirname(__FILE__).DIRECTORY_SEPARATOR.'base'.DIRECTORY_SEPARATOR.'e
 require_once(dirname(__FILE__).DIRECTORY_SEPARATOR.'classes'.DIRECTORY_SEPARATOR.'es-stater.php');
 
 add_action( 'admin_menu', array( 'es_cls_registerhook', 'es_adminmenu' ) );
+add_action( 'admin_init', array( 'es_cls_registerhook', 'es_welcome' ) );
 add_action( 'admin_enqueue_scripts', array( 'es_cls_registerhook', 'es_load_scripts' ) );
 add_action( 'wp_enqueue_scripts', array( 'es_cls_registerhook', 'es_load_widget_scripts_styles' ) );
 register_activation_hook( ES_FILE, array( 'es_cls_registerhook', 'es_activation' ) );

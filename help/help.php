@@ -16,13 +16,17 @@
 		-webkit-box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
 		box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
 	}
+
+	.es-ltr {
+		width: 20em;
+	}
 	</style>
 
 	<div class="about_header">
 
 		<h1><?php _e('Welcome to Email Subscribers!', 'email-subscribers'); ?></h1>
 
-		<div><?php _e( 'Thanks for installing! We hope you enjoy using it.', 'email-subscribers'); ?></div>
+		<div><?php _e( 'Thanks for installing and we hope you will enjoy using Email Subscribers.', 'email-subscribers'); ?></div>
 
 		<div class="wrap">
 	        <table class="form-table">
@@ -30,8 +34,7 @@
 	                <th scope="row"><?php _e( 'For more help and tips...', 'email-subscribers' ) ?></th>
 	                <td>
 	                    <form name="klawoo_subscribe" action="#" method="POST" accept-charset="utf-8">
-	                        <input class="ltr" type="text" name="name" id="name" placeholder="Name"/>
-	                        <input class="regular-text ltr" type="text" name="email" id="email" placeholder="Email"/>
+	                        <input class="es-ltr" type="text" name="email" id="email" placeholder="Email" />
 	                        <input type="hidden" name="list" value="hN8OkYzujUlKgDgfCTEcIA"/>
 	                        <input type="submit" name="submit" id="submit" class="button button-primary" value="Subscribe">
 	                        <br/>
@@ -70,39 +73,102 @@
         });
     </script>
 
-    <div class="faqs">
+	<br/>
+    <h1><?php _e( 'Frequently Asked Questions', 'email-subscribers' ); ?></h1>
+</div>
 
-		<h3><?php _e( 'Frequently Asked Questions', 'email-subscribers' ); ?></h3>
-		<ol>
-			<li><?php _e( '<strong>How to setup subscription box widget?</strong> - There are 3 ways to add Subscription box to your website:', 'email-subscribers' ); ?><br>
-				<br><?php _e( '(A) Use Shortcode <code>[email-subscribers namefield="YES" desc="" group="Public"]</code> in any page or post.' ,'email-subscribers' ); ?><br>
-				<br><?php _e( '(B) Go to Dashboard->Appearance->Widgets. You will see a widget called Email subscribers. Click Add Widget button or drag it to the sidebar on the right.' ,'email-subscribers' ); ?><br>
-				<br><?php _e( '(C) Copy and past this php code to your desired template location : <code>es_subbox( $namefield = "YES", $desc = "", $group = "" );</code> ' ,'email-subscribers' ); ?>
-				<br><?php _e( 'Read more from <a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscription-box/">here</a>.<br>', 'email-subscribers' );?>
-			</li>
-			<li><?php _e( '<strong>How to update default alert message from subscription box?</strong> - Use any translation plugin (eg: <strong>Loco Translate</strong>) and translate the text that you want to update.', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="https://wordpress.org/plugins/email-subscribers/faq/">Notifications are not getting send to subscriber list</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/">How to import and export email address to subscriber list?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-compose-html-emails/">How to compose static newsletter?</a></a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscription-box/">How to add subscription box in posts?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-general-settings/">How to modify the existing mails (Opt-in mail, Welcome mail, Admin mails) content?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/">How to send static newsletter manually?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/">Where to check sent mails?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-notifications-settings/">How to configure notification email to subscribers when new posts are published?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/">How to add new subscribers group?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/">Is plugin contain bulk update option for subscribers group?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/08/17/mail-not-working-on-email-subscribers-wordpress-plugin/">Is Mail not working on Email Subscribers wordpress plugin?</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2014/08/31/email-subscribers-wordpress-plugin-network-activation-for-multisite-installation/">How to install and activate Email Subscribers on multisite installation blogs?</a>', 'email-subscribers' ); ?></li>
-		</ol>
-		<h3><?php _e( 'How to setup auto emails using CRON Job through the cPanel or Plesk?', 'email-subscribers' ); ?></h3>
-		<ol>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2015/08/02/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-parallels-plesk/">Setup cron job in Plesk</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2015/08/04/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-cpanel/">Setup cron job in cPanal</a>', 'email-subscribers' ); ?></li>
-			<li><?php _e( '<a target="_blank" href="http://www.gopiplus.com/work/2015/08/08/email-subscribers-wordpress-plugin-how-to-schedule-auto-mails-cron-mails/">Hosting doesnt support cron jobs?</a>', 'email-subscribers' ); ?></li>
-		</ol>
+<div class="wrap about-wrap">
+	<?php
 
-	</div>
+		$subbox_code = esc_html( '<?php es_subbox( $namefield = "YES", $desc = "", $group = "" ); ?>' );
+		$unsub_link = esc_html( "<a href='###LINK###'>click here</a>");
 
-	<p class="contact-us"><?php _e( 'If you still can\'t find solution even after checking in above links, click <a target="_blank" href="http://www.storeapps.org/support/contact-us/"> here</a>.', 'email-subscribers' ) ?></p>
+		$faqs = array(
+					array(
+							'que' => __( 'How to setup subscription box widget?', 'email-subscribers' ),
+							'ans' => __( '1. Use following shortcode in any page/post <br><strong>[email-subscribers namefield="YES" desc="" group="Public"]</strong><br>OR<br>
+										  2. Go to Dashboard->Appearance->Widgets. You will see a widget called Email subscribers. Click Add Widget button or drag it to the sidebar on the right.<br>OR<br>
+										  3. Copy and past this php code to your desired template location : <br><strong>'. $subbox_code .'</strong><br><br>
+											Read more from <a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscription-box/">here</a>.<br>', 'email-subscribers' )
+						),
+					array(
+							'que' => __( 'How to add unsubscribe link in welcome email?', 'email-subscribers' ),
+							'ans' => __( 'Please make sure Email Subscribers version is 3.1.2+. <br>
+											Then go to WordPress -> Email Subscribers -> Settings -> Subscriber welcome mail content.<br>
+											Add the following code at the end of welcome email content : <br><br>
+											<strong>Please '. $unsub_link .' to unsubscribe.</strong><br><br>
+											& then click on Save Settings button.', 'email-subscribers' ),
+						),
+					array(
+							'que' => __( 'How to change/update any messages from subscription box or plugin?', 'email-subscribers' ),
+							'ans' => __( 'Use <strong>Loco Translate</strong> plugin and translate the text that you want to change/update.<br>
+											Refer steps from <a target="_blank" href="http://www.storeapps.org/support/documentation/translating-storeapps-plugins/">here</a>.<br>', 'email-subscribers' )
+						),
+					array(
+							'que' => __( 'How to setup auto emails using CRON Job through the cPanel or Plesk?', 'email-subscribers' ),
+							'ans' => __( ' 1. <a target="_blank" href="http://www.gopiplus.com/work/2015/08/02/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-parallels-plesk/">Setup cron job in Plesk</a><br>
+										   2. <a target="_blank" href="http://www.gopiplus.com/work/2015/08/04/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-cpanel/">Setup cron job in cPanal</a><br>
+										   3. <a target="_blank" href="http://www.gopiplus.com/work/2015/08/08/email-subscribers-wordpress-plugin-how-to-schedule-auto-mails-cron-mails/">Hosting doesnt support cron jobs?</a>', 'email-subscribers' )
+						),
+					array(
+							'que' => __( 'Notification Emails are not being received by Subscribers?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Confirm steps from %s.', 'email-subscribers' ), '<a href="https://wordpress.org/plugins/email-subscribers/faq/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'How to import and export email address to subscriber list?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'How to compose static newsletter?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-compose-html-emails/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'How to send static newsletter manually?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'How to configure notification email to subscribers when new posts are published?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-notifications-settings/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'How to install and activate Email Subscribers on multisite installations?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/08/31/email-subscribers-wordpress-plugin-network-activation-for-multisite-installation/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'Where to check sent mails?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'Is Mail not working in Email Subscribers?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/08/17/mail-not-working-on-email-subscribers-wordpress-plugin/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'How to modify the existing mails (Opt-in mail, Welcome mail, Admin mails) content?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-general-settings/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'How to add new subscribers group? How to bulk update Subscribers group?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'I can\'t find a way to do X...', 'email-subscribers' ),
+							'ans' => sprintf(__( 'If you can\'t find your favorite feature (or have a suggestion) %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/support/contact-us/" target="_blank">' . __( 'contact us', 'email-subscribers' ) . '</a>' )
+						)
+				);
 
+		$faqs = array_chunk( $faqs, 2 );
+
+		echo '<div>';
+		foreach ( $faqs as $fqs ) {
+			echo '<div class="two-col">';
+			foreach ( $fqs as $index => $faq ) {
+				echo '<div' . ( ( $index == 1 ) ? ' class="col last-feature"' : ' class="col"' ) . '>';
+				echo '<h4>' . $faq['que'] . '</h4>';
+				echo '<p>' . $faq['ans'] . '</p>';
+				echo '</div>';
+			}
+			echo '</div>';
+		}
+		echo '</div>';
+	?>
 </div>

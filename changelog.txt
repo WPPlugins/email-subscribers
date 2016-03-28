@@ -4,6 +4,18 @@ Author		: Store Apps
 Author URI	: http://www.storeapps.org/
 License		: GPLv3
 
+********************************Version 3.1.2************************************************************
+
+* New: You can now include Unsubscribe link in Welcome Email (Email Subscribers v3.1.2+)
+* New: Welcome Page on activating Email Subscribers
+* Fix: Shortcode not showing error messages upon user subscription
+* Fix: Show full sized featured image when using ###POSTIMAGE### shortlink
+* Fix: Can't edit settings in admin panel if SSL is enabled
+* Update: Revised the FAQ's in Help & Info page inside plugin
+* Update: Text correction in few places
+* Update: Updated POT file
+* Tweak: Do not allow admin to edit Subscribe, Unsubscribe link in admin settings
+
 ********************************Version 3.1.1************************************************************
 
 * Fix: call_user_func_array() expects parameter 1 to be a valid callback, function 'es_admin_option' not found or invalid function name
@@ -12,7 +24,7 @@ License		: GPLv3
 * Update: Revised Help & Info page inside plugin
 * Update: Added translation for missing texts
 * Update: Updated POT file
-* Tweaks: Minor tweaks
+* Tweak: Minor tweaks
 
 ********************************Version 3.1************************************************************
 

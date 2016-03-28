@@ -57,9 +57,30 @@ class es_cls_registerhook
 			es_cls_default::es_template_default();
 			es_cls_default::es_notifications_default();
 		}
+
+		if ( ! is_network_admin() && ! isset( $_GET['activate-multi'] ) ) {
+			set_transient( '_es_activation_redirect', 1, 30 );
+		}
+
         return true;
 	}
-	
+
+	/**
+	 * Sends user to the help & info page on activation.
+	 */
+	public static function es_welcome() {
+
+       	if ( ! get_transient( '_es_activation_redirect' ) ) {
+			return;
+		}
+		
+		// Delete the redirect transient
+		delete_transient( '_es_activation_redirect' );
+
+		wp_redirect( admin_url( 'admin.php?page=es-general-information' ) );
+		exit;
+	}
+
 	public static function es_synctables()
 	{
 		$es_c_email_subscribers_ver = get_option('email-subscribers');
@@ -260,7 +281,7 @@ class es_cls_registerhook
 			'es_load_more'          => _x( 'loading...', 'widget-enhanced-select', 'email-subscribers' ),
 			'es_ajax_error'         => _x( 'Cannot create XMLHTTP instance', 'widget-enhanced-select', 'email-subscribers' ),
 			'es_success_message'    => _x( 'Subscribed successfully.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_success_notice'    	=> _x( 'You have successfully subscribed to the newsletter. You will receive a confirmation email in few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.', 'widget-enhanced-select', 'email-subscribers' ),
+			'es_success_notice'    	=> _x( 'You have successfully subscribed to the newsletter. You will receive a confirmation email in a few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.', 'widget-enhanced-select', 'email-subscribers' ),
 			'es_email_exists'     	=> _x( 'Email already exist.', 'widget-enhanced-select', 'email-subscribers' ),
 			'es_error'     			=> _x( 'Oops.. Unexpected error occurred.', 'widget-enhanced-select', 'email-subscribers' ),
 			'es_invalid_email' 		=> _x( 'Invalid email address.', 'widget-enhanced-select', 'email-subscribers' ),
@@ -277,7 +298,7 @@ class es_cls_registerhook
 			'es_load_more'          => _x( 'loading...', 'widget-page-enhanced-select', 'email-subscribers' ),
 			'es_ajax_error'         => _x( 'Cannot create XMLHTTP instance', 'widget-page-enhanced-select', 'email-subscribers' ),
 			'es_success_message'    => _x( 'Subscribed successfully.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_success_notice'    	=> _x( 'You have successfully subscribed to the newsletter. You will receive a confirmation email in few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.', 'widget-page-enhanced-select', 'email-subscribers' ),
+			'es_success_notice'    	=> _x( 'You have successfully subscribed to the newsletter. You will receive a confirmation email in a few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.', 'widget-page-enhanced-select', 'email-subscribers' ),
 			'es_email_exists'     	=> _x( 'Email already exist.', 'widget-page-enhanced-select', 'email-subscribers' ),
 			'es_error'     			=> _x( 'Oops.. Unexpected error occurred.', 'widget-page-enhanced-select', 'email-subscribers' ),
 			'es_invalid_email' 		=> _x( 'Invalid email address.', 'widget-page-enhanced-select', 'email-subscribers' ),

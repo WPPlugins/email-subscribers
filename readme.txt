@@ -6,7 +6,7 @@ Plugin URI: http://www.storeapps.org/
 Tags: email, email sign-up, email marketing, email newsletter form, email signup, email widget, email newsletter, newsletter, newsletter form, newsletter marketing, newsletter plugin, newsletter sending, newsletter signup, newsletter widget, subscribe, subscribers, subscribe form, subscription, subscription form, subscription, plugin, send, sendmail, marketing, registration form, bulk, feedburner, form, iscrizione, list, mailup, signup, smtp, widget
 Requires at least: 3.4
 Tested up to: 4.4.2
-Stable tag: 3.1.1
+Stable tag: 3.1.2
 License: GPLv3
 
 Add subscription form on website,send HTML newsletters to subscribers & automatically notify them about new blog posts once it gets published.
@@ -87,11 +87,11 @@ If you like Email Subscribers, please leave a **five star** review on WordPress.
 * Dutch (nl_NL) - John van Halderen
 * Dutch (nl_NL_2) - Paul't Hoen
 * Serbian (sr_RS) - Ogi Djuraskovic
-* German (de_DE) - Stefanie Drucker, Vineet Talwar
+* German (de_DE) - Stefanie Drucker , Vineet Talwar
 * Russian (ru_RU) - everyonesdesign
 * Polish (pl) - Abdul Sattar
 
-**Note**: Translations of above language files are not updated w.r.t Email Subscribers version 3.1. If you have updated translation files of the same language, then please write to us from [here](http://www.storeapps.org/support/contact-us/).
+**Note**: Translations of above language files are not updated w.r.t Email Subscribers version 3.1. If you have updated translation files of the same language, then please write to us from [here](http://www.storeapps.org/support/contact-us/) so we can update it.
 
 == Installation ==
 
@@ -120,54 +120,99 @@ Option 3:
 
 == Frequently Asked Questions ==
 
-### Email Notifications are not being received by Subscribers?
+= 1. Notification Emails are not being received by Subscribers? =
 
-Make sure you are using latest version of Email subscribers. Then please confirm that you have followed all the steps from here : [Configure notification email to subscribers when new posts are published](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-notifications-settings/). You can also ask your Subscriber's to check in your SPAM/JUNK folder as emails might be ending up there.
-Also check that the new post that you are publishing, that category is checked under the Notification tab. Because if that category is not checked, then post published to that category won't be send to subscribers.
+Plugin Settings :
 
-Sometimes, there is a delay of sending emails from the server due to excess number of emails being send. Have a check with your Host Provider if the emails are being send by checking in email log file or if the emails are getting bounced back or if your host provider has not blocked email domains to whom you are sending notifications.
-If your Host Provider is blocking your emails, then try sending emails in Plain Text format instead of HTML format and then check.
-If your Host Provider is not blocking your emails and you are getting a email send notice & a record of it in email log file, then there is a possibility that your Subscriber's Host Provider is blocking the emails.
+* Make sure you are using latest version of Email Subscribers.
+* Then make sure that you have followed all the steps listed here : [Configure notification email to subscribers when new posts are published](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-notifications-settings/).
+* Also check that the new post that you are publishing, that category is checked under the Notification tab. Because if that category is not checked, then post published to that category won't be send to subscribers.
+* Also, just for testing, create one sample notification and try sending it to 1 or 2 subscribers (including yourself) and then check if you are receiving the emails or not.
+* If you are sending emails using Cron, then in Cron, initially you can send only 50 emails per hour and this value can be changed from WordPress Dashboard -> Email Subscribers -> Cron Mail -> Cron Count.
+* You can also ask your Subscriber's to check in their SPAM/JUNK folder as the emails might be ending up there.
 
-Also, just for testing, create one sample notification and try sending it to 1 or 2 subscribers (including yourself) and then check if you are receiving the emails or not.
+Host/Server End Settings :
 
-If you are sending emails using Cron, then in Cron, initially you can send only 50 emails per hour and this value can be changed from WordPress -> Email Subscribers -> Cron Mail -> Cron Count.
+Sometimes, there is a delay of sending emails from the server due to excess number of emails being send. Have a check with your Host Provider / System Administrator if
+* the emails are being send, by checking in the email log file
+* the emails are getting bounced back from the server
+* your host provider has not blocked email domains to whom you are sending notifications
 
-### How to update default alert message from subscription box?
+If your Host Provider is blocking the emails that you are sending, then try sending emails in Plain Text format instead of HTML format (setting available inside plugin) and check.
+If your Host Provider is not blocking the emails that you are sending and you are getting emails successfully send notice and record of emails send in email log file also, then there is a possibility that your Subscriber's Host Provider is blocking the emails.
 
-Use any translation plugin (eg: **Loco Translate**) and translate the text that you want to update.
+= 2. How to add unsubscribe link in welcome email? =
 
-* [What are all the steps to do after plugin activation?](http://www.gopiplus.com/work/2014/05/07/email-subscribers-wordpress-plugin-how-to-install-and-errors-fix/)
+Please make sure Email Subscribers version is 3.1.2+. Then go to WordPress -> Email Subscribers -> Settings -> Subscriber welcome mail content.
+Add the following code at the end of welcome email content :
 
-* [Setup subscription box widget](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscription-box/)
+`Please <a href='###LINK###'>click here</a> to unsubscribe.`
 
-* [Import and export email address to subscribers list](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/)
+& then click on Save Settings button.
 
-* [How to compose static newsletters?](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-compose-html-emails/)
+= 3. How to update default alert message from subscription box? =
 
-* [Modify Opt-in mail, Welcome mail, Admin mail contents](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-general-settings/)
+Use [Loco Translate](https://wordpress.org/plugins/loco-translate/) plugin and translate the text that you want to change/update. Refer steps from [here](http://www.storeapps.org/support/documentation/translating-storeapps-plugins/).
 
-* [How to send static newsletter manually?](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/)
+= 4. Add subscription box in your website =
 
-* [Where to check sent mails?](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/)
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscription-box/).
 
-* [Configure notification email to subscribers when new posts are published](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-notifications-settings/)
+= 5. How to Import and export email address to subscribers list? =
 
-* [How to add new subscribers group?](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/)
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/).
 
-* [Does plugin contain bulk update option for subscribers group?](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/)
+= 6. How to compose static newsletters? =
 
-* [Is Mail not working on Email Subscribers wordpress plugin?](http://www.gopiplus.com/work/2014/08/17/mail-not-working-on-email-subscribers-wordpress-plugin/)
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-compose-html-emails/).
 
-* [How to install and activate Email Subscribers on multisite installation blogs?](http://www.gopiplus.com/work/2014/08/31/email-subscribers-wordpress-plugin-network-activation-for-multisite-installation/)
+= 7. How to modify Opt-in mail, Welcome mail, Admin mail contents =
 
-* [Schedule auto mails/Cron mails](http://www.gopiplus.com/work/2015/08/08/email-subscribers-wordpress-plugin-how-to-schedule-auto-mails-cron-mails/)
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-general-settings/).
 
-* [Schedule auto emails for Email Subscribers in cPanel](http://www.gopiplus.com/work/2015/08/04/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-cpanel/)?
+= 8. How to send static newsletter manually? =
 
-* [Schedule auto emails for Email Subscribers in Parallels Plesk](http://www.gopiplus.com/work/2015/08/02/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-parallels-plesk/)
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/).
 
-* [Add Group Selection in front end subscription box](http://www.gopiplus.com/work/2015/09/24/email-subscribers-advanced-form-wordpress-plugin/)
+= 9. Where to check sent mails? =
+
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/).
+
+= 10. How to configure notification email to subscribers when new posts are published =
+
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-notifications-settings/).
+
+= 11. How to add new subscribers group? =
+
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/).
+
+= 12. Does plugin contain bulk update option for subscribers group? =
+
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-.address/)
+
+= 13. Is Mail not working on Email Subscribers wordpress plugin? =
+
+Refer [here](http://www.gopiplus.com/work/2014/08/17/mail-not-working-on-email-subscribers-wordpress-plugin/).
+
+= 14. How to install and activate Email Subscribers on multisite installation blogs? =
+
+Refer [here](http://www.gopiplus.com/work/2014/08/31/email-subscribers-wordpress-plugin-network-activation-for-multisite-installation/).
+
+= 15. Schedule auto mails/Cron mails =
+
+Refer [here](http://www.gopiplus.com/work/2015/08/08/email-subscribers-wordpress-plugin-how-to-schedule-auto-mails-cron-mails/).
+
+= 16. Schedule auto emails for Email Subscribers in cPanel =
+
+Refer [here](http://www.gopiplus.com/work/2015/08/04/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-cpanel/)?.
+
+= 17. Schedule auto emails for Email Subscribers in Parallels Plesk =
+
+Refer [here](http://www.gopiplus.com/work/2015/08/02/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-parallels-plesk/).
+
+= 18. Add Group Selection in front end subscription box =
+
+Refer [here](http://www.gopiplus.com/work/2015/09/24/email-subscribers-advanced-form-wordpress-plugin/).
 
 = How to install and activate the plugin? and How to setup subscription box widget?﻿ =
 
@@ -208,6 +253,18 @@ Use any translation plugin (eg: **Loco Translate**) and translate the text that 
 10. Delivery Report Admin page
 
 == Changelog ==
+
+= 3.1.2 =
+
+* New: You can now include Unsubscribe link in Welcome Email (Email Subscribers v3.1.2+)
+* New: Welcome Page on activating Email Subscribers
+* Fix: Shortcode not showing error messages upon user subscription
+* Fix: Show full sized featured image when using ###POSTIMAGE### shortlink
+* Fix: Can't edit settings in admin panel if SSL is enabled
+* Update: Revised the FAQ's in Help & Info page inside plugin
+* Update: Text correction in few places
+* Update: Updated POT file
+* Tweak: Do not allow admin to edit Subscribe, Unsubscribe link in admin settings
 
 = 3.1.1 =
 
@@ -349,6 +406,18 @@ Use any translation plugin (eg: **Loco Translate**) and translate the text that 
 * First version
 
 == Upgrade Notice ==
+
+= 3.1.2 =
+
+* New: You can now include Unsubscribe link in Welcome Email (Email Subscribers v3.1.2+)
+* New: Welcome Page on activating Email Subscribers
+* Fix: Shortcode not showing error messages upon user subscription
+* Fix: Show full sized featured image when using ###POSTIMAGE### shortlink
+* Fix: Can't edit settings in admin panel if SSL is enabled
+* Update: Revised the FAQ's in Help & Info page inside plugin
+* Update: Text correction in few places
+* Update: Updated POT file
+* Tweak: Do not allow admin to edit Subscribe, Unsubscribe link in admin settings
 
 = 3.1.1 =
 

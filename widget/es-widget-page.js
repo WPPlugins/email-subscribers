@@ -79,7 +79,7 @@ function eemail_submitresults()
 			{ 
 				if((http_req.responseText).trim() == "subscribed-successfully")
 				{
-					document.getElementById("es_msg").innerHTML = es_widget_page_notices.es_success_message;
+					document.getElementById("es_msg_pg").innerHTML = es_widget_page_notices.es_success_message;
 					document.getElementById("es_txt_email_pg").value="";
 				}
 				else if((http_req.responseText).trim() == "subscribed-pending-doubleoptin")
@@ -91,19 +91,19 @@ function eemail_submitresults()
 				}
 				else if((http_req.responseText).trim() == "already-exist")
 				{
-					document.getElementById("es_msg").innerHTML = es_widget_page_notices.es_email_exists;
+					document.getElementById("es_msg_pg").innerHTML = es_widget_page_notices.es_email_exists;
 				}
 				else if((http_req.responseText).trim() == "unexpected-error")
 				{
-					document.getElementById("es_msg").innerHTML = es_widget_page_notices.es_error;
+					document.getElementById("es_msg_pg").innerHTML = es_widget_page_notices.es_error;
 				}
 				else if((http_req.responseText).trim() == "invalid-email")
 				{
-					document.getElementById("es_msg").innerHTML = es_widget_page_notices.es_invalid_email;
+					document.getElementById("es_msg_pg").innerHTML = es_widget_page_notices.es_invalid_email;
 				}
 				else
 				{
-					document.getElementById("es_msg").innerHTML = es_widget_page_notices.es_try_later;
+					document.getElementById("es_msg_pg").innerHTML = es_widget_page_notices.es_try_later;
 					document.getElementById("es_txt_email_pg").value="";
 					document.getElementById("es_txt_name_pg").value="";
 				}
