@@ -8,13 +8,14 @@ class es_cls_widget
 		$es_group = trim($arr['es_group']);
 		$url = "'" . home_url() . "'";
 		$es = "";
-		
+
 		global $es_includes;
 		if (!isset($es_includes) || $es_includes !== true) { 
 			$es_includes = true;
 		}
 
-		$es = $es . "<div>";
+		$es = $es . '<div>';
+		$es = $es . '<form class="es_shortcode_form">';
 
 		if( $es_desc <> "" ) { 
 			$es = $es . '<div class="es_caption">'.$es_desc.'</div>';
@@ -37,6 +38,8 @@ class es_cls_widget
 			$es = $es . '<input name="es_txt_name_pg" id="es_txt_name_pg" value="" type="hidden">';
 		}
 		$es = $es . '<input name="es_txt_group_pg" id="es_txt_group_pg" value="'.$es_group.'" type="hidden">';
+
+		$es = $es . '</form>';
 		$es = $es . '</div>';
 		return $es;
 	}

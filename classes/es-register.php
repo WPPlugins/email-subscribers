@@ -187,7 +187,7 @@ class es_cls_registerhook
 		if( !empty( $_GET['page'] ) ) {
 			switch ( $_GET['page'] ) {
 				case 'es-view-subscribers':
-					wp_register_script( 'es-view-subscribers', ES_URL . 'subscribers/view-subscriber.js' );
+					wp_register_script( 'es-view-subscribers', ES_URL . 'subscribers/view-subscriber.js', '', '', true );
 					wp_enqueue_script( 'es-view-subscribers', ES_URL . 'subscribers/view-subscriber.js' );
 					$es_select_params = array(
 						'es_subscriber_email'           => _x( 'Please enter subscriber email address.', 'view-subscriber-enhanced-select', 'email-subscribers' ),
@@ -206,7 +206,7 @@ class es_cls_registerhook
 					wp_localize_script( 'es-view-subscribers', 'es_view_subscriber_notices', $es_select_params );				
 					break;
 				case 'es-compose':
-					wp_register_script( 'es-compose', ES_URL . 'compose/compose.js' );
+					wp_register_script( 'es-compose', ES_URL . 'compose/compose.js', '', '', true );
 					wp_enqueue_script( 'es-compose', ES_URL . 'compose/compose.js' );
 					$es_select_params = array(
 						'es_configuration_name'     => _x( 'Please enter name for configuration.', 'compose-enhanced-select', 'email-subscribers' ),
@@ -216,7 +216,7 @@ class es_cls_registerhook
 					wp_localize_script( 'es-compose', 'es_compose_notices', $es_select_params );
 					break;
 				case 'es-notification':
-					wp_register_script( 'es-notification', ES_URL . 'notification/notification.js' );
+					wp_register_script( 'es-notification', ES_URL . 'notification/notification.js', '', '', true );
 					wp_enqueue_script( 'es-notification', ES_URL . 'notification/notification.js' );
 					$es_select_params = array(
 						'es_notification_select_group'  => _x( 'Please select subscribers group.', 'notification-enhanced-select', 'email-subscribers' ),
@@ -227,7 +227,7 @@ class es_cls_registerhook
 					wp_localize_script( 'es-notification', 'es_notification_notices', $es_select_params );
 					break;
 				case 'es-sendemail':
-					wp_register_script( 'sendmail', ES_URL . 'sendmail/sendmail.js' );
+					wp_register_script( 'sendmail', ES_URL . 'sendmail/sendmail.js', '', '', true );
 					wp_enqueue_script( 'sendmail', ES_URL . 'sendmail/sendmail.js' );
 					$es_select_params = array(
 					    'es_sendmail_subject'  => _x( 'Please select your mail subject.', 'sendmail-enhanced-select', 'email-subscribers' ),
@@ -237,11 +237,11 @@ class es_cls_registerhook
 					wp_localize_script( 'sendmail', 'es_sendmail_notices', $es_select_params );
 					break;
 				case 'es-settings':
-					wp_register_script( 'settings', ES_URL . 'settings/settings.js' );
+					wp_register_script( 'settings', ES_URL . 'settings/settings.js', '', '', true );
 					wp_enqueue_script( 'settings', ES_URL . 'settings/settings.js' );
 					break;
 				case 'es-sentmail':
-					wp_register_script( 'es-sentmail', ES_URL . 'sentmail/sentmail.js' );
+					wp_register_script( 'es-sentmail', ES_URL . 'sentmail/sentmail.js', '', '', true );
 					wp_enqueue_script( 'es-sentmail', ES_URL . 'sentmail/sentmail.js' );
 					$es_select_params = array(
 						'es_sentmail_delete'      => _x( 'Do you want to delete this record?', 'sentmail-enhanced-select', 'email-subscribers' ),
@@ -250,7 +250,7 @@ class es_cls_registerhook
 					wp_localize_script( 'es-sentmail', 'es_sentmail_notices', $es_select_params );
 					break;
 				case 'es-roles':
-					wp_register_script( 'roles', ES_URL . 'roles/roles.js' );
+					wp_register_script( 'roles', ES_URL . 'roles/roles.js', '', '', true );
 					wp_enqueue_script( 'roles', ES_URL . 'roles/roles.js' );
 					$es_select_params = array(
 					    'es_roles_email_address' => _x( 'Please enter subscriber email address.', 'roles-enhanced-select', 'email-subscribers' ),
@@ -260,7 +260,7 @@ class es_cls_registerhook
 					wp_localize_script( 'roles', 'es_roles_notices', $es_select_params );
 					break;
 				case 'es-cron':
-					wp_register_script( 'cron', ES_URL . 'cron/cron.js' );
+					wp_register_script( 'cron', ES_URL . 'cron/cron.js', '', '', true );
 					wp_enqueue_script( 'cron', ES_URL . 'cron/cron.js' );
 					$es_select_params = array(
 					    'es_cron_number'           => _x( 'Please select enter number of mails you want to send per hour/trigger.', 'cron-enhanced-select', 'email-subscribers' ),
@@ -273,7 +273,7 @@ class es_cls_registerhook
 	}
 
 	public static function es_load_widget_scripts_styles() {
-		wp_register_script( 'es-widget', ES_URL . 'widget/es-widget.js' );
+		wp_register_script( 'es-widget', ES_URL . 'widget/es-widget.js', '', '', true );
 		wp_enqueue_script( 'es-widget', ES_URL . 'widget/es-widget.js' );
 		$es_select_params = array(
 			'es_email_notice'       => _x( 'Please enter email address.', 'widget-enhanced-select', 'email-subscribers' ),
@@ -290,7 +290,7 @@ class es_cls_registerhook
 		);
 		wp_localize_script( 'es-widget', 'es_widget_notices', $es_select_params );
 
-		wp_register_script( 'es-widget-page', ES_URL . 'widget/es-widget-page.js' );
+		wp_register_script( 'es-widget-page', ES_URL . 'widget/es-widget-page.js', '', '', true );
 		wp_enqueue_script( 'es-widget-page', ES_URL . 'widget/es-widget-page.js' );
 		$es_select_params = array(
 			'es_email_notice'       => _x( 'Please enter email address.', 'widget-page-enhanced-select', 'email-subscribers' ),
@@ -407,7 +407,7 @@ class es_widget_register extends WP_Widget
 	function widget( $args, $instance ) 
 	{
 		extract( $args, EXTR_SKIP );
-		
+
 		$es_title 	= apply_filters( 'widget_title', empty( $instance['es_title'] ) ? '' : $instance['es_title'], $instance, $this->id_base );
 		$es_desc	= $instance['es_desc'];
 		$es_name	= $instance['es_name'];
@@ -428,27 +428,29 @@ class es_widget_register extends WP_Widget
 		?>
 
 		<div>
+			<form class="es_widget_form">
 			<?php if( $es_desc <> "" ) { ?>
-			<div class="es_caption"><?php echo $es_desc; ?></div>
-			<?php } ?>
-			<div class="es_msg"><span id="es_msg"></span></div>
-			<?php if( $es_name == "YES" ) { ?>
-			<div class="es_lablebox"><?php _e('Name', 'email-subscribers'); ?></div>
-			<div class="es_textbox">
-				<input class="es_textbox_class" name="es_txt_name" id="es_txt_name" value="" maxlength="225" type="text">
-			</div>
-			<?php } ?>
-			<div class="es_lablebox"><?php _e('Email *', 'email-subscribers'); ?></div>
-			<div class="es_textbox">
-				<input class="es_textbox_class" name="es_txt_email" id="es_txt_email" onkeypress="if(event.keyCode==13) es_submit_page('<?php echo $url; ?>')" value="" maxlength="225" type="text">
-			</div>
-			<div class="es_button">
-				<input class="es_textbox_button" name="es_txt_button" id="es_txt_button" onClick="return es_submit_page('<?php echo $url; ?>')" value="<?php _e('Subscribe', 'email-subscribers'); ?>" type="button">
-			</div>
-			<?php if( $es_name != "YES" ) { ?>
-				<input name="es_txt_name" id="es_txt_name" value="" type="hidden">
-			<?php } ?>
-			<input name="es_txt_group" id="es_txt_group" value="<?php echo $es_group; ?>" type="hidden">
+				<div class="es_caption"><?php echo $es_desc; ?></div>
+				<?php } ?>
+				<div class="es_msg"><span id="es_msg"></span></div>
+				<?php if( $es_name == "YES" ) { ?>
+				<div class="es_lablebox"><?php _e('Name', 'email-subscribers'); ?></div>
+				<div class="es_textbox">
+					<input class="es_textbox_class" name="es_txt_name" id="es_txt_name" value="" maxlength="225" type="text">
+				</div>
+				<?php } ?>
+				<div class="es_lablebox"><?php _e('Email *', 'email-subscribers'); ?></div>
+				<div class="es_textbox">
+					<input class="es_textbox_class" name="es_txt_email" id="es_txt_email" onkeypress="if(event.keyCode==13) es_submit_page('<?php echo $url; ?>')" value="" maxlength="225" type="text">
+				</div>
+				<div class="es_button">
+					<input class="es_textbox_button" name="es_txt_button" id="es_txt_button" onClick="return es_submit_page('<?php echo $url; ?>')" value="<?php _e('Subscribe', 'email-subscribers'); ?>" type="button">
+				</div>
+				<?php if( $es_name != "YES" ) { ?>
+					<input name="es_txt_name" id="es_txt_name" value="" type="hidden">
+				<?php } ?>
+				<input name="es_txt_group" id="es_txt_group" value="<?php echo $es_group; ?>" type="hidden">
+			</form>
 		</div>
 		<?php
 		echo $args['after_widget'];

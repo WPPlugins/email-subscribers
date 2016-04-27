@@ -4,6 +4,14 @@ Author		: Store Apps
 Author URI	: http://www.storeapps.org/
 License		: GPLv3
 
+********************************Version 3.1.3************************************************************
+
+* New: Added <form> tag to subscribe form
+* Fix: Added missing charset to <meta> tag
+* Update: Moved javascripts to footer
+* Update: Translation for Serbian (sr_RS) language updated (Thanks to Ogi Djuraskovic)
+* Update: Updated POT file
+
 ********************************Version 3.1.2************************************************************
 
 * New: You can now include Unsubscribe link in Welcome Email (Email Subscribers v3.1.2+)

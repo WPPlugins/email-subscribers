@@ -5,8 +5,8 @@ Author URI: http://www.storeapps.org/
 Plugin URI: http://www.storeapps.org/
 Tags: email, email sign-up, email marketing, email newsletter form, email signup, email widget, email newsletter, newsletter, newsletter form, newsletter marketing, newsletter plugin, newsletter sending, newsletter signup, newsletter widget, subscribe, subscribers, subscribe form, subscription, subscription form, subscription, plugin, send, sendmail, marketing, registration form, bulk, feedburner, form, iscrizione, list, mailup, signup, smtp, widget
 Requires at least: 3.4
-Tested up to: 4.4.2
-Stable tag: 3.1.2
+Tested up to: 4.5.1
+Stable tag: 3.1.3
 License: GPLv3
 
 Add subscription form on website,send HTML newsletters to subscribers & automatically notify them about new blog posts once it gets published.
@@ -100,7 +100,7 @@ Option 1:
 1. Go to WordPress Dashboard->Plugins->Add New
 2. Search Email Subscribers plugin using search option
 3. Find the plugin and click Install Now button
-4. After installtion, click on Activate Plugin link to activate the plugin.
+4. After installation, click on Activate Plugin link to activate the plugin.
 
 Option 2:
 
@@ -116,7 +116,7 @@ Option 3:
 2. Go to WordPress Dashboard->Plugins->Add New
 3. Click on Upload Plugin link from top
 4. Upload the downloaded email-subscribers.zip file and click on Install Now
-5. After installtion, click on Activate Plugin link to activate the plugin.
+5. After installation, click on Activate Plugin link to activate the plugin.
 
 == Frequently Asked Questions ==
 
@@ -141,6 +141,8 @@ Sometimes, there is a delay of sending emails from the server due to excess numb
 If your Host Provider is blocking the emails that you are sending, then try sending emails in Plain Text format instead of HTML format (setting available inside plugin) and check.
 If your Host Provider is not blocking the emails that you are sending and you are getting emails successfully send notice and record of emails send in email log file also, then there is a possibility that your Subscriber's Host Provider is blocking the emails.
 
+Refer more from [here](http://www.gopiplus.com/work/2014/08/17/mail-not-working-on-email-subscribers-wordpress-plugin/).
+
 = 2. How to add unsubscribe link in welcome email? =
 
 Please make sure Email Subscribers version is 3.1.2+. Then go to WordPress -> Email Subscribers -> Settings -> Subscriber welcome mail content.
@@ -150,9 +152,9 @@ Add the following code at the end of welcome email content :
 
 & then click on Save Settings button.
 
-= 3. How to update default alert message from subscription box? =
+= 3. How to change/update/translate any strings from the plugin? =
 
-Use [Loco Translate](https://wordpress.org/plugins/loco-translate/) plugin and translate the text that you want to change/update. Refer steps from [here](http://www.storeapps.org/support/documentation/translating-storeapps-plugins/).
+Email Subscribers has a POT file named email-subscribers.pot present at /wp-content/plugins/email-subscribers/languages/. Use that with [Loco Translate](https://wordpress.org/plugins/loco-translate/) plugin and change/update/translate any text that you want. Refer steps from [here](http://www.storeapps.org/support/documentation/translating-storeapps-plugins/).
 
 = 4. Add subscription box in your website =
 
@@ -188,29 +190,25 @@ Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress
 
 = 12. Does plugin contain bulk update option for subscribers group? =
 
-Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-.address/)
+Refer [here](http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-.address/).
 
-= 13. Is Mail not working on Email Subscribers wordpress plugin? =
-
-Refer [here](http://www.gopiplus.com/work/2014/08/17/mail-not-working-on-email-subscribers-wordpress-plugin/).
-
-= 14. How to install and activate Email Subscribers on multisite installation blogs? =
+= 13. How to install and activate Email Subscribers on multisite installation blogs? =
 
 Refer [here](http://www.gopiplus.com/work/2014/08/31/email-subscribers-wordpress-plugin-network-activation-for-multisite-installation/).
 
-= 15. Schedule auto mails/Cron mails =
+= 14. Schedule auto mails/Cron mails =
 
 Refer [here](http://www.gopiplus.com/work/2015/08/08/email-subscribers-wordpress-plugin-how-to-schedule-auto-mails-cron-mails/).
 
-= 16. Schedule auto emails for Email Subscribers in cPanel =
+= 15. Schedule auto emails for Email Subscribers in cPanel =
 
 Refer [here](http://www.gopiplus.com/work/2015/08/04/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-cpanel/)?.
 
-= 17. Schedule auto emails for Email Subscribers in Parallels Plesk =
+= 16. Schedule auto emails for Email Subscribers in Parallels Plesk =
 
 Refer [here](http://www.gopiplus.com/work/2015/08/02/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-parallels-plesk/).
 
-= 18. Add Group Selection in front end subscription box =
+= 17. Add Group Selection in front end subscription box =
 
 Refer [here](http://www.gopiplus.com/work/2015/09/24/email-subscribers-advanced-form-wordpress-plugin/).
 
@@ -253,6 +251,14 @@ Refer [here](http://www.gopiplus.com/work/2015/09/24/email-subscribers-advanced-
 10. Delivery Report Admin page
 
 == Changelog ==
+
+= 3.1.3 =
+
+* New: Added form tag to subscribe form
+* Fix: Added missing charset to meta tag
+* Update: Moved javascripts to footer
+* Update: Translation for Serbian (sr_RS) language updated (Thanks to Ogi Djuraskovic)
+* Update: Updated POT file
 
 = 3.1.2 =
 
@@ -406,6 +412,14 @@ Refer [here](http://www.gopiplus.com/work/2015/09/24/email-subscribers-advanced-
 * First version
 
 == Upgrade Notice ==
+
+= 3.1.3 =
+
+* New: Added form tag to subscribe form
+* Fix: Added missing charset to meta tag
+* Update: Moved javascripts to footer
+* Update: Translation for Serbian (sr_RS) language updated (Thanks to Ogi Djuraskovic)
+* Update: Updated POT file
 
 = 3.1.2 =
 

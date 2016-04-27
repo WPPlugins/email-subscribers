@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Email Subscribers\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: Tue Feb 09 2016 16:21:13 GMT+0530 (IST)\n"
-"POT-Revision-Date: Tue Mar 22 2016 17:17:04 GMT+0530 (IST)\n"
+"POT-Revision-Date: Wed Apr 27 2016 12:13:25 GMT+0530 (IST)\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -472,17 +472,17 @@ msgstr ""
 msgid "Database ID"
 msgstr ""
 
-#: ../classes/es-loadwidget.php:24 ../classes/es-register.php:436 ..
+#: ../classes/es-loadwidget.php:25 ../classes/es-register.php:437 ..
 #: /subscribers/view-subscriber-show.php:326 ../subscribers/view-subscriber-show.
 #: php:339
 msgid "Name"
 msgstr ""
 
-#: ../classes/es-loadwidget.php:29 ../classes/es-register.php:441
+#: ../classes/es-loadwidget.php:30 ../classes/es-register.php:442
 msgid "Email *"
 msgstr ""
 
-#: ../classes/es-loadwidget.php:34 ../classes/es-register.php:446
+#: ../classes/es-loadwidget.php:35 ../classes/es-register.php:447
 msgid "Subscribe"
 msgstr ""
 
@@ -792,23 +792,23 @@ msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request."
 msgstr ""
 
-#: ../classes/es-register.php:482
+#: ../classes/es-register.php:484
 msgid "Widget Title"
 msgstr ""
 
-#: ../classes/es-register.php:486
+#: ../classes/es-register.php:488
 msgid "Display Name Field"
 msgstr ""
 
-#: ../classes/es-register.php:493
+#: ../classes/es-register.php:495
 msgid "Short Description"
 msgstr ""
 
-#: ../classes/es-register.php:495
+#: ../classes/es-register.php:497
 msgid "Short description about your subscription form."
 msgstr ""
 
-#: ../classes/es-register.php:498
+#: ../classes/es-register.php:500
 msgid "Subscriber Group"
 msgstr ""
 
@@ -1499,13 +1499,15 @@ msgid "How to add unsubscribe link in welcome email?"
 msgstr ""
 
 #: ../help/help.php:103
-msgid "How to change/update any messages from subscription box or plugin?"
+msgid "How to change/update/translate any text from the plugin?"
 msgstr ""
 
 #: ../help/help.php:104
 msgid ""
-"Use <strong>Loco Translate</strong> plugin and translate the text that you "
-"want to change/update.<br>\n"
+"Email Subscribers has a POT file named <code>email-subscribers.pot</code> "
+"present at /wp-content/plugins/email-subscribers/languages/. Use that with "
+"<strong>Loco Translate</strong> plugin and change/update/translate any text "
+"that you want.<br>\n"
 "											Refer steps from <a target=\"_blank\" href=\"http://www.storeapps."
 "org/support/documentation/translating-storeapps-plugins/\">here</a>.<br>"
 msgstr ""

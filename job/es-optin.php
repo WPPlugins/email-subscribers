@@ -10,8 +10,8 @@ if(isset($_GET['es']))
 		?>
 		<html>
 		<head>
-		<title><?php echo $blogname; ?></title>
-		<meta http-equiv="refresh" content="10; url=<?php echo $home_url; ?>" />
+			<title><?php echo $blogname; ?></title>
+			<meta http-equiv="refresh" content="10; url=<?php echo $home_url; ?>" charset="<?php echo esc_attr( get_option( 'blog_charset' ) ); ?>" />
 		</head>
 		<body>
 		<?php

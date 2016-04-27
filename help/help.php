@@ -100,8 +100,8 @@
 											& then click on Save Settings button.', 'email-subscribers' ),
 						),
 					array(
-							'que' => __( 'How to change/update any messages from subscription box or plugin?', 'email-subscribers' ),
-							'ans' => __( 'Use <strong>Loco Translate</strong> plugin and translate the text that you want to change/update.<br>
+							'que' => __( 'How to change/update/translate any text from the plugin?', 'email-subscribers' ),
+							'ans' => __( 'Email Subscribers has a POT file named <code>email-subscribers.pot</code> present at /wp-content/plugins/email-subscribers/languages/. Use that with <strong>Loco Translate</strong> plugin and change/update/translate any text that you want.<br>
 											Refer steps from <a target="_blank" href="http://www.storeapps.org/support/documentation/translating-storeapps-plugins/">here</a>.<br>', 'email-subscribers' )
 						),
 					array(

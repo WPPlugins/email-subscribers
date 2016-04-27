@@ -26,6 +26,11 @@ msgstr "Имя"
 msgid "Email *"
 msgstr "E-mail*"
 
+#: ../classes/es-register.php:284
+#: ../classes/es-register.php:301
+msgid "You have successfully subscribed to the newsletter. You will receive a confirmation email in a few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder."
+msgstr "Вы успешно подписались на рассылку новостей. Вы получите подтверждение по электронной почте через несколько минут. Пожалуйста, перейдите по ссылке в этом письме для подтверждения подписки. Если письмо не пришло в течении 15 минут, проверьте папку спам."
+
 #: ../classes/es-loadwidget.php:38 ../classes/es-register.php:260
 msgid "Subscribe"
 msgstr "Подписаться"
