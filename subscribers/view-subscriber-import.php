@@ -149,9 +149,9 @@ if ($es_error_found == FALSE && isset($es_success[0]) == TRUE)
       <h3><?php _e('Upload email', 'email-subscribers'); ?></h3>
 	  <label for="tag-image"><?php _e('Select csv file', 'email-subscribers'); ?></label>
 	  <input type="file" name="es_csv_name" id="es_csv_name" />
-      <p><?php _e('Please select the input csv file. Please check official website for csv structure.', 'email-subscribers'); ?>
-	  <a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/">click here</a></p>
-	   
+      <p><?php _e('Select the input csv file. Check official website for csv structure : ', 'email-subscribers'); ?>
+	  <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-import-or-export-email-address-to-subscriber-list/"><?php echo __( 'click here', 'email-subscribers' ); ?></a></p>
+
 	  <label for="tag-email-status"><?php _e('Status', 'email-subscribers'); ?></label>
       <select name="es_email_status" id="es_email_status">
         <option value='Confirmed' selected="selected">Confirmed</option>

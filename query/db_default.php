@@ -23,10 +23,10 @@ class es_cls_default
 			$unsublink = $home_url . "?es=unsubscribe&db=###DBID###&email=###EMAIL###&guid=###GUID###"; 
 
 			$es_c_fromname = "Admin";
-			$es_c_fromemail = $admin_email; 
-			$es_c_mailtype = "WP HTML MAIL"; 
-			$es_c_adminmailoption = "YES"; 
-			$es_c_adminemail = $admin_email; 
+			$es_c_fromemail = $admin_email;
+			$es_c_mailtype = "WP HTML MAIL";
+			$es_c_adminmailoption = "YES";
+			$es_c_adminemail = $admin_email;
 			$es_c_adminmailsubject = $blogname . " New email subscription";
 			$es_c_adminmailcontant = "Hi Admin, \r\n\r\nWe have received a request to subscribe new email address to receive emails from our website. \r\n\r\nEmail: ###EMAIL### \r\nName : ###NAME### \r\n\r\nThank You\r\n".$blogname;
 			$es_c_usermailoption = "YES";

@@ -1,4 +1,9 @@
-<?php if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) { die('You are not allowed to call this page directly.'); } ?>
+<?php
+if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
+	die('You are not allowed to call this page directly.');
+}
+?>
+
 <div class="about_wrap">
 
 	<style>
@@ -9,7 +14,20 @@
 		box-shadow: none;
 		-webkit-box-shadow: none;
 	}
-
+	.about_header .wrap .button-hero {
+		color: #FFFFFF!important;
+		border-color: #03a025!important;
+		background: #03a025 !important;
+		box-shadow: 0 1px 0 #03a025;
+		font-weight: bold;
+		height: 2em;
+		line-height: 30px;
+	}
+	.about_header .wrap .button-hero:hover {
+		color: #FFF!important;
+		background: #0AAB2E!important;
+		border-color: #0AAB2E!important;
+	}
 	.about_header {
 		background-color: #FFF;
 		padding: 1em 1em 0.5em 1em;
@@ -23,20 +41,17 @@
 	</style>
 
 	<div class="about_header">
-
-		<h1><?php _e('Welcome to Email Subscribers!', 'email-subscribers'); ?></h1>
-
-		<div><?php _e( 'Thanks for installing and we hope you will enjoy using Email Subscribers.', 'email-subscribers'); ?></div>
-
+		<h1><?php echo __('Welcome to Email Subscribers!', 'email-subscribers'); ?></h1>
+		<div><?php echo __( 'Thanks for installing and we hope you will enjoy using Email Subscribers.', 'email-subscribers'); ?></div>
 		<div class="wrap">
 	        <table class="form-table">
 	             <tr>
-	                <th scope="row"><?php _e( 'For more help and tips...', 'email-subscribers' ) ?></th>
+	                <th scope="row"><?php echo __( 'For more help and tips...', 'email-subscribers' ) ?></th>
 	                <td>
 	                    <form name="klawoo_subscribe" action="#" method="POST" accept-charset="utf-8">
 	                        <input class="es-ltr" type="text" name="email" id="email" placeholder="Email" />
 	                        <input type="hidden" name="list" value="hN8OkYzujUlKgDgfCTEcIA"/>
-	                        <input type="submit" name="submit" id="submit" class="button button-primary" value="Subscribe">
+	                        <input type="submit" name="submit" id="submit" class="button button-hero" value="Subscribe">
 	                        <br/>
 	                        <div id="klawoo_response"></div>
 	                    </form>
@@ -45,6 +60,7 @@
 	        </table>
 		</div>
 	</div>
+
     <script type="text/javascript">
         jQuery(function () {
             jQuery("form[name=klawoo_subscribe]").submit(function (e) {
@@ -74,7 +90,7 @@
     </script>
 
 	<br/>
-    <h1><?php _e( 'Frequently Asked Questions', 'email-subscribers' ); ?></h1>
+    <h1><?php echo __( 'Frequently Asked Questions', 'email-subscribers' ); ?></h1>
 </div>
 
 <div class="wrap about-wrap">
@@ -89,7 +105,7 @@
 							'ans' => __( '1. Use following shortcode in any page/post <br><strong>[email-subscribers namefield="YES" desc="" group="Public"]</strong><br>OR<br>
 										  2. Go to Dashboard->Appearance->Widgets. You will see a widget called Email subscribers. Click Add Widget button or drag it to the sidebar on the right.<br>OR<br>
 										  3. Copy and past this php code to your desired template location : <br><strong>'. $subbox_code .'</strong><br><br>
-											Read more from <a target="_blank" href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscription-box/">here</a>.<br>', 'email-subscribers' )
+											Read more from <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-add-subscription-box-to-website/">here</a>.<br>', 'email-subscribers' )
 						),
 					array(
 							'que' => __( 'How to add unsubscribe link in welcome email?', 'email-subscribers' ),
@@ -101,58 +117,53 @@
 						),
 					array(
 							'que' => __( 'How to change/update/translate any text from the plugin?', 'email-subscribers' ),
-							'ans' => __( 'Email Subscribers has a POT file named <code>email-subscribers.pot</code> present at /wp-content/plugins/email-subscribers/languages/. Use that with <strong>Loco Translate</strong> plugin and change/update/translate any text that you want.<br>
-											Refer steps from <a target="_blank" href="http://www.storeapps.org/support/documentation/translating-storeapps-plugins/">here</a>.<br>', 'email-subscribers' )
+							'ans' => __( 'Refer steps from <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-change-update-translate-any-texts-from-email-subscribers/">here</a>.', 'email-subscribers' )
 						),
 					array(
-							'que' => __( 'How to setup auto emails using CRON Job through the cPanel or Plesk?', 'email-subscribers' ),
-							'ans' => __( ' 1. <a target="_blank" href="http://www.gopiplus.com/work/2015/08/02/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-parallels-plesk/">Setup cron job in Plesk</a><br>
-										   2. <a target="_blank" href="http://www.gopiplus.com/work/2015/08/04/how-to-schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-cpanel/">Setup cron job in cPanal</a><br>
-										   3. <a target="_blank" href="http://www.gopiplus.com/work/2015/08/08/email-subscribers-wordpress-plugin-how-to-schedule-auto-mails-cron-mails/">Hosting doesnt support cron jobs?</a>', 'email-subscribers' )
+							'que' => __( 'How to setup auto emails using CRON Job?', 'email-subscribers' ),
+							'ans' => __( ' 1. <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-schedule-cron-emails-in-cpanel/">Setup cron job in Plesk</a><br>
+										   2. <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-schedule-cron-emails-in-parallels-plesk/">Setup cron job in cPanal</a><br>
+										   3. <a target="_blank" href="http://www.storeapps.org/docs/es-what-to-do-if-hosting-doesnt-support-cron-jobs/">Hosting doesnt support cron jobs?</a>', 'email-subscribers' )
 						),
 					array(
 							'que' => __( 'Notification Emails are not being received by Subscribers?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Confirm steps from %s.', 'email-subscribers' ), '<a href="https://wordpress.org/plugins/email-subscribers/faq/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+							'ans' => sprintf(__( 'Confirm steps from %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-new-post-notification-emails-are-not-being-received-by-subscribers/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
 						),
 					array(
 							'que' => __( 'How to import and export email address to subscriber list?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-import-or-export-email-address-to-subscriber-list/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
 						),
 					array(
-							'que' => __( 'How to compose static newsletter?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-compose-html-emails/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+							'que' => __( 'How to Compose and Send static newsletter mails?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-compose-and-send-static-newsletter-mails/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
 						),
 					array(
-							'que' => __( 'How to send static newsletter manually?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to configure notification email to subscribers when new posts are published?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-notifications-settings/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+							'que' => __( 'How to Configure and Send notification emails to subscribers when new posts are published?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-configure-and-send-notification-emails-to-subscribers-when-new-posts-are-published/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
 						),
 					array(
 							'que' => __( 'How to install and activate Email Subscribers on multisite installations?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/08/31/email-subscribers-wordpress-plugin-network-activation-for-multisite-installation/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'Where to check sent mails?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-send-email-newsletters/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'Is Mail not working in Email Subscribers?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/08/17/mail-not-working-on-email-subscribers-wordpress-plugin/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-install-and-activate-plugin-single-multisite/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
 						),
 					array(
 							'que' => __( 'How to modify the existing mails (Opt-in mail, Welcome mail, Admin mails) content?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-general-settings/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-general-plugin-settings/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
 						),
 					array(
-							'que' => __( 'How to add new subscribers group? How to bulk update Subscribers group?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.gopiplus.com/work/2014/05/06/email-subscribers-wordpress-plugin-subscriber-management-and-import-and-export-email-address/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+							'que' => __( 'How to Add/Update Existing Subscribers Group?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-add-update-existing-subscribers-group/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
 						),
 					array(
-							'que' => __( 'I can\'t find a way to do X...', 'email-subscribers' ),
-							'ans' => sprintf(__( 'If you can\'t find your favorite feature (or have a suggestion) %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/support/contact-us/" target="_blank">' . __( 'contact us', 'email-subscribers' ) . '</a>' )
+							'que' => __( 'How to check Sent mails?', 'email-subscribers', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-check-sent-mails/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'How to show subscribe form inside a popup?', 'email-subscribers' ),
+							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-show-subscribe-form-inside-a-popup/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
+						),
+					array(
+							'que' => __( 'Check more detailed documentation', 'email-subscribers' ),
+							'ans' => sprintf(__( 'From %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/knowledgebase_category/email-subscribers/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
 						)
 				);
 

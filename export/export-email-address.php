@@ -1,24 +1,21 @@
-<?php if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) { die('You are not allowed to call this page directly.'); } ?>
 <?php
-if(isset($_GET['es']))
-{
-	if($_GET['es'] == "export")
-	{
+if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
+	die('You are not allowed to call this page directly.');
+}
+
+if(isset($_GET['es'])) {
+	if($_GET['es'] == "export") {
 		//if (!session_id())
 		//{
 		//	session_start();
 		//}
-		
 		//if ($_SESSION['es_exportcsv'] == "YES")
 		//{
-			if($_SERVER['REQUEST_METHOD'] == "POST") 
-			{
-				if (strpos($_SERVER['HTTP_REFERER'], get_option('siteurl')) !== false) 
-				{
+			if($_SERVER['REQUEST_METHOD'] == "POST") {
+				if (strpos($_SERVER['HTTP_REFERER'], get_option('siteurl')) !== false) {
 					global $wpdb;
 					$option = isset($_REQUEST['option']) ? $_REQUEST['option'] : '';
-					switch ($option) 
-					{
+					switch ($option) {
 						case "view_subscriber":
 							$sSql = "select es_email_mail as Email, es_email_name as Name, es_email_status as Status, es_email_created as Created,";
 							$sSql = $sSql . " es_email_group as Emailgroup from ". $wpdb->prefix . "es_emaillist ORDER BY es_email_mail";
@@ -36,27 +33,20 @@ if(isset($_GET['es']))
 							es_cls_common::download($data, 'c', '');
 							break;
 						default:
-							_e('Unexpected url submit has been detected', ELP_TDOMAIN);
+							_e('Unexpected url submit has been detected', 'email-subscribers');
 							break;
 					}
+				} else {
+					_e('Unexpected url submit has been detected', 'email-subscribers');
 				}
-				else
-				{
-					_e('Unexpected url submit has been detected', ELP_TDOMAIN);
-				}
-			}
-			else
-			{
-				_e('Unexpected url submit has been detected', ELP_TDOMAIN);
+			} else {
+				_e('Unexpected url submit has been detected', 'email-subscribers');
 			}
 		//}
 		//else
 		//{
-		//	_e('Unexpected url submit has been detected', ELP_TDOMAIN);
-		//}
-		
-		
+		//	_e('Unexpected url submit has been detected', 'email-subscribers');
+		//}		
 	}
 }
 die();
-?>

@@ -1,8 +1,6 @@
 <?php
-class es_cls_widget
-{
-	public static function load_subscription($arr)
-	{
+class es_cls_widget {
+	public static function load_subscription($arr) {
 		$es_name = trim($arr['es_name']);
 		$es_desc = trim($arr['es_desc']);
 		$es_group = trim($arr['es_group']);
@@ -10,16 +8,16 @@ class es_cls_widget
 		$es = "";
 
 		global $es_includes;
-		if (!isset($es_includes) || $es_includes !== true) { 
+		if (!isset($es_includes) || $es_includes !== true) {
 			$es_includes = true;
 		}
 
 		$es = $es . '<div>';
 		$es = $es . '<form class="es_shortcode_form">';
 
-		if( $es_desc <> "" ) { 
+		if( $es_desc <> "" ) {
 			$es = $es . '<div class="es_caption">'.$es_desc.'</div>';
-		} 
+		}
 		$es = $es . '<div class="es_msg"><span id="es_msg_pg"></span></div>';
 		if( $es_name == "YES" ) {
 			$es = $es . '<div class="es_lablebox">'.__('Name', 'email-subscribers').'</div>';
@@ -45,17 +43,16 @@ class es_cls_widget
 	}
 }
 
-function es_shortcode( $atts ) 
-{
+function es_shortcode( $atts ) {
 	if ( ! is_array( $atts ) ) {
 		return '';
 	}
-	
+
 	//[email-subscribers namefield="YES" desc="" group="Public"]
 	$es_name = isset($atts['namefield']) ? $atts['namefield'] : 'YES';
 	$es_desc = isset($atts['desc']) ? $atts['desc'] : '';
 	$es_group = isset($atts['group']) ? $atts['group'] : '';
-	
+
 	$arr = array();
 	$arr["es_title"] 	= "";
 	$arr["es_desc"] 	= $es_desc;
@@ -64,8 +61,7 @@ function es_shortcode( $atts )
 	return es_cls_widget::load_subscription($arr);
 }
 
-function es_subbox( $namefield = "YES", $desc = "", $group = "" )
-{
+function es_subbox( $namefield = "YES", $desc = "", $group = "" ) {
 	$arr = array();
 	$arr["es_title"] 	= "";
 	$arr["es_desc"] 	= $desc;
@@ -73,4 +69,3 @@ function es_subbox( $namefield = "YES", $desc = "", $group = "" )
 	$arr["es_group"] 	= $group;
 	echo es_cls_widget::load_subscription($arr);
 }
-?>
