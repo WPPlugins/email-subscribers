@@ -1,7 +1,8 @@
 <?php
-$es_plugin_name='email-subscribers';
+
+$es_plugin_name = 'email-subscribers';
 $es_plugin_folder_name = dirname(dirname(plugin_basename(__FILE__)));
-$es_current_folder=dirname(dirname(__FILE__));
+$es_current_folder = dirname(dirname(__FILE__));
 
 if(!defined('DS')) define('DS', DIRECTORY_SEPARATOR);
 
@@ -26,4 +27,3 @@ if(!defined('ES_ADMINURL')) define( 'ES_ADMINURL', site_url( '/wp-admin/admin.ph
 define('ES_OFFICIAL', 'If you like <strong>Email Subscribers</strong>, please consider leaving us a <a target="_blank" href="https://wordpress.org/support/view/plugin-reviews/email-subscribers?filter=5#postform">&#9733;&#9733;&#9733;&#9733;&#9733;</a> rating. A huge thank you from StoreApps in advance!');
 
 global $es_includes;
-?>

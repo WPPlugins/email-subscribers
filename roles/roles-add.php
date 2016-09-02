@@ -1,7 +1,9 @@
 <?php
+
 if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 	die('You are not allowed to call this page directly.');
 }
+
 ?>
 
 <div class="wrap">
@@ -88,72 +90,72 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 
 	<div class="form-wrap">
 		<div id="icon-plugins" class="icon32"></div>
-		<h2><?php echo __( ES_PLUGIN_DISPLAY, 'email-subscribers' ); ?></h2>
+		<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
 		<form name="form_roles" method="post" action="#" onsubmit="return _es_addroles()"  >
-			<h3 class="title"><?php echo __( 'Roles and Capabilities', 'email-subscribers' ); ?></h3>
+			<h3 class="title"><?php echo __( 'Roles and Capabilities', ES_TDOMAIN ); ?></h3>
 
-			<label for="tag-image"><?php echo __( 'Subscribers Menu', 'email-subscribers' ); ?></label>
+			<label for="tag-image"><?php echo __( 'Subscribers Menu', ES_TDOMAIN ); ?></label>
 			<select name="es_roles_subscriber" id="es_roles_subscriber">
-				<option value='manage_options' <?php if($es_roles_subscriber == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', 'email-subscribers' ); ?></option>
-				<option value='edit_others_pages' <?php if($es_roles_subscriber == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', 'email-subscribers' ); ?></option>
-				<option value='edit_posts' <?php if($es_roles_subscriber == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', 'email-subscribers' ); ?></option>
+				<option value='manage_options' <?php if($es_roles_subscriber == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', ES_TDOMAIN ); ?></option>
+				<option value='edit_others_pages' <?php if($es_roles_subscriber == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', ES_TDOMAIN ); ?></option>
+				<option value='edit_posts' <?php if($es_roles_subscriber == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', ES_TDOMAIN ); ?></option>
 			</select>
-			<p><?php echo __( 'Select user role to access plugin Subscribers Menu. Only Admin user can change this value.', 'email-subscribers' ); ?></p>
+			<p><?php echo __( 'Select user role to access plugin Subscribers Menu. Only Admin user can change this value.', ES_TDOMAIN ); ?></p>
 
-			<label for="tag-image"><?php echo __( 'Compose Menu', 'email-subscribers' ); ?></label>
+			<label for="tag-image"><?php echo __( 'Compose Menu', ES_TDOMAIN ); ?></label>
 			<select name="es_roles_mail" id="es_roles_mail">
-				<option value='manage_options' <?php if($es_roles_mail == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', 'email-subscribers' ); ?></option>
-				<option value='edit_others_pages' <?php if($es_roles_mail == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', 'email-subscribers' ); ?></option>
-				<option value='edit_posts' <?php if($es_roles_mail == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', 'email-subscribers' ); ?></option>
+				<option value='manage_options' <?php if($es_roles_mail == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', ES_TDOMAIN ); ?></option>
+				<option value='edit_others_pages' <?php if($es_roles_mail == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', ES_TDOMAIN ); ?></option>
+				<option value='edit_posts' <?php if($es_roles_mail == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', ES_TDOMAIN ); ?></option>
 			</select>
-			<p><?php echo __( 'Select user role to access plugin Compose Menu. Only Admin user can change this value.', 'email-subscribers' ); ?></p>
+			<p><?php echo __( 'Select user role to access plugin Compose Menu. Only Admin user can change this value.', ES_TDOMAIN ); ?></p>
 
-			<label for="tag-display-status"><?php echo __( 'Notification Menu', 'email-subscribers' ); ?></label>
+			<label for="tag-display-status"><?php echo __( 'Notification Menu', ES_TDOMAIN ); ?></label>
 			<select name="es_roles_notification" id="es_roles_notification">
-				<option value='manage_options' <?php if($es_roles_notification == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', 'email-subscribers' ); ?></option>
-				<option value='edit_others_pages' <?php if($es_roles_notification == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', 'email-subscribers' ); ?></option>
-				<option value='edit_posts' <?php if($es_roles_notification == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', 'email-subscribers' ); ?></option>
+				<option value='manage_options' <?php if($es_roles_notification == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', ES_TDOMAIN ); ?></option>
+				<option value='edit_others_pages' <?php if($es_roles_notification == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', ES_TDOMAIN ); ?></option>
+				<option value='edit_posts' <?php if($es_roles_notification == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', ES_TDOMAIN ); ?></option>
 			</select>
-			<p><?php echo __( 'Select user role to access plugin Notification Menu. Only Admin user can change this value.', 'email-subscribers' ); ?></p>
+			<p><?php echo __( 'Select user role to access plugin Notification Menu. Only Admin user can change this value.', ES_TDOMAIN ); ?></p>
 
-			<label for="tag-display-status"><?php echo __( 'Send Email Menu/Cron Menu', 'email-subscribers' ); ?></label>
+			<label for="tag-display-status"><?php echo __( 'Send Email Menu/Cron Menu', ES_TDOMAIN ); ?></label>
 			<select name="es_roles_sendmail" id="es_roles_sendmail">
-				<option value='manage_options' <?php if($es_roles_sendmail == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', 'email-subscribers' ); ?></option>
-				<option value='edit_others_pages' <?php if($es_roles_sendmail == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', 'email-subscribers' ); ?></option>
-				<option value='edit_posts' <?php if($es_roles_sendmail == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', 'email-subscribers' ); ?></option>
+				<option value='manage_options' <?php if($es_roles_sendmail == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', ES_TDOMAIN ); ?></option>
+				<option value='edit_others_pages' <?php if($es_roles_sendmail == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', ES_TDOMAIN ); ?></option>
+				<option value='edit_posts' <?php if($es_roles_sendmail == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', ES_TDOMAIN ); ?></option>
 			</select>
-			<p><?php echo __( 'Select user role to access plugin Send Email Menu. Only Admin user can change this value.', 'email-subscribers' ); ?></p>
+			<p><?php echo __( 'Select user role to access plugin Send Email Menu. Only Admin user can change this value.', ES_TDOMAIN ); ?></p>
 
-			<label for="tag-display-status"><?php echo __( 'Settings Menu', 'email-subscribers' ); ?></label>
+			<label for="tag-display-status"><?php echo __( 'Settings Menu', ES_TDOMAIN ); ?></label>
 			<select name="es_roles_setting" id="es_roles_setting">
-				<option value='manage_options' <?php if($es_roles_setting == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', 'email-subscribers' ); ?></option>
-				<option value='edit_others_pages' <?php if($es_roles_setting == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', 'email-subscribers' ); ?></option>
-				<option value='edit_posts' <?php if($es_roles_setting == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', 'email-subscribers' ); ?></option>
+				<option value='manage_options' <?php if($es_roles_setting == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', ES_TDOMAIN ); ?></option>
+				<option value='edit_others_pages' <?php if($es_roles_setting == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', ES_TDOMAIN ); ?></option>
+				<option value='edit_posts' <?php if($es_roles_setting == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', ES_TDOMAIN ); ?></option>
 			</select>
-			<p><?php echo __( 'Select user role to access plugin Settings Menu. Only Admin user can change this value.', 'email-subscribers' ); ?></p>
+			<p><?php echo __( 'Select user role to access plugin Settings Menu. Only Admin user can change this value.', ES_TDOMAIN ); ?></p>
 
-			<label for="tag-display-status"><?php echo __( 'Sent Mails Menu', 'email-subscribers' ); ?></label>
+			<label for="tag-display-status"><?php echo __( 'Sent Mails Menu', ES_TDOMAIN ); ?></label>
 			<select name="es_roles_sentmail" id="es_roles_sentmail">
-				<option value='manage_options' <?php if($es_roles_sentmail == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', 'email-subscribers' ); ?></option>
-				<option value='edit_others_pages' <?php if($es_roles_sentmail == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', 'email-subscribers' ); ?></option>
-				<option value='edit_posts' <?php if($es_roles_sentmail == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', 'email-subscribers' ); ?></option>
+				<option value='manage_options' <?php if($es_roles_sentmail == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', ES_TDOMAIN ); ?></option>
+				<option value='edit_others_pages' <?php if($es_roles_sentmail == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', ES_TDOMAIN ); ?></option>
+				<option value='edit_posts' <?php if($es_roles_sentmail == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', ES_TDOMAIN ); ?></option>
 			</select>
-			<p><?php echo __( 'Select user role to access plugin Sent Mails Menu. Only Admin user can change this value.', 'email-subscribers' ); ?></p>
+			<p><?php echo __( 'Select user role to access plugin Sent Mails Menu. Only Admin user can change this value.', ES_TDOMAIN ); ?></p>
 
-			<label for="tag-display-status"><?php echo __( 'Help & Info Menu', 'email-subscribers' ); ?></label>
+			<label for="tag-display-status"><?php echo __( 'Help & Info Menu', ES_TDOMAIN ); ?></label>
 			<select name="es_roles_help" id="es_roles_help">
-				<option value='manage_options' <?php if($es_roles_help == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', 'email-subscribers' ); ?></option>
-				<option value='edit_others_pages' <?php if($es_roles_help == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', 'email-subscribers' ); ?></option>
-				<option value='edit_posts' <?php if($es_roles_help == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', 'email-subscribers' ); ?></option>
+				<option value='manage_options' <?php if($es_roles_help == 'manage_options') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator Only', ES_TDOMAIN ); ?></option>
+				<option value='edit_others_pages' <?php if($es_roles_help == 'edit_others_pages') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor', ES_TDOMAIN ); ?></option>
+				<option value='edit_posts' <?php if($es_roles_help == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', ES_TDOMAIN ); ?></option>
 			</select>
-			<p><?php echo __( 'Select user role to access plugin Help & Info Menu. Only Admin user can change this value.', 'email-subscribers' ); ?></p>
+			<p><?php echo __( 'Select user role to access plugin Help & Info Menu. Only Admin user can change this value.', ES_TDOMAIN ); ?></p>
 
 			<input type="hidden" name="es_form_submit" value="yes"/>
 			<div style="padding-top:5px;"></div>
 			<p>
-				<input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __( 'Submit', 'email-subscribers' ); ?>" type="submit" />
-				<input name="publish" lang="publish" class="button add-new-h2" onclick="_es_redirect()" value="<?php echo __( 'Cancel', 'email-subscribers' ); ?>" type="button" />
-				<input name="Help" lang="publish" class="button add-new-h2" onclick="_es_help()" value="<?php echo __( 'Help', 'email-subscribers' ); ?>" type="button" />
+				<input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __( 'Submit', ES_TDOMAIN ); ?>" type="submit" />
+				<input name="publish" lang="publish" class="button add-new-h2" onclick="_es_redirect()" value="<?php echo __( 'Cancel', ES_TDOMAIN ); ?>" type="button" />
+				<input name="Help" lang="publish" class="button add-new-h2" onclick="_es_help()" value="<?php echo __( 'Help', ES_TDOMAIN ); ?>" type="button" />
 			</p>
 	  		<?php wp_nonce_field('es_roles_add'); ?>
 		</form>

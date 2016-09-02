@@ -1,4 +1,5 @@
 <?php
+
 class es_cls_widget {
 	public static function load_subscription($arr) {
 		$es_name = trim($arr['es_name']);
@@ -48,7 +49,6 @@ function es_shortcode( $atts ) {
 		return '';
 	}
 
-	//[email-subscribers namefield="YES" desc="" group="Public"]
 	$es_name = isset($atts['namefield']) ? $atts['namefield'] : 'YES';
 	$es_desc = isset($atts['desc']) ? $atts['desc'] : '';
 	$es_group = isset($atts['group']) ? $atts['group'] : '';

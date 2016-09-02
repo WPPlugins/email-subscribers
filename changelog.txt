@@ -1,8 +1,25 @@
-Plugin Name	: Email Subscribers
+Plugin Name	: Email Subscribers & Newsletters
 Plugin URI	: http://www.storeapps.org/
 Author		: Store Apps
 Author URI	: http://www.storeapps.org/
 License		: GPLv3
+
+********************************Version 3.1.5************************************************************
+
+* New: Changed Notification Layout
+* New: Created Check,Uncheck All Buttons while selecting categories on the Notification screen
+* New: Translation for Czech (cz_CZ) language added (Thanks to Martin)
+* Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
+* Fix: Made few strings translatable
+* Update: Text correction in few places
+* Update: Updated POT file
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for Russian (ru_RU) language updated (Thanks to Grishin Alexander)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
+* Update: Translation for Tamil (ta) language deleted
+* Update: Code Indentation & Code Improvements
+* Tweak: Added div class for the subscribe, unsubscribe messages shown via emails
 
 ********************************Version 3.1.4************************************************************
 

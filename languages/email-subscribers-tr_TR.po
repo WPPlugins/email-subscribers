@@ -3,16 +3,16 @@ msgstr ""
 "Project-Id-Version: Email Subscribers\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: Tue Feb 09 2016 16:21:13 GMT+0530 (IST)\n"
-"PO-Revision-Date: Tue May 03 2016 20:44:06 GMT+0300 (Türkiye Yaz Saati)\n"
-"Last-Translator: Erkan Oruç <design@designerkan.com>\n"
+"PO-Revision-Date: 2016-07-11 16:44+0200\n"
+"Last-Translator: Erkan Oruç <erkanoruc@gmail.com>\n"
 "Language-Team: \n"
-"Language: Turkish\n"
-"Plural-Forms: nplurals=1; plural=0\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Generator: Loco - https://localise.biz/\n"
+"X-Generator: Poedit 1.6.9\n"
 "X-Poedit-KeywordsList: _:1;gettext:1;dgettext:2;ngettext:1,2;dngettext:2,3;"
 "__:1;_e:1;_c:1;_n:1,2;_n_noop:1,2;_nc:1,2;__ngettext:1,2;__ngettext_noop:1,2;"
 "_x:1,2c;_ex:1,2c;_nx:1,2,4c;_nx_noop:1,2,3c;_n_js:1,2;_nx_js:1,2,3c;"
@@ -20,225 +20,378 @@ msgstr ""
 "esc_html_x:1,2c;comments_number_link:2,3;t:1;st:1;trans:1;transChoice:1,2\n"
 "X-Poedit-Basepath: .\n"
 "X-Loco-Target-Locale: tr_TR\n"
-"X-Poedit-SearchPath-0: .."
+"X-Poedit-SearchPath-0: ..\n"
 
 #. Description of the plugin
 msgid ""
-"Email subscribers plugin has options to send newsletters to subscribers. It "
-"has a separate page with HTML editor to create a HTML newsletter. Also have "
-"options to send notification email to subscribers when new posts are "
-"published to your blog. Separate page available to include and exclude "
-"categories to send notifications."
+"Add subscription form on website, send HTML newsletters to subscribers & "
+"automatically notify them about new blog posts once it gets published."
 msgstr ""
+"Web sitesine abonelik formu ekleyin ve blogunuzda yeni bir gönderi "
+"yayınladığınız anda otomatik olarak abonelere HTML haber bültenleri "
+"gönderin. "
 
 #. Author of the plugin
 msgid "Store Apps"
-msgstr ""
-
-#: ../settings/setting-sync.php:21
-msgid "Sync plugin tables"
-msgstr ""
+msgstr "Uygulama Mağazası"
 
 #: ../settings/setting-sync.php:25
+msgid "Sync plugin tables"
+msgstr "Eklenti tablolarını eşitle"
+
+#: ../settings/setting-sync.php:28
 msgid "Click to sync tables"
-msgstr ""
+msgstr "Eşitleme tabloları için tıklayın"
 
-#: ../settings/settings-edit.php:360
+#: ../settings/settings-edit.php:15
+msgid "Oops, selected details doesnt exists."
+msgstr "Afedersiniz, seçilen detaylar mevcut değil."
+
+#: ../settings/settings-edit.php:211
+msgid "1. WP HTML MAIL"
+msgstr "1. WP HTML POSTA"
+
+#: ../settings/settings-edit.php:212
+msgid "2. WP PLAINTEXT MAIL"
+msgstr "2. WP PLAINTEXT POSTA"
+
+#: ../settings/settings-edit.php:213
+msgid "3. PHP HTML MAIL"
+msgstr " 3. PHP HTML POSTA"
+
+#: ../settings/settings-edit.php:214
+msgid "4. PHP PLAINTEXT MAIL"
+msgstr "4. PHP PLAINTEXT POSTA"
+
+#: ../settings/settings-edit.php:226
+msgid "Double Opt In"
+msgstr "Çift Onay"
+
+#: ../settings/settings-edit.php:227
+#: ../subscribers/view-subscriber-show.php:303
+msgid "Single Opt In"
+msgstr "Tek Onay"
+
+#: ../settings/settings-edit.php:233
+msgid "Image Size"
+msgstr "Resim Ölçüsü"
+
+#: ../settings/settings-edit.php:234
+msgid ""
+"Select image size for ###POSTIMAGE### to be shown in post notification email"
+msgstr ""
+"Lütfen yeni yazı bildirim mailindeki ###POSTIMAGE### için resim ölçüsünü "
+"belirleyiniz"
+
+#: ../settings/settings-edit.php:238
+msgid "Full Size"
+msgstr "Tam Boy"
+
+#: ../settings/settings-edit.php:239
+msgid "Medium Size"
+msgstr "Orta Boy"
+
+#: ../settings/settings-edit.php:240
+msgid "Thumbnail"
+msgstr "Küçük Boy"
+
+#: ../settings/settings-edit.php:280 ../settings/settings-edit.php:308
+msgid "YES"
+msgstr "EVET"
+
+#: ../settings/settings-edit.php:281 ../settings/settings-edit.php:309
+msgid "NO"
+msgstr "HAYIR"
+
+#: ../settings/settings-edit.php:295
+msgid ""
+"Enter the content for subscriber welcome mail. This will send whenever email "
+"subscribed (confirmed) successfully.  (Keyword: ###NAME###)"
+msgstr ""
+"Üye olan kişilere hoşgeldin mesaj bildirimi için içerik giriniz. Üyeliği "
+"onaylandığı zaman otomatik olarak gönderilecektir. (Anahtar : ###NAME###)"
+
+#: ../settings/settings-edit.php:330
+msgid ""
+"Enter the mail content for admin. This will send whenever new email added "
+"and confirmed into our database. (Keyword: ###NAME###, ###EMAIL###)"
+msgstr ""
+"Site yöneticisine bildirim için içerik giriniz. Veritabanına yeni e-posta "
+"eklendiğinde ve onaylandığında otomatik olarak yöneticiye bildirilecektir. "
+"(Anahtar : ###NAME###, ###EMAIL###)"
+
+#: ../settings/settings-edit.php:345
+msgid ""
+"Enter the text for unsubscribe link. This text is to add unsubscribe link "
+"with newsletter. (Keyword: ###LINK###)"
+msgstr ""
+"Üyelikten ayrılma linki için bir yazı giriniz. Bu yazı gönderilen bültene "
+"üyelikten ayrıl bağlantısı eklemek içindir. (Anahtar : ###LINK###)"
+
+#: ../settings/settings-edit.php:374
 msgid "Sent report subject"
-msgstr ""
+msgstr "Gönderilen rapor konusu"
 
-#: ../settings/settings-edit.php:361
+#: ../settings/settings-edit.php:375
 msgid "Mail subject for sent mail report."
-msgstr ""
+msgstr "Gönderilen rapor için e-posta konusu"
 
-#: ../settings/settings-edit.php:367
+#: ../settings/settings-edit.php:381
 msgid "Sent report content"
-msgstr ""
+msgstr "Gönderilen rapor içeriği"
 
-#: ../settings/settings-edit.php:368
-msgid "Mail content for sent mail report."
+#: ../settings/settings-edit.php:382
+msgid ""
+"Mail content for sent mail report. (Keyword: ###COUNT###, ###UNIQUE###, "
+"###STARTTIME###, ###ENDTIME###)"
 msgstr ""
+"Gönderilen rapor için e-posta içeriği. (Anahtarlar : ###COUNT###, "
+"###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
 
-#: ../classes/es-register.php:169
+#: ../classes/es-register.php:151
 msgid "Cron"
-msgstr ""
+msgstr "Planlama"
 
-#: ../classes/es-register.php:175 ../classes/es-register.php:176
+#: ../classes/es-register.php:157 ../classes/es-register.php:158
 msgid "Roles"
-msgstr ""
+msgstr "Yetkiler"
 
-#: ../classes/es-register.php:182
+#: ../classes/es-register.php:164
 msgid "<span style=\"color:#f18500;font-weight:bolder;\">Help & Info"
-msgstr ""
+msgstr "<span style=\"color:#f18500;font-weight:bolder;\">Yardım & Bilgi"
 
-#: ../classes/es-register.php:193
+#: ../classes/es-register.php:175
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please enter subscriber email address."
-msgstr ""
+msgstr "Lütfen abone e-posta adresi giriniz."
 
-#: ../classes/es-register.php:194
+#: ../classes/es-register.php:176
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select subscriber email status."
-msgstr ""
+msgstr "Lütfen abone e-posta durumunu seçiniz"
 
-#: ../classes/es-register.php:195
+#: ../classes/es-register.php:177
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select or create group for this subscriber."
-msgstr ""
+msgstr "Bu abone için bir grup seçiniz veya oluşturunuz."
 
-#: ../classes/es-register.php:196
+#: ../classes/es-register.php:178
 msgctxt "view-subscriber-enhanced-select"
 msgid "Do you want to delete this record?"
-msgstr ""
+msgstr "Bu kaydı silmek istiyor musunuz?"
 
-#: ../classes/es-register.php:197
+#: ../classes/es-register.php:179
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select the bulk action."
-msgstr ""
+msgstr "Lütfen toplu işlem seçiniz."
 
-#: ../classes/es-register.php:198
+#: ../classes/es-register.php:180
 msgctxt "view-subscriber-enhanced-select"
 msgid "Do you want to delete selected record(s)?"
-msgstr ""
+msgstr "Seçilen kaydı ve kayıtları silmek istiyor musunuz?"
 
-#: ../classes/es-register.php:199
+#: ../classes/es-register.php:181
 msgctxt "view-subscriber-enhanced-select"
 msgid "Are you sure you want to delete?"
-msgstr ""
+msgstr "Silmek istediğinizden emin misiniz?"
 
-#: ../classes/es-register.php:200
+#: ../classes/es-register.php:182
 msgctxt "view-subscriber-enhanced-select"
 msgid ""
 "Do you want to resend confirmation email? \\nAlso please note, this will "
 "update subscriber current status to 'Unconfirmed'."
 msgstr ""
+"Onay mailini tekrar göndermek ister misiniz? \\nAyrıca lütfen not ediniz. Bu "
+"seçenek abonelik durumunu \"Onaylanmadı\" olarak ayarlayacaktır."
 
-#: ../classes/es-register.php:201
+#: ../classes/es-register.php:183
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select new subscriber group."
-msgstr ""
+msgstr "Lütfen yeni abone grubu seçiniz."
 
-#: ../classes/es-register.php:202
+#: ../classes/es-register.php:184
 msgctxt "view-subscriber-enhanced-select"
 msgid "Do you want to update subscribers group?"
-msgstr ""
+msgstr "Abonelerin grubunu güncellemek istiyor musunuz?"
 
-#: ../classes/es-register.php:203
+#: ../classes/es-register.php:185
 msgctxt "view-subscriber-enhanced-select"
 msgid "Do you want to export the emails?"
-msgstr ""
+msgstr "E-posta adreslerini dışarı aktarmak istiyor musunuz?"
 
-#: ../classes/es-register.php:204
+#: ../classes/es-register.php:186
 msgctxt "view-subscriber-enhanced-select"
 msgid ""
-"Please select only csv file. Please check official website for csv structure."
-"."
+"Please select only csv file. Please check official website for csv "
+"structure.."
 msgstr ""
+"Lütfen sadece CSV dosyası seçiniz. Lütfen CSV dosya yapısı için resmi site "
+"adresini ziyaret ediniz."
 
-#: ../classes/es-register.php:212
+#: ../classes/es-register.php:194
 msgctxt "compose-enhanced-select"
 msgid "Please enter name for configuration."
-msgstr ""
+msgstr "Lütfen ayarlar için isim giriniz."
 
-#: ../classes/es-register.php:213
+#: ../classes/es-register.php:195
 msgctxt "compose-enhanced-select"
 msgid "Please select template for this configuration."
-msgstr ""
+msgstr "Lütfen ayarlar için bir şablon seçiniz."
 
-#: ../classes/es-register.php:214
+#: ../classes/es-register.php:196
 msgctxt "compose-enhanced-select"
 msgid "Do you want to delete this record?"
-msgstr ""
+msgstr "Bu kaydı silmek istiyor musunuz?"
 
-#: ../classes/es-register.php:222
+#: ../classes/es-register.php:204
 msgctxt "notification-enhanced-select"
 msgid "Please select subscribers group."
-msgstr ""
+msgstr "Lütfen abonelerin grubunu seçiniz."
 
-#: ../classes/es-register.php:223
+#: ../classes/es-register.php:205
 msgctxt "notification-enhanced-select"
-msgid "Please select notification mail subject. Use compose menu to create new."
+msgid ""
+"Please select notification mail subject. Use compose menu to create new."
 msgstr ""
+"Lütfen bildirim e-postasının konusunu seçiniz. Yeni oluşturmak için oluştur "
+"menüsünü kullanınız."
 
-#: ../classes/es-register.php:224
+#: ../classes/es-register.php:206
 msgctxt "notification-enhanced-select"
 msgid "Please select notification status."
-msgstr ""
+msgstr "Lütfen bildirim durumunu seçiniz."
 
-#: ../classes/es-register.php:225
+#: ../classes/es-register.php:207
 msgctxt "notification-enhanced-select"
 msgid "Do you want to delete this record?"
-msgstr ""
+msgstr "Bu kaydı silmek istiyor musunuz?"
 
-#: ../classes/es-register.php:233
+#: ../classes/es-register.php:215
 msgctxt "sendmail-enhanced-select"
 msgid "Please select your mail subject."
-msgstr ""
+msgstr "Lütfen e-posta konusunu seçiniz."
 
-#: ../classes/es-register.php:234
+#: ../classes/es-register.php:216
 msgctxt "sendmail-enhanced-select"
 msgid "Please select subscriber email status."
-msgstr ""
+msgstr "Lütfen abone e-posta durumunu seçiniz."
 
-#: ../classes/es-register.php:235
+#: ../classes/es-register.php:217
 msgctxt "sendmail-enhanced-select"
 msgid "Are you sure you want to send email to all selected email address?"
 msgstr ""
+"Tüm seçili e-posta adreslerine bildirim göndermek istediğinizden emin "
+"misiniz?"
 
-#: ../classes/es-register.php:247
+#: ../classes/es-register.php:229
 msgctxt "sentmail-enhanced-select"
 msgid "Do you want to delete this record?"
-msgstr ""
+msgstr "Bu kaydı silmek istiyor musunuz?"
 
-#: ../classes/es-register.php:248
+#: ../classes/es-register.php:230
 msgctxt "sentmail-enhanced-select"
 msgid "Do you want to delete all records except latest 10?"
-msgstr ""
+msgstr "Son 10 kayıt haricindeki tüm kayıtları silmek istiyor musunuz?"
 
-#: ../classes/es-register.php:256
+#: ../classes/es-register.php:238
 msgctxt "roles-enhanced-select"
 msgid "Please enter subscriber email address."
-msgstr ""
+msgstr "Lütfen abone e-posta adresi giriniz."
 
-#: ../classes/es-register.php:257
+#: ../classes/es-register.php:239
 msgctxt "roles-enhanced-select"
 msgid "Please select subscriber email status."
-msgstr ""
+msgstr "Lütfen abone e-posta adresi durumunu giriniz."
 
-#: ../classes/es-register.php:258
+#: ../classes/es-register.php:240
 msgctxt "roles-enhanced-select"
 msgid "Please select or create group for this subscriber."
-msgstr ""
+msgstr "Lütfen aboneler için bir grup seçiniz veya oluşturunuz."
 
-#: ../classes/es-register.php:266
+#: ../classes/es-register.php:248
 msgctxt "cron-enhanced-select"
 msgid "Please select enter number of mails you want to send per hour/trigger."
-msgstr ""
+msgstr "Lütfen her saat başı gönderilecek e-posta adedini seçiniz."
 
-#: ../classes/es-register.php:267
+#: ../classes/es-register.php:249
 msgctxt "cron-enhanced-select"
 msgid "Please enter the mail count, only number."
-msgstr ""
+msgstr "Lütfen e-posta sayısını giriniz.(Sadece rakamlar)"
 
-#: ../classes/es-register.php:282
+#: ../classes/es-register.php:265
 msgctxt "widget-enhanced-select"
 msgid "Cannot create XMLHTTP instance"
-msgstr ""
+msgstr "XMLHTTP örneği oluşturulamıyor"
 
-#: ../classes/es-register.php:299
+#: ../classes/es-register.php:268
+msgctxt "widget-enhanced-select"
+msgid "Email Address already exists."
+msgstr "E-posta adresi zaten eklenmiş."
+
+#: ../classes/es-register.php:282
 msgctxt "widget-page-enhanced-select"
 msgid "Cannot create XMLHTTP instance"
-msgstr ""
+msgstr "XMLHTTP örneği oluşturulamıyor"
 
-#: ../classes/es-register.php:305
+#: ../classes/es-register.php:285
+msgctxt "widget-page-enhanced-select"
+msgid "Email Address already exists."
+msgstr "E-posta adresi zaten kayıtlı."
+
+#: ../classes/es-register.php:288
 msgctxt "widget-page-enhanced-select"
 msgid "Please try after some time."
-msgstr ""
+msgstr "Lütfen bir süre sonra tekrar deneyiniz."
 
-#: ../classes/es-register.php:306
+#: ../classes/es-register.php:289
 msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request."
+msgstr "İstediğiniz işlemde bir problem vardı."
+
+#: ../classes/es-common.php:7
+msgid "<span style=\"color:#006600;font-weight:bold;\">Confirmed</span>"
+msgstr "<span style=\"color:#006600;font-weight:bold;\">Onaylandı</span>"
+
+#: ../classes/es-common.php:10
+msgid "<span style=\"color:#FF0000\">Unconfirmed</span>"
+msgstr "<span style=\"color:#FF0000\">Onaylanmadı</span>"
+
+#: ../classes/es-common.php:13
+msgid "<span style=\"color:#999900\">Unsubscribed</span>"
+msgstr "<span style=\"color:#999900\">Abonelik İptal Edildi</span>"
+
+#: ../classes/es-common.php:16
+msgid "<span style=\"color:#0000FF\">Single Opt In</span>"
+msgstr "<span style=\"color:#0000FF\">Çift Seçenek Girişi</span>"
+
+#: ../classes/es-common.php:19
+msgid "<span style=\"color:#00CC00;font-weight:bold\">Viewed</span>"
+msgstr "<span style=\"color:#00CC00;font-weight:bold\">Bakıldı</span>"
+
+#: ../classes/es-common.php:22
+msgid "<span style=\"color:#999900;\">Nodata</span>"
+msgstr "<span style=\"color:#999900;\">Bilgi Yok</span>"
+
+#: ../classes/es-common.php:25
+msgid "<span style=\"color:#FF0000\">Disable</span>"
+msgstr "<span style=\"color:#FF0000\">Devredışı</span>"
+
+#: ../classes/es-common.php:28
+msgid "<span style=\"color:#FF0000\">In Queue</span>"
+msgstr "<span style=\"color:#FF0000\">Sırada</span>"
+
+#: ../classes/es-common.php:31
+msgid "<span style=\"color:#00FF00;font-weight:bold;\">Sent</span>"
+msgstr "<span style=\"color:#00FF00;font-weight:bold;\">Gönderildi</span>"
+
+#: ../classes/es-common.php:34
+msgid "<span style=\"color:#ffd700;font-weight:bold;\">Cron Mail</span>"
 msgstr ""
+"<span style=\"color:#ffd700;font-weight:bold;\">Planlanmış Gönderi</span>"
+
+#: ../classes/es-common.php:37
+msgid "<span style=\"color:#993399;\">Instant Mail</span>"
+msgstr "<span style=\"color:#993399;\">Anında Gönderi</span>"
 
 #: ../subscribers/view-subscriber-add.php:54 ../subscribers/view-subscriber-
 #: import.php:45
@@ -246,680 +399,627 @@ msgid ""
 "Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in "
 "the group name."
 msgstr ""
+"Hata: Grup isimlerinde özel karakterlere (['^$%&*()}{@#~?><>,|=_+\\\"]) izin "
+"verilmemektedir."
 
 #: ../subscribers/view-subscriber-sync.php:90
 msgid "Sync newly registered user"
-msgstr ""
+msgstr "Yeni kullanıcıları eşitle"
 
 #: ../subscribers/view-subscriber-sync.php:95
-msgid "Automatically add a newly registered user email address to subscribers list."
-msgstr ""
+msgid ""
+"Automatically add a newly registered user email address to subscribers list."
+msgstr "Abone listesine otomatik olarak yeni bir kullanıcı e-postası ekle"
 
 #: ../subscribers/view-subscriber-sync.php:121
 msgid "Sync newly commented user"
-msgstr ""
+msgstr "Yeni yorum yapılmış kullanıcıları eşitle."
 
 #: ../subscribers/view-subscriber-sync.php:126
 msgid ""
 "Automatically add a newly commented (who posted comments) user email address "
 "to subscribers list."
 msgstr ""
+"Abone listesine otomatik yeni kayıtlı (yorum yapmış) bir kullanıcı ekle."
 
 #: ../subscribers/view-subscriber-edit.php:54
 msgid "Error: Special characters are not allowed in the group name."
-msgstr ""
+msgstr "Hata : Grup isimlerinde özel karakterlere izin verilmemektedir."
 
-#: ../subscribers/view-subscriber-show.php:303
-msgid "Single Opt In"
+#: ../subscribers/view-subscriber-import.php:152
+msgid "Select the input csv file. Check official website for csv structure : "
 msgstr ""
+"Giriş için CSV dosyası seçiniz. CSV dosya yapısını incelemek için resmi "
+"internet sitesini kontrol ediniz :"
 
-#: ../notification/notification-edit.php:184 ../notification/notification-add.php:
-#: 172
+#: ../subscribers/view-subscriber-import.php:153
+msgid "click here"
+msgstr "buraya tıkla"
+
+#: ../notification/notification-edit.php:184
+#: ../notification/notification-add.php:172
 msgid "Custom post type"
-msgstr ""
+msgstr "Farklı gönderi tipi"
 
-#: ../notification/notification-show.php:57 ../notification/notification-show.php:
-#: 65
+#: ../notification/notification-show.php:57
+#: ../notification/notification-show.php:65
 msgid "Categories / Custom Post"
-msgstr ""
+msgstr "Kategoriler / Farklı Gönderi"
 
-#: ../cron/cron-add.php:72
-msgid "Cron Details"
-msgstr ""
+#: ../compose/compose-edit.php:82 ../compose/compose-add.php:73
+msgid "Static Template (For Newsletter Email)"
+msgstr "Statik Şablon (Yeni E-posta Bülteni İçin)"
 
-#: ../cron/cron-add.php:75
-msgid "Cron job URL"
-msgstr ""
+#: ../compose/compose-edit.php:83 ../compose/compose-add.php:74
+msgid "Dynamic Template (For Notification Email)"
+msgstr "Dinamik Şablonlar (Bildirim E-postaları İçin)"
 
-#: ../cron/cron-add.php:77
+#: ../compose/compose-edit.php:85
+msgid "Please select your mail type"
+msgstr "Lütfen e-posta tipini giriniz"
+
+#: ../compose/compose-edit.php:87 ../compose/compose-add.php:78
+msgid "Enter Mail Subject"
+msgstr "E-posta Konusunu Giriniz"
+
+#: ../compose/compose-edit.php:89 ../compose/compose-add.php:80
+msgid "Please enter your mail subject. Keyword: ###POSTTITLE###"
+msgstr "Lütfen e-posta konusunu giriniz. Anahtar : ###POSTTITLE###"
+
+#: ../compose/compose-edit.php:91 ../compose/compose-add.php:82
+msgid "Mail Content"
+msgstr "E-Posta İçeriği"
+
+#: ../compose/compose-edit.php:95 ../compose/compose-add.php:86
+msgid "Please enter content for your mail"
+msgstr "Lütfen e-postanız için içerik giriniz"
+
+#: ../compose/compose-edit.php:96 ../compose/compose-add.php:87
 msgid ""
-"Please find your cron job URL. This is read only field not able to modify "
+"Keywords: ###POSTTITLE###, ###POSTLINK###, ###POSTIMAGE###, ###POSTDESC###, "
+"###POSTFULL###, ###DATE###, ###POSTLINK-ONLY###, ###POSTLINK-WITHTITLE###"
+msgstr ""
+"Anahtarlar : ###POSTTITLE###, ###POSTLINK###, ###POSTIMAGE###, "
+"###POSTDESC###, ###POSTFULL###, ###DATE###, ###POSTLINK-ONLY###, ###POSTLINK-"
+"WITHTITLE###"
+
+#: ../compose/compose-edit.php:101 ../compose/compose-add.php:92
+msgid "Published"
+msgstr "Yayınlandı"
+
+#: ../compose/compose-edit.php:103 ../compose/compose-add.php:94
+msgid "Please select your mail status"
+msgstr "Lütfen e-posta durumunu seçiniz"
+
+#: ../cron/cron-add.php:71
+msgid "Cron Details"
+msgstr "Planlama Detayları"
+
+#: ../cron/cron-add.php:74
+msgid "Cron job URL"
+msgstr "Planlanmış gönderim URL"
+
+#: ../cron/cron-add.php:76
+msgid ""
+"Please find your cron job URL. This is readonly field not able to modify "
 "from admin."
-msgstr ""
+msgstr "Planlanmış gönderim URL adresidir. Bu sadece okunabilir bir alandır."
 
-#: ../cron/cron-add.php:81
+#: ../cron/cron-add.php:80
 msgid "Enter number of mails you want to send per hour/trigger."
-msgstr ""
+msgstr "Her saat başı göndermek istediğiniz E-posta sayısını giriniz."
 
-#: ../cron/cron-add.php:85
-msgid "Send above mail to admin whenever cron URL triggered in your server."
+#: ../cron/cron-add.php:84
+msgid ""
+"Send above mail to admin whenever cron URL triggered in your server.<br /"
+">(Keywords: ###DATE###, ###SUBJECT###, ###COUNT###)"
 msgstr ""
+"Hostinginizde planlanmış bir gönderi yapıldığı zaman için yukarıdaki e-"
+"postayı yöneticiye gönder. <br />(Anahtarlar : ###DATE###, ###SUBJECT###, "
+"###COUNT###)"
 
-#: ../cron/cron-add.php:97 ../help/help.php:108
+#: ../cron/cron-add.php:97
 msgid "How to setup auto emails using CRON Job through the cPanel or Plesk?"
 msgstr ""
+"cPanel veya Plesk içerisinde otomatik Planlanmış Gönderim nasıl yapılır?"
 
 #: ../cron/cron-add.php:98
 msgid ""
-"<a target=\"_blank\" href=\"http://www.gopiplus.com/work/2015/08/02/how-to-"
-"schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-parallels-"
-"plesk/\">Setup cron job in Plesk</a>"
+"<a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-how-to-schedule-"
+"cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
 msgstr ""
+"<a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-how-to-schedule-"
+"cron-emails-in-parallels-plesk/\">Plesk Planlanmış Gönderim Ayarları</a>"
 
 #: ../cron/cron-add.php:99
 msgid ""
-"<a target=\"_blank\" href=\"http://www.gopiplus.com/work/2015/08/04/how-to-"
-"schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-"
-"cpanel/\">Setup cron job in cPanal</a>"
+"<a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-how-to-schedule-"
+"cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
 msgstr ""
+" <a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-how-to-"
+"schedule-cron-emails-in-cpanel/\">Cpanel için Planlanmış Gönderim Ayarları"
 
 #: ../cron/cron-add.php:100
 msgid ""
-"<a target=\"_blank\" href=\"http://www.gopiplus.com/work/2015/08/08/email-"
-"subscribers-wordpress-plugin-how-to-schedule-auto-mails-cron-mails/\">Hosting "
-"doesnt support cron jobs?</a>"
+"<a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-what-to-do-if-"
+"hosting-doesnt-support-cron-jobs/\">Hosting doesnt support cron jobs?</a>"
 msgstr ""
+"<a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-what-to-do-if-"
+"hosting-doesnt-support-cron-jobs/\">Hostinginiz Planlanmış Gönderileri "
+"Desteklemiyor mu?</a>"
 
-#: ../roles/roles-add.php:91
+#: ../roles/roles-add.php:93
 msgid "Roles and Capabilities"
-msgstr ""
+msgstr "Roller ve Yetkiler"
 
-#: ../roles/roles-add.php:99
+#: ../roles/roles-add.php:97 ../roles/roles-add.php:105
+#: ../roles/roles-add.php:113 ../roles/roles-add.php:121
+#: ../roles/roles-add.php:129 ../roles/roles-add. php:137
+#: ../roles/roles-add.php:145
+msgid "Administrator Only"
+msgstr "Sadece Yönetici"
+
+#: ../roles/roles-add.php:98 ../roles/roles-add.php:106
+#: ../roles/roles-add.php:114 ../roles/roles-add.php:122
+#: ../roles/roles-add.php:130 ../roles/roles-add. php:138
+#: ../roles/roles-add.php:146
+msgid "Administrator/Editor"
+msgstr "Yönetici/Editör"
+
+#: ../roles/roles-add.php:99 ../roles/roles-add.php:107
+#: ../roles/roles-add.php:115 ../roles/roles-add.php:123
+#: ../roles/roles-add.php:131 ../roles/roles-add. php:139
+#: ../roles/roles-add.php:147
+msgid "Administrator/Editor/Author/Contributor"
+msgstr "Yönetici/Editör/Yazar/Katılımcı"
+
+#: ../roles/roles-add.php:101
 msgid ""
 "Select user role to access plugin Subscribers Menu. Only Admin user can "
 "change this value."
 msgstr ""
+"Aboneler Menüsüne girmek için kullanıcı rolünü seçiniz. Bu değeri sadece "
+"Yönetici değişebilir."
 
-#: ../roles/roles-add.php:108
+#: ../roles/roles-add.php:109
 msgid ""
 "Select user role to access plugin Compose Menu. Only Admin user can change "
 "this value."
 msgstr ""
+"Oluştur Menüsüne girmek için kullanıcı rolünü seçiniz. Bu değeri sadece "
+"Yönetici değişebilir."
 
-#: ../roles/roles-add.php:116
+#: ../roles/roles-add.php:117
 msgid ""
 "Select user role to access plugin Notification Menu. Only Admin user can "
 "change this value."
 msgstr ""
+"Bildirimler Menüsüne girmek için kullanıcı rolünü seçiniz. Bu değeri sadece "
+"Yönetici değişebilir."
 
-#: ../roles/roles-add.php:118
+#: ../roles/roles-add.php:119
 msgid "Send Email Menu/Cron Menu"
-msgstr ""
+msgstr "E-posta Gönder Menüsü/Planlanmış E-posta Menüsü"
 
-#: ../roles/roles-add.php:124
+#: ../roles/roles-add.php:125
 msgid ""
 "Select user role to access plugin Send Email Menu. Only Admin user can "
 "change this value."
 msgstr ""
+"E-posta Gönder Menüsüne girmek için kullanıcı rolünü seçiniz. Bu değeri "
+"sadece Yönetici değişebilir."
 
-#: ../roles/roles-add.php:132
+#: ../roles/roles-add.php:133
 msgid ""
 "Select user role to access plugin Settings Menu. Only Admin user can change "
 "this value."
 msgstr ""
+"Ayarlar Menüsüne girmek için kullanıcı rolünü seçiniz. Bu değeri sadece "
+"Yönetici değişebilir."
 
-#: ../roles/roles-add.php:140
+#: ../roles/roles-add.php:141
 msgid ""
 "Select user role to access plugin Sent Mails Menu. Only Admin user can "
 "change this value."
 msgstr ""
+"Giden E-postalar Menüsüne girmek için kullanıcı rolünü seçiniz. Bu değeri "
+"sadece Yönetici değişebilir."
 
-#: ../roles/roles-add.php:148
+#: ../roles/roles-add.php:149
 msgid ""
 "Select user role to access plugin Help & Info Menu. Only Admin user can "
 "change this value."
 msgstr ""
+"Yardım & Bilgi Menüsüne girmek için kullanıcı rolünü seçiniz. Bu değeri "
+"sadece Yönetici değişebilir."
 
-#: ../help/help.php:27
+#: ../help/help.php:44
 msgid "Welcome to Email Subscribers!"
-msgstr ""
+msgstr "Email Subscribers'e Hoşgeldiniz!"
 
-#: ../help/help.php:29
-msgid "Thanks for installing and we hope you will enjoy using Email Subscribers."
+#: ../help/help.php:45
+msgid ""
+"Thanks for installing and we hope you will enjoy using Email Subscribers."
 msgstr ""
+"Email Subscribers yüklediğiniz için teşekkür ederiz ve iyi vakit geçirmenizi "
+"temenni ederiz."
 
-#: ../help/help.php:34
+#: ../help/help.php:49
 msgid "For more help and tips..."
-msgstr ""
+msgstr "Daha fazla yardım ve ipucu için..."
 
-#: ../help/help.php:77
+#: ../help/help.php:93
 msgid "Frequently Asked Questions"
-msgstr ""
-
-#: ../help/help.php:88
-msgid "How to setup subscription box widget?"
-msgstr ""
-
-#: ../help/help.php:95
-msgid "How to add unsubscribe link in welcome email?"
-msgstr ""
-
-#: ../help/help.php:103
-msgid "How to change/update/translate any text from the plugin?"
-msgstr ""
+msgstr "Sıkça Sorulan Sorular"
 
 #: ../help/help.php:104
-msgid ""
-"Email Subscribers has a POT file named <code>email-subscribers.pot</code> "
-"present at /wp-content/plugins/email-subscribers/languages/. Use that with "
-"<strong>Loco Translate</strong> plugin and change/update/translate any text "
-"that you want.<br>\n"
-"											Refer steps from <a target=\"_blank\" href=\"http://www.storeapps."
-"org/support/documentation/translating-storeapps-plugins/\">here</a>.<br>"
-msgstr ""
+msgid "How to setup subscription box widget?"
+msgstr "Abonelik wp bileşenini nasıl düzenlerim?"
 
-#: ../help/help.php:109
-msgid ""
-" 1. <a target=\"_blank\" href=\"http://www.gopiplus.com/work/2015/08/02/how-to-"
-"schedule-auto-emails-for-email-subscribers-wordpress-plugin-in-parallels-"
-"plesk/\">Setup cron job in Plesk</a><br>\n"
-"										   2. <a target=\"_blank\" href=\"http://www.gopiplus."
-"com/work/2015/08/04/how-to-schedule-auto-emails-for-email-subscribers-"
-"wordpress-plugin-in-cpanel/\">Setup cron job in cPanal</a><br>\n"
-"										   3. <a target=\"_blank\" href=\"http://www.gopiplus."
-"com/work/2015/08/08/email-subscribers-wordpress-plugin-how-to-schedule-auto-"
-"mails-cron-mails/\">Hosting doesnt support cron jobs?</a>"
+#: ../help/help.php:111
+msgid "How to add unsubscribe link in welcome email?"
 msgstr ""
+"Hoşgeldiniz e-postasında \"abonelikten ayrıl\" bağlantısını nasıl eklerim?"
 
-#: ../help/help.php:114
+#: ../help/help.php:119
+msgid "How to change/update/translate any text from the plugin?"
+msgstr "Eklentiden bir yazıyı nasıl değiştirebilirim/çevirebilirim?"
+
+#: ../help/help.php:120
+msgid ""
+"Refer steps from <a target=\"_blank\" href=\"http://www.storeapps.org/docs/"
+"es-how-to-change-update-translate-any-texts-from-email-subscribers/\">here</"
+"a>."
+msgstr ""
+"Kaynak : <a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-how-to-"
+"change-update-translate-any-texts-from-email-subscribers/\">burada</a>."
+
+#: ../help/help.php:123
+msgid "How to setup auto emails using CRON Job?"
+msgstr "Planlanmış gönderimleri nasıl ayarlarım?"
+
+#: ../help/help.php:124
+msgid ""
+" 1. <a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-how-to-"
+"schedule-cron-emails-in-cpanel/\">Setup cron job in Plesk</a><br>\n"
+"\t\t\t\t\t\t\t\t\t\t   2. <a target=\"_blank\" href=\"http://www.storeapps."
+"org/docs/es-how-to-schedule-cron-emails-in-parallels-plesk/\">Setup cron job "
+"in cPanal</a><br>\n"
+"\t\t\t\t\t\t\t\t\t\t   3. <a target=\"_blank\" href=\"http://www.storeapps."
+"org/docs/es-what-to-do-if-hosting-doesnt-support-cron-jobs/\">Hosting doesnt "
+"support cron jobs?</a>"
+msgstr ""
+" 1. <a target=\"_blank\" href=\"http://www.storeapps.org/docs/es-how-to-"
+"schedule-cron-emails-in-cpanel/\">Planlanmış gönderimleri için Plesk "
+"ayarları</a><br>\n"
+"\t\t\t\t\t\t\t\t\t\t   2. <a target=\"_blank\" href=\"http://www.storeapps."
+"org/docs/es-how-to-schedule-cron-emails-in-parallels-plesk/\">Planlanmış "
+"gönderimleri için Cpanel ayarları</a><br>\n"
+"\t\t\t\t\t\t\t\t\t\t   3. <a target=\"_blank\" href=\"http://www.storeapps."
+"org/docs/es-what-to-do-if-hosting-doesnt-support-cron-jobs/\">Hostinginiz "
+"planlanmış gönderimleri desteklemiyor mu?</a>"
+
+#: ../help/help.php:129
 msgid "Notification Emails are not being received by Subscribers?"
-msgstr ""
-
-#: ../help/help.php:115
-#, php-format
-msgid "Confirm steps from %s."
-msgstr ""
-
-#: ../help/help.php:115 ../help/help.php:119 ../help/help.php:123 ../help/help.
-#: php:127 ../help/help.php:131 ../help/help.php:135 ../help/help.php:139 ..
-#: help/help.php:143 ../help/help.php:147 ../help/help.php:151
-msgid "here"
-msgstr ""
-
-#: ../help/help.php:118
-msgid "How to import and export email address to subscriber list?"
-msgstr ""
-
-#: ../help/help.php:119 ../help/help.php:123 ../help/help.php:127 ../help/help.
-#: php:131 ../help/help.php:135 ../help/help.php:139 ../help/help.php:143 ..
-#: help/help.php:147 ../help/help.php:151
-#, php-format
-msgid "Refer %s."
-msgstr ""
-
-#: ../help/help.php:122
-msgid "How to compose static newsletter?"
-msgstr ""
-
-#: ../help/help.php:126
-msgid "How to send static newsletter manually?"
-msgstr ""
+msgstr "Bildirimler aboneler tarafından alınmıyor?"
 
 #: ../help/help.php:130
+#, php-format
+msgid "Confirm steps from %s."
+msgstr "%s ile adım adım onaylayınız."
+
+#: ../help/help.php:130 ../help/help.php:134 ../help/help.php:138
+#: ../help/help. php:142 ../help/help.php:146 ../help/help.php:150
+#: ../help/help.php:154 .. help/help.php:158 ../help/help.php:162
+#: ../help/help.php:166
+msgid "here"
+msgstr "burada"
+
+#: ../help/help.php:133
+msgid "How to import and export email address to subscriber list?"
+msgstr "Abone listesine nasıl e-posta adresi ekler veya çıkarırım?"
+
+#: ../help/help.php:134 ../help/help.php:138 ../help/help.php:142
+#: ../help/help. php:146 ../help/help.php:150 ../help/help.php:154
+#: ../help/help.php:158 .. help/help.php:162
+#, php-format
+msgid "Refer %s."
+msgstr "%s tarafından."
+
+#: ../help/help.php:137
+msgid "How to Compose and Send static newsletter mails?"
+msgstr "Statik bildirimleri nasıl hazırlar ve gönderirim?"
+
+#: ../help/help.php:141
 msgid ""
-"How to configure notification email to subscribers when new posts are "
-"published?"
+"How to Configure and Send notification emails to subscribers when new posts "
+"are published?"
 msgstr ""
+"Yeni bir yazı yayınlandığında abonelere bildirimleri nasıl ayarlarım ve "
+"gönderirim?"
 
-#: ../help/help.php:134
-msgid "How to install and activate Email Subscribers on multisite installations?"
-msgstr ""
+#: ../help/help.php:145
+msgid ""
+"How to install and activate Email Subscribers on multisite installations?"
+msgstr "Çoklu kurulumlarda Email Subscribers nasıl yüklenir ve aktif edilir?"
 
-#: ../help/help.php:138
-msgid "Where to check sent mails?"
-msgstr ""
-
-#: ../help/help.php:142
-msgid "Is Mail not working in Email Subscribers?"
-msgstr ""
-
-#: ../help/help.php:146
+#: ../help/help.php:149
 msgid ""
 "How to modify the existing mails (Opt-in mail, Welcome mail, Admin mails) "
 "content?"
 msgstr ""
+"Mevcut e-posta bildirimlerinin (Onay Bildirimi, Hoşgeldiniz Bildirimi, "
+"Yönetici Bildirimi) içeriklerini nasıl düzenleyebilirim?"
 
-#: ../help/help.php:150
-msgid "How to add new subscribers group? How to bulk update Subscribers group?"
-msgstr ""
+#: ../help/help.php:153
+msgid "How to Add/Update Existing Subscribers Group?"
+msgstr "Mevcut abone gurubuna nasıl ekleme yaparım veya güncellerim?"
 
-#: ../help/help.php:154
-msgid "I can't find a way to do X..."
-msgstr ""
+#: ../help/help.php:157
+msgid "How to check Sent mails?"
+msgstr "Gönderilmiş bültenler nasıl kontrol edilir?"
 
-#: ../help/help.php:155
+#: ../help/help.php:161
+msgid "How to show subscribe form inside a popup?"
+msgstr "Üyelik formunu nasıl açılır pencerede gösterebilirim?"
+
+#: ../help/help.php:165
+msgid "Check more detailed documentation"
+msgstr "Daha detaylı dökümanları kontrol ediniz"
+
+#: ../help/help.php:166
 #, php-format
-msgid "If you can't find your favorite feature (or have a suggestion) %s."
-msgstr ""
-
-#: ../help/help.php:155
-msgid "contact us"
-msgstr ""
+msgid "From %s."
+msgstr "%s ile."
 
 #: ../sentmail/sentmail-show.php:73 ../sentmail/sentmail-show.php:86
-#, fuzzy
 msgid "Source"
-msgstr "Gönderme Kaynağı"
+msgstr "Kaynak"
 
 #: ../sentmail/sentmail-show.php:76 ../sentmail/sentmail-show.php:89
-#, fuzzy
 msgid "Start Date"
-msgstr "Gönderme Başlama Tarihi"
+msgstr "Başlama Tarihi"
 
 #: ../sentmail/sentmail-show.php:77 ../sentmail/sentmail-show.php:90
-#, fuzzy
 msgid "End Date"
-msgstr "Gönderme Bitirme Tarihi"
+msgstr "Bitiş Tarihi"
 
 #: ../sentmail/sentmail-show.php:78 ../sentmail/sentmail-show.php:91
-#, fuzzy
 msgid "Total"
-msgstr "Toplam EPostalar"
+msgstr "Toplam"
 
-#: ../subscribers/view-subscriber-sync.php:33 ../subscribers/view-subscriber-sync.
-#: php:119
-#, fuzzy
+#: ../subscribers/view-subscriber-sync.php:33
+#: ../subscribers/view-subscriber-sync. php:119
 msgid "Please select default group to newly registered user."
-msgstr "Lütfen Bir Grup seçiniz veya Yeni Bir Grup oluşturunuz."
+msgstr "Lütfen bir grup seçiniz veya yeni bir grup oluşturunuz."
 
-#: ../subscribers/view-subscriber-sync.php:39 ../subscribers/view-subscriber-sync.
-#: php:150
-#, fuzzy
+#: ../subscribers/view-subscriber-sync.php:39
+#: ../subscribers/view-subscriber-sync. php:150
 msgid "Please select default group to newly commented user."
-msgstr "Lütfen Bir Grup seçiniz veya Yeni Bir Grup oluşturunuz."
+msgstr "Lütfen varsayılan bir grup seçiniz veya yeni bir grup oluşturunuz."
 
-#: ../subscribers/view-subscriber-sync.php:97 ../subscribers/view-subscriber-sync.
-#: php:128
-#, fuzzy
+#: ../subscribers/view-subscriber-sync.php:97
+#: ../subscribers/view-subscriber-sync. php:128
 msgid "Select default group"
-msgstr "Seç veya Yeni Grup Oluştur"
+msgstr "Varsayılan grubu seç"
 
 #: ../subscribers/view-subscriber-show.php:280
-#, fuzzy
 msgid "All Groups"
-msgstr "Grup"
+msgstr "Tüm Gruplar"
 
 #: ../subscribers/view-subscriber-show.php:299
-#, fuzzy
 msgid "All Status"
-msgstr "Durum"
+msgstr "Tüm Durumlar"
 
-#: ../cron/cron-add.php:83
-#, fuzzy
+#: ../cron/cron-add.php:82
 msgid "Admin Report"
-msgstr "Raporlara Bak"
+msgstr "Admin Raporu"
 
-#: ../roles/roles-add.php:134
-#, fuzzy
+#: ../roles/roles-add.php:135
 msgid "Sent Mails Menu"
-msgstr "Giden Postalar"
+msgstr "Giden Postalar Menüsü"
 
-#: ../roles/roles-add.php:142
-#, fuzzy
+#: ../roles/roles-add.php:143
 msgid "Help & Info Menu"
-msgstr "Yardım & Bilgi"
+msgstr "Yardım & Bilgi Menüsü"
 
 #. Name of the plugin
 msgid "Email Subscribers"
-msgstr "E-posta üyeleri"
+msgstr "E-posta Aboneleri"
 
 #. URI of the plugin
 msgid "http://www.storeapps.org"
-msgstr "http://designerkan.com"
+msgstr "http://www.storeapps.org"
 
-#: ../classes/es-register.php:279
-msgctxt "widget-enhanced-select"
-msgid "Please enter email address."
-msgstr "Lütfen geçerli bir e-posta adresi giriniz."
-
-#: ../classes/es-register.php:280
-msgctxt "widget-enhanced-select"
-msgid "Please provide a valid email address."
-msgstr "Lütfen geçerli bir e-posta adresi giriniz."
-
-#: ../classes/es-register.php:281
-msgctxt "widget-enhanced-select"
-msgid "loading..."
-msgstr "Lütfen bekleyiniz..."
-
-#: ../classes/es-register.php:283
-msgctxt "widget-enhanced-select"
-msgid "Subscribed successfully."
-msgstr "Üyelik tamamlandı."
-
-#: ../classes/es-register.php:284
-msgctxt "widget-enhanced-select"
-msgid ""
-"You have successfully subscribed to the newsletter. You will receive a "
-"confirmation email in a few minutes. Please follow the link in it to confirm "
-"your subscription. If the email takes more than 15 minutes to appear in your "
-"mailbox, please check your spam folder."
-msgstr ""
-"Başarıyla üye oldunuz. Aktivasyon için size bir mail gönderdik. Üyeliği "
-"tamamlayabilmek için lütfen maildeki onay linkini yıklayınız."
-
-#: ../classes/es-register.php:285
-msgctxt "widget-enhanced-select"
-msgid "Email already exist."
-msgstr "E-posta adresi zaten kayıtlı."
-
-#: ../classes/es-register.php:286
-msgctxt "widget-enhanced-select"
-msgid "Oops.. Unexpected error occurred."
-msgstr "Beklenmeyen bir hata oluştu."
-
-#: ../classes/es-register.php:287
-msgctxt "widget-enhanced-select"
-msgid "Invalid email address."
-msgstr "Geçersiz mail adresi."
-
-#: ../classes/es-register.php:288
-msgctxt "widget-enhanced-select"
-msgid "Please try after some time."
-msgstr "Lütfen biraz sonra tekrar deneyiniz."
-
-#: ../classes/es-register.php:289
-msgctxt "widget-enhanced-select"
-msgid "There was a problem with the request."
-msgstr "Bir problem oluştu."
-
-#: ../classes/es-register.php:296
-msgctxt "widget-page-enhanced-select"
-msgid "Please enter email address."
-msgstr "Lütfen mail adresinizi giriniz."
-
-#: ../classes/es-register.php:297
-msgctxt "widget-page-enhanced-select"
-msgid "Please provide a valid email address."
-msgstr "Lütfen geçerli bir mail adresi giriniz."
-
-#: ../classes/es-register.php:298
-msgctxt "widget-page-enhanced-select"
-msgid "loading..."
-msgstr "Lütfen bekleyiniz..."
-
-#: ../classes/es-register.php:300
-msgctxt "widget-page-enhanced-select"
-msgid "Subscribed successfully."
-msgstr "Üyelik tamamlandı."
-
-#: ../classes/es-register.php:301
-msgctxt "widget-page-enhanced-select"
-msgid ""
-"You have successfully subscribed to the newsletter. You will receive a "
-"confirmation email in a few minutes. Please follow the link in it to confirm "
-"your subscription. If the email takes more than 15 minutes to appear in your "
-"mailbox, please check your spam folder."
-msgstr ""
-"Başarıyla üye oldunuz. Aktivasyon için size bir mail gönderdik. Üyeliği "
-"tamamlayabilmek için lütfen maildeki onay linkini yıklayınız."
-
-#: ../classes/es-register.php:302
-msgctxt "widget-page-enhanced-select"
-msgid "Email already exist."
-msgstr "Bu mail adresi zaten kayıtlı."
-
-#: ../classes/es-register.php:303
-msgctxt "widget-page-enhanced-select"
-msgid "Oops.. Unexpected error occurred."
-msgstr "Beklenmeyen bir hata oluştu."
-
-#: ../classes/es-register.php:304
-msgctxt "widget-page-enhanced-select"
-msgid "Invalid email address."
-msgstr "Geçersiz mail adresi."
-
-#: ../subscribers/view-subscriber-show.php:302
-msgid "Unsubscribed"
-msgstr "Üyelik iptali"
-
-#: ../settings/setting-sync.php:8
+#: ../settings/setting-sync.php:12
 msgid "Table sync completed successfully."
-msgstr "E-posta başarıyla gönderildi."
+msgstr "Tablo başarıyla eşitlendi."
 
-#: ../settings/settings-edit.php:11 ../sentmail/sentmail-show.php:18 ..
-#: sentmail/sentmail-preview.php:12 ../subscribers/view-subscriber-edit.php:12 ..
-#: subscribers/view-subscriber-show.php:46 ../notification/notification-edit.php:
-#: 11 ../notification/notification-show.php:16 ../compose/compose-edit.php:11 ..
-#: compose/compose-show.php:30 ../compose/compose-preview.php:10
-msgid "Oops, selected details doesnt exist."
-msgstr "Afedersiniz, seçilen detaylar yok."
-
-#: ../settings/settings-edit.php:102
+#: ../settings/settings-edit.php:109
 msgid "Please enter sender of notifications from name."
 msgstr "Bildirimlerin hangi isimden gönderileceğini giriniz."
 
-#: ../settings/settings-edit.php:108
+#: ../settings/settings-edit.php:114
 msgid "Please enter sender of notifications from email."
-msgstr "Bildirimlerin hangi EPosta adresinden gönderileceğini giriniz."
+msgstr "Bildirimlerin hangi E-Posta adresinden gönderileceğini giriniz."
 
-#: ../settings/settings-edit.php:143
+#: ../settings/settings-edit.php:147
 msgid "Details was successfully updated."
 msgstr "Detaylar başarıyla güncellendi"
 
-#: ../settings/settings-edit.php:148
+#: ../settings/settings-edit.php:150
 msgid "Oops, details not update."
 msgstr "Afedersiniz, detaylar güncellenmedi."
 
-#: ../settings/settings-edit.php:173 ../subscribers/view-subscriber-add.php:92 ..
-#: subscribers/view-subscriber-add.php:101 ../subscribers/view-subscriber-edit.
-#: php:86 ../subscribers/view-subscriber-import.php:107 ../subscribers/view-
-#: subscriber-import.php:138 ../notification/notification-edit.php:100 ..
-#: notification/notification-add.php:91 ../compose/compose-edit.php:71 ..
-#: compose/compose-add.php:60 ../roles/roles-add.php:81
-msgid "Click here"
-msgstr "Buraya Tıklayınız"
-
-#: ../settings/settings-edit.php:174 ../subscribers/view-subscriber-add.php:92 ..
-#: subscribers/view-subscriber-add.php:101 ../subscribers/view-subscriber-edit.
-#: php:86 ../subscribers/view-subscriber-import.php:107 ../subscribers/view-
-#: subscriber-import.php:138 ../notification/notification-edit.php:101 ..
-#: notification/notification-add.php:92 ../compose/compose-edit.php:72 ..
-#: compose/compose-add.php:61 ../roles/roles-add.php:81
-msgid " to view the details"
-msgstr "detayları görmek için"
-
-#: ../settings/settings-edit.php:189 ../classes/es-register.php:172 ../classes/es-
-#: register.php:173
+#: ../settings/settings-edit.php:190 ../classes/es-register.php:154
+#: ../classes/es- register.php:155
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: ../settings/settings-edit.php:195
+#: ../settings/settings-edit.php:196
 msgid "Sender of notifications"
 msgstr "Bildirimleri Gönderen"
 
-#: ../settings/settings-edit.php:196
+#: ../settings/settings-edit.php:197
 msgid ""
 "Choose a FROM name and FROM email address for all notifications emails from "
 "this plugin."
 msgstr ""
-"Bu Eklenti ile gönderilecek bütün bildirimler için Gönderen İsim ve EPosta "
-"Adresini seçiniz."
-
-#: ../settings/settings-edit.php:205 ../compose/compose-edit.php:85 ..
-#: compose/compose-add.php:72
-msgid "Mail type"
-msgstr "E-posta Yöntemi"
+"Bu eklenti ile gönderilecek bütün bildirimler için gönderen İSİM ve E-POSTA "
+"adresi seçiniz."
 
 #: ../settings/settings-edit.php:206
+msgid "Mail type"
+msgstr "E-posta Tipi"
+
+#: ../settings/settings-edit.php:207
 msgid ""
 "Option 1 & 2 is to send mails with default Wordpress method wp_mail(). "
 "Option 3 & 4 is to send mails with PHP method mail()"
 msgstr ""
-"Option 1 & 2 is to send mails with default Wordpress method \n"
-"wp_mail(). Option 3 & 4 is to send mails with PHP method mail()"
-
-#: ../settings/settings-edit.php:220
-msgid "Opt-in option"
-msgstr "Onaylama Yöntemi"
+"Seçenek 1 & 2 ile normal WP metodu kullanılarak gönderilecek \n"
+"wp_mail(). Seçenek 3 & 4 ile PHP metodu kullanılarak gönderilecek. mail()"
 
 #: ../settings/settings-edit.php:221
+msgid "Opt-in option"
+msgstr "Onaylama Seçeneği"
+
+#: ../settings/settings-edit.php:222
 msgid ""
 "Double Opt In, means subscribers need to confirm their email address by an "
 "activation link sent them on a activation email message. Single Opt In, "
 "means subscribers do not need to confirm their email address."
 msgstr ""
-"Double Opt In seçeneğinde, EPosta Listesine kaydolacak adreslere bir "
-"Onaylama mesajı ve kayıttan sonra da Hoşgeldin Mesajı gönderilir.\n"
-"Single Opt In seçeneğinde, sonradan ayrıca Bildirim gönderilmez."
+"Çift Onay seçeneğinde, E-Posta Listesine kaydolacak adreslere bir onaylama "
+"mesajı ve kayıttan sonra da hoşgeldin mesajı gönderilir.\n"
+"Tek Onay seçeneğinde, sonradan ayrıca bildirim gönderilmez."
 
-#: ../settings/settings-edit.php:232
+#: ../settings/settings-edit.php:246
 msgid "Opt-in mail subject (Confirmation mail)"
-msgstr "Onaylama EPostasının Konusu "
+msgstr "Onay E-postasının Konusu "
 
-#: ../settings/settings-edit.php:233
+#: ../settings/settings-edit.php:247
 msgid ""
 "Enter the subject for Double Opt In mail. This will send whenever subscriber "
 "added email into our database."
-msgstr "Double Opt In EPosta Konusu. EPosta Listesine kaydolanlara gönderilecektir."
+msgstr ""
+"Çift onay E-posta konusu. E-posta listesine abone olanlara gönderilecektir."
 
-#: ../settings/settings-edit.php:239
+#: ../settings/settings-edit.php:253
 msgid "Opt-in mail content (Confirmation mail)"
 msgstr "Onaylama Metni"
 
-#: ../settings/settings-edit.php:240
+#: ../settings/settings-edit.php:254
 msgid ""
 "Enter the content for Double Opt In mail. This will send whenever subscriber "
 "added email into our database."
-msgstr "Double Opt In EPosta Metni. EPosta Listesine eklenenlere gönderilecektir."
+msgstr ""
+"Çift Onay için E-Posta metni giriniz. Bu metin E-Posta listesine eklenenlere "
+"gönderilecektir."
 
-#: ../settings/settings-edit.php:246
+#: ../settings/settings-edit.php:260
 msgid "Opt-in link (Confirmation link)"
-msgstr "Onaylama EPostasının Onay Linki"
+msgstr "Onay Linki"
 
-#: ../settings/settings-edit.php:247
+#: ../settings/settings-edit.php:261
 msgid "Double Opt In confirmation link. You no need to change this value."
-msgstr "Double Opt In Onaylama Linki. Bu değerleri değiştirmeniz gerekmez."
+msgstr "Çift Onay linki. Bu değerleri değiştirmeniz gerekmez."
 
-#: ../settings/settings-edit.php:253
+#: ../settings/settings-edit.php:267
 msgid "Text to display after email subscribed successfully"
 msgstr "Başarıyla Haber Listesine eklendikten sonra gönderilecek Metin."
 
-#: ../settings/settings-edit.php:254
+#: ../settings/settings-edit.php:268
 msgid ""
 "This text will display once user clicked email confirmation link from opt-in "
 "(confirmation) email content."
 msgstr ""
-"Bu Metin, EPosta mesajındaki Onay linkine tıklandığında bir kez "
+"Bu metin, E-posta mesajındaki onay linkine tıklandığında bir kez "
 "gösterilecektir."
 
-#: ../settings/settings-edit.php:261
+#: ../settings/settings-edit.php:275
 msgid "Subscriber welcome email"
 msgstr "Kaydolanlara Hoşgeldin EPostası"
 
-#: ../settings/settings-edit.php:262
+#: ../settings/settings-edit.php:276
 msgid "To send welcome mail to subscriber, This option must be set to YES."
 msgstr ""
-"Kaydolanlara Hoşgeldin EPostası Gönderme. Bu seçenek EVET olarak "
-"kurgulanmalıdır."
+"Kaydolanlara hoşgeldin E-Postası göndermek için bu seçenek EVET olarak "
+"seçilmelidir."
 
-#: ../settings/settings-edit.php:273
+#: ../settings/settings-edit.php:287
 msgid "Welcome mail subject"
-msgstr "Hoşgeldin EPosta Konusu"
+msgstr "Hoşgeldin E-postası konusu"
 
-#: ../settings/settings-edit.php:274
+#: ../settings/settings-edit.php:288
 msgid ""
 "Enter the subject for subscriber welcome mail. This will send whenever email "
 "subscribed (confirmed) successfully."
 msgstr ""
-"Kaydolanlara Hoşgeldin EPostasının konusunu giriniz. Başarıyla kayıt işlemi "
+"Aboneye hoşgeldin E-Postasının konusunu giriniz. Başarıyla kayıt işlemi "
 "tamamlananlara gönderilecektir."
 
-#: ../settings/settings-edit.php:280
+#: ../settings/settings-edit.php:294
 msgid "Subscriber welcome mail content"
-msgstr "Kaydolanlara Hoşgeldin EPosta Metni"
+msgstr "Aboneye hoşgeldin E-Posta içeriği"
 
-#: ../settings/settings-edit.php:281
-msgid ""
-"Enter the content for subscriber welcome mail. This will send whenever email "
-"subscribed (confirmed) successfully."
-msgstr ""
-"Kaydolanlara Hoşgeldin EPosta Metnini giriniz. Başarıyla kayıt işlemi "
-"tamamlananlara gönderilecektir."
-
-#: ../settings/settings-edit.php:289
+#: ../settings/settings-edit.php:303
 msgid "Mail to admin"
-msgstr "Site Yönetimini Bilgilendir"
+msgstr "Yöneticiye E-posta gönder"
 
-#: ../settings/settings-edit.php:290
+#: ../settings/settings-edit.php:304
 msgid ""
 "To send admin notifications for new subscriber, This option must be set to "
 "YES."
 msgstr ""
-"Site Yöneticisine Yeni Kaydolan Bildirimi gönderme. Bu seçenek EVET olarak "
-"kurgulanmalıdır."
+"Site yöneticisine yeni abone bildirimi göndermek için bu seçenek EVET olarak "
+"seçilmelidir."
 
-#: ../settings/settings-edit.php:301
+#: ../settings/settings-edit.php:315
 msgid "Admin email addresses"
-msgstr "Site Yönetimi EPosta Adresi"
+msgstr "Site yöneticisi E-posta adresleri"
 
-#: ../settings/settings-edit.php:302
+#: ../settings/settings-edit.php:316
 msgid ""
 "Enter the admin email addresses that should receive notifications (separate "
 "by comma)."
 msgstr ""
-"Bildirim gönderilecek Site Yöneticisi EPosta Adreslerini (birden fazla ise "
+"Bildirim gönderilecek site yöneticisi E-posta adreslerini (birden fazla ise "
 "virgülle ayırarak) giriniz."
 
-#: ../settings/settings-edit.php:308
+#: ../settings/settings-edit.php:322
 msgid "Admin mail subject"
-msgstr "Site Yöneticisine EPosta Konusu"
+msgstr "Site yöneticisi için E-posta konusu"
 
-#: ../settings/settings-edit.php:309
+#: ../settings/settings-edit.php:323
 msgid ""
 "Enter the subject for admin mail. This will send whenever new email added "
 "and confirmed into our database."
 msgstr ""
-"Site Yöneticisine EPosta konusu giriniz. Haber Listesine yeni biri "
+"Site yöneticisi için E-posta konusu giriniz. Haber Listesine yeni biri "
 "kaydolduğunda gönderilecektir."
 
-#: ../settings/settings-edit.php:315
+#: ../settings/settings-edit.php:329
 msgid "Admin mail content"
-msgstr "Site Yöneticisine EPosta Metni"
-
-#: ../settings/settings-edit.php:316
-msgid ""
-"Enter the mail content for admin. This will send whenever new email added "
-"and confirmed into our database."
-msgstr ""
-"Site Yöneticisine EPosta Metnini giriniz. Haber Listesine yeni biri "
-"kaydolduğunda gönderilecektir."
-
-#: ../settings/settings-edit.php:323
-msgid "Unsubscribe link"
-msgstr "Kayıt Silme Linki"
-
-#: ../settings/settings-edit.php:324
-msgid "Unsubscribe link. You no need to change this value."
-msgstr "Kayıt Silme Linki. Bu değeri değiştirmeniz gerekmez."
-
-#: ../settings/settings-edit.php:330
-msgid "Unsubscribe text in mail"
-msgstr "Kayıt Silme Metni"
-
-#: ../settings/settings-edit.php:331
-msgid ""
-"Enter the text for unsubscribe link. This text is to add unsubscribe link "
-"with newsletter."
-msgstr ""
-"Kayıt Silme linkinin Metnini giriniz. Bu Metin, Haber Listesine gönderilen "
-"Haber Bültenlerinin altına yerleştirilecektir."
+msgstr "Site Yöneticisi E-posta Metni"
 
 #: ../settings/settings-edit.php:337
-msgid "Text to display after email unsubscribed"
-msgstr "Bir EPosta silindikten sonra gösterilecek Metin"
+msgid "Unsubscribe link"
+msgstr "Üyelik iptal linki"
 
 #: ../settings/settings-edit.php:338
+msgid "Unsubscribe link. You no need to change this value."
+msgstr "Üyelik iptal linki. Bu değeri değiştirmeniz gerekmez."
+
+#: ../settings/settings-edit.php:344
+msgid "Unsubscribe text in mail"
+msgstr "Abonelik iptal metni"
+
+#: ../settings/settings-edit.php:351
+msgid "Text to display after email unsubscribed"
+msgstr "Bir E-posta aboneliği sonlandırıldıktan sonra gösterilecek metin"
+
+#: ../settings/settings-edit.php:352
 msgid ""
 "This text will display once user clicked unsubscribed link from our "
 "newsletter."
@@ -927,110 +1027,126 @@ msgstr ""
 "Bu Metin, Haber Bültenlerindeki Kayıt Silme linkine tıklayanlara bir kez "
 "gösterilecektir."
 
-#: ../settings/settings-edit.php:345
+#: ../settings/settings-edit.php:359
 msgid "Message 1"
-msgstr "Metin 1"
+msgstr "Mesaj 1"
 
-#: ../settings/settings-edit.php:346
+#: ../settings/settings-edit.php:360
 msgid "Default message to display if any issue on confirmation link."
-msgstr "Onaylama Linkinde herhangi bir sorun olduğunda gösterilecek Varsayılan Metin"
+msgstr ""
+"Onaylama linkinde herhangi bir sorun olduğunda gösterilecek varsayılan metin"
 
-#: ../settings/settings-edit.php:352
+#: ../settings/settings-edit.php:366
 msgid "Message 2"
-msgstr "Metin 2"
+msgstr "Mesaj 2"
 
-#: ../settings/settings-edit.php:353
+#: ../settings/settings-edit.php:367
 msgid "Default message to display if any issue on unsubscribe link."
-msgstr "Kayıt Silme linkinde herhangi bir sorun olduğunda gösterilecek Metin"
+msgstr "Kayıt silme linkinde herhangi bir sorun olduğunda gösterilecek metin"
 
-#: ../settings/settings-edit.php:379
+#: ../settings/settings-edit.php:393
 msgid "Save Settings"
 msgstr "Ayarları Kaydet"
 
-#: ../settings/settings-edit.php:380 ../subscribers/view-subscriber-add.php:154 ..
-#: subscribers/view-subscriber-sync.php:157 ../subscribers/view-subscriber-edit.
-#: php:147 ../notification/notification-edit.php:237 ../notification/notification-
-#: add.php:216 ../compose/compose-edit.php:112 ../compose/compose-add.php:99 ..
-#: cron/cron-add.php:90 ../sendmail/sendmail.php:260 ../roles/roles-add.php:154
+#: ../settings/settings-edit.php:394
+#: ../subscribers/view-subscriber-add.php:154 ..
+#: subscribers/view-subscriber-sync.php:157
+#: ../subscribers/view-subscriber-edit. php:147
+#: ../notification/notification-edit.php:237 ../notification/notification-
+#: add.php:216 ../compose/compose-edit.php:109 ../compose/compose-add.php:99
+#: cron/cron-add.php:89 ../sendmail/sendmail.php:260
+#: ../roles/roles-add.php:155
 msgid "Cancel"
 msgstr "İptal"
 
-#: ../settings/settings-edit.php:381 ../sentmail/sentmail-preview.php:33 ..
+#: ../settings/settings-edit.php:395 ../sentmail/sentmail-preview.php:33 ..
 #: sentmail/deliverreport-show.php:120 ../subscribers/view-subscriber-add.php:
-#: 155 ../subscribers/view-subscriber-sync.php:158 ../subscribers/view-subscriber-
-#: export.php:68 ../subscribers/view-subscriber-edit.php:148 ../subscribers/view-
-#: subscriber-import.php:189 ../subscribers/view-subscriber-show.php:448 ..
-#: notification/notification-edit.php:238 ../notification/notification-add.php:
-#: 217 ../notification/notification-show.php:152 ../compose/compose-edit.php:113 .
-#: ./compose/compose-show.php:120 ../compose/compose-preview.php:30 ..
-#: compose/compose-add.php:100 ../cron/cron-add.php:91 ../sendmail/sendmail.php:
-#: 261 ../roles/roles-add.php:155
+#: 155 ../subscribers/view-subscriber-sync.php:158
+#: ../subscribers/view-subscriber- export.php:68
+#: ../subscribers/view-subscriber-edit.php:148 ../subscribers/view-
+#: subscriber-import.php:189 ../subscribers/view-subscriber-show.php:448
+#: notification/notification-edit.php:238
+#: ../notification/notification-add.php:217
+#: ../notification/notification-show.php:152 ../compose/compose-edit.php:110 .
+#: compose/compose-show.php:113 ../compose/compose-preview.php:35
+#: compose/compose-add.php:100 ../cron/cron-add.php:90
+#: ../sendmail/sendmail.php:261 ../roles/roles-add.php:156
 msgid "Help"
 msgstr "Yardım"
 
-#: ../job/es-optin.php:64 ../job/es-optin.php:79 ../job/es-unsubscribe.php:60 ..
-#: job/es-unsubscribe.php:70
+#: ../job/es-optin.php:64 ../job/es-optin.php:79 ../job/es-unsubscribe.php:60
+#: .. job/es-unsubscribe.php:70
 msgid ""
 "Oops.. We are getting some technical error. Please try again or contact "
 "admin."
 msgstr ""
-"Afedersiniz.. Teknik bir sorun yaşıyoruz. Lütfen tekrar deneyin veya Site "
-"Yönetimine EPosta Gönderin."
+"Afedersiniz.. Teknik bir sorun yaşıyoruz. Lütfen tekrar deneyin veya site "
+"yönetimine E-posta gönderin."
 
 #: ../job/es-optin.php:69
 msgid "This email address has already been confirmed."
-msgstr "EPosta adresi seçilmedi."
+msgstr "E-Posta adresi seçilmedi."
 
-#: ../sentmail/sentmail-show.php:33 ../subscribers/view-subscriber-show.php:60 ..
-#: subscribers/view-subscriber-show.php:104 ../notification/notification-show.
-#: php:31 ../compose/compose-show.php:45
+#: ../sentmail/sentmail-show.php:18 ../sentmail/sentmail-preview.php:12 ..
+#: subscribers/view-subscriber-edit.php:12
+#: ../subscribers/view-subscriber-show. php:46
+#: ../notification/notification-edit.php:11 ../notification/notification-
+#: show.php:16 ../compose/compose-edit.php:15 ../compose/compose-show.php:31
+#: compose/compose-preview.php:13
+msgid "Oops, selected details doesnt exist."
+msgstr "Afedersiniz, seçilen detaylar yok."
+
+#: ../sentmail/sentmail-show.php:33 ../subscribers/view-subscriber-show.php:60
+#: .. subscribers/view-subscriber-show.php:104
+#: ../notification/notification-show. php:31 ../compose/compose-show.php:43
 msgid "Selected record was successfully deleted."
 msgstr "Seçilen kayıt başarıyla silindi."
 
 #: ../sentmail/sentmail-show.php:42
 msgid "Successfully deleted all reports except latest 10."
-msgstr "EnSon 10 Rapor Hariç hepsi başarıyla silindi."
+msgstr "En son 10 rapor hariç hepsi başarıyla silindi."
 
-#: ../sentmail/sentmail-show.php:53 ../classes/es-register.php:178 ../classes/es-
-#: register.php:179
+#: ../sentmail/sentmail-show.php:53 ../classes/es-register.php:160
+#: ../classes/es- register.php:161
 msgid "Sent Mails"
-msgstr "Giden Postalar"
+msgstr "Giden E-Postalar"
 
 #: ../sentmail/sentmail-show.php:71 ../sentmail/sentmail-show.php:84
 msgid "View Reports"
-msgstr "Raporlara Bak"
+msgstr "Raporlara Gözat"
 
 #: ../sentmail/sentmail-show.php:72 ../sentmail/sentmail-show.php:85 ..
-#: compose/compose-show.php:100
+#: compose/compose-show.php:95
 msgid "Preview"
 msgstr "Önizleme"
 
 #: ../sentmail/sentmail-show.php:74 ../sentmail/sentmail-show.php:87 ..
-#: sentmail/deliverreport-show.php:40 ../sentmail/deliverreport-show.php:52 ..
-#: subscribers/view-subscriber-add.php:121 ../subscribers/view-subscriber-edit.
-#: php:105 ../subscribers/view-subscriber-import.php:155 ../subscribers/view-
-#: subscriber-show.php:327 ../subscribers/view-subscriber-show.php:340 ..
-#: compose/compose-edit.php:102 ../compose/compose-show.php:70 ..
-#: compose/compose-show.php:78 ../compose/compose-add.php:90
+#: sentmail/deliverreport-show.php:40 ../sentmail/deliverreport-show.php:52
+#: subscribers/view-subscriber-add.php:121
+#: ../subscribers/view-subscriber-edit. php:105
+#: ../subscribers/view-subscriber-import.php:155 ../subscribers/view-
+#: subscriber-show.php:327 ../subscribers/view-subscriber-show.php:340
+#: compose/compose-edit.php:99 ../compose/compose-show.php:67
+#: ../compose/compose- show.php:75 ../compose/compose-add.php:90
 msgid "Status"
 msgstr "Durum"
 
 #: ../sentmail/sentmail-show.php:75 ../sentmail/sentmail-show.php:88 ..
-#: sentmail/deliverreport-show.php:41 ../sentmail/deliverreport-show.php:53 ..
-#: compose/compose-show.php:71 ../compose/compose-show.php:79
+#: sentmail/deliverreport-show.php:41 ../sentmail/deliverreport-show.php:53
+#: compose/compose-show.php:68 ../compose/compose-show.php:76
 msgid "Type"
-msgstr "Türü"
+msgstr "Tür"
 
 #: ../sentmail/sentmail-show.php:79 ../sentmail/sentmail-show.php:92 ..
 #: subscribers/view-subscriber-export.php:30 ../subscribers/view-subscriber-
-#: export.php:38 ../subscribers/view-subscriber-show.php:330 ../subscribers/view-
-#: subscriber-show.php:343 ../compose/compose-show.php:72 ../compose/compose-show.
-#: php:80
+#: export.php:38 ../subscribers/view-subscriber-show.php:330
+#: ../subscribers/view- subscriber-show.php:343 ../compose/compose-show.php:69
+#: ../compose/compose-show. php:77
 msgid "Action"
 msgstr "Eylem"
 
 #: ../sentmail/sentmail-show.php:131 ../sentmail/deliverreport-show.php:84 ..
-#: notification/notification-show.php:141 ../compose/compose-show.php:109
+#: notification/notification-show.php:141 ../compose/compose-show.php:102
 msgid "No records available."
 msgstr "Kayıt Yok!"
 
@@ -1044,23 +1160,24 @@ msgstr " &gt;&gt; "
 
 #: ../sentmail/sentmail-show.php:167 ../sentmail/sentmail-show.php:169
 msgid "Optimize Table"
-msgstr "Tabloyu OptimizeEt"
+msgstr "Tabloyu Optimize Et"
 
 #: ../sentmail/sentmail-show.php:179
 msgid ""
 "Note: Please click <strong>Optimize Table</strong> button to delete all "
 "reports except latest 10."
 msgstr ""
-"Not: EnSon 10 Rapor dışındakileri silmek için <strong>Raporları "
-"OptimizeEt</strong> tuşuna tıklayın."
+"Not: En Son 10 Rapor dışındakileri silmek için <strong>Tabloları Optimize "
+"Et</strong> tuşuna tıklayın."
 
-#: ../sentmail/sentmail-preview.php:19 ../compose/compose-preview.php:16
+#: ../sentmail/sentmail-preview.php:19 ../compose/compose-preview.php:21
 msgid "Preview Mail"
 msgstr "E-posta Önizleme"
 
-#: ../sentmail/sentmail-preview.php:32 ../sentmail/deliverreport-show.php:119 ..
-#: subscribers/view-subscriber-export.php:67 ../subscribers/view-subscriber-
-#: import.php:188 ../compose/compose-preview.php:28
+#: ../sentmail/sentmail-preview.php:32 ../sentmail/deliverreport-show.php:119
+#: .. subscribers/view-subscriber-export.php:67
+#: ../subscribers/view-subscriber- import.php:188
+#: ../compose/compose-preview.php:33
 msgid "Back"
 msgstr "Geri"
 
@@ -1072,9 +1189,10 @@ msgstr "Afedersiniz... Beklenmedik bir hata oldu, tekrar deneyiniz."
 msgid "Delivery Report"
 msgstr "Teslimat Raporu"
 
-#: ../sentmail/deliverreport-show.php:37 ../sentmail/deliverreport-show.php:49 ..
-#: subscribers/view-subscriber-export.php:27 ../subscribers/view-subscriber-
-#: export.php:35 ../subscribers/view-subscriber-show.php:324 ../subscribers/view-
+#: ../sentmail/deliverreport-show.php:37 ../sentmail/deliverreport-show.php:49
+#: .. subscribers/view-subscriber-export.php:27
+#: ../subscribers/view-subscriber- export.php:35
+#: ../subscribers/view-subscriber-show.php:324 ../subscribers/view-
 #: subscriber-show.php:337
 msgid "Sno"
 msgstr "Sıra"
@@ -1085,7 +1203,7 @@ msgstr "E-posta"
 
 #: ../sentmail/deliverreport-show.php:39 ../sentmail/deliverreport-show.php:51
 msgid "Sent Date"
-msgstr "Gönderme Tarihi"
+msgstr "Gönderim Tarihi"
 
 #: ../sentmail/deliverreport-show.php:42 ../sentmail/deliverreport-show.php:54
 msgid "Viewed Status"
@@ -1095,205 +1213,330 @@ msgstr "Görülme Durumu"
 msgid "Viewed Date"
 msgstr "Görülme Tarihi"
 
-#: ../sentmail/deliverreport-show.php:44 ../sentmail/deliverreport-show.php:56 ..
-#: subscribers/view-subscriber-show.php:329 ../subscribers/view-subscriber-show.
-#: php:342
+#: ../sentmail/deliverreport-show.php:44 ../sentmail/deliverreport-show.php:56
+#: .. subscribers/view-subscriber-show.php:329
+#: ../subscribers/view-subscriber-show. php:342
 msgid "Database ID"
-msgstr "Database NO"
+msgstr "Database No"
 
-#: ../classes/es-loadwidget.php:25 ../classes/es-register.php:437 ..
-#: subscribers/view-subscriber-show.php:326 ../subscribers/view-subscriber-show.
-#: php:339
+#: ../classes/es-loadwidget.php:23 ../classes/es-register.php:410 ..
+#: subscribers/view-subscriber-show.php:326
+#: ../subscribers/view-subscriber-show. php:339
 msgid "Name"
 msgstr "Adınız"
 
-#: ../classes/es-loadwidget.php:30 ../classes/es-register.php:442
+#: ../classes/es-loadwidget.php:28 ../classes/es-register.php:415
 msgid "Email *"
 msgstr "E-posta Adresiniz*"
 
-#: ../classes/es-loadwidget.php:35 ../classes/es-register.php:447
+#: ../classes/es-loadwidget.php:33 ../classes/es-register.php:420
 msgid "Subscribe"
-msgstr "Takip Et"
+msgstr "Üye Ol"
 
-#: ../classes/es-register.php:157 ../classes/es-register.php:158
+#: ../classes/es-register.php:139 ../classes/es-register.php:140
 msgid "Subscribers"
-msgstr "E-posta Listesi"
+msgstr "Aboneler"
 
-#: ../classes/es-register.php:160 ../classes/es-register.php:161
+#: ../classes/es-register.php:142 ../classes/es-register.php:143
 msgid "Compose"
-msgstr "E-posta Şablonu"
+msgstr "Oluştur"
 
-#: ../classes/es-register.php:163 ../classes/es-register.php:164 ..
+#: ../classes/es-register.php:145 ../classes/es-register.php:146 ..
 #: notification/notification-show.php:44
 msgid "Notification"
-msgstr "E-posta Bildirimi"
+msgstr "Bildirimler"
 
-#: ../classes/es-register.php:166 ../classes/es-register.php:167 ..
+#: ../classes/es-register.php:148 ../classes/es-register.php:149 ..
 #: sendmail/sendmail.php:94 ../sendmail/sendmail.php:256 ../sendmail/sendmail.
 #: php:258
 msgid "Send Email"
-msgstr "E-posta Gönderimi"
+msgstr "E-posta Gönder"
 
-#: ../classes/es-register.php:170
+#: ../classes/es-register.php:152
 msgid "Cron Mail"
-msgstr "E-posta Şablonu"
+msgstr "Planlanmış E-posta"
 
-#: ../classes/es-register.php:181
+#: ../classes/es-register.php:163
 msgid "Help & Info"
 msgstr "Yardım & Bilgi"
 
-#: ../classes/es-register.php:484
+#: ../classes/es-register.php:262
+msgctxt "widget-enhanced-select"
+msgid "Please enter email address."
+msgstr "Lütfen geçerli bir e-posta adresi giriniz."
+
+#: ../classes/es-register.php:263
+msgctxt "widget-enhanced-select"
+msgid "Please provide a valid email address."
+msgstr "Lütfen geçerli bir e-posta adresi giriniz."
+
+#: ../classes/es-register.php:264
+msgctxt "widget-enhanced-select"
+msgid "loading..."
+msgstr "Lütfen bekleyiniz..."
+
+#: ../classes/es-register.php:266
+msgctxt "widget-enhanced-select"
+msgid "Subscribed successfully."
+msgstr "Üyelik tamamlandı."
+
+#: ../classes/es-register.php:267
+msgctxt "widget-enhanced-select"
+msgid ""
+"You have successfully subscribed to the newsletter. You will receive a "
+"confirmation email in a few minutes. Please follow the link in it to confirm "
+"your subscription. If the email takes more than 15 minutes to appear in your "
+"mailbox, please check your spam folder."
+msgstr ""
+"E-posta aboneliğiniz başarıyla gerçekleştirildi. Birkaç dakika içinde onay "
+"maili alacaksınız. Lütfen aboneliğinizin tamamlanması için gelen e-posta "
+"içindeki onay linkini tıklayınız. Eğer 15 dakikadan uzun süre onay e-postası "
+"gelmezse lütfen spam klasörüne gözatınız."
+
+#: ../classes/es-register.php:269
+msgctxt "widget-enhanced-select"
+msgid "Oops.. Unexpected error occurred."
+msgstr "Beklenmeyen bir hata oluştu."
+
+#: ../classes/es-register.php:270
+msgctxt "widget-enhanced-select"
+msgid "Invalid email address."
+msgstr "Geçersiz mail adresi."
+
+#: ../classes/es-register.php:271
+msgctxt "widget-enhanced-select"
+msgid "Please try after some time."
+msgstr "Lütfen biraz sonra tekrar deneyiniz."
+
+#: ../classes/es-register.php:272
+msgctxt "widget-enhanced-select"
+msgid "There was a problem with the request."
+msgstr "Bir problem oluştu."
+
+#: ../classes/es-register.php:279
+msgctxt "widget-page-enhanced-select"
+msgid "Please enter email address."
+msgstr "Lütfen mail adresinizi giriniz."
+
+#: ../classes/es-register.php:280
+msgctxt "widget-page-enhanced-select"
+msgid "Please provide a valid email address."
+msgstr "Lütfen geçerli bir mail adresi giriniz."
+
+#: ../classes/es-register.php:281
+msgctxt "widget-page-enhanced-select"
+msgid "loading..."
+msgstr "Lütfen bekleyiniz..."
+
+#: ../classes/es-register.php:283
+msgctxt "widget-page-enhanced-select"
+msgid "Subscribed successfully."
+msgstr "Üyelik tamamlandı."
+
+#: ../classes/es-register.php:284
+msgctxt "widget-page-enhanced-select"
+msgid ""
+"You have successfully subscribed to the newsletter. You will receive a "
+"confirmation email in a few minutes. Please follow the link in it to confirm "
+"your subscription. If the email takes more than 15 minutes to appear in your "
+"mailbox, please check your spam folder."
+msgstr ""
+"E-posta aboneliğiniz başarıyla gerçekleştirildi. Birkaç dakika içinde onay "
+"maili alacaksınız. Lütfen aboneliğinizin tamamlanması için gelen e-posta "
+"içindeki onay linkini tıklayınız. Eğer 15 dakikadan uzun süre onay e-postası "
+"gelmezse lütfen spam klasörüne gözatınız."
+
+#: ../classes/es-register.php:286
+msgctxt "widget-page-enhanced-select"
+msgid "Oops.. Unexpected error occurred."
+msgstr "Afedersiniz, Beklenmeyen bir hata oluştu."
+
+#: ../classes/es-register.php:287
+msgctxt "widget-page-enhanced-select"
+msgid "Invalid email address."
+msgstr "Geçersiz mail adresi."
+
+#: ../classes/es-register.php:455
 msgid "Widget Title"
 msgstr "Bileşen Adı"
 
-#: ../classes/es-register.php:488
+#: ../classes/es-register.php:459
 msgid "Display Name Field"
-msgstr "Kayıtta İsim Sorulsun mu?"
+msgstr "İsim Alanını Göster"
 
-#: ../classes/es-register.php:495
+#: ../classes/es-register.php:466
 msgid "Short Description"
-msgstr "Kısa Bilgi"
+msgstr "Kısa Açıklama"
 
-#: ../classes/es-register.php:497
+#: ../classes/es-register.php:468
 msgid "Short description about your subscription form."
-msgstr "Kaydolma Formunuz Hakkında Kısa Bilgi."
+msgstr "Kayıt formunuz hakkında kısa açıklama."
 
-#: ../classes/es-register.php:500
+#: ../classes/es-register.php:471
 msgid "Subscriber Group"
-msgstr "E-posta Listesi Grubu"
+msgstr "Abone Grubu"
 
-#: ../subscribers/view-subscriber-add.php:28 ../subscribers/view-subscriber-add.
-#: php:119 ../subscribers/view-subscriber-edit.php:43 ../subscribers/view-
+#: ../subscribers/view-subscriber-add.php:28
+#: ../subscribers/view-subscriber-add. php:119
+#: ../subscribers/view-subscriber-edit.php:43 ../subscribers/view-
 #: subscriber-edit.php:103
 msgid "Please enter subscriber email address."
-msgstr "Lütfen kaydedilecek EPosta Adresini giriniz."
+msgstr "Lütfen abone E-Posta adresini giriniz."
 
 #: ../subscribers/view-subscriber-add.php:45
 msgid "Please select or create your group for this email."
-msgstr "Lütfen bu EPosta için Bir Grup seçiniz veya Yeni Bir Grup oluşturunuz."
+msgstr ""
+"Lütfen bu E-Posta için bir grup seçiniz veya yeni bir grup oluşturunuz."
 
 #: ../subscribers/view-subscriber-add.php:66
 msgid "Email was successfully inserted."
-msgstr "EPosta başarıyla eklendi."
+msgstr "E-Posta başarıyla eklendi."
 
 #: ../subscribers/view-subscriber-add.php:70
 msgid "Email already exist in our list."
-msgstr "Bu EPosta Haber Listemizde Var!"
+msgstr "Bu E-Posta zaten listemizde var."
 
 #: ../subscribers/view-subscriber-add.php:75
 msgid "Email is invalid."
-msgstr "Bu EPosta Geçersiz."
+msgstr "Bu E-Posta geçersiz."
+
+#: ../subscribers/view-subscriber-add.php:92
+#: ../subscribers/view-subscriber-add. php:101
+#: ../subscribers/view-subscriber-edit.php:86 ../subscribers/view-
+#: subscriber-import.php:107 ../subscribers/view-subscriber-import.php:138 ..
+#: notification/notification-edit.php:100
+#: ../notification/notification-add.php:91 ../compose/compose-edit.php:67
+#: ../compose/compose-add.php:59
+msgid "Click here"
+msgstr "Buraya tıklayınız"
+
+#: ../subscribers/view-subscriber-add.php:92
+#: ../subscribers/view-subscriber-add. php:101
+#: ../subscribers/view-subscriber-edit.php:86 ../subscribers/view-
+#: subscriber-import.php:107 ../subscribers/view-subscriber-import.php:138 ..
+#: notification/notification-edit.php:101
+#: ../notification/notification-add.php:92 ../compose/compose-edit.php:68
+#: ../compose/compose-add.php:60
+msgid " to view the details"
+msgstr "detayları görmek için"
 
 #: ../subscribers/view-subscriber-add.php:111
 msgid "Add email"
-msgstr "EPosta Ekle"
+msgstr "E-Posta Ekle"
 
-#: ../subscribers/view-subscriber-add.php:113 ../subscribers/view-subscriber-edit.
-#: php:97
+#: ../subscribers/view-subscriber-add.php:113
+#: ../subscribers/view-subscriber-edit. php:97
 msgid "Enter full name"
 msgstr "Tam isim giriniz"
 
-#: ../subscribers/view-subscriber-add.php:115 ../subscribers/view-subscriber-edit.
-#: php:99
+#: ../subscribers/view-subscriber-add.php:115
+#: ../subscribers/view-subscriber-edit. php:99
 msgid "Please enter subscriber full name."
-msgstr "Lütfen kaydolanın tam adını giriniz."
+msgstr "Lütfen abonenin tam adını giriniz."
 
-#: ../subscribers/view-subscriber-add.php:117 ../subscribers/view-subscriber-edit.
-#: php:101
+#: ../subscribers/view-subscriber-add.php:117
+#: ../subscribers/view-subscriber-edit. php:101
 msgid "Enter email address."
-msgstr "EPosta adresini giriniz."
+msgstr "E-Posta adresini giriniz."
 
-#: ../subscribers/view-subscriber-add.php:128 ../subscribers/view-subscriber-edit.
-#: php:112 ../subscribers/view-subscriber-import.php:162
+#: ../subscribers/view-subscriber-add.php:128
+#: ../subscribers/view-subscriber-edit. php:112
+#: ../subscribers/view-subscriber-import.php:162
 msgid "Please select subscriber email status."
-msgstr "Lütfen kaydolacak EPosta durumunu giriniz."
+msgstr "Lütfen abone E-Posta durumunu seçiniz."
 
 #: ../subscribers/view-subscriber-add.php:130 ../subscribers/view-subscriber-
 #: import.php:164
 msgid "Select (or) Create Group"
 msgstr "Seç veya Yeni Grup Oluştur"
 
-#: ../subscribers/view-subscriber-add.php:132 ../subscribers/view-subscriber-sync.
-#: php:99 ../subscribers/view-subscriber-sync.php:130 ../subscribers/view-
+#: ../subscribers/view-subscriber-add.php:132
+#: ../subscribers/view-subscriber-sync. php:99
+#: ../subscribers/view-subscriber-sync.php:130 ../subscribers/view-
 #: subscriber-edit.php:116 ../subscribers/view-subscriber-import.php:166 ..
-#: notification/notification-edit.php:122 ../notification/notification-add.php:
-#: 105 ../notification/notification-add.php:123 ../sendmail/sendmail.php:107 ..
+#: notification/notification-edit.php:122
+#: ../notification/notification-add.php:105
+#: ../notification/notification-add.php:123 ../sendmail/sendmail.php:107
 #: sendmail/sendmail.php:153
 msgid "Select"
 msgstr "Seç"
 
-#: ../subscribers/view-subscriber-add.php:148 ../subscribers/view-subscriber-edit.
-#: php:140 ../subscribers/view-subscriber-import.php:182
+#: ../subscribers/view-subscriber-add.php:148
+#: ../subscribers/view-subscriber-edit. php:140
+#: ../subscribers/view-subscriber-import.php:182
 msgid "Please select or create group for this subscriber."
-msgstr "Lütfen Bir Grup seçiniz veya Yeni Bir Grup oluşturunuz."
+msgstr "Lütfen bir grup seçiniz veya yeni bir grup oluşturunuz."
 
-#: ../subscribers/view-subscriber-add.php:153 ../subscribers/view-subscriber-sync.
-#: php:156 ../subscribers/view-subscriber-edit.php:146 ..
-#: notification/notification-edit.php:236 ../notification/notification-add.php:
-#: 215 ../compose/compose-edit.php:111 ../compose/compose-add.php:98 ../cron/cron-
-#: add.php:89 ../roles/roles-add.php:153
+#: ../subscribers/view-subscriber-add.php:153
+#: ../subscribers/view-subscriber-sync. php:156
+#: ../subscribers/view-subscriber-edit.php:146 ..
+#: notification/notification-edit.php:236
+#: ../notification/notification-add.php:215 ../compose/compose-edit.php:108
+#: ../compose/compose-add.php:98 ../cron/cron- add.php:88
+#: ../roles/roles-add.php:154
 msgid "Submit"
 msgstr "Tamam"
 
 #: ../subscribers/view-subscriber-sync.php:56
 msgid "Sync email successfully updated."
-msgstr "E-posta başarıyla güncellendi."
+msgstr "E-posta başarıyla eşitlendi."
 
 #: ../subscribers/view-subscriber-sync.php:88
 msgid "Sync email"
-msgstr "E-posta Gönderimi"
+msgstr "E-posta Eşitle"
 
 #: ../subscribers/view-subscriber-export.php:22
 msgid "Export email address in csv format"
-msgstr "EPosta Adreslerini dışarı aktar (CSV)"
+msgstr "EPosta adreslerini dışarı aktar (CSV)"
 
-#: ../subscribers/view-subscriber-export.php:28 ../subscribers/view-subscriber-
-#: export.php:36
+#: ../subscribers/view-subscriber-export.php:28
+#: ../subscribers/view-subscriber- export.php:36
 msgid "Export option"
 msgstr "Dışarı aktarma seçeneği"
 
-#: ../subscribers/view-subscriber-export.php:29 ../subscribers/view-subscriber-
-#: export.php:37
+#: ../subscribers/view-subscriber-export.php:29
+#: ../subscribers/view-subscriber- export.php:37
 msgid "Total email"
-msgstr "Toplam EPosta"
+msgstr "Toplam E-Posta"
 
 #: ../subscribers/view-subscriber-export.php:44
 msgid "Subscriber email address"
-msgstr "Kaydolan EPosta Adresi"
+msgstr "Abone E-Posta Adresi"
 
-#: ../subscribers/view-subscriber-export.php:46 ../subscribers/view-subscriber-
-#: export.php:52 ../subscribers/view-subscriber-export.php:58
+#: ../subscribers/view-subscriber-export.php:46
+#: ../subscribers/view-subscriber- export.php:52
+#: ../subscribers/view-subscriber-export.php:58
 msgid "Click to export csv"
-msgstr "Dışarı Aktarma için Tıklayınız (CSV)"
+msgstr "Dışarı aktarma için tıklayınız (CSV)"
 
 #: ../subscribers/view-subscriber-export.php:50
 msgid "Registered email address"
-msgstr "Kaydedilmiş EPosta Adresi"
+msgstr "Kaydedilmiş E-Posta Adresi"
 
 #: ../subscribers/view-subscriber-export.php:56
 msgid "Comments author email address"
-msgstr "Yorumlayan EPosta Adresi"
+msgstr "Yorumlayan E-Posta Adresi"
 
 #: ../subscribers/view-subscriber-export.php:65
 msgid "Add Email"
-msgstr "EPosta Ekle"
+msgstr "E-Posta Ekle"
 
-#: ../subscribers/view-subscriber-export.php:66 ../subscribers/view-subscriber-
-#: show.php:445
+#: ../subscribers/view-subscriber-export.php:66
+#: ../subscribers/view-subscriber- show.php:445
 msgid "Import Email"
-msgstr "EPosta İçeri Aktar"
+msgstr "E-Posta İçeri Aktar"
 
 #: ../subscribers/view-subscriber-edit.php:66
 msgid "Email was successfully updated."
-msgstr "EPosta başarıyla güncellendi."
+msgstr "E-Posta başarıyla güncellendi."
 
 #: ../subscribers/view-subscriber-edit.php:70
 msgid "Email already exist for this group."
-msgstr "Bu E-posta Listemizde Var!"
+msgstr "Bu E-posta listemizde zaten mevcut."
 
 #: ../subscribers/view-subscriber-edit.php:95
 msgid "Edit email"
-msgstr "EPosta Düzelt"
+msgstr "E-Posta Düzelt"
 
 #: ../subscribers/view-subscriber-edit.php:114 ../subscribers/view-subscriber-
 #: show.php:328 ../subscribers/view-subscriber-show.php:341
@@ -1302,15 +1545,15 @@ msgstr "Grup"
 
 #: ../subscribers/view-subscriber-import.php:103
 msgid "Email(s) was successfully imported."
-msgstr "EPosta Adresleri başarıyla içeri aktarıldı."
+msgstr "E-Posta adresleri başarıyla içeri aktarıldı."
 
 #: ../subscribers/view-subscriber-import.php:104
 msgid "Email(s) are already in our database."
-msgstr "EPostalar şu anda dataya eklenmiş durumda."
+msgstr "E-Postalar zaten veritabanına eklenmiş."
 
 #: ../subscribers/view-subscriber-import.php:105
 msgid "Email(s) are invalid."
-msgstr "EPostalar geçersiz."
+msgstr "E-Postalar geçersiz."
 
 #: ../subscribers/view-subscriber-import.php:115
 msgid "File upload failed or no data available in the csv file."
@@ -1318,39 +1561,32 @@ msgstr "Dosya aktarmada hata var veya CSV dosyasında bilgi yok."
 
 #: ../subscribers/view-subscriber-import.php:149
 msgid "Upload email"
-msgstr "Yüklenecek EPosta"
+msgstr "E-Posta Yükle"
 
 #: ../subscribers/view-subscriber-import.php:150
 msgid "Select csv file"
 msgstr "CSV Dosyası Seç"
 
-#: ../subscribers/view-subscriber-import.php:152
-msgid ""
-"Please select the input csv file. Please check official website for csv "
-"structure."
-msgstr ""
-"Lütfen CSV dosyasını seçiniz. CSV yapısı için Dahili Websiteyi kontrol "
-"ediniz."
-
 #: ../subscribers/view-subscriber-import.php:187
 msgid "Upload CSV"
 msgstr "CSV Yükle"
 
-#: ../subscribers/view-subscriber-show.php:11 ../compose/compose-show.php:10 ..
-#: sendmail/sendmail.php:11
+#: ../subscribers/view-subscriber-show.php:11 ../compose/compose-show.php:13
+#: .. sendmail/sendmail.php:11
 msgid "Click Here"
-msgstr "Buraya Tıklayınız."
+msgstr "Buraya Tıklayınız"
 
-#: ../subscribers/view-subscriber-show.php:72 ../subscribers/view-subscriber-show.
-#: php:125
-msgid "To send confirmation mail, Please change the Opt-in option to Double Opt In."
+#: ../subscribers/view-subscriber-show.php:72
+#: ../subscribers/view-subscriber-show. php:125
+msgid ""
+"To send confirmation mail, Please change the Opt-in option to Double Opt In."
 msgstr ""
-"Onaylama EPostası Gönderme, Lütfen Opt-in seçeneğini Double Opt In "
+"Onay E-Postası göndermek için, Lütfen \"Tek Onay\" seçeneğini \"Çift Onay\" "
 "seçeneğine değiştiriniz."
 
 #: ../subscribers/view-subscriber-show.php:81
 msgid "Confirmation email resent successfully."
-msgstr "Onaylama EPostası başarıyla yeniden gönderildi."
+msgstr "Onay E-Postası başarıyla yeniden gönderildi."
 
 #: ../subscribers/view-subscriber-show.php:110 ../subscribers/view-subscriber-
 #: show.php:156 ../subscribers/view-subscriber-show.php:201
@@ -1359,24 +1595,24 @@ msgstr "Afedersiniz, bir kayıt seçilmedi."
 
 #: ../subscribers/view-subscriber-show.php:150
 msgid "Confirmation email(s) resent successfully."
-msgstr "Onaylama EPostaları başarıyla yeniden gönderildi."
+msgstr "Onay E-Postaları başarıyla yeniden gönderildi."
 
 #: ../subscribers/view-subscriber-show.php:186
 msgid "Selected subscribers group was successfully updated."
-msgstr "Seçilen aboneleri grup başarıyla güncellendi."
+msgstr "Seçilen abone grubu başarıyla güncellendi."
 
 #: ../subscribers/view-subscriber-show.php:192
 msgid "Oops, New group name was not selected."
-msgstr "Afedersiniz, bir kayıt seçilmedi."
+msgstr "Afedersiniz, yeni grup ismi seçilmedi."
 
 #: ../subscribers/view-subscriber-show.php:232
 msgid "View subscriber"
-msgstr "Kaydolmuş EPostalar"
+msgstr "Abonelere Gözat"
 
 #: ../subscribers/view-subscriber-show.php:233 ../subscribers/view-subscriber-
 #: show.php:444 ../notification/notification-show.php:45 ..
-#: notification/notification-show.php:151 ../compose/compose-show.php:59 ..
-#: compose/compose-show.php:119
+#: notification/notification-show.php:151 ../compose/compose-show.php:56
+#: compose/compose-show.php:112
 msgid "Add New"
 msgstr "Yeni Ekle"
 
@@ -1388,19 +1624,24 @@ msgstr "Onaylandı"
 msgid "Unconfirmed"
 msgstr "Onaylanmadı"
 
+#: ../subscribers/view-subscriber-show.php:302
+msgid "Unsubscribed"
+msgstr "Üyelik İptal Edildi"
+
 #: ../subscribers/view-subscriber-show.php:325 ../subscribers/view-subscriber-
 #: show.php:338
 msgid "Email address"
-msgstr "EPosta Adresi"
+msgstr "E-Posta Adresi"
 
-#: ../subscribers/view-subscriber-show.php:374 ../notification/notification-show.
-#: php:90 ../compose/compose-show.php:98 ../compose/compose-preview.php:29
+#: ../subscribers/view-subscriber-show.php:374
+#: ../notification/notification-show. php:90 ../compose/compose-show.php:93
+#: ../compose/compose-preview.php:34
 msgid "Edit"
 msgstr "Düzelt"
 
 #: ../subscribers/view-subscriber-show.php:377 ../subscribers/view-subscriber-
-#: show.php:422 ../notification/notification-show.php:93 ../compose/compose-show.
-#: php:99
+#: show.php:422 ../notification/notification-show.php:93
+#: ../compose/compose-show. php:94
 msgid "Delete"
 msgstr "Sil"
 
@@ -1410,8 +1651,9 @@ msgid "Resend Confirmation"
 msgstr "Yeniden Onay Gönder"
 
 #: ../subscribers/view-subscriber-show.php:401
-msgid "No records available. Please use the above alphabet search button to search."
-msgstr "Kayıt Yok! Arama için yukarıdaki Alfabetik Arama butonlarını kullanınız."
+msgid ""
+"No records available. Please use the above alphabet search button to search."
+msgstr "Kayıt Yok! Arama için yukarıdaki alfabetik arama butonunu kullanınız."
 
 #: ../subscribers/view-subscriber-show.php:421
 msgid "Bulk Actions"
@@ -1419,11 +1661,11 @@ msgstr "Toplu Eylemler"
 
 #: ../subscribers/view-subscriber-show.php:424
 msgid "Update Subscribers Group"
-msgstr "EPosta Listesi Grubu"
+msgstr "Abone Grubunu Güncelle"
 
 #: ../subscribers/view-subscriber-show.php:427
 msgid "Select Group"
-msgstr "Seç veya Yeni Grup Oluştur"
+msgstr "Grup Seç"
 
 #: ../subscribers/view-subscriber-show.php:441
 msgid "Apply"
@@ -1431,33 +1673,38 @@ msgstr "Uygula"
 
 #: ../subscribers/view-subscriber-show.php:446
 msgid "Export Email"
-msgstr "E-posta İçeri Aktar"
+msgstr "E-posta Dışarı Aktar"
 
 #: ../subscribers/view-subscriber-show.php:447
 msgid "Sync Email"
-msgstr "E-posta Gönderimi"
+msgstr "E-postayı Eşitle"
 
-#: ../notification/notification-edit.php:40 ../notification/notification-add.php:
-#: 26 ../notification/notification-add.php:119
+#: ../notification/notification-edit.php:40
+#: ../notification/notification-add.php:26
+#: ../notification/notification-add.php:119
 msgid "Please select subscribers group."
 msgstr "Lütfen haber listesi grubunu seçiniz."
 
-#: ../notification/notification-edit.php:46 ../notification/notification-edit.php:
-#: 231 ../notification/notification-add.php:32 ../notification/notification-add.
+#: ../notification/notification-edit.php:46
+#: ../notification/notification-edit.php:231
+#: ../notification/notification-add.php:32 ../notification/notification-add.
 #: php:211
 msgid "Please select notification status."
-msgstr "Lütfen Bildirim Gönderme durumunu seçiniz."
+msgstr "Lütfen bildirim gönderme durumunu seçiniz."
 
-#: ../notification/notification-edit.php:52 ../notification/notification-edit.php:
-#: 142 ../notification/notification-add.php:38 ../notification/notification-add.
+#: ../notification/notification-edit.php:52
+#: ../notification/notification-edit.php:142
+#: ../notification/notification-add.php:38 ../notification/notification-add.
 #: php:138
-msgid "Please select notification mail subject. Use compose menu to create new."
+msgid ""
+"Please select notification mail subject. Use compose menu to create new."
 msgstr ""
-"Lütfen Bildirim E-posta Şablonu seçiniz. Yenisini oluşturmak için E-posta "
-"Şablonu Menüsünü kullanın."
+"Lütfen bildirim E-posta şablonu seçiniz. Yenisini oluşturmak için E-posta "
+"Şablonu menüsünü kullanın."
 
-#: ../notification/notification-edit.php:58 ../notification/notification-edit.php:
-#: 182 ../notification/notification-add.php:44 ../notification/notification-add.
+#: ../notification/notification-edit.php:58
+#: ../notification/notification-edit.php:182
+#: ../notification/notification-add.php:44 ../notification/notification-add.
 #: php:170
 msgid "Please select post categories."
 msgstr "Lütfen Posta kategorilerini seçiniz."
@@ -1470,33 +1717,35 @@ msgstr "Bildirim başarıyla güncellendi."
 msgid "Edit Notification"
 msgstr "Bildirim Düzeltme"
 
-#: ../notification/notification-edit.php:114 ../notification/notification-add.php:
-#: 103 ../notification/notification-show.php:56 ../notification/notification-show.
+#: ../notification/notification-edit.php:114
+#: ../notification/notification-add.php:103
+#: ../notification/notification-show.php:56 ../notification/notification-show.
 #: php:64
 msgid "Subscribers Group"
-msgstr "E-posta Listesi Grubu"
+msgstr "Abone Grubu"
 
 #: ../notification/notification-edit.php:118
 msgid "Not allowed to update the subscribers group in edit page."
-msgstr "Düzeltme sayfasında güncellenecek E-posta Listesi Grubu yok!"
+msgstr "Düzeltme sayfasında güncellenecek E-posta listesi grubu yok!"
 
-#: ../notification/notification-edit.php:120 ../notification/notification-add.php:
-#: 121
+#: ../notification/notification-edit.php:120
+#: ../notification/notification-add.php:121
 msgid "Notification Mail"
-msgstr "Bildirim Şablonu"
+msgstr "Bildirim E-Postası"
 
-#: ../notification/notification-edit.php:144 ../notification/notification-add.php:
-#: 140
+#: ../notification/notification-edit.php:144
+#: ../notification/notification-add.php:140
 msgid "Post Categories"
 msgstr "Posta Kategorileri"
 
-#: ../notification/notification-edit.php:223 ../notification/notification-add.php:
-#: 203
+#: ../notification/notification-edit.php:223
+#: ../notification/notification-add.php:203
 msgid "Please select your custom post type (Optional)."
-msgstr "Lütfen E-posta yönteminizi belirleyiniz."
+msgstr "Lütfen E-posta tipinizi belirleyiniz. (Mecburi değil)"
 
-#: ../notification/notification-edit.php:225 ../notification/notification-add.php:
-#: 205 ../notification/notification-show.php:58 ../notification/notification-show.
+#: ../notification/notification-edit.php:225
+#: ../notification/notification-add.php:205
+#: ../notification/notification-show.php:58 ../notification/notification-show.
 #: php:66
 msgid "Notification Status"
 msgstr "Bildirim Gönderme Durumu"
@@ -1509,73 +1758,57 @@ msgstr "Bildirim başarıyla oluşturuldu."
 msgid "Add Notification"
 msgstr "Bildirim Ekle"
 
-#: ../notification/notification-show.php:55 ../notification/notification-show.php:
-#: 63
+#: ../notification/notification-show.php:55
+#: ../notification/notification-show.php:63
 msgid "Mail Subject"
-msgstr "EPosta Şablonu"
+msgstr "EPosta Konusu"
 
-#: ../compose/compose-edit.php:40 ../compose/compose-add.php:25
+#: ../compose/compose-edit.php:41 ../compose/compose-add.php:28
 msgid "Please enter template heading."
-msgstr "Lütfen Görünüm Başlığı Giriniz."
+msgstr "Lütfen şablon için başlık giriniz."
 
-#: ../compose/compose-edit.php:55
+#: ../compose/compose-edit.php:54
 msgid "Template was successfully updated."
-msgstr "Görünüm başarıyla güncellendi."
+msgstr "Şablon başarıyla güncellendi."
 
-#: ../compose/compose-edit.php:82 ../compose/compose-show.php:58 ..
+#: ../compose/compose-edit.php:78 ../compose/compose-show.php:55 ..
 #: compose/compose-add.php:69
 msgid "Compose Mail"
-msgstr "E-posta Şablonu"
+msgstr "E-posta Oluştur"
 
-#: ../compose/compose-edit.php:90 ../compose/compose-add.php:77 ..
-#: sendmail/sendmail.php:50
-msgid "Please select your mail type."
-msgstr "Lütfen E-posta yönteminizi belirleyiniz."
+#: ../compose/compose-edit.php:80 ../compose/compose-add.php:71 ..
+#: sendmail/sendmail.php:132
+msgid "Mail Type"
+msgstr "E-posta Tipi"
 
-#: ../compose/compose-edit.php:92 ../compose/compose-add.php:79
-msgid "Enter mail subject."
-msgstr "E-posta konusunu girin."
-
-#: ../compose/compose-edit.php:94 ../compose/compose-add.php:81
-msgid "Please enter your mail subject."
-msgstr "Lütfen E-posta konusunu giriniz."
-
-#: ../compose/compose-edit.php:96 ../compose/compose-add.php:84
-msgid "Mail content"
-msgstr "E-posta Metni"
-
-#: ../compose/compose-edit.php:99 ../compose/compose-add.php:87
-msgid "Please enter content for your mail."
-msgstr "Lütfen E-posta Metninizi giriniz."
-
-#: ../compose/compose-edit.php:106 ../compose/compose-add.php:94
-msgid "Please select your mail status."
-msgstr "Lütfen E-posta durumunuzu giriniz."
-
-#: ../compose/compose-show.php:69 ../compose/compose-show.php:77
+#: ../compose/compose-show.php:66 ../compose/compose-show.php:74
 msgid "Email subject"
-msgstr "E-posta Şablonu"
+msgstr "E-posta Konusu"
 
-#: ../compose/compose-add.php:39
+#: ../compose/compose-add.php:40
 msgid "Template was successfully created."
-msgstr "Görünüm başarıyla oluşturuldu."
+msgstr "Şablon başarıyla oluşturuldu."
 
-#: ../export/export-email-address.php:39 ../export/export-email-address.php:45 ..
-#: export/export-email-address.php:50
+#: ../compose/compose-add.php:76 ../sendmail/sendmail.php:50
+msgid "Please select your mail type."
+msgstr "Lütfen E-posta tipinizi belirleyiniz."
+
+#: ../export/export-email-address.php:36 ../export/export-email-address.php:40
+#: .. export/export-email-address.php:43
 msgid "Unexpected url submit has been detected"
-msgstr "Beklenmedik Adres gönderimi belirlendi."
+msgstr "Beklenmedik URL gönderimi belirlendi"
 
-#: ../cron/cron-add.php:18
+#: ../cron/cron-add.php:21
 msgid "Please enter valid mail count."
-msgstr "Lütfen E-posta konusunu giriniz."
+msgstr "Lütfen geçerli E-posta sayısını giriniz."
 
-#: ../cron/cron-add.php:29
+#: ../cron/cron-add.php:31
 msgid "Cron details successfully updated."
-msgstr "Detaylar başarıyla güncellendi."
+msgstr "Planlanmış gönderim detayları başarıyla güncellendi."
 
-#: ../cron/cron-add.php:79
+#: ../cron/cron-add.php:78
 msgid "Mail Count"
-msgstr "E-posta Metni"
+msgstr "E-posta Sayısı"
 
 #: ../sendmail/sendmail.php:35
 msgid "Please select your mail subject."
@@ -1587,43 +1820,39 @@ msgstr "E-posta adresi seçilmedi."
 
 #: ../sendmail/sendmail.php:58
 msgid "Mail sent successfully"
-msgstr "E-posta başarıyla gönderildi."
+msgstr "E-posta başarıyla gönderildi"
 
 #: ../sendmail/sendmail.php:64
 msgid "Click here for details"
-msgstr "Detaylar için Tıklayınız"
+msgstr "Detaylar için tıklayınız"
 
 #: ../sendmail/sendmail.php:73
 msgid "Oops.. We are getting some error. mail not sending."
-msgstr "Afedersiniz... Bir hata oluşuyor, EPosta gitmiyor!"
+msgstr "Afedersiniz, Bir hata oluşuyor, E-Posta gönderilemiyor!"
 
 #: ../sendmail/sendmail.php:101
 msgid "Select your mail subject"
-msgstr "EPostanızın Şablonunu seçiniz"
+msgstr "E-Postanızın konusunu seçiniz"
 
 #: ../sendmail/sendmail.php:102
 msgid ""
 "Select a mail subject from available list. Go to Compose page to create new "
 "mail."
 msgstr ""
-"Varolan listeden bir EPosta Şablonu seçiniz. Yenisi için EPosta Şablonu "
-"menüsüne gidiniz."
-
-#: ../sendmail/sendmail.php:132
-msgid "Mail Type"
-msgstr "E-posta Yöntemi"
+"Varolan listeden bir E-Posta konusu seçiniz. Yeni e-posta oluşturmak için E-"
+"posta Şablonu menüsüne gidiniz."
 
 #: ../sendmail/sendmail.php:133
 msgid "Select your mail type."
-msgstr "Lütfen E-posta yönteminizi belirleyiniz."
+msgstr "E-posta tipini seçiniz."
 
 #: ../sendmail/sendmail.php:147
 msgid "Select subscriber group"
-msgstr "EPosta Listesi grubunu seçiniz."
+msgstr "Abone grubunu seçiniz."
 
 #: ../sendmail/sendmail.php:148
 msgid "Select your subscriber group to send email."
-msgstr "EPosta gönderilecek EPosta Listesi grubunuzu seçiniz."
+msgstr "E-Posta gönderilecek abone grubunuzu seçiniz."
 
 #: ../sendmail/sendmail.php:173
 msgid "Check All"
@@ -1631,24 +1860,24 @@ msgstr "Hepsini Seç"
 
 #: ../sendmail/sendmail.php:174
 msgid "Uncheck All"
-msgstr "Hepsini Hariç Tut"
+msgstr "Hiçbirini Seçme"
 
 #: ../sendmail/sendmail.php:237
 msgid "No subscribers available for this search criteria."
-msgstr "Bu Arama kriterine uygun Kaydolan yok."
+msgstr "Bu arama kriterine uygun abone yok."
 
-#: ../roles/roles-add.php:93
+#: ../roles/roles-add.php:95
 msgid "Subscribers Menu"
-msgstr "E-posta Listesi"
+msgstr "Aboneler Menüsü"
 
-#: ../roles/roles-add.php:102
+#: ../roles/roles-add.php:103
 msgid "Compose Menu"
-msgstr "E-posta Şablonu"
+msgstr "Oluştur Menüsü"
 
-#: ../roles/roles-add.php:110
+#: ../roles/roles-add.php:111
 msgid "Notification Menu"
-msgstr "E-posta Bildirimi"
+msgstr "Bildirimler Menüsü"
 
-#: ../roles/roles-add.php:126
+#: ../roles/roles-add.php:127
 msgid "Settings Menu"
-msgstr "Ayarlar"
+msgstr "Ayarlar Menüsü"

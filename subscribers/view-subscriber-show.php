@@ -229,7 +229,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes')
   <h2><?php _e(ES_PLUGIN_DISPLAY, 'email-subscribers'); ?></h2>
   <div class="tool-box">
   <form name="frm_es_display" method="post" onsubmit="return _es_bulkaction()">
-  <h3><?php _e('View subscriber', 'email-subscribers'); ?> 
+  <h3><?php _e('View Subscribers', 'email-subscribers'); ?> 
   <a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-view-subscribers&amp;ac=add"><?php _e('Add New', 'email-subscribers'); ?></a></h3>
 	<?php
 	$myData = array();

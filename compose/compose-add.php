@@ -94,6 +94,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 			<p><?php echo __('Please select your mail status', 'email-subscribers'); ?></p>
 
 			<input type="hidden" name="es_form_submit" value="yes"/>
+
 			<p class="submit">
 				<input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __('Submit', 'email-subscribers'); ?>" type="submit" />
 				<input name="publish" lang="publish" class="button add-new-h2" onclick="_es_redirect()" value="<?php echo __('Cancel', 'email-subscribers'); ?>" type="button" />

@@ -1,7 +1,9 @@
 <?php
+
 if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 	die('You are not allowed to call this page directly.');
 }
+
 ?>
 
 <div class="wrap">
@@ -12,7 +14,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 
 		$result = es_cls_settings::es_setting_count(1);
 		if ($result != '1') {
-			?><div class="error fade"><p><strong><?php echo __('Oops, selected details doesnt exists.', 'email-subscribers'); ?></strong></p></div>
+			?><div class="error fade"><p><strong><?php echo __( 'Oops, selected details doesnt exists.', ES_TDOMAIN ); ?></strong></p></div>
 			<?php
 				$form = array(
 					'es_c_id' => '',
@@ -106,12 +108,12 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 
 			$form['es_c_fromname'] = isset($_POST['es_c_fromname']) ? $_POST['es_c_fromname'] : '';
 			if ($form['es_c_fromname'] == '') {
-				$es_errors[] = __('Please enter sender of notifications from name.', 'email-subscribers');
+				$es_errors[] = __( 'Please enter sender of notifications from name.', ES_TDOMAIN );
 				$es_error_found = TRUE;
 			}
 			$form['es_c_fromemail'] = isset($_POST['es_c_fromemail']) ? $_POST['es_c_fromemail'] : '';
 			if ($form['es_c_fromemail'] == '') {
-				$es_errors[] = __('Please enter sender of notifications from email.', 'email-subscribers');
+				$es_errors[] = __( 'Please enter sender of notifications from email.', ES_TDOMAIN );
 				$es_error_found = TRUE;
 			}
 	
@@ -144,10 +146,10 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 				$action = "";
 				$action = es_cls_settings::es_setting_update($form);
 				if($action == "sus") {
-					$es_success = __('Details was successfully updated.', 'email-subscribers');
+					$es_success = __( 'Details was successfully updated.', ES_TDOMAIN );
 				} else {
 					$es_error_found == TRUE;
-					$es_errors[] = __('Oops, details not update.', 'email-subscribers');
+					$es_errors[] = __( 'Oops, details not update.', ES_TDOMAIN );
 				}
 			}
 
@@ -186,15 +188,16 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 
 	<div class="form-wrap">
 		<div id="icon-plugins" class="icon32"></div>
-		<h2><?php echo __(ES_PLUGIN_DISPLAY, 'email-subscribers'); ?></h2>
-		<h3><?php echo __('Settings', 'email-subscribers'); ?></h3>
-		<form name="es_form" method="post" action="#" onsubmit="return _es_submit()"  >
+		<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
+		<h3><?php echo __( 'Settings', ES_TDOMAIN ); ?></h3>
+		<form name="es_form" method="post" action="#" onsubmit="return _es_submit()">
 			<table class="form-table">
 				<tbody>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Sender of notifications', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Choose a FROM name and FROM email address for all notifications emails from this plugin.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Sender of notifications', ES_TDOMAIN ); ?>
+								<p class="description"><?php echo __( 'Choose a FROM name and FROM email address for all notifications emails from this plugin.', ES_TDOMAIN ); ?></p>
+							</label>
 						</th>
 						<td>
 							<input name="es_c_fromname" type="text" id="es_c_fromname" value="<?php echo esc_html(stripslashes($form['es_c_fromname'])); ?>" maxlength="225" />
@@ -203,96 +206,96 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Mail type', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Option 1 & 2 is to send mails with default Wordpress method wp_mail(). Option 3 & 4 is to send mails with PHP method mail()', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Mail type', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Option 1 & 2 is to send mails with default Wordpress method wp_mail(). Option 3 & 4 is to send mails with PHP method mail()', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td>
 							<select name="es_c_mailtype" id="es_c_mailtype">
-								<option value='WP HTML MAIL' <?php if($form['es_c_mailtype'] == 'WP HTML MAIL') { echo 'selected' ; } ?>><?php echo __( '1. WP HTML MAIL', 'email-subscribers' ); ?></option>
-								<option value='WP PLAINTEXT MAIL' <?php if($form['es_c_mailtype'] == 'WP PLAINTEXT MAIL') { echo 'selected' ; } ?>><?php echo __( '2. WP PLAINTEXT MAIL', 'email-subscribers' ); ?></option>
-								<option value='PHP HTML MAIL' <?php if($form['es_c_mailtype'] == 'PHP HTML MAIL') { echo 'selected' ; } ?>><?php echo __( '3. PHP HTML MAIL', 'email-subscribers' ); ?></option>
-								<option value='PHP PLAINTEXT MAIL' <?php if($form['es_c_mailtype'] == 'PHP PLAINTEXT MAIL') { echo 'selected' ; } ?>><?php echo __( '4. PHP PLAINTEXT MAIL', 'email-subscribers' ); ?></option>
+								<option value='WP HTML MAIL' <?php if($form['es_c_mailtype'] == 'WP HTML MAIL') { echo 'selected' ; } ?>><?php echo __( '1. WP HTML MAIL', ES_TDOMAIN ); ?></option>
+								<option value='WP PLAINTEXT MAIL' <?php if($form['es_c_mailtype'] == 'WP PLAINTEXT MAIL') { echo 'selected' ; } ?>><?php echo __( '2. WP PLAINTEXT MAIL', ES_TDOMAIN ); ?></option>
+								<option value='PHP HTML MAIL' <?php if($form['es_c_mailtype'] == 'PHP HTML MAIL') { echo 'selected' ; } ?>><?php echo __( '3. PHP HTML MAIL', ES_TDOMAIN ); ?></option>
+								<option value='PHP PLAINTEXT MAIL' <?php if($form['es_c_mailtype'] == 'PHP PLAINTEXT MAIL') { echo 'selected' ; } ?>><?php echo __( '4. PHP PLAINTEXT MAIL', ES_TDOMAIN ); ?></option>
 							</select>
 						</td>
 					</tr>
 					<!-------------------------------------------------------------------------------->
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Opt-in option', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Double Opt In, means subscribers need to confirm their email address by an activation link sent them on a activation email message. Single Opt In, means subscribers do not need to confirm their email address.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Opt-in option', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Double Opt In, means subscribers need to confirm their email address by an activation link sent them on a activation email message. Single Opt In, means subscribers do not need to confirm their email address.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td>			
 							<select name="es_c_optinoption" id="es_c_optinoption">
-								<option value='Double Opt In' <?php if($form['es_c_optinoption'] == 'Double Opt In') { echo 'selected' ; } ?>><?php echo __( 'Double Opt In', 'email-subscribers' ); ?></option>
-								<option value='Single Opt In' <?php if($form['es_c_optinoption'] == 'Single Opt In') { echo 'selected' ; } ?>><?php echo __( 'Single Opt In', 'email-subscribers' ); ?></option>
+								<option value='Double Opt In' <?php if($form['es_c_optinoption'] == 'Double Opt In') { echo 'selected' ; } ?>><?php echo __( 'Double Opt In', ES_TDOMAIN ); ?></option>
+								<option value='Single Opt In' <?php if($form['es_c_optinoption'] == 'Single Opt In') { echo 'selected' ; } ?>><?php echo __( 'Single Opt In', ES_TDOMAIN ); ?></option>
 							</select>
 						</td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Image Size', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Select image size for ###POSTIMAGE### to be shown in post notification email', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Image Size', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Select image size for ###POSTIMAGE### to be shown in post notification email', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td>
 							<select name="es_c_post_image_size" id="es_c_post_image_size">
-								<option value='full' <?php if($form['es_c_post_image_size'] == 'full') { echo 'selected' ; } ?>><?php echo __( 'Full Size', 'email-subscribers' ); ?></option>
-								<option value='medium' <?php if($form['es_c_post_image_size'] == 'medium') { echo 'selected' ; } ?>><?php echo __( 'Medium Size', 'email-subscribers' ); ?></option>
-								<option value='thumbnail' <?php if($form['es_c_post_image_size'] == 'thumbnail') { echo 'selected' ; } ?>><?php echo __( 'Thumbnail', 'email-subscribers' ); ?></option>
+								<option value='full' <?php if($form['es_c_post_image_size'] == 'full') { echo 'selected' ; } ?>><?php echo __( 'Full Size', ES_TDOMAIN ); ?></option>
+								<option value='medium' <?php if($form['es_c_post_image_size'] == 'medium') { echo 'selected' ; } ?>><?php echo __( 'Medium Size', ES_TDOMAIN ); ?></option>
+								<option value='thumbnail' <?php if($form['es_c_post_image_size'] == 'thumbnail') { echo 'selected' ; } ?>><?php echo __( 'Thumbnail', ES_TDOMAIN ); ?></option>
 							</select>
 						</td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Opt-in mail subject (Confirmation mail)', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Enter the subject for Double Opt In mail. This will send whenever subscriber added email into our database.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Opt-in mail subject (Confirmation mail)', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the subject for Double Opt In mail. This will send whenever subscriber added email into our database.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_optinsubject" type="text" id="es_c_optinsubject" value="<?php echo esc_html(stripslashes($form['es_c_optinsubject'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php _e('Opt-in mail content (Confirmation mail)', 'email-subscribers'); ?>
-							<p class="description"><?php _e('Enter the content for Double Opt In mail. This will send whenever subscriber added email into our database.', 'email-subscribers'); ?> (Keyword: ###NAME###)</p></label>
+							<label for="elp"><?php _e('Opt-in mail content (Confirmation mail)', ES_TDOMAIN); ?>
+							<p class="description"><?php _e('Enter the content for Double Opt In mail. This will send whenever subscriber added email into our database.', ES_TDOMAIN); ?> (Keyword: ###NAME###)</p></label>
 						</th>
 						<td><textarea size="100" id="es_c_optincontent" rows="10" cols="58" name="es_c_optincontent"><?php echo esc_html(stripslashes($form['es_c_optincontent'])); ?></textarea></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Opt-in link (Confirmation link)', 'email-subscribers' ); ?><p class="description">
-							<?php echo __( 'Double Opt In confirmation link. You no need to change this value.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Opt-in link (Confirmation link)', ES_TDOMAIN ); ?><p class="description">
+							<?php echo __( 'Double Opt In confirmation link. You no need to change this value.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_optinlink" type="text" id="es_c_optinlink" value="<?php echo esc_html(stripslashes($form['es_c_optinlink'])); ?>" size="60" maxlength="225" readonly /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Text to display after email subscribed successfully', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'This text will display once user clicked email confirmation link from opt-in (confirmation) email content.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Text to display after email subscribed successfully', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'This text will display once user clicked email confirmation link from opt-in (confirmation) email content.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_subhtml" rows="4" cols="58" name="es_c_subhtml"><?php echo esc_html(stripslashes($form['es_c_subhtml'])); ?></textarea></td>
 					</tr>
 					<!-------------------------------------------------------------------------------->
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Subscriber welcome email', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'To send welcome mail to subscriber, This option must be set to YES.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Subscriber welcome email', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'To send welcome mail to subscriber, This option must be set to YES.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td>			
 						<select name="es_c_usermailoption" id="es_c_usermailoption">
-							<option value='YES' <?php if($form['es_c_usermailoption'] == 'YES') { echo 'selected' ; } ?>><?php echo __( 'YES', 'email-subscribers' ); ?></option>
-							<option value='NO' <?php if($form['es_c_usermailoption'] == 'NO') { echo 'selected' ; } ?>><?php echo __( 'NO', 'email-subscribers' ); ?></option>
+							<option value='YES' <?php if($form['es_c_usermailoption'] == 'YES') { echo 'selected' ; } ?>><?php echo __( 'YES', ES_TDOMAIN ); ?></option>
+							<option value='NO' <?php if($form['es_c_usermailoption'] == 'NO') { echo 'selected' ; } ?>><?php echo __( 'NO', ES_TDOMAIN ); ?></option>
 						</select>
 						</td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Welcome mail subject', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Enter the subject for subscriber welcome mail. This will send whenever email subscribed (confirmed) successfully.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Welcome mail subject', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the subject for subscriber welcome mail. This will send whenever email subscribed (confirmed) successfully.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_usermailsubject" type="text" id="es_c_usermailsubject" value="<?php echo esc_html(stripslashes($form['es_c_usermailsubject'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Subscriber welcome mail content', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Enter the content for subscriber welcome mail. This will send whenever email subscribed (confirmed) successfully.  (Keyword: ###NAME###)', 'email-subscribers' ); ?></p>
+							<label for="elp"><?php echo __( 'Subscriber welcome mail content', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the content for subscriber welcome mail. This will send whenever email subscribed (confirmed) successfully.  (Keyword: ###NAME###)', ES_TDOMAIN ); ?></p>
 						</label>
 						</th>
 						<td><textarea size="100" id="es_c_usermailcontant" rows="10" cols="58" name="es_c_usermailcontant"><?php echo esc_html(stripslashes($form['es_c_usermailcontant'])); ?></textarea></td>
@@ -300,86 +303,86 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					<!-------------------------------------------------------------------------------->
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Mail to admin', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'To send admin notifications for new subscriber, This option must be set to YES.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Mail to admin', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'To send admin notifications for new subscriber, This option must be set to YES.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td>			
 						<select name="es_c_adminmailoption" id="es_c_adminmailoption">
-							<option value='YES' <?php if($form['es_c_adminmailoption'] == 'YES') { echo 'selected' ; } ?>><?php echo __( 'YES', 'email-subscribers' ); ?></option>
-							<option value='NO' <?php if($form['es_c_adminmailoption'] == 'NO') { echo 'selected' ; } ?>><?php echo __( 'NO', 'email-subscribers' ); ?></option>
+							<option value='YES' <?php if($form['es_c_adminmailoption'] == 'YES') { echo 'selected' ; } ?>><?php echo __( 'YES', ES_TDOMAIN ); ?></option>
+							<option value='NO' <?php if($form['es_c_adminmailoption'] == 'NO') { echo 'selected' ; } ?>><?php echo __( 'NO', ES_TDOMAIN ); ?></option>
 						</select>
 						</td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Admin email addresses', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Enter the admin email addresses that should receive notifications (separate by comma).', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Admin email addresses', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the admin email addresses that should receive notifications (separate by comma).', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_adminemail" type="text" id="es_c_adminemail" value="<?php echo esc_html(stripslashes($form['es_c_adminemail'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Admin mail subject', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Enter the subject for admin mail. This will send whenever new email added and confirmed into our database.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Admin mail subject', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the subject for admin mail. This will send whenever new email added and confirmed into our database.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_adminmailsubject" type="text" id="es_c_adminmailsubject" value="<?php echo esc_html(stripslashes($form['es_c_adminmailsubject'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Admin mail content', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Enter the mail content for admin. This will send whenever new email added and confirmed into our database. (Keyword: ###NAME###, ###EMAIL###)', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Admin mail content', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the mail content for admin. This will send whenever new email added and confirmed into our database. (Keyword: ###NAME###, ###EMAIL###)', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_adminmailcontant" rows="10" cols="58" name="es_c_adminmailcontant"><?php echo esc_html(stripslashes($form['es_c_adminmailcontant'])); ?></textarea></td>
 					</tr>
 					<!-------------------------------------------------------------------------------->
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Unsubscribe link', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Unsubscribe link. You no need to change this value.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Unsubscribe link', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Unsubscribe link. You no need to change this value.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_unsublink" type="text" id="es_c_unsublink" value="<?php echo esc_html(stripslashes($form['es_c_unsublink'])); ?>" size="60" maxlength="225" readonly /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Unsubscribe text in mail', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Enter the text for unsubscribe link. This text is to add unsubscribe link with newsletter. (Keyword: ###LINK###)', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Unsubscribe text in mail', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the text for unsubscribe link. This text is to add unsubscribe link with newsletter. (Keyword: ###LINK###)', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_unsubtext" rows="4" cols="58" name="es_c_unsubtext"><?php echo esc_html(stripslashes($form['es_c_unsubtext'])); ?></textarea></td>
 					</tr>	
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Text to display after email unsubscribed', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'This text will display once user clicked unsubscribed link from our newsletter.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Text to display after email unsubscribed', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'This text will display once user clicked unsubscribed link from our newsletter.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_unsubhtml" rows="4" cols="58" name="es_c_unsubhtml"><?php echo esc_html(stripslashes($form['es_c_unsubhtml'])); ?></textarea></td>
 					</tr>
 					<!-------------------------------------------------------------------------------->
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Message 1', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Default message to display if any issue on confirmation link.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Message 1', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Default message to display if any issue on confirmation link.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_message1" rows="4" cols="58" name="es_c_message1"><?php echo esc_html(stripslashes($form['es_c_message1'])); ?></textarea></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Message 2', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Default message to display if any issue on unsubscribe link.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Message 2', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Default message to display if any issue on unsubscribe link.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_message2" rows="4" cols="58" name="es_c_message2"><?php echo esc_html(stripslashes($form['es_c_message2'])); ?></textarea></td>
 					</tr>
 					<!-------------------------------------------------------------------------------->
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Sent report subject', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Mail subject for sent mail report.', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Sent report subject', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Mail subject for sent mail report.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_sentreport_subject" type="text" id="es_c_sentreport_subject" value="<?php echo esc_html(stripslashes($form['es_c_sentreport_subject'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Sent report content', 'email-subscribers' ); ?>
-							<p class="description"><?php echo __( 'Mail content for sent mail report. (Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)', 'email-subscribers' ); ?></p></label>
+							<label for="elp"><?php echo __( 'Sent report content', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Mail content for sent mail report. (Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_sentreport" rows="8" cols="58" name="es_c_sentreport"><?php echo esc_html(stripslashes($form['es_c_sentreport'])); ?></textarea></td>
 					</tr>
@@ -390,9 +393,9 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 			<input type="hidden" name="es_form_submit" value="yes"/>
 			<input type="hidden" name="es_c_id" id="es_c_id" value="<?php echo $form['es_c_id']; ?>"/>
 			<p class="submit">
-				<input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __( 'Save Settings', 'email-subscribers' ); ?>" type="submit" />
-				<input name="publish" lang="publish" class="button add-new-h2" onclick="_es_redirect()" value="<?php echo __( 'Cancel', 'email-subscribers' ); ?>" type="button" />
-				<input name="Help" lang="publish" class="button add-new-h2" onclick="_es_help()" value="<?php echo __( 'Help', 'email-subscribers' ); ?>" type="button" />
+				<input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __( 'Save Settings', ES_TDOMAIN ); ?>" type="submit" />
+				<input name="publish" lang="publish" class="button add-new-h2" onclick="_es_redirect()" value="<?php echo __( 'Cancel', ES_TDOMAIN ); ?>" type="button" />
+				<input name="Help" lang="publish" class="button add-new-h2" onclick="_es_help()" value="<?php echo __( 'Help', ES_TDOMAIN ); ?>" type="button" />
 			</p>
 			<?php wp_nonce_field('es_form_edit'); ?>
     	</form>

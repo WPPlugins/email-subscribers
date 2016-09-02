@@ -1,20 +1,19 @@
-<?php if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) { die('You are not allowed to call this page directly.'); } ?>
 <?php
-class es_cls_default
-{
-	public static function es_pluginconfig_default()
-	{
+if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
+	die('You are not allowed to call this page directly.');
+}
+
+class es_cls_default {
+	public static function es_pluginconfig_default() {
 		global $wpdb;
 		$prefix = $wpdb->prefix;
 
 		$result = es_cls_settings::es_setting_count(0);
-		if ($result == 0)
-		{
+		if ($result == 0) {
 			$admin_email = get_option('admin_email');
 			$blogname = get_option('blogname');
 
-			if($admin_email == "")
-			{
+			if($admin_email == "") {
 				$admin_email = "admin@gmail.com";
 			}
 
@@ -56,17 +55,15 @@ class es_cls_default
 		return true;
 	}
 
-	public static function es_subscriber_default()
-	{
+	public static function es_subscriber_default() {
 		$result = es_cls_dbquery::es_view_subscriber_count(0);
-		if ($result == 0)
-		{
+		if ($result == 0) {
 			$form["es_email_mail"] = get_option('admin_email');
 			$form["es_email_name"] = "Admin";
 			$form["es_email_group"] = "Public";
 			$form["es_email_status"] = "Confirmed";
 			es_cls_dbquery::es_view_subscriber_ins($form, "insert");
-			
+
 			$form["es_email_mail"] = "a.example@example.com";
 			$form["es_email_name"] = "Example";
 			$form["es_email_group"] = "Public";
@@ -75,12 +72,10 @@ class es_cls_default
 		}
 		return true;
 	}
-	
-	public static function es_template_default()
-	{
+
+	public static function es_template_default() {
 		$result = es_cls_compose::es_template_count(0);
-		if ($result == 0)
-		{
+		if ($result == 0) {
 			$form['es_templ_heading'] = 'New post published ###POSTTITLE###';
 			$es_b = "Hello ###NAME###,\r\n\r\n";
 			$es_b = $es_b . "We have published new blog in our website. ###POSTTITLE###\r\n";
@@ -94,7 +89,7 @@ class es_cls_default
 			$form['es_templ_status'] = 'Published';
 			$form['es_email_type'] = 'Dynamic Template';
 			$action = es_cls_compose::es_template_ins($form, $action = "insert");
-			
+
 			$form['es_templ_heading'] = 'Post notification ###POSTTITLE###';
 			$es_b = "Hello ###EMAIL###,\r\n\r\n";
 			$es_b = $es_b . "We have published new blog in our website. ###POSTTITLE###\r\n";
@@ -109,7 +104,7 @@ class es_cls_default
 			$form['es_templ_status'] = 'Published';
 			$form['es_email_type'] = 'Dynamic Template';
 			$action = es_cls_compose::es_template_ins($form, $action = "insert");
-			
+
 			$Sample = '<strong style="color: #990000"> Email Subscribers</strong><p>Email Subscribers plugin has options to send newsletters to subscribers. It has a separate page with HTML editor to create a HTML newsletter.'; 
 			$Sample .= ' Also have options to send notification email to subscribers when new posts are published to your blog. Separate page available to include and exclude categories to send notifications.';
 			$Sample .= ' Using plugin Import and Export options admins can easily import registered users and commenters to subscriptions list.</p>';
@@ -124,7 +119,7 @@ class es_cls_default
 			$Sample .= ' </ol>';
 			$Sample .= ' <p>Plugin live demo and video tutorial available on the official website. Check official website for more information.</p>';
 			$Sample .= ' <strong>Thanks & Regards</strong><br>Admin';
-		
+
 			$form['es_templ_heading'] = 'Hello World Newsletter';
 			$form['es_templ_body'] = $Sample;
 			$form['es_templ_status'] = 'Published';
@@ -134,25 +129,21 @@ class es_cls_default
 		return true;
 	}
 	
-	public static function es_notifications_default()
-	{
+	public static function es_notifications_default() {
 		$result = es_cls_notification::es_notification_count(0);
-		if ($result == 0)
-		{
+		if ($result == 0) {
 			$form["es_note_group"] = "Public";
 			$form["es_note_status"] = "Enable";
 			$form["es_note_templ"] = "1";
-			
+
 			$listcategory = "";
 			$args = array( 'hide_empty' => 0, 'orderby' => 'name', 'order' => 'ASC' );
 			$categories = get_categories($args); 
 			$total = count($categories);
 			$i = 1;
-			foreach($categories as $category) 
-			{
+			foreach($categories as $category) {
 				$listcategory = $listcategory . " ##" . $category->cat_name . "## ";
-				if($i < $total)
-				{
+				if($i < $total) {
 					$listcategory = $listcategory .  "--";
 				}
 				$i = $i + 1;
@@ -163,4 +154,3 @@ class es_cls_default
 		return true;
 	}
 }
-?>

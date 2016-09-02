@@ -61,7 +61,7 @@ class es_cls_sendmail {
 
 	public static function es_prepare_newsletter_manual($template, $recipients, $mailsenttype) {
 		$subscribers = array();
-		$subscribers = es_cls_dbquery::es_view_subscriber_manual($recipients);	
+		$subscribers = es_cls_dbquery::es_view_subscriber_manual($recipients);
 		es_cls_sendmail::es_sendmail("newsletter", $template, $subscribers, "manual", 0, $mailsenttype);
 	}
 
@@ -91,7 +91,7 @@ class es_cls_sendmail {
 			$htmlmail = true;
 		}
 
-		if( $settings['es_c_mailtype'] == "WP HTML MAIL" || $settings['es_c_mailtype'] == "WP PLAINTEXT MAIL" ) {
+		if( $settings['es_c_mailtype'] == "WP HTML MAIL" || $settings['es_c_mailtype'] == "WP PLAINTEXT MAIL" ) { // check this code
 			$wpmail = true;
 		}
 		
@@ -99,7 +99,7 @@ class es_cls_sendmail {
 		$headers .= "Return-Path: <" . $sender_email . ">\n";
 		$headers .= "Reply-To: \"" . $sender_name . "\" <" . $sender_email . ">\n";
 		$headers .= "X-Mailer: PHP" . phpversion() . "\n";
-		
+
 		if($htmlmail) {
 			$headers .= "MIME-Version: 1.0\n";
 			$headers .= "Content-Type: " . get_bloginfo('html_type') . "; charset=\"". get_bloginfo('charset') . "\"\n";

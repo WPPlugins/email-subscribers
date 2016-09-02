@@ -1,18 +1,17 @@
 <?php
 /**
- * Plugin Name: Email Subscribers
- * Plugin URI: http://www.storeapps.org/
- * Description: Add subscription form on website, send HTML newsletters to subscribers & automatically notify them about new blog posts once it gets published.
- * Version: 3.1.4
- * Author: Store Apps
+ * Plugin Name: Email Subscribers & Newsletters
+ * Plugin URI: http://www.storeapps.org/product/email-subscribers/
+ * Description: Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
+ * Version: 3.1.5
+ * Author: StoreApps
  * Author URI: http://www.storeapps.org/
- * Donate link: http://www.storeapps.org/
  * Requires at least: 3.4
- * Tested up to: 4.5.2
+ * Tested up to: 4.5.3
  * Text Domain: email-subscribers
  * Domain Path: /languages/
  * License: GPLv3
- * Copyright (c) 2015, 2016 Store Apps
+ * Copyright (c) 2015, 2016 StoreApps
  */
 
 if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) { die('You are not allowed to call this page directly.'); }
@@ -41,4 +40,3 @@ add_action( 'plugins_loaded', 'es_textdomain' );
 add_action( 'transition_post_status', array( 'es_cls_sendmail', 'es_prepare_notification' ), 10, 3 );
 
 add_action( 'user_register', 'es_sync_registereduser');
-?>

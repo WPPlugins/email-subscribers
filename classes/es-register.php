@@ -1,4 +1,5 @@
 <?php
+
 class es_cls_registerhook {
 	public static function es_activation() {
 		global $wpdb;
@@ -136,32 +137,32 @@ class es_cls_registerhook {
 		add_menu_page( __( 'Email Subscribers', 'email-subscribers' ), 
 			__( 'Email Subscribers', 'email-subscribers' ), 'admin_dashboard', 'email-subscribers', array( 'es_cls_registerhook', 'es_admin_option'), ES_URL.'images/mail.png', 51 );
 
-		add_submenu_page('email-subscribers', __( 'Subscribers', 'email-subscribers' ), 
-		 	__( 'Subscribers', 'email-subscribers' ), $es_roles_subscriber, 'es-view-subscribers', array( 'es_cls_intermediate', 'es_subscribers' ));
+		add_submenu_page('email-subscribers', __( 'Subscribers', ES_TDOMAIN ), 
+		 	__( 'Subscribers', ES_TDOMAIN ), $es_roles_subscriber, 'es-view-subscribers', array( 'es_cls_intermediate', 'es_subscribers' ));
 
-		add_submenu_page('email-subscribers', __( 'Compose', 'email-subscribers' ), 
-			__( 'Compose', 'email-subscribers' ), $es_roles_mail, 'es-compose', array( 'es_cls_intermediate', 'es_compose' ));
+		add_submenu_page('email-subscribers', __( 'Compose', ES_TDOMAIN ), 
+			__( 'Compose', ES_TDOMAIN ), $es_roles_mail, 'es-compose', array( 'es_cls_intermediate', 'es_compose' ));
 
-		add_submenu_page('email-subscribers', __( 'Notification', 'email-subscribers' ), 
-			__( 'Notification', 'email-subscribers' ), $es_roles_notification, 'es-notification', array( 'es_cls_intermediate', 'es_notification' ));
+		add_submenu_page('email-subscribers', __( 'Notification', ES_TDOMAIN ), 
+			__( 'Notification', ES_TDOMAIN ), $es_roles_notification, 'es-notification', array( 'es_cls_intermediate', 'es_notification' ));
 
-		add_submenu_page('email-subscribers', __( 'Send Email', 'email-subscribers' ), 
-			__( 'Send Email', 'email-subscribers' ), $es_roles_sendmail, 'es-sendemail', array( 'es_cls_intermediate', 'es_sendemail' ));
+		add_submenu_page('email-subscribers', __( 'Send Email', ES_TDOMAIN ), 
+			__( 'Send Email', ES_TDOMAIN ), $es_roles_sendmail, 'es-sendemail', array( 'es_cls_intermediate', 'es_sendemail' ));
 
-		add_submenu_page('email-subscribers', __( 'Cron', 'email-subscribers' ), 
-			__( 'Cron Mail', 'email-subscribers' ), $es_roles_sendmail, 'es-cron', array( 'es_cls_intermediate', 'es_cron' ));
+		add_submenu_page('email-subscribers', __( 'Cron', ES_TDOMAIN ), 
+			__( 'Cron Mail', ES_TDOMAIN ), $es_roles_sendmail, 'es-cron', array( 'es_cls_intermediate', 'es_cron' ));
 
-		add_submenu_page('email-subscribers', __( 'Settings', 'email-subscribers' ), 
-			__( 'Settings', 'email-subscribers' ), $es_roles_setting, 'es-settings', array( 'es_cls_intermediate', 'es_settings' ));	
+		add_submenu_page('email-subscribers', __( 'Settings', ES_TDOMAIN ), 
+			__( 'Settings', ES_TDOMAIN ), $es_roles_setting, 'es-settings', array( 'es_cls_intermediate', 'es_settings' ));	
 
-		add_submenu_page('email-subscribers', __( 'Roles', 'email-subscribers' ), 
-			__( 'Roles', 'email-subscribers' ), 'administrator', 'es-roles', array( 'es_cls_intermediate', 'es_roles' ));	
+		add_submenu_page('email-subscribers', __( 'Roles', ES_TDOMAIN ), 
+			__( 'Roles', ES_TDOMAIN ), 'administrator', 'es-roles', array( 'es_cls_intermediate', 'es_roles' ));	
 
-		add_submenu_page('email-subscribers', __( 'Sent Mails', 'email-subscribers' ), 
-			__( 'Sent Mails', 'email-subscribers' ), $es_roles_sentmail, 'es-sentmail', array( 'es_cls_intermediate', 'es_sentmail' ));	
+		add_submenu_page('email-subscribers', __( 'Sent Mails', ES_TDOMAIN ), 
+			__( 'Sent Mails', ES_TDOMAIN ), $es_roles_sentmail, 'es-sentmail', array( 'es_cls_intermediate', 'es_sentmail' ));	
 
-		add_submenu_page('email-subscribers', __( 'Help & Info', 'email-subscribers' ), 
-			__( '<span style="color:#f18500;font-weight:bolder;">Help & Info', 'email-subscribers' ), $es_roles_help, 'es-general-information', array( 'es_cls_intermediate', 'es_information' ));
+		add_submenu_page('email-subscribers', __( 'Help & Info', ES_TDOMAIN ), 
+			__( '<span style="color:#f18500;font-weight:bolder;">Help & Info', ES_TDOMAIN ), $es_roles_help, 'es-general-information', array( 'es_cls_intermediate', 'es_information' ));
 	}
 
 	public static function es_load_scripts() {
@@ -172,18 +173,18 @@ class es_cls_registerhook {
 					wp_register_script( 'es-view-subscribers', ES_URL . 'subscribers/view-subscriber.js', '', '', true );
 					wp_enqueue_script( 'es-view-subscribers' );
 					$es_select_params = array(
-						'es_subscriber_email'           => _x( 'Please enter subscriber email address.', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_email_status'    => _x( 'Please select subscriber email status.', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_group'           => _x( 'Please select or create group for this subscriber.', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_delete_record'   => _x( 'Do you want to delete this record?', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_bulk_action'     => _x( 'Please select the bulk action.', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_delete_records'  => _x( 'Do you want to delete selected record(s)?', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_confirm_delete'	=> _x( 'Are you sure you want to delete?', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_resend_email'    => _x( 'Do you want to resend confirmation email? \nAlso please note, this will update subscriber current status to \'Unconfirmed\'.', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_new_group'       => _x( 'Please select new subscriber group.', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_group_update'    => _x( 'Do you want to update subscribers group?', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_export'          => _x( 'Do you want to export the emails?', 'view-subscriber-enhanced-select', 'email-subscribers' ),
-						'es_subscriber_csv_file'        => _x( 'Please select only csv file. Please check official website for csv structure..', 'view-subscriber-enhanced-select', 'email-subscribers' )
+						'es_subscriber_email'           => _x( 'Please enter subscriber email address.', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_email_status'    => _x( 'Please select subscriber email status.', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_group'           => _x( 'Please select or create group for this subscriber.', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_delete_record'   => _x( 'Do you want to delete this record?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_bulk_action'     => _x( 'Please select the bulk action.', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_delete_records'  => _x( 'Do you want to delete selected record(s)?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_confirm_delete'	=> _x( 'Are you sure you want to delete?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_resend_email'    => _x( 'Do you want to resend confirmation email? \nAlso please note, this will update subscriber current status to \'Unconfirmed\'.', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_new_group'       => _x( 'Please select new subscriber group.', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_group_update'    => _x( 'Do you want to update subscribers group?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_export'          => _x( 'Do you want to export the emails?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_csv_file'        => _x( 'Please select only csv file. Please check official website for csv structure..', 'view-subscriber-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'es-view-subscribers', 'es_view_subscriber_notices', $es_select_params );				
 					break;
@@ -191,9 +192,9 @@ class es_cls_registerhook {
 					wp_register_script( 'es-compose', ES_URL . 'compose/compose.js', '', '', true );
 					wp_enqueue_script( 'es-compose' );
 					$es_select_params = array(
-						'es_configuration_name'     => _x( 'Please enter name for configuration.', 'compose-enhanced-select', 'email-subscribers' ),
-						'es_configuration_template'	=> _x( 'Please select template for this configuration.', 'compose-enhanced-select', 'email-subscribers' ),
-						'es_compose_delete_record'  => _x( 'Do you want to delete this record?', 'compose-enhanced-select', 'email-subscribers' )
+						'es_configuration_name'     => _x( 'Please enter name for configuration.', 'compose-enhanced-select', ES_TDOMAIN ),
+						'es_configuration_template'	=> _x( 'Please select template for this configuration.', 'compose-enhanced-select', ES_TDOMAIN ),
+						'es_compose_delete_record'  => _x( 'Do you want to delete this record?', 'compose-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'es-compose', 'es_compose_notices', $es_select_params );
 					break;
@@ -201,10 +202,10 @@ class es_cls_registerhook {
 					wp_register_script( 'es-notification', ES_URL . 'notification/notification.js', '', '', true );
 					wp_enqueue_script( 'es-notification' );
 					$es_select_params = array(
-						'es_notification_select_group'  => _x( 'Please select subscribers group.', 'notification-enhanced-select', 'email-subscribers' ),
-						'es_notification_mail_subject'  => _x( 'Please select notification mail subject. Use compose menu to create new.', 'notification-enhanced-select', 'email-subscribers' ),
-						'es_notification_status'	    => _x( 'Please select notification status.', 'notification-enhanced-select', 'email-subscribers' ),
-						'es_notification_delete_record' => _x( 'Do you want to delete this record?', 'notification-enhanced-select', 'email-subscribers' )
+						'es_notification_select_group'  => _x( 'Please select subscribers group.', 'notification-enhanced-select', ES_TDOMAIN ),
+						'es_notification_mail_subject'  => _x( 'Please select notification mail subject. Use compose menu to create new.', 'notification-enhanced-select', ES_TDOMAIN ),
+						'es_notification_status'	    => _x( 'Please select notification status.', 'notification-enhanced-select', ES_TDOMAIN ),
+						'es_notification_delete_record' => _x( 'Do you want to delete this record?', 'notification-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'es-notification', 'es_notification_notices', $es_select_params );
 					break;
@@ -212,9 +213,9 @@ class es_cls_registerhook {
 					wp_register_script( 'sendmail', ES_URL . 'sendmail/sendmail.js', '', '', true );
 					wp_enqueue_script( 'sendmail' );
 					$es_select_params = array(
-					    'es_sendmail_subject'  => _x( 'Please select your mail subject.', 'sendmail-enhanced-select', 'email-subscribers' ),
-					    'es_sendmail_status'   => _x( 'Please select subscriber email status.', 'sendmail-enhanced-select', 'email-subscribers' ),
-					    'es_sendmail_confirm'  => _x( 'Are you sure you want to send email to all selected email address?', 'sendmail-enhanced-select', 'email-subscribers' )
+					    'es_sendmail_subject'  => _x( 'Please select your mail subject.', 'sendmail-enhanced-select', ES_TDOMAIN ),
+					    'es_sendmail_status'   => _x( 'Please select subscriber email status.', 'sendmail-enhanced-select', ES_TDOMAIN ),
+					    'es_sendmail_confirm'  => _x( 'Are you sure you want to send email to all selected email address?', 'sendmail-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'sendmail', 'es_sendmail_notices', $es_select_params );
 					break;
@@ -226,8 +227,8 @@ class es_cls_registerhook {
 					wp_register_script( 'es-sentmail', ES_URL . 'sentmail/sentmail.js', '', '', true );
 					wp_enqueue_script( 'es-sentmail' );
 					$es_select_params = array(
-						'es_sentmail_delete'      => _x( 'Do you want to delete this record?', 'sentmail-enhanced-select', 'email-subscribers' ),
-						'es_sentmail_delete_all'  => _x( 'Do you want to delete all records except latest 10?', 'sentmail-enhanced-select', 'email-subscribers' )
+						'es_sentmail_delete'      => _x( 'Do you want to delete this record?', 'sentmail-enhanced-select', ES_TDOMAIN ),
+						'es_sentmail_delete_all'  => _x( 'Do you want to delete all records except latest 10?', 'sentmail-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'es-sentmail', 'es_sentmail_notices', $es_select_params );
 					break;
@@ -235,9 +236,9 @@ class es_cls_registerhook {
 					wp_register_script( 'roles', ES_URL . 'roles/roles.js', '', '', true );
 					wp_enqueue_script( 'roles' );
 					$es_select_params = array(
-					    'es_roles_email_address' => _x( 'Please enter subscriber email address.', 'roles-enhanced-select', 'email-subscribers' ),
-					    'es_roles_email_status'  => _x( 'Please select subscriber email status.', 'roles-enhanced-select', 'email-subscribers' ),
-					    'es_roles_email_group'   => _x( 'Please select or create group for this subscriber.', 'roles-enhanced-select', 'email-subscribers' )
+					    'es_roles_email_address' => _x( 'Please enter subscriber email address.', 'roles-enhanced-select', ES_TDOMAIN ),
+					    'es_roles_email_status'  => _x( 'Please select subscriber email status.', 'roles-enhanced-select', ES_TDOMAIN ),
+					    'es_roles_email_group'   => _x( 'Please select or create group for this subscriber.', 'roles-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'roles', 'es_roles_notices', $es_select_params );
 					break;
@@ -245,8 +246,8 @@ class es_cls_registerhook {
 					wp_register_script( 'cron', ES_URL . 'cron/cron.js', '', '', true );
 					wp_enqueue_script( 'cron' );
 					$es_select_params = array(
-					    'es_cron_number'           => _x( 'Please select enter number of mails you want to send per hour/trigger.', 'cron-enhanced-select', 'email-subscribers' ),
-					    'es_cron_input_type'       => _x( 'Please enter the mail count, only number.', 'cron-enhanced-select', 'email-subscribers' )
+					    'es_cron_number'           => _x( 'Please select enter number of mails you want to send per hour/trigger.', 'cron-enhanced-select', ES_TDOMAIN ),
+					    'es_cron_input_type'       => _x( 'Please enter the mail count, only number.', 'cron-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'cron', 'es_cron_notices', $es_select_params );
 					break;
@@ -259,34 +260,34 @@ class es_cls_registerhook {
 		wp_register_script( 'es-widget', ES_URL . 'widget/es-widget.js', '', '', true );
 		wp_enqueue_script( 'es-widget' );
 		$es_select_params = array(
-			'es_email_notice'       => _x( 'Please enter email address.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_incorrect_email'	=> _x( 'Please provide a valid email address.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_load_more'          => _x( 'loading...', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_ajax_error'         => _x( 'Cannot create XMLHTTP instance', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_success_message'    => _x( 'Subscribed successfully.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_success_notice'    	=> _x( 'You have successfully subscribed to the newsletter. You will receive a confirmation email in a few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_email_exists'     	=> _x( 'Email Address already exists.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_error'     			=> _x( 'Oops.. Unexpected error occurred.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_invalid_email' 		=> _x( 'Invalid email address.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_try_later' 			=> _x( 'Please try after some time.', 'widget-enhanced-select', 'email-subscribers' ),
-			'es_problem_request'    => _x( 'There was a problem with the request.', 'widget-enhanced-select', 'email-subscribers' )
+			'es_email_notice'       => _x( 'Please enter email address.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_incorrect_email'	=> _x( 'Please provide a valid email address.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_load_more'          => _x( 'loading...', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_ajax_error'         => _x( 'Cannot create XMLHTTP instance', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_success_message'    => _x( 'Subscribed successfully.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_success_notice'    	=> _x( 'You have successfully subscribed to the newsletter. You will receive a confirmation email in a few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_email_exists'     	=> _x( 'Email Address already exists.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_error'     			=> _x( 'Oops.. Unexpected error occurred.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_invalid_email' 		=> _x( 'Invalid email address.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_try_later' 			=> _x( 'Please try after some time.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_problem_request'    => _x( 'There was a problem with the request.', 'widget-enhanced-select', ES_TDOMAIN )
 		);
 		wp_localize_script( 'es-widget', 'es_widget_notices', $es_select_params );
 
 		wp_register_script( 'es-widget-page', ES_URL . 'widget/es-widget-page.js', '', '', true );
 		wp_enqueue_script( 'es-widget-page' );
 		$es_select_params = array(
-			'es_email_notice'       => _x( 'Please enter email address.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_incorrect_email'	=> _x( 'Please provide a valid email address.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_load_more'          => _x( 'loading...', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_ajax_error'         => _x( 'Cannot create XMLHTTP instance', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_success_message'    => _x( 'Subscribed successfully.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_success_notice'    	=> _x( 'You have successfully subscribed to the newsletter. You will receive a confirmation email in a few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_email_exists'     	=> _x( 'Email Address already exists.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_error'     			=> _x( 'Oops.. Unexpected error occurred.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_invalid_email' 		=> _x( 'Invalid email address.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_try_later' 			=> _x( 'Please try after some time.', 'widget-page-enhanced-select', 'email-subscribers' ),
-			'es_problem_request'    => _x( 'There was a problem with the request.', 'widget-page-enhanced-select', 'email-subscribers' )
+			'es_email_notice'       => _x( 'Please enter email address.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_incorrect_email'	=> _x( 'Please provide a valid email address.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_load_more'          => _x( 'loading...', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_ajax_error'         => _x( 'Cannot create XMLHTTP instance', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_success_message'    => _x( 'Subscribed successfully.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_success_notice'    	=> _x( 'You have successfully subscribed to the newsletter. You will receive a confirmation email in a few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_email_exists'     	=> _x( 'Email Address already exists.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_error'     			=> _x( 'Oops.. Unexpected error occurred.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_invalid_email' 		=> _x( 'Invalid email address.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_try_later' 			=> _x( 'Please try after some time.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_problem_request'    => _x( 'There was a problem with the request.', 'widget-page-enhanced-select', ES_TDOMAIN )
 		);
 		wp_localize_script( 'es-widget-page', 'es_widget_page_notices', $es_select_params );
 
@@ -375,7 +376,7 @@ function es_sync_registereduser( $user_id ) {
 	
 class es_widget_register extends WP_Widget {
 	function __construct() {
-		$widget_ops = array('classname' => 'widget_text elp-widget', 'description' => __(ES_PLUGIN_DISPLAY, 'email-subscribers'), ES_PLUGIN_NAME);
+		$widget_ops = array('classname' => 'widget_text elp-widget', 'description' => __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ), ES_PLUGIN_NAME);
 		parent::__construct(ES_PLUGIN_NAME, __(ES_PLUGIN_DISPLAY, 'email-subscribers'), $widget_ops);
 	}
 
@@ -452,23 +453,23 @@ class es_widget_register extends WP_Widget {
 		$es_group 		= $instance['es_group'];
 		?>
 		<p>
-			<label for="<?php echo $this->get_field_id('es_title'); ?>"><?php _e('Widget Title', 'email-subscribers'); ?></label>
+			<label for="<?php echo $this->get_field_id('es_title'); ?>"><?php echo __( 'Widget Title', ES_TDOMAIN ); ?></label>
 			<input class="widefat" id="<?php echo $this->get_field_id('es_title'); ?>" name="<?php echo $this->get_field_name('es_title'); ?>" type="text" value="<?php echo $es_title; ?>" />
         </p>
 		<p>
-            <label for="<?php echo $this->get_field_id('es_name'); ?>"><?php _e('Display Name Field', 'email-subscribers'); ?></label>
+            <label for="<?php echo $this->get_field_id('es_name'); ?>"><?php echo __( 'Display Name Field', ES_TDOMAIN ); ?></label>
 			<select class="widefat" id="<?php echo $this->get_field_id('es_name'); ?>" name="<?php echo $this->get_field_name('es_name'); ?>">
 				<option value="YES" <?php $this->es_selected($es_name == 'YES'); ?>>YES</option>
 				<option value="NO" <?php $this->es_selected($es_name == 'NO'); ?>>NO</option>
 			</select>
         </p>
 		<p>
-			<label for="<?php echo $this->get_field_id('es_desc'); ?>"><?php _e('Short Description', 'email-subscribers'); ?></label>
+			<label for="<?php echo $this->get_field_id('es_desc'); ?>"><?php echo __( 'Short Description', ES_TDOMAIN ); ?></label>
 			<input class="widefat" id="<?php echo $this->get_field_id('es_desc'); ?>" name="<?php echo $this->get_field_name('es_desc'); ?>" type="text" value="<?php echo $es_desc; ?>" />
 			<?php _e('Short description about your subscription form.', 'email-subscribers'); ?>
         </p>
 		<p>
-			<label for="<?php echo $this->get_field_id('es_group'); ?>"><?php _e('Subscriber Group', 'email-subscribers'); ?></label>
+			<label for="<?php echo $this->get_field_id('es_group'); ?>"><?php echo __( 'Subscriber Group', ES_TDOMAIN ); ?></label>
 			<input class="widefat" id="<?php echo $this->get_field_id('es_group'); ?>" name="<?php echo $this->get_field_name('es_group'); ?>" type="text" value="<?php echo $es_group; ?>" />
         </p>
 		<?php

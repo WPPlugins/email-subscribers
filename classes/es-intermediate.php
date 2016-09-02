@@ -1,4 +1,5 @@
 <?php
+
 class es_cls_intermediate {
 	public static function es_subscribers() {
 		global $wpdb;

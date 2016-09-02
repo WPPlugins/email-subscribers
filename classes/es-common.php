@@ -1,40 +1,41 @@
 <?php
+
 class es_cls_common {
 	public static function es_disp_status($value) {
 		$returnstring = "";
 		switch ($value) {
 			case "Confirmed":
-				$returnstring = __('<span style="color:#006600;font-weight:bold;">Confirmed</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#006600;font-weight:bold;">Confirmed</span>', ES_TDOMAIN );
 				break;
 			case "Unconfirmed":
-				$returnstring = __('<span style="color:#FF0000">Unconfirmed</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#FF0000">Unconfirmed</span>', ES_TDOMAIN );
 				break;
 			case "Unsubscribed":
-				$returnstring = __('<span style="color:#999900">Unsubscribed</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#999900">Unsubscribed</span>', ES_TDOMAIN );
 				break;
 			case "Single Opt In":
-				$returnstring = __('<span style="color:#0000FF">Single Opt In</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#0000FF">Single Opt In</span>', ES_TDOMAIN );
 				break;
 			case "Viewed":
-				$returnstring = __('<span style="color:#00CC00;font-weight:bold">Viewed</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#00CC00;font-weight:bold">Viewed</span>', ES_TDOMAIN );
 				break;
 			case "Nodata":
-				$returnstring = __('<span style="color:#999900;">Nodata</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#999900;">Nodata</span>', ES_TDOMAIN );
 				break;
 			case "Disable":
-				$returnstring = __('<span style="color:#FF0000">Disable</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#FF0000">Disable</span>', ES_TDOMAIN );
 				break;
 			case "In Queue":
-				$returnstring = __('<span style="color:#FF0000">In Queue</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#FF0000">In Queue</span>', ES_TDOMAIN );
 				break;
 			case "Sent":
-				$returnstring = __('<span style="color:#00FF00;font-weight:bold;">Sent</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#00FF00;font-weight:bold;">Sent</span>', ES_TDOMAIN );
 				break;
 			case "Cron Mail":
-				$returnstring = __('<span style="color:#ffd700;font-weight:bold;">Cron Mail</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#ffd700;font-weight:bold;">Cron Mail</span>', ES_TDOMAIN );
 				break;	
 			case "Instant Mail":
-				$returnstring = __('<span style="color:#993399;">Instant Mail</span>', 'email-subscribers');
+				$returnstring = __( '<span style="color:#993399;">Instant Mail</span>', ES_TDOMAIN );
 				break;
 			default:
        			$returnstring = $value;

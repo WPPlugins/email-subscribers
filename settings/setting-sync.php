@@ -1,7 +1,9 @@
 <?php
+
 if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 	die('You are not allowed to call this page directly.');
 }
+
 ?>
 
 <div class="wrap">
@@ -9,7 +11,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 		// Form submitted, check the data
 		if (isset($_POST['es_form_submit']) && $_POST['es_form_submit'] == 'yes') {
 			check_admin_referer('es_form_sync');
-			$es_success = __('Table sync completed successfully.', 'email-subscribers');
+			$es_success = __( 'Table sync completed successfully.', ES_TDOMAIN );
 			es_cls_registerhook::es_synctables();
 		?>
 		<div class="updated fade">
@@ -20,12 +22,12 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 	?>
 	<div class="form-wrap">
 		<div id="icon-plugins" class="icon32"></div>
-		<h2><?php echo __(ES_PLUGIN_DISPLAY, 'email-subscribers'); ?></h2>
+		<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
 		<form name="form_addemail" method="post" action="#" onsubmit="return _es_addemail()"  >
-	    	<h3 class="title"><?php echo __('Sync plugin tables', 'email-subscribers'); ?></h3>
+			<h3 class="title"><?php echo __( 'Sync plugin tables', ES_TDOMAIN ); ?></h3>
 			<input type="hidden" name="es_form_submit" value="yes"/>
 			<div style="padding-top:5px;"></div>
-			<p><input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __('Click to sync tables', 'email-subscribers'); ?>" type="submit" /></p>
+			<p><input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __( 'Click to sync tables', ES_TDOMAIN ); ?>" type="submit" /></p>
 			<?php wp_nonce_field('es_form_sync'); ?>
 		</form>
 	</div>
