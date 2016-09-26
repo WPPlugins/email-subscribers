@@ -1,4 +1,5 @@
-﻿function es_submit_page(url) {
+﻿// For Widget
+function es_submit_page(url) {
 	es_email = document.getElementById("es_txt_email");
 	es_name = document.getElementById("es_txt_name");
 	es_group = document.getElementById("es_txt_group");

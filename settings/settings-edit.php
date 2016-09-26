@@ -14,8 +14,11 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 
 		$result = es_cls_settings::es_setting_count(1);
 		if ($result != '1') {
-			?><div class="error fade"><p><strong><?php echo __( 'Oops, selected details doesnt exists.', ES_TDOMAIN ); ?></strong></p></div>
-			<?php
+			?><div class="error fade">
+				<p><strong>
+					<?php echo __( 'Oops, selected details does not exists.', ES_TDOMAIN ); ?>
+				</strong></p>
+			</div><?php
 				$form = array(
 					'es_c_id' => '',
 					'es_c_fromname' => '',
@@ -103,10 +106,12 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 
 		// Form submitted, check the data
 		if (isset($_POST['es_form_submit']) && $_POST['es_form_submit'] == 'yes') {
-			//	Just security thingy that wordpress offers us
+
+			// Just security thingy that wordpress offers us
 			check_admin_referer('es_form_edit');
 
 			$form['es_c_fromname'] = isset($_POST['es_c_fromname']) ? $_POST['es_c_fromname'] : '';
+			$form['es_c_fromname'] = stripslashes($form['es_c_fromname']);
 			if ($form['es_c_fromname'] == '') {
 				$es_errors[] = __( 'Please enter sender of notifications from name.', ES_TDOMAIN );
 				$es_error_found = TRUE;
@@ -146,10 +151,10 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 				$action = "";
 				$action = es_cls_settings::es_setting_update($form);
 				if($action == "sus") {
-					$es_success = __( 'Details was successfully updated.', ES_TDOMAIN );
+					$es_success = __( 'Settings Saved.', ES_TDOMAIN );
 				} else {
 					$es_error_found == TRUE;
-					$es_errors[] = __( 'Oops, details not update.', ES_TDOMAIN );
+					$es_errors[] = __( 'Oops, unable to update.', ES_TDOMAIN );
 				}
 			}
 
@@ -165,31 +170,34 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 		}
 
 		if ($es_error_found == TRUE && isset($es_errors[0]) == TRUE) {
-			?>
-			<div class="error fade">
-				<p><strong><?php echo $es_errors[0]; ?></strong></p>
-			</div>
-			<?php
+			?><div class="error fade">
+				<p><strong>
+					<?php echo $es_errors[0]; ?>
+				</strong></p>
+			</div><?php
 		}
 		if ($es_error_found == FALSE && strlen($es_success) > 0) {
-			?>
-			<div class="updated fade">
-				<p><strong><?php echo $es_success; ?></strong></p>
-			</div>
-			<?php
+			?><div class="updated fade">
+				<p><strong>
+					<?php echo $es_success; ?>
+				</strong></p>
+			</div><?php
 		}
 	?>
 
 	<style>
 		.form-table th {
-    		width: 350px;
+    		width: 450px;
 		}
 	</style>
 
 	<div class="form-wrap">
 		<div id="icon-plugins" class="icon32"></div>
 		<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
-		<h3><?php echo __( 'Settings', ES_TDOMAIN ); ?></h3>
+		<h3>
+			<?php echo __( 'Settings', ES_TDOMAIN ); ?>
+			<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
+		</h3>
 		<form name="es_form" method="post" action="#" onsubmit="return _es_submit()">
 			<table class="form-table">
 				<tbody>
@@ -200,8 +208,8 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 							</label>
 						</th>
 						<td>
-							<input name="es_c_fromname" type="text" id="es_c_fromname" value="<?php echo esc_html(stripslashes($form['es_c_fromname'])); ?>" maxlength="225" />
-							<input name="es_c_fromemail" type="text" id="es_c_fromemail" value="<?php echo esc_html(stripslashes($form['es_c_fromemail'])); ?>" size="35" maxlength="225" />
+							<input name="es_c_fromname" type="text" id="es_c_fromname" value="<?php echo stripslashes($form['es_c_fromname']); ?>" maxlength="225" />
+							<input name="es_c_fromemail" type="text" id="es_c_fromemail" value="<?php echo stripslashes($form['es_c_fromemail']); ?>" size="35" maxlength="225" />
 						</td>
 					</tr>
 					<tr>
@@ -389,16 +397,14 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					<!-------------------------------------------------------------------------------->
 				</tbody>
 			</table>
-			<div style="padding-top:10px;"></div>
 			<input type="hidden" name="es_form_submit" value="yes"/>
 			<input type="hidden" name="es_c_id" id="es_c_id" value="<?php echo $form['es_c_id']; ?>"/>
-			<p class="submit">
-				<input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __( 'Save Settings', ES_TDOMAIN ); ?>" type="submit" />
-				<input name="publish" lang="publish" class="button add-new-h2" onclick="_es_redirect()" value="<?php echo __( 'Cancel', ES_TDOMAIN ); ?>" type="button" />
-				<input name="Help" lang="publish" class="button add-new-h2" onclick="_es_help()" value="<?php echo __( 'Help', ES_TDOMAIN ); ?>" type="button" />
+			<p style="padding-top:10px;">
+				<input type="submit" name="publish" class="button add-new-h2" value="<?php echo __( 'Save Settings', ES_TDOMAIN ); ?>" />
 			</p>
 			<?php wp_nonce_field('es_form_edit'); ?>
     	</form>
 	</div>
+	<div style="height:10px;"></div>
 	<p class="description"><?php echo ES_OFFICIAL; ?></p>
 </div>

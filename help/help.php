@@ -1,52 +1,54 @@
 <?php
+
 if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 	die('You are not allowed to call this page directly.');
 }
+
 ?>
 
 <div class="about_wrap">
 
 	<style>
-	.about_wrap {
-		right: 1.3em;
-		background-color: transparent;
-		margin: 25px 40px 0 20px;
-		box-shadow: none;
-		-webkit-box-shadow: none;
-	}
-	.about_header .wrap .button-hero {
-		color: #FFFFFF!important;
-		border-color: #03a025!important;
-		background: #03a025 !important;
-		box-shadow: 0 1px 0 #03a025;
-		font-weight: bold;
-		height: 2em;
-		line-height: 30px;
-	}
-	.about_header .wrap .button-hero:hover {
-		color: #FFF!important;
-		background: #0AAB2E!important;
-		border-color: #0AAB2E!important;
-	}
-	.about_header {
-		background-color: #FFF;
-		padding: 1em 1em 0.5em 1em;
-		-webkit-box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
-		box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
-	}
+		.about_wrap {
+			right: 1.3em;
+			background-color: transparent;
+			margin: 25px 40px 0 20px;
+			box-shadow: none;
+			-webkit-box-shadow: none;
+		}
+		.about_header .wrap .button-hero {
+			color: #FFFFFF!important;
+			border-color: #03a025!important;
+			background: #03a025 !important;
+			box-shadow: 0 1px 0 #03a025;
+			font-weight: bold;
+			height: 2em;
+			line-height: 1em;
+		}
+		.about_header .wrap .button-hero:hover {
+			color: #FFF!important;
+			background: #0AAB2E!important;
+			border-color: #0AAB2E!important;
+		}
+		.about_header {
+			background-color: #FFF;
+			padding: 1em 1em 0.5em 1em;
+			-webkit-box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+			box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+		}
 
-	.es-ltr {
-		width: 20em;
-	}
+		.es-ltr {
+			width: 20em;
+		}
 	</style>
 
 	<div class="about_header">
-		<h1><?php echo __('Welcome to Email Subscribers!', 'email-subscribers'); ?></h1>
-		<div><?php echo __( 'Thanks for installing and we hope you will enjoy using Email Subscribers.', 'email-subscribers'); ?></div>
+		<h1><?php echo __( 'Welcome to Email Subscribers!', ES_TDOMAIN ); ?></h1>
+		<div><?php echo __( 'Thanks for installing and we hope you will enjoy using Email Subscribers.', ES_TDOMAIN ); ?></div>
 		<div class="wrap">
 	        <table class="form-table">
 	             <tr>
-	                <th scope="row"><?php echo __( 'For more help and tips...', 'email-subscribers' ) ?></th>
+	                <th scope="row"><?php echo __( 'For more help and tips...', ES_TDOMAIN ); ?></th>
 	                <td>
 	                    <form name="klawoo_subscribe" action="#" method="POST" accept-charset="utf-8">
 	                        <input class="es-ltr" type="text" name="email" id="email" placeholder="Email" />
@@ -90,96 +92,86 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
     </script>
 
 	<br/>
-    <h1><?php echo __( 'Frequently Asked Questions', 'email-subscribers' ); ?></h1>
+    <h1><?php echo __( 'Frequently Asked Questions', ES_TDOMAIN ); ?></h1>
 </div>
 
 <div class="wrap about-wrap">
-	<?php
-
-		$subbox_code = esc_html( '<?php es_subbox( $namefield = "YES", $desc = "", $group = "" ); ?>' );
-		$unsub_link = esc_html( "<a href='###LINK###'>click here</a>");
-
-		$faqs = array(
-					array(
-							'que' => __( 'How to setup subscription box widget?', 'email-subscribers' ),
-							'ans' => __( '1. Use following shortcode in any page/post <br><strong>[email-subscribers namefield="YES" desc="" group="Public"]</strong><br>OR<br>
-										  2. Go to Dashboard->Appearance->Widgets. You will see a widget called Email subscribers. Click Add Widget button or drag it to the sidebar on the right.<br>OR<br>
-										  3. Copy and past this php code to your desired template location : <br><strong>'. $subbox_code .'</strong><br><br>
-											Read more from <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-add-subscription-box-to-website/">here</a>.<br>', 'email-subscribers' )
-						),
-					array(
-							'que' => __( 'How to add unsubscribe link in welcome email?', 'email-subscribers' ),
-							'ans' => __( 'Please make sure Email Subscribers version is 3.1.2+. <br>
-											Then go to WordPress -> Email Subscribers -> Settings -> Subscriber welcome mail content.<br>
-											Add the following code at the end of welcome email content : <br><br>
-											<strong>Please '. $unsub_link .' to unsubscribe.</strong><br><br>
-											& then click on Save Settings button.', 'email-subscribers' ),
-						),
-					array(
-							'que' => __( 'How to change/update/translate any text from the plugin?', 'email-subscribers' ),
-							'ans' => __( 'Refer steps from <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-change-update-translate-any-texts-from-email-subscribers/">here</a>.', 'email-subscribers' )
-						),
-					array(
-							'que' => __( 'How to setup auto emails using CRON Job?', 'email-subscribers' ),
-							'ans' => __( ' 1. <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-schedule-cron-emails-in-cpanel/">Setup cron job in Plesk</a><br>
-										   2. <a target="_blank" href="http://www.storeapps.org/docs/es-how-to-schedule-cron-emails-in-parallels-plesk/">Setup cron job in cPanal</a><br>
-										   3. <a target="_blank" href="http://www.storeapps.org/docs/es-what-to-do-if-hosting-doesnt-support-cron-jobs/">Hosting doesnt support cron jobs?</a>', 'email-subscribers' )
-						),
-					array(
-							'que' => __( 'Notification Emails are not being received by Subscribers?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Confirm steps from %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-new-post-notification-emails-are-not-being-received-by-subscribers/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to import and export email address to subscriber list?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-import-or-export-email-address-to-subscriber-list/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to Compose and Send static newsletter mails?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-compose-and-send-static-newsletter-mails/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to Configure and Send notification emails to subscribers when new posts are published?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-configure-and-send-notification-emails-to-subscribers-when-new-posts-are-published/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to install and activate Email Subscribers on multisite installations?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-install-and-activate-plugin-single-multisite/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to modify the existing mails (Opt-in mail, Welcome mail, Admin mails) content?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-general-plugin-settings/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to Add/Update Existing Subscribers Group?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-add-update-existing-subscribers-group/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to check Sent mails?', 'email-subscribers', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-check-sent-mails/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'How to show subscribe form inside a popup?', 'email-subscribers' ),
-							'ans' => sprintf(__( 'Refer %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/docs/es-how-to-show-subscribe-form-inside-a-popup/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						),
-					array(
-							'que' => __( 'Check more detailed documentation', 'email-subscribers' ),
-							'ans' => sprintf(__( 'From %s.', 'email-subscribers' ), '<a href="http://www.storeapps.org/knowledgebase_category/email-subscribers/" target="_blank">' . __( 'here', 'email-subscribers' ) . '</a>' )
-						)
-				);
-
-		$faqs = array_chunk( $faqs, 2 );
-
-		echo '<div>';
-		foreach ( $faqs as $fqs ) {
-			echo '<div class="two-col">';
-			foreach ( $fqs as $index => $faq ) {
-				echo '<div' . ( ( $index == 1 ) ? ' class="col last-feature"' : ' class="col"' ) . '>';
-				echo '<h4>' . $faq['que'] . '</h4>';
-				echo '<p>' . $faq['ans'] . '</p>';
-				echo '</div>';
-			}
-			echo '</div>';
+	<style>
+		.es_faq_list {
+			margin-left: 1em;
 		}
-		echo '</div>';
-	?>
+		.es_faq {
+			margin-bottom: 1.3em;
+			font-weight: 700;
+		}
+		
+	</style>
+
+	<?php $subbox_code = esc_html( '<?php es_subbox( $namefield = "YES", $desc = "", $group = "" ); ?>' ); ?>
+
+	<ol class="es_faq_list">
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-add-subscription-box-to-website/" target="_blank">' . __( 'How to Add Subscription box to website?', ES_TDOMAIN ) . '</a>' ); ?>
+			<p style="line-height: 1.7em;">
+				<?php echo __( 'Use any of the following 3 methods to add subscription form to your website :<br>
+							a) Use shortcode in any page/post : <strong>[email-subscribers namefield="YES" desc="" group="Public"]</strong> <i>Or</i><br>
+							b) Go to Dashboard->Appearance->Widgets. Click on widget Email subscribers and click Add Widget button or drag it to the sidebar on the right <i>Or</i><br>
+							c) Copy and past this php code to your desired template location : <strong>'. $subbox_code .'</strong>', ES_TDOMAIN ); ?>
+			</p>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-import-or-export-email-addresses/" target="_blank">' . __( 'How to Import or Export Email Addresses?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-general-plugin-settings/" target="_blank">' . __( 'General Plugin Settings', ES_TDOMAIN ) . '</a>' . __( ' (How to modify the existing emails content like Opt-in mail, Welcome mail, Admin mails)', ES_TDOMAIN ) ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-change-update-translate-any-texts-from-email-subscribers/" target="_blank">' . __( 'How to change/update/translate any texts from Email Subscribers?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-add-unsubscribe-link-in-emails/" target="_blank">' . __( 'How to add Unsubscribe link in emails?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-what-are-static-templates-and-dynamic-templates/" target="_blank">' . __( 'What are Static Templates and Dynamic Templates?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-compose-and-send-static-newsletter-mails/" target="_blank">' . __( 'How to Compose and Send Static Newsletter Mails?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-configure-and-send-notification-emails-to-subscribers-when-new-posts-are-published/" target="_blank">' . __( 'How to Configure and Send notification emails to subscribers when new posts are published?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/how-to-send-a-sample-new-post-notification-email-to-testgroup-myself/" target="_blank">' . __( 'How to Send a sample new post notification email to testgroup/myself?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-check-sent-mails/" target="_blank">' . __( 'How to check Sent mails?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-add-update-existing-subscribers-group/" target="_blank">' . __( 'How to Add/Update Existing Subscribers Group?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-new-post-notification-emails-are-not-being-received-by-subscribers/" target="_blank">' . __( 'Emails are not being received by Subscribers?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-show-subscribe-form-inside-a-popup/" target="_blank">' . __( 'How to show subscribe form inside a popup?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-use-rainmakers-form-in-email-subscribers/" target="_blank">' . __( 'How to use Rainmaker’s form in Email Subscribers?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-schedule-cron-mails/" target="_blank">' . __( 'How to Schedule Cron Mails?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-schedule-cron-emails-in-cpanel/" target="_blank">' . __( 'How to Schedule Cron Emails in cPanel?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-how-to-schedule-cron-emails-in-parallels-plesk/" target="_blank">' . __( 'How to Schedule Cron Emails in Parallels Plesk?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-what-to-do-if-hosting-doesnt-support-cron-jobs/" target="_blank">' . __( 'What to do if Hosting doesn’t support Cron Jobs?', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+		<li class="es_faq">
+			<?php echo sprintf(__( '%s', ES_TDOMAIN ), '<a href="http://www.storeapps.org/docs/es-faq/" target="_blank">' . __( 'Commonly Asked Questions', ES_TDOMAIN ) . '</a>' ); ?>
+		</li>
+	</ol>
 </div>

@@ -8,30 +8,63 @@ $sentguid = isset($_GET['sentguid']) ? $_GET['sentguid'] : '';
 es_cls_security::es_check_guid($sentguid);
 
 if ($sentguid == '') {
-	?>
-	<div class="error fade">
-	  <p><strong><?php echo __( 'Oops.. Unexpected error occurred. Please try again.', ES_TDOMAIN ); ?></strong></p>
-	</div>
-	<?php
+	?><div class="error fade">
+		<p><strong>
+			<?php echo __( 'Oops.. Unexpected error occurred. Please try again.', ES_TDOMAIN ); ?>
+		</strong></p>
+	</div><?php
 }
+
+?>
+
+<style>
+	.page-numbers {
+		background: none repeat scroll 0 0 #E0E0E0;
+		border-color: #CCCCCC;
+		color: #555555;
+		padding: 5px;
+		text-decoration:none;
+		margin-left:2px;
+		margin-right:2px;
+	}
+	.current {
+		background: none repeat scroll 0 0 #BBBBBB;
+	}
+</style>
+
+<?php
+	$pagenum = isset( $_GET['pagenum'] ) ? absint( $_GET['pagenum'] ) : 1;
+	es_cls_security::es_check_number($pagenum);
+	$limit = 100;
+	$offset = ($pagenum - 1) * $limit;
+	$total = es_cls_delivery::es_delivery_count($sentguid);
+	$fulltotal = $total;
+	$total = ceil( $total / $limit );
+	$myData = array();
+	$myData = es_cls_delivery::es_delivery_select($sentguid, $offset, $limit);
+
+	$page_links = paginate_links( array(
+		'base' => add_query_arg( 'pagenum', '%#%' ),
+		'format' => '',
+		'prev_text' => __( ' &lt;&lt; ' ),
+		'next_text' => __( ' &gt;&gt; ' ),
+		'total' => $total,
+		'show_all' => False,
+		'current' => $pagenum
+	) );
 ?>
 
 <div class="wrap">
 	<div id="icon-plugins" class="icon32"></div>
 	<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
-	<h3><?php echo __( 'Delivery Report', ES_TDOMAIN ); ?></h3>
+	<h3>
+		<?php echo __( 'Delivery Report', ES_TDOMAIN ); ?>
+		<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
+	</h3>
+	<div class="tablenav">
+		<div class="alignright" style="padding-bottom:10px;"><?php echo $page_links; ?></div>
+	</div>
 	<div class="tool-box">
-		<?php
-			$pagenum = isset( $_GET['pagenum'] ) ? absint( $_GET['pagenum'] ) : 1;
-			es_cls_security::es_check_number($pagenum);
-			$limit = 200;
-			$offset = ($pagenum - 1) * $limit;
-			$total = es_cls_delivery::es_delivery_count($sentguid);
-			$fulltotal = $total;
-			$total = ceil( $total / $limit );
-			$myData = array();
-			$myData = es_cls_delivery::es_delivery_select($sentguid, $offset, $limit);
-		?>
 		<form name="frm_es_display" method="post" onsubmit="return _es_bulkaction()">
 			<table width="100%" class="widefat" id="straymanage">
 				<thead>
@@ -87,41 +120,13 @@ if ($sentguid == '') {
 			<?php wp_nonce_field('es_form_show'); ?>
 			<input type="hidden" name="frm_es_display" value="yes"/>
 			<div style="padding-top:10px;"></div>
-			<?php
-				$page_links = paginate_links( array(
-					'base' => add_query_arg( 'pagenum', '%#%' ),
-					'format' => '',
-					'prev_text' => __( ' &lt;&lt; ' ),
-					'next_text' => __( ' &gt;&gt; ' ),
-					'total' => $total,
-					'show_all' => False,
-					'current' => $pagenum
-				) );
-			?>
-			<style>
-				.page-numbers {
-					background: none repeat scroll 0 0 #E0E0E0;
-					border-color: #CCCCCC;
-					color: #555555;
-					padding: 5px;
-					text-decoration:none;
-					margin-left:2px;
-					margin-right:2px;
-				}
-				.current {
-					background: none repeat scroll 0 0 #BBBBBB;
-				}
-			</style>
 			<div class="tablenav">
-				<div class="alignleft">
-					<a class="button add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-sentmail"><?php echo __( 'Back', ES_TDOMAIN ); ?></a>
-					<a class="button add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a> 
-				</div>
 				<div class="alignright">
 					<?php echo $page_links; ?>
 				</div>
 			</div>
 		</form>
 	</div>
+	<div style="height:10px;"></div>
 	<p class="description"><?php echo ES_OFFICIAL; ?></p>
 </div>

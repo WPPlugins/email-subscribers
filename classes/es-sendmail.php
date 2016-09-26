@@ -39,7 +39,7 @@ class es_cls_sendmail {
 			}
 
 			$notification = es_cls_notification::es_notification_prepare($post_id);
-			//echo count($notification);
+
 			if ( count($notification) > 0 ) {
 				$template = $notification[0]["es_note_templ"];
 				$mailsenttype = $notification[0]["es_note_status"];
@@ -59,10 +59,13 @@ class es_cls_sendmail {
 		}
 	}
 
-	public static function es_prepare_newsletter_manual($template, $recipients, $mailsenttype) {
+	// Function to prepare sending Static Newsletters
+	public static function es_prepare_newsletter_manual( $template, $mailsenttype, $group ) {
+
 		$subscribers = array();
-		$subscribers = es_cls_dbquery::es_view_subscriber_manual($recipients);
-		es_cls_sendmail::es_sendmail("newsletter", $template, $subscribers, "manual", 0, $mailsenttype);
+		$subscribers = es_cls_dbquery::es_subscribers_data_in_group( $group );
+
+		es_cls_sendmail::es_sendmail( "newsletter", $template, $subscribers, "manual", 0, $mailsenttype );
 	}
 
 	public static function es_prepare_send_cronmail($cronmailqueue = array(), $crondeliveryqueue = array()) {
@@ -83,7 +86,7 @@ class es_cls_sendmail {
 			$sender_name = $user_login;
 			$sender_email = $user_email;
 		} else {
-			$sender_name = $settings['es_c_fromname'];
+			$sender_name = stripslashes($settings['es_c_fromname']);
 			$sender_email = $settings['es_c_fromemail'];
 		}
 
@@ -102,8 +105,7 @@ class es_cls_sendmail {
 
 		if($htmlmail) {
 			$headers .= "MIME-Version: 1.0\n";
-			$headers .= "Content-Type: " . get_bloginfo('html_type') . "; charset=\"". get_bloginfo('charset') . "\"\n";
-			$headers .= "Content-type: text/html\r\n"; 
+			$headers .= "Content-Type: text/html; charset=\"". get_bloginfo('charset') . "\"\n";
 		} else {
 			$headers .= "MIME-Version: 1.0\n";
 			$headers .= "Content-Type: text/plain; charset=\"". get_bloginfo('charset') . "\"\n";
@@ -210,7 +212,7 @@ class es_cls_sendmail {
 			$sender_name = $user_login;
 			$sender_email = $user_email;
 		} else {
-			$sender_name = $settings['es_c_fromname'];
+			$sender_name = stripslashes($settings['es_c_fromname']);
 			$sender_email = $settings['es_c_fromemail'];
 		}
 
@@ -233,8 +235,7 @@ class es_cls_sendmail {
 
 		if($htmlmail) {
 			$headers .= "MIME-Version: 1.0\n";
-			$headers .= "Content-Type: " . get_bloginfo('html_type') . "; charset=\"". get_bloginfo('charset') . "\"\n";
-			$headers .= "Content-type: text/html\r\n"; 
+			$headers .= "Content-Type: text/html; charset=\"". get_bloginfo('charset') . "\"\n";
 		} else {
 			$headers .= "MIME-Version: 1.0\n";
 			$headers .= "Content-Type: text/plain; charset=\"". get_bloginfo('charset') . "\"\n";

@@ -1,4 +1,5 @@
 <?php
+
 if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 	die( 'You are not allowed to call this page directly.' );
 }
@@ -13,7 +14,11 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 	// First check if ID exist with requested ID
 	$result = es_cls_notification::es_notification_count($did);
 	if ($result != '1') {
-		?><div class="error fade"><p><strong><?php echo __( 'Oops, selected details doesnt exist.', ES_TDOMAIN ); ?></strong></p></div><?php
+		?><div class="error fade">
+			<p><strong>
+				<?php echo __( 'Oops, selected details does not exists.', ES_TDOMAIN ); ?>
+			</strong></p>
+		</div><?php
 	} else {
 		$es_errors = array();
 		$es_success = '';
@@ -71,7 +76,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 			if( $total > 0 ) {
 				for($i=0; $i<$total; $i++) {
 					$listcategory = $listcategory . " ##" . $es_note_cat[$i] . "## ";
-					if($i <> ($total - 1)) {
+					if($i != ($total - 1)) {
 						$listcategory = $listcategory .  "--";
 					}
 				}
@@ -80,50 +85,77 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 			$form['es_note_cat'] = $listcategory;
 			$action = es_cls_notification::es_notification_ins($form, $action = "update");
 			if($action == "sus") {
-				$es_success = __( 'Notification was successfully updated.', ES_TDOMAIN );
+				$es_success = __( 'Notification successfully updated. ', ES_TDOMAIN );
 			}
 		}
 	}
 
 	if ($es_error_found == TRUE && isset($es_errors[0]) == TRUE) {
-		?><div class="error fade"><p><strong><?php echo $es_errors[0]; ?></strong></p></div><?php
+		?><div class="error fade">
+			<p><strong>
+				<?php echo $es_errors[0]; ?>
+			</strong></p>
+		</div><?php
 	}
 
 	if ($es_error_found == FALSE && strlen($es_success) > 0) {
 		?>
 		<div class="updated fade">
 			<p><strong>
-				<?php echo $es_success; ?><a href="<?php echo get_option('siteurl'); ?>/wp-admin/admin.php?page=es-notification"><?php echo __( 'Click here', ES_TDOMAIN ); ?></a>
-				<?php _e(' to view the details', ES_TDOMAIN ); ?>
+				<?php echo $es_success; ?>
 			</strong></p>
 		</div>
 		<?php
 	}
+
 	?>
 
 	<div class="form-wrap">
 		<div id="icon-plugins" class="icon32"></div>
 		<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
-		<h3><?php echo __( 'Edit Notification', ES_TDOMAIN ); ?></h3>
+		<h3>
+			<?php echo __( 'Edit Notification', ES_TDOMAIN ); ?>
+			<a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-notification&amp;ac=add"><?php echo __( 'Add New', ES_TDOMAIN ); ?></a>
+			<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
+		</h3>
 		<form name="es_form" method="post" action="#" onsubmit="return _es_submit()">
 			<table class="form-table">
 				<tbody>
 					<tr>
 						<th scope="row">
-							<label for="tag-link"><?php echo __( 'Subscribers Group', ES_TDOMAIN ); ?>
-								<p><?php echo __( 'Not allowed to update subscribers group in edit page', ES_TDOMAIN ); ?></p>
-							</label>
+							<label for="tag-link"><?php echo __( 'Update Subscribers Group', ES_TDOMAIN ); ?></label>
 						</th>
 						<td>
 							<select name="es_note_group" id="es_note_group">
-								<option value='<?php echo $form["es_note_group"]; ?>'><?php echo stripslashes($form["es_note_group"]); ?></option>
+								<option value=''><?php echo __( 'Select', ES_TDOMAIN ); ?></option>
+								<?php
+								$thisselected = "";
+								$groups = array();
+								$groups = es_cls_dbquery::es_view_subscriber_group();
+								if(count($groups) > 0) {
+									$i = 1;
+									foreach ($groups as $group) {
+										if(stripslashes($group['es_email_group']) == $form['es_note_group']) {
+											$thisselected = 'selected="selected"' ;
+										}
+										?>
+										<option value="<?php echo esc_html(stripslashes($group["es_email_group"])); ?>" <?php echo $thisselected; ?>>
+											<?php echo esc_html(stripslashes($group["es_email_group"])); ?>
+										</option>
+										<?php
+										$thisselected = "";
+									}
+								}
+								?>
 							</select>
+							
 						</td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="tag-link"><?php echo __( 'Notification Mail', ES_TDOMAIN ); ?>
-								<p><?php echo __( 'Select notification mail subject (Use compose menu to create new)', ES_TDOMAIN ); ?></p>
+							<label for="tag-link">
+								<?php echo __( 'Select Notification Mail Subject', ES_TDOMAIN ); ?>
+								<p><?php echo __( '(Use compose menu to create new)', ES_TDOMAIN ); ?></p>
 							</label>
 						</th>
 						<td>
@@ -149,21 +181,24 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="tag-link"><?php echo __( 'Post Categories', ES_TDOMAIN ); ?>
-								<p><?php echo __( 'Please select post categories.', ES_TDOMAIN ); ?></p>
+							<label for="tag-link">
+								<?php echo __( 'Select Post Categories', ES_TDOMAIN ); ?>
 							</label>
 						</th>
 						<td>
 							<?php
 							$args = array( 'hide_empty' => 0, 'orderby' => 'name', 'order' => 'ASC' );
-							$categories = get_categories($args); 
+							$categories = get_categories($args);
 							$count = 0;
-							$col=3;
+							$col = 3;
 							$checked = "";
 							echo "<table border='0' cellspacing='0'><tr>"; 
-							foreach($categories as $category) {     
+							foreach($categories as $category) {
+								echo "<pre>";
+							    // print_r($category);
+							    echo "</pre>";
 								echo "<td style='padding-top:4px;padding-bottom:4px;padding-right:10px;'>";
-								if (strpos($form['es_note_cat'],'##'.$category->cat_name.'##') !== false) {
+								if (strpos($form['es_note_cat'],'##'.htmlspecialchars_decode($category->cat_name).'##') !== false) {
 									$checked = 'checked="checked"';
 								} else {
 									$checked = "";
@@ -192,8 +227,9 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="tag-link"><?php echo __( 'Custom Post Type', ES_TDOMAIN ); ?>
-								<p><?php echo __( 'Please select your custom post type (Optional).', ES_TDOMAIN ); ?></p>
+							<label for="tag-link">
+								<?php echo __( 'Select your Custom Post Type', ES_TDOMAIN ); ?>
+								<p><?php echo __( '(Optional)', ES_TDOMAIN ); ?></p>
 							</label>
 						</th>
 						<td>
@@ -234,8 +270,8 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="tag-link"><?php echo __( 'Notification Status', ES_TDOMAIN ); ?>
-								<p><?php echo __( 'Please select notification status.', ES_TDOMAIN ); ?></p>
+							<label for="tag-link">
+								<?php echo __( 'Select Notification Status', ES_TDOMAIN ); ?>
 							</label>
 						</th>
 						<td>
@@ -251,11 +287,8 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 			<input type="hidden" name="es_form_submit" value="yes"/>
 			<input type="hidden" name="es_note_id" id="es_note_id" value="<?php echo $form['es_note_id']; ?>"/>
 			<p class="submit">
-				<input name="publish" lang="publish" class="button add-new-h2" value="<?php echo __( 'Submit', ES_TDOMAIN ); ?>" type="submit" />
-				<input name="publish" lang="publish" class="button add-new-h2" onclick="_es_redirect()" value="<?php echo __( 'Cancel', ES_TDOMAIN ); ?>" type="button" />
-				<input name="Help" lang="publish" class="button add-new-h2" onclick="_es_help()" value="<?php echo __( 'Help', ES_TDOMAIN ); ?>" type="button" />
+				<input type="submit" class="button add-new-h2" value="<?php echo __( 'Save', ES_TDOMAIN ); ?>" />
 			</p>
-
 			<?php wp_nonce_field('es_form_edit'); ?>
 		</form>
 	</div>

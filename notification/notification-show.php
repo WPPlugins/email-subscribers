@@ -15,7 +15,11 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 	// First check if ID exist with requested ID
 	$result = es_cls_notification::es_notification_count($did);
 	if ($result != '1') {
-		?><div class="error fade"><p><strong><?php echo __( 'Oops, selected details doesnt exist.', ES_TDOMAIN ); ?></strong></p></div><?php
+		?><div class="error fade">
+			<p><strong>
+				<?php echo __( 'Oops, selected details does not exists.', ES_TDOMAIN ); ?>
+			</strong></p>
+		</div><?php
 	} else {
 		// Form submitted, check the action
 		if (isset($_GET['ac']) && $_GET['ac'] == 'del' && isset($_GET['did']) && $_GET['did'] != '') {
@@ -27,12 +31,16 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 
 			//	Set success message
 			$es_success_msg = TRUE;
-			$es_success = __( 'Selected record was successfully deleted', ES_TDOMAIN );
+			$es_success = __( 'Selected record deleted.', ES_TDOMAIN );
 		}
 	}
 
 	if ($es_success_msg == TRUE) {
-		?><div class="updated fade"><p><strong><?php echo $es_success; ?></strong></p></div><?php
+		?><div class="updated fade">
+			<p><strong>
+				<?php echo $es_success; ?>
+			</strong></p>
+		</div><?php
 	}
 }
 
@@ -41,8 +49,11 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 <div class="wrap">
 	<div id="icon-plugins" class="icon32"></div>
 	<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
-	<h3><?php echo __( 'Notification', ES_TDOMAIN ); ?>  
-	<a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-notification&amp;ac=add"><?php echo __( 'Add New', ES_TDOMAIN ); ?></a></h3>
+	<h3>
+		<?php echo __( 'Notification', ES_TDOMAIN ); ?>  
+		<a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-notification&amp;ac=add"><?php echo __( 'Add New', ES_TDOMAIN ); ?></a>
+		<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
+	</h3>
 	<div class="tool-box">
 		<?php
 		$myData = array();
@@ -74,7 +85,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 						$i = 1;
 						foreach ($myData as $data) {
 							?>
-							<tr class="<?php if ($i&1) { echo 'alternate'; } else { echo ''; }?>">
+							<tr class="<?php if ($i&1) { echo 'alternate'; } else { echo ''; } ?>">
 								<td>
 									<?php
 									$template = es_cls_compose::es_template_select($data['es_note_templ']);
@@ -135,13 +146,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 			<?php wp_nonce_field('es_form_show'); ?>
 			<input type="hidden" name="frm_es_display" value="yes"/>
 		</form>
-		<div class="tablenav">
-			<h2>
-				<a class="button add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-notification&amp;ac=add"><?php echo __( 'Add New', ES_TDOMAIN ); ?></a>
-				<a class="button add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __('Help', ES_TDOMAIN ); ?></a>
-			</h2>
-		</div>
-		<div style="height:10px;"></div>
-		<p class="description"><?php echo ES_OFFICIAL; ?></p>
 	</div>
+	<div style="height:10px;"></div>
+	<p class="description"><?php echo ES_OFFICIAL; ?></p>
 </div>

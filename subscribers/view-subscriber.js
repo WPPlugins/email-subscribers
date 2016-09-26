@@ -1,11 +1,3 @@
-function _es_redirect() {
-	window.location = "admin.php?page=es-view-subscribers";
-}
-
-function _es_help() {
-	window.open("https://wordpress.org/plugins/email-subscribers/faq/");
-}
-
 function _es_addemail() {
 	if(document.form_addemail.es_email_mail.value=="") {
 		alert(es_view_subscriber_notices.es_subscriber_email);
@@ -22,9 +14,8 @@ function _es_addemail() {
 	}
 }
 
-function _es_delete(id, query) {
+function _es_delete(id) {
 	if(confirm(es_view_subscriber_notices.es_subscriber_delete_record)) {
-		document.getElementById("searchquery").value = document.frm_es_display.searchquery.value;;
 		document.getElementById("searchquery_cnt").value = document.frm_es_display.searchquery_cnt.value;
 		document.getElementById("searchquery_group").value = document.frm_es_display.searchquery_group.value;
 		document.getElementById("searchquery_sts").value = document.frm_es_display.searchquery_sts.value;
@@ -34,8 +25,7 @@ function _es_delete(id, query) {
 	}
 }
 
-function _es_resend(id, query) {
-	document.getElementById("searchquery").value = document.frm_es_display.searchquery.value;;
+function _es_resend(id) {
 	document.getElementById("searchquery_cnt").value = document.frm_es_display.searchquery_cnt.value;
 	document.getElementById("searchquery_group").value = document.frm_es_display.searchquery_group.value;
 	document.getElementById("searchquery_sts").value = document.frm_es_display.searchquery_sts.value;
@@ -44,20 +34,8 @@ function _es_resend(id, query) {
 	document.frm_es_display.submit();
 }
 
-function _es_search_sub_action(alphabets) {
-	document.getElementById("frm_es_bulkaction").value = 'search_sts';
-	document.getElementById("searchquery").value = alphabets;
-	document.getElementById("searchquery_cnt").value = document.frm_es_display.searchquery_cnt.value;
-	document.getElementById("searchquery_group").value = document.frm_es_display.searchquery_group.value;
-	document.getElementById("searchquery_sts").value = document.frm_es_display.searchquery_sts.value;
-	document.getElementById("wp_create_nonce").value = document.frm_es_display.wp_create_nonce.value;
-	document.frm_es_display.action="admin.php?page=es-view-subscribers";
-	document.frm_es_display.submit();
-}
-
 function _es_search_group_action(group) {
 	document.getElementById("frm_es_bulkaction").value = 'search_group';
-	document.getElementById("searchquery").value = document.frm_es_display.searchquery.value;
 	document.getElementById("searchquery_cnt").value = document.frm_es_display.searchquery_cnt.value;
 	document.getElementById("searchquery_group").value = group;
 	document.getElementById("searchquery_sts").value = document.frm_es_display.searchquery_sts.value;
@@ -68,7 +46,6 @@ function _es_search_group_action(group) {
 
 function _es_search_sts_action(status) {
 	document.getElementById("frm_es_bulkaction").value = 'search_sts';
-	document.getElementById("searchquery").value = document.frm_es_display.searchquery.value;
 	document.getElementById("searchquery_cnt").value = document.frm_es_display.searchquery_cnt.value;
 	document.getElementById("searchquery_group").value = document.frm_es_display.searchquery_group.value;
 	document.getElementById("searchquery_sts").value = status;
@@ -79,7 +56,6 @@ function _es_search_sts_action(status) {
 
 function _es_search_count_action(cnt) {
 	document.getElementById("frm_es_bulkaction").value = 'search_cnt';
-	document.getElementById("searchquery").value = document.frm_es_display.searchquery.value;
 	document.getElementById("searchquery_cnt").value = cnt;
 	document.getElementById("searchquery_group").value = document.frm_es_display.searchquery_group.value;
 	document.getElementById("searchquery_sts").value = document.frm_es_display.searchquery_sts.value;
@@ -99,7 +75,6 @@ function _es_bulkaction() {
 		if(confirm(es_view_subscriber_notices.es_subscriber_delete_records)) {
 			if(confirm(es_view_subscriber_notices.es_subscriber_confirm_delete)) {
 				document.getElementById("frm_es_bulkaction").value = 'delete';
-				document.getElementById("searchquery").value = document.frm_es_display.searchquery.value;
 				document.getElementById("searchquery_cnt").value = document.frm_es_display.searchquery_cnt.value;
 				document.getElementById("searchquery_group").value = document.frm_es_display.searchquery_group.value;
 				document.getElementById("searchquery_sts").value = document.frm_es_display.searchquery_sts.value;
@@ -115,7 +90,6 @@ function _es_bulkaction() {
 	} else if(document.frm_es_display.bulk_action.value == "resend") {
 		if(confirm(es_view_subscriber_notices.es_subscriber_resend_email)) {
 			document.getElementById("frm_es_bulkaction").value = 'resend';
-			document.getElementById("searchquery").value = document.frm_es_display.searchquery.value;
 			document.getElementById("searchquery_cnt").value = document.frm_es_display.searchquery_cnt.value;
 			document.getElementById("searchquery_group").value = document.frm_es_display.searchquery_group.value;
 			document.getElementById("searchquery_sts").value = document.frm_es_display.searchquery_sts.value;
@@ -134,7 +108,6 @@ function _es_bulkaction() {
 
 		if(confirm(es_view_subscriber_notices.es_subscriber_group_update)) {
 			document.getElementById("frm_es_bulkaction").value = 'groupupdate';
-			document.getElementById("searchquery").value = document.frm_es_display.searchquery.value;
 			document.getElementById("searchquery_cnt").value = document.frm_es_display.searchquery_cnt.value;
 			document.getElementById("searchquery_group").value = document.frm_es_display.searchquery_group.value;
 			document.getElementById("searchquery_sts").value = document.frm_es_display.searchquery_sts.value;

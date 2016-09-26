@@ -95,7 +95,11 @@ class es_cls_common {
 			$string .= implode(",", $val_array)."\n";
 			$c++;
 		}
-		ob_clean();
+
+		while ( ob_get_contents() ) {
+			ob_clean();
+		}
+
 		header('Content-type: application/ms-excel');
 		header('Content-Disposition: attachment; filename='.$filename);
 		echo $string;

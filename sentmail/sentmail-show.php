@@ -16,7 +16,11 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 		// First check if ID exist with requested ID
 		$result = es_cls_sentmail::es_sentmail_count($did);
 		if ($result != '1') {
-			?><div class="error fade"><p><strong><?php echo __( 'Oops, selected details doesnt exist.', ES_TDOMAIN ); ?></strong></p></div><?php
+			?><div class="error fade">
+				<p><strong>
+					<?php echo __( 'Oops, selected details does not exists.', ES_TDOMAIN ); ?>
+				</strong></p>
+			</div><?php
 		} else {
 			// Form submitted, check the action
 			if (isset($_GET['ac']) && $_GET['ac'] == 'del' && isset($_GET['did']) && $_GET['did'] != '') {
@@ -28,38 +32,75 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 
 				//	Set success message
 				$es_success_msg = TRUE;
-				$es_success = __( 'Selected record was successfully deleted.', ES_TDOMAIN );
+				$es_success = __( 'Selected record deleted.', ES_TDOMAIN );
 			}
 		}
 	} else {
 		check_admin_referer('es_form_show');
 		es_cls_optimize::es_optimize_setdetails();
 		$es_success_msg = TRUE;
-		$es_success = __('Successfully deleted all reports except latest 10.', ES_TDOMAIN);
+		$es_success = __( 'Successfully deleted all reports except latest 10.', ES_TDOMAIN );
 	}	
 	if ($es_success_msg == TRUE) {
-		?><div class="updated fade"><p><strong><?php echo $es_success; ?></strong></p></div><?php
+		?><div class="updated fade">
+			<p><strong>
+				<?php echo $es_success; ?>
+			</strong></p>
+		</div><?php
 	}
 }
+
+?>
+
+<style>
+	.page-numbers {
+		background: none repeat scroll 0 0 rgba(0, 0, 0, 0.05);
+		border-color: #CCCCCC;
+		color: #555555;
+		padding: 5px;
+		text-decoration:none;
+		margin-left:2px;
+		margin-right:2px;
+	}
+	.current {
+		background: none repeat scroll 0 0 #BBBBBB;
+	}
+</style>
+
+<?php
+	$pagenum = isset( $_GET['pagenum'] ) ? absint( $_GET['pagenum'] ) : 1;
+	es_cls_security::es_check_number($pagenum);
+	$limit = 15;
+	$offset = ($pagenum - 1) * $limit;
+	$total = es_cls_sentmail::es_sentmail_count(0);
+	$fulltotal = $total;
+	$total = ceil( $total / $limit );
+
+	$myData = array();
+	$myData = es_cls_sentmail::es_sentmail_select(0, $offset, $limit);
+
+	$page_links = paginate_links( array(
+		'base' => add_query_arg( 'pagenum', '%#%' ),
+		'format' => '',
+		'prev_text' => __( ' &lt;&lt; ' ),
+		'next_text' => __( ' &gt;&gt; ' ),
+		'total' => $total,
+		'show_all' => False,
+		'current' => $pagenum
+	) );
 ?>
 
 <div class="wrap">
 	<div id="icon-plugins" class="icon32"></div>
 	<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
-	<h3><?php echo __( 'Sent Mails', ES_TDOMAIN ); ?></h3>
+	<h3>
+		<?php echo __( 'Sent Mails', ES_TDOMAIN ); ?>
+		<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
+	</h3>
+	<div class="tablenav">
+		<div class="alignright" style="padding-bottom:10px;"><?php echo $page_links; ?></div>
+	</div>
 	<div class="tool-box">
-		<?php
-		$pagenum = isset( $_GET['pagenum'] ) ? absint( $_GET['pagenum'] ) : 1;
-		es_cls_security::es_check_number($pagenum);
-		$limit = 30;
-		$offset = ($pagenum - 1) * $limit;
-		$total = es_cls_sentmail::es_sentmail_count(0);
-		$fulltotal = $total;
-		$total = ceil( $total / $limit );
-
-		$myData = array();
-		$myData = es_cls_sentmail::es_sentmail_select(0, $offset, $limit);
-		?>
 		<form name="frm_es_display" method="post" onsubmit="return _es_bulkaction()">
 			<table width="100%" class="widefat" id="straymanage">
 				<thead>
@@ -91,13 +132,11 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 				<tbody>
 					<?php 
 					$i = 0;
-					if(count($myData) > 0)
-					{
+					if(count($myData) > 0) {
 						$i = 1;
-						foreach ($myData as $data)
-						{
+						foreach ($myData as $data) {
 							?>
-							<tr class="<?php if ($i&1) { echo 'alternate'; } else { echo ''; }?>">
+							<tr class="<?php if ($i&1) { echo 'alternate'; } else { echo ''; } ?>">
 								<td>
 									<a title="Click For Report" href="<?php echo ES_ADMINURL; ?>?page=es-sentmail&amp;ac=delivery&amp;sentguid=<?php echo $data['es_sent_guid']; ?>">
 									<?php echo $data['es_sent_guid']; ?>
@@ -122,9 +161,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 							<?php
 								$i = $i+1;
 						}
-					}
-					else
-					{
+					} else {
 						?><tr><td colspan="9" align="center"><?php echo __( 'No records available.', ES_TDOMAIN ); ?></td></tr><?php 
 					}
 					?>
@@ -132,48 +169,22 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 			</table>
 			<?php wp_nonce_field('es_form_show'); ?>
 			<input type="hidden" name="frm_es_display" value="yes"/>
-			<div style="padding-top:10px;"></div>
-			<?php
-				$page_links = paginate_links( array(
-					'base' => add_query_arg( 'pagenum', '%#%' ),
-					'format' => '',
-					'prev_text' => __( ' &lt;&lt; ' ),
-					'next_text' => __( ' &gt;&gt; ' ),
-					'total' => $total,
-					'show_all' => False,
-					'current' => $pagenum
-				) );
-			?>
-			<style>
-				.page-numbers {
-					background: none repeat scroll 0 0 rgba(0, 0, 0, 0.05);
-					border-color: #CCCCCC;
-					color: #555555;
-					padding: 5px;
-					text-decoration:none;
-					margin-left:2px;
-					margin-right:2px;
-				}
-				.current {
-					background: none repeat scroll 0 0 #BBBBBB;
-				}
-			</style>
-			<div class="tablenav">
+			<div class="tablenav" style="padding-top:10px;">
 				<div class="alignleft">
-					<select name="action" id="action">
-						<option value="optimize-table"><?php echo __( 'Optimize Table', ES_TDOMAIN ); ?></option>
-					</select>
-					<input type="submit" value="<?php echo __( 'Optimize Table', ES_TDOMAIN ); ?>" class="button action" id="doaction" name="">
+					<input type="submit" value="<?php echo __( 'Optimize Table & Delete Records', ES_TDOMAIN ); ?>" class="button action" id="doaction" name="">
 				</div>
 				<div class="alignright"><?php echo $page_links; ?></div>
 			</div>
 			<input type="hidden" name="frm_es_bulkaction" value=""/>
 		</form>
 		<?php if ($fulltotal > 30 ) { ?>
-			<div class="error fade"><p>
-				<?php echo __( 'Note: Please click <strong>Optimize Table</strong> button to delete all reports except latest 10.', ES_TDOMAIN ); ?>
-			</p></div>
+			<div class="error fade">
+				<p>
+					<?php echo __( 'Note: Please click on <strong>Optimize Table & Delete Records</strong> button to delete all reports except latest 10.', ES_TDOMAIN ); ?>
+				</p>
+			</div>
 		<?php } ?>
-		<p class="description"><?php echo ES_OFFICIAL; ?></p>
 	</div>
+	<div style="height:10px;"></div>
+	<p class="description"><?php echo ES_OFFICIAL; ?></p>
 </div>

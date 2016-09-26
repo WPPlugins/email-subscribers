@@ -1,4 +1,5 @@
-﻿function es_submit_pages(url) {
+﻿// For Shortcode
+function es_submit_pages(url) {
 	es_email = document.getElementById("es_txt_email_pg");
 	es_name = document.getElementById("es_txt_name_pg");
 	es_group = document.getElementById("es_txt_group_pg");

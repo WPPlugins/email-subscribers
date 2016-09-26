@@ -31,11 +31,14 @@ class es_cls_dbquery {
 		return $arrRes;
 	}
 
-	public static function es_view_subscriber_search2($search = "", $id = 0, $search_sts = "", $offset = 0, $limit = 0, $search_group = "") {
+	// Query to fetch subscribers data on view subscribers screen
+	public static function es_view_subscribers_details($id = 0, $search_sts = "", $offset = 0, $limit = 0, $search_group = "") {
+
 		global $wpdb;
+
 		$prefix = $wpdb->prefix;
-		$arrRes = array();
-		$sSql = "SELECT * FROM `".$prefix."es_emaillist` where es_email_mail <> '' ";
+		$view_subscribers_details = array();
+		$sSql = "SELECT * FROM `".$prefix."es_emaillist` WHERE es_email_mail <> '' ";
 		if($search_sts <> "") {
 			$sSql = $sSql . " and es_email_status='".$search_sts."'";
 		}
@@ -44,66 +47,22 @@ class es_cls_dbquery {
 			$sSql = $sSql . ' and es_email_group="'.$search_group.'"';
 		}
 
-		if($search <> "" && $search <> "ALL") {
-			$letter = explode(',', $search);
-			$length = count($letter);
-			for ($i = 0; $i < $length; $i++) {
-				if($i == 0) {
-					$sSql = $sSql . " and (";
-				} else {
-					$sSql = $sSql . " or";
-				}
-				$sSql = $sSql . " es_email_mail LIKE '" . $letter[$i]. "%'";
-				if($i == $length-1) {
-					$sSql = $sSql . ")";
-				}
-			}
-		}
-
 		if($id > 0) {
 			$sSql = $sSql . " and es_email_id=".$id;
 			
 		}
 		$sSql = $sSql . " order by es_email_id asc";
 		$sSql = $sSql . " LIMIT $offset, $limit";
+		$view_subscribers_details = $wpdb->get_results($sSql, ARRAY_A);
 
-		$arrRes = $wpdb->get_results($sSql, ARRAY_A);
-		return $arrRes;
+		return $view_subscribers_details;
 	}
 
-	public static function es_view_subscriber_sendmail($search = "", $group = "") {
-		global $wpdb;
-		$prefix = $wpdb->prefix;
-		$arrRes = array();
-		$sSql = "SELECT * FROM `".$prefix."es_emaillist` where es_email_mail <> '' ";
-		if($search <> "" && $search <> "ALL") {
-			$letter = explode(',', $search);
-			$length = count($letter);
-			for ($i = 0; $i < $length; $i++) {
-				if($i == 0) {
-					$sSql = $sSql . " and (";
-				} else {
-					$sSql = $sSql . " or";
-				}
-				$sSql = $sSql . " es_email_mail LIKE '" . $letter[$i]. "%'";
-			}
-			$sSql = $sSql . ")";
-		}
-		if($group <> "") {
-			$sSql = $sSql . " and es_email_group='".$group."'";
-		} else {
-			$sSql = $sSql . " and es_email_id in (select max(es_email_id) from ".$prefix."es_emaillist group by es_email_mail)";
-		}
-
-		$sSql = $sSql . " and (es_email_status = 'Confirmed' or es_email_status = 'Single Opt In')";
-		$sSql = $sSql . " order by es_email_mail asc";
-
-		$arrRes = $wpdb->get_results($sSql, ARRAY_A);
-		return $arrRes;
-	}
-
+	// Query to fetch subscribers count (all status)
 	public static function es_view_subscriber_count($id = 0) {
+
 		global $wpdb;
+
 		$prefix = $wpdb->prefix;
 		$result = '0';
 		if($id > 0) {
@@ -113,11 +72,14 @@ class es_cls_dbquery {
 		}
 
 		$result = $wpdb->get_var($sSql);
+
 		return $result;
 	}
 
 	public static function es_view_subscriber_count_status($status = "") {
+
 		global $wpdb;
+
 		$prefix = $wpdb->prefix;
 		$result = '0';
 		if($status <> "") {
@@ -126,6 +88,7 @@ class es_cls_dbquery {
 			$sSql = "SELECT COUNT(*) AS `count` FROM `".$prefix."es_emaillist`";
 		}
 		$result = $wpdb->get_var($sSql);
+
 		return $result;
 	}
 
@@ -145,7 +108,7 @@ class es_cls_dbquery {
 			return "invalid";
 		}
 
-		$CurrentDate = date('Y-m-d G:i:s'); 
+		$CurrentDate = date('Y-m-d G:i:s');
 		if($action == "insert") {
 			$sSql = "SELECT * FROM `".$prefix."es_emaillist` where es_email_mail='".$data["es_email_mail"]."' and es_email_group='".trim($data["es_email_group"])."'";
 			$result = $wpdb->get_var($sSql);
@@ -159,7 +122,10 @@ class es_cls_dbquery {
 						trim($data["es_email_status"]), $CurrentDate, 0, trim($data["es_email_group"]), $guid));
 				$wpdb->query($sql);
 
-				// Added from ES v3.1.5 - If subscribing via Rainmaker AND double opt-in, send confirmation email to subscriber
+				/* Added from ES v3.1.5 - If subscribing via Rainmaker
+				 * if double opt-in, send confirmation email to subscriber
+				 * if single opt-in, send welcome email to subscriber
+				 */
 				$active_plugins = (array) get_option('active_plugins', array());
 				if (is_multisite()) {
 					$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
@@ -255,7 +221,7 @@ class es_cls_dbquery {
 		$sSql = $sSql . " and es_email_guid = %s Limit 1";
 		$sSql = $wpdb->prepare($sSql, array($id, $email, $guid));
 		$result = $wpdb->get_var($sSql);
-		if ( $result > 0) {
+		if ( $result > 0 ) {
 			$sSql = "UPDATE `".$prefix."es_emaillist` SET `es_email_status` = %s";
 			$sSql = $sSql . " WHERE es_email_mail = %s Limit 10";
 			$sSql = $wpdb->prepare($sSql, array($status, $email));
@@ -312,15 +278,31 @@ class es_cls_dbquery {
 		}
 	}
 
-	public static function es_view_subscriber_manual($recipients) {
-		$recipient = implode(', ', $recipients);
-		global $wpdb;
-		$prefix = $wpdb->prefix;
-		$arrRes = array();
-		$sSql = "SELECT * FROM `".$prefix."es_emaillist` where (es_email_status = 'Confirmed' or es_email_status = 'Single Opt In')";
-		$sSql = $sSql . " and es_email_id in (".$recipient.")";
-		$arrRes = $wpdb->get_results($sSql, ARRAY_A);
+	// Query to fetch count of subscribers from a particular group
+	public static function es_subscriber_count_in_group( $groups = "" ) {
 
-		return $arrRes;
+		global $wpdb;
+
+		$prefix = $wpdb->prefix;
+		$sSql = "SELECT COUNT(*) AS `count` FROM `".$prefix."es_emaillist` WHERE es_email_group = '".$groups."' AND ( es_email_status = 'Confirmed' OR es_email_status = 'Single Opt In' )";
+		$total_subscribers = $wpdb->get_var( $sSql );
+
+		return $total_subscribers;
+
 	}
+
+	// Query to fetch all subscribers data from a particular group
+	public static function es_subscribers_data_in_group( $group = "" ) {
+
+		global $wpdb;
+
+		$prefix = $wpdb->prefix;
+		$subscribers_in_group = array();
+		$sSql = "SELECT * FROM  `".$prefix."es_emaillist` WHERE es_email_group = '".$group."' AND ( es_email_status = 'Confirmed' OR es_email_status = 'Single Opt In' ) ";
+		$subscribers_in_group = $wpdb->get_results( $sSql, ARRAY_A );
+
+		return $subscribers_in_group;
+
+	}
+
 }

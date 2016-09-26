@@ -5,14 +5,6 @@ function _es_delete(id) {
 	}
 }
 
-function _es_redirect() {
-	window.location = "admin.php?page=es-sentmail";
-}
-
-function _es_help() {
-	window.open("https://wordpress.org/plugins/email-subscribers/faq/");
-}
-
 function _es_bulkaction() {
 	if(document.frm_es_display.action.value == "optimize-table") {
 		if(confirm(es_sentmail_notices.es_sentmail_delete_all)) {

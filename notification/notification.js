@@ -35,11 +35,3 @@ function _es_delete(id) {
 		document.frm_es_display.submit();
 	}
 }
-
-function _es_redirect() {
-	window.location = "admin.php?page=es-notification";
-}
-
-function _es_help() {
-	window.open("https://wordpress.org/plugins/email-subscribers/faq/");
-}

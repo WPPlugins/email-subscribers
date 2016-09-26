@@ -74,7 +74,7 @@ class es_cls_notification {
 						} else {
 							$sSql = $sSql . " or";
 						}
-						$sSql = $sSql . " es_note_cat LIKE '%##" . $category[$i]->cat_name. "##%'";
+						$sSql = $sSql . " es_note_cat LIKE '%##" . htmlspecialchars_decode($category[$i]->cat_name). "##%'";
 						if($i == ($totcategory-1)) {
 							$sSql = $sSql . ")";
 						}

@@ -12,14 +12,22 @@ es_cls_security::es_check_number($pagenum);
 // First check if ID exist with requested ID
 $result = es_cls_sentmail::es_sentmail_count($did);
 if ($result != '1') {
-	?><div class="error fade"><p><strong><?php echo __( 'Oops, selected details doesnt exist.', ES_TDOMAIN ); ?></strong></p></div><?php
+	?><div class="error fade">
+		<p><strong>\
+			<?php echo __( 'Oops, selected details does not exists.', ES_TDOMAIN ); ?>
+		</strong></p>
+	</div><?php
 }
+
 ?>
 
 <div class="wrap">
 	<div id="icon-plugins" class="icon32"></div>
 	<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
-	<h3><?php echo __( 'Preview Mail', ES_TDOMAIN ); ?></h3>
+	<h3>
+		<?php echo __( 'Preview Mail', ES_TDOMAIN ); ?>
+		<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
+	</h3>
 	<div class="tool-box">
 		<div style="padding:15px;background-color:#FFFFFF;">
 		<?php
@@ -33,7 +41,6 @@ if ($result != '1') {
 		<div class="tablenav">
 			<h2>
 				<a class="button add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-sentmail&pagenum=<?php echo $pagenum; ?>"><?php echo __( 'Back', ES_TDOMAIN ); ?></a>
-				<a class="button add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
 			</h2>
 		</div>
 		<div style="height:10px;"></div>
