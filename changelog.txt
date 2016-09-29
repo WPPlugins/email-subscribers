@@ -4,6 +4,12 @@ Author		: Store Apps
 Author URI	: http://www.storeapps.org/
 License		: GPLv3
 
+********************************Version 3.2.1************************************************************
+
+* Fix: Optimize Table & Delete Records button not working
+* Update: Translation for German (de_DE) language removed
+* Update: Translation for Ukrainian (uk) language removed
+
 ********************************Version 3.2************************************************************
 
 * New: Show the recipients count while sending static newsletters from Send Mail page

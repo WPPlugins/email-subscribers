@@ -171,6 +171,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 			<input type="hidden" name="frm_es_display" value="yes"/>
 			<div class="tablenav" style="padding-top:10px;">
 				<div class="alignleft">
+					<input type="hidden" name="action" id="action" value="optimize-table">
 					<input type="submit" value="<?php echo __( 'Optimize Table & Delete Records', ES_TDOMAIN ); ?>" class="button action" id="doaction" name="">
 				</div>
 				<div class="alignright"><?php echo $page_links; ?></div>

@@ -6,7 +6,7 @@ Plugin URI: http://www.storeapps.org/
 Tags: email, email sign-up, email marketing, email newsletter form, email signup, email widget, email newsletter, newsletter, newsletter form, newsletter marketing, newsletter plugin, newsletter sending, newsletter signup, newsletter widget, subscribe, subscribers, subscribe form, subscription, subscription form, subscription, plugin, send, sendmail, marketing, registration form, bulk, feedburner, form, iscrizione, list, mailup, signup, smtp, widget
 Requires at least: 3.4
 Tested up to: 4.6.1
-Stable tag: 3.2
+Stable tag: 3.2.1
 License: GPLv3
 
 Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
@@ -28,7 +28,7 @@ Email Subscribers is a fully featured subscription plugin specially created keep
 
 **Quickly Create, Schedule and Send Newsletters** : Create beautiful newsletters using the HTML editor and send them to your subscribers either manually or via cron.
 
-> **Complete Plugin. Configured within 5 minutes. Works 100%**
+> **Complete Plugin. Configured within 5 minutes. Works 100%** - 
 I am very satisfied with this easy and complete plugin/widget. In 5 minutes or less I configured it and is working 100%. I had to delete what I was using from jetpack because it just stop working and I could not figured out why. So this one seems to be the right for me. Thanks 
 > - [Vsoraya](https://wordpress.org/support/topic/perfect-and-easy-9/)
 
@@ -50,7 +50,7 @@ I am very satisfied with this easy and complete plugin/widget. In 5 minutes or l
 * **Ability to control user access** (Roles and Capabilities).
 * Easy **Integration with [Icegram](https://wordpress.org/plugins/icegram/) and [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/)** plugin
 
-> **Best Email Subscriber Plugin!!**
+> **Best Email Subscriber Plugin!!** - 
 > I have tried quite a few subscribe by email type plugins and this by far blows them all out of the water. Beautiful emails and and great backend design for the admin. This works so nice and works well with SMTP solutions
 > - [Mike Price](https://wordpress.org/support/topic/best-email-subscriber-plugin/)
 
@@ -70,7 +70,7 @@ Go to Dashboard->Appearance->Widgets. Drag and drop the Email Subscribers widget
 
 `<?php es_subbox( $namefield = "YES", $desc = "", $group = "" ); ?>`
 
-> Great Plugin
+> **Great Plugin** - 
 > Works as expected. Great way to build an email list on your own site. It allows my clients to manage their own lists via login. I love the automatic notifications to subscribers when new posts are created. Looking forward to a “premium” paid version that includes email templates.
 > - [jj9617](https://wordpress.org/support/topic/great-plugin-10646/)
 
@@ -78,7 +78,7 @@ Go to Dashboard->Appearance->Widgets. Drag and drop the Email Subscribers widget
 
 As soon as you publish a new blogpost, email subscribers will automatically send the people on your list a notification, informing them about the new blogpost.
 
-> **Great product and support**
+> **Great product and support** - 
 > I highly recommend this product. It does everything it says it will do, is easily adaptable to your website, and Mansi’s level of support is fantastic. Unlike some of the other similar plugins, this one gives you total control over who requests to subscribe to your newsletter or blog.
 > - [ForPm](https://wordpress.org/support/topic/great-product-and-support-11/)
 
@@ -86,7 +86,7 @@ As soon as you publish a new blogpost, email subscribers will automatically send
 
 Once you setup a ‘New blogpost’ notification mail, you won’t have to look at it ever again. Email Subscribers will detect everytime a new blog article is published on your website and then send an notification email to your list informing them about the article.
 
-> **Easy to use but super powerfull**
+> **Easy to use but super powerfull** - 
 > **Easy to configure, tweak and manage**. And works like a charm
 > - [Aleksander](https://wordpress.org/support/topic/easy-to-use-but-super-powerfull/)
 
@@ -94,7 +94,7 @@ Once you setup a ‘New blogpost’ notification mail, you won’t have to look 
 
 Email subscribers has a HTML editor which lets you create elegant newsletter, emails and send them to your subscribers. You can add images, infographics, links, content etc and make your newsletters engaging for your subscribers.
 
-> **Impressive and simple**
+> **Impressive and simple** - 
 > Found this plugin, most impressed, simple to set up, easy to use and the support is overwhelming
 > - [Closeburn](https://wordpress.org/support/topic/impressive-and-simple/)
 
@@ -106,7 +106,7 @@ Using Email subscribers you can either choose to send the newsletters/ emails ma
 
 Email subscribers has a vast, well documented series of article that can help you understand each feature in detail. Please go ahead and read it incase of any questions : [Email Subscribers Documentation](http://www.storeapps.org/knowledgebase_category/email-subscribers).
 
-> **Hitman of email subscribing**
+> **Hitman of email subscribing** - 
 > the best plugin for getting subscribers.Combine it with any popup and you don’t need anything else.the help (FAQ) section is really detailed.
 > - [DrowsyReader](https://wordpress.org/support/topic/hitman-of-email-subscribing/)
 
@@ -114,7 +114,7 @@ Email subscribers has a vast, well documented series of article that can help yo
 
 Don’t believe it? Have a look at the review section. The support guys are friendly and ever willing to assist you with whatever be your query. Feel free to contact them with both pre-sales, after-sales questions.
 
-> **Lightning support**
+> **Lightning support** - 
 > Had 3 questions about the plugin, got extensive support with each one. Continue doing what you’re doing! Thanks a lot! 5/5
 > - [DomLaurin](https://wordpress.org/support/topic/lightning-support/)
 
@@ -139,7 +139,6 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 ### Translators
 
 * Czech (cs_CZ) - Martin
-* German (de_DE) - Vineet Talwar, Julia Genshirt, Marjellchen Sonne
 * Spanish (es_ES) - David Bravo (bohemme)
 * Dutch (nl_NL) - John van Halderen, Paul't Hoen
 * Polish (pl_PL) - Witold
@@ -297,6 +296,12 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 10. Delivery Report Admin page
 
 == Changelog ==
+
+= 3.2.1 (29.09.2016) =
+
+* Fix: Optimize Table & Delete Records button not working
+* Update: Translation for German (de_DE) language removed
+* Update: Translation for Ukrainian (uk) language removed
 
 = 3.2 (26.09.2016) =
 
@@ -526,6 +531,12 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * First version
 
 == Upgrade Notice ==
+
+= 3.2.1 (29.09.2016) =
+
+* Fix: Optimize Table & Delete Records button not working
+* Update: Translation for German (de_DE) language removed
+* Update: Translation for Ukrainian (uk) language removed
 
 = 3.2 (26.09.2016) =
 

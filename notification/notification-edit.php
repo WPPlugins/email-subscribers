@@ -194,9 +194,6 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 							$checked = "";
 							echo "<table border='0' cellspacing='0'><tr>"; 
 							foreach($categories as $category) {
-								echo "<pre>";
-							    // print_r($category);
-							    echo "</pre>";
 								echo "<td style='padding-top:4px;padding-bottom:4px;padding-right:10px;'>";
 								if (strpos($form['es_note_cat'],'##'.htmlspecialchars_decode($category->cat_name).'##') !== false) {
 									$checked = 'checked="checked"';
