@@ -217,7 +217,7 @@ class es_cls_registerhook {
 					$es_select_params = array(
 						'es_sendmail_subject'  => _x( 'Please select your mail subject.', 'sendmail-enhanced-select', ES_TDOMAIN ),
 						'es_sendmail_status'   => _x( 'Please select your mail type.', 'sendmail-enhanced-select', ES_TDOMAIN ),
-						'es_sendmail_confirm'  => _x( 'Are you sure you want to send email to all selected email address?', 'sendmail-enhanced-select', ES_TDOMAIN )
+						'es_sendmail_confirm'  => _x( 'Have you double checked your selected group? If so, let\'s go ahead and send this.', 'sendmail-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'sendmail', 'es_sendmail_notices', $es_select_params );
 					break;
@@ -425,29 +425,33 @@ class es_cls_registerhook {
 
 }
 
-function es_sync_registereduser( $user_id ) {        
+function es_sync_registereduser( $user_id ) {
+
 	$es_c_emailsubscribers = get_option('es_c_emailsubscribers', 'norecord');
-	if($es_c_emailsubscribers == 'norecord' || $es_c_emailsubscribers == "") {
+
+	if( $es_c_emailsubscribers == 'norecord' || $es_c_emailsubscribers == "" ) {
 		// No action is required
 	} else {
-		if(($es_c_emailsubscribers['es_registered'] == "YES") && ($user_id <> "")) {
-			$es_registered = $es_c_emailsubscribers['es_registered'];
-			$es_registered_group = $es_c_emailsubscribers['es_registered_group'];
+		$es_sync_unserialized_data = maybe_unserialize($es_c_emailsubscribers);
+		if(($es_sync_unserialized_data['es_registered'] == "YES") && ($user_id != "")) {
+			$es_registered = $es_sync_unserialized_data['es_registered'];
+			$es_registered_group = $es_sync_unserialized_data['es_registered_group'];
 
 			$user_info = get_userdata($user_id);
 			$user_firstname = $user_info->user_firstname;
+
 			if($user_firstname == "") {
 				$user_firstname = $user_info->user_login;
 			}
 			$user_mail = $user_info->user_email;
-			
+
 			$form['es_email_name'] = $user_firstname;
 			$form['es_email_mail'] = $user_mail;
-			$form['es_email_group'] = $es_c_emailsubscribers['es_registered_group'];
+			$form['es_email_group'] = $es_sync_unserialized_data['es_registered_group'];
 			$form['es_email_status'] = "Confirmed";
 			$action = es_cls_dbquery::es_view_subscriber_ins($form, "insert");
-			if($action == "sus")
-			{
+
+			if($action == "sus") {
 				//Inserted successfully. Below 3 line of code will send WELCOME email to subscribers.
 				$subscribers = array();
 				$subscribers = es_cls_dbquery::es_view_subscriber_one($user_mail);

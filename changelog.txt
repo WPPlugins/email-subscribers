@@ -4,6 +4,13 @@ Author		: Store Apps
 Author URI	: http://www.storeapps.org/
 License		: GPLv3
 
+********************************Version 3.2.2************************************************************
+
+* Fix: Illegal string offset 'es_registered' when syncing existing WordPress Subscribers
+* Fix: Confirmation text for static newsletters on Send Mail page
+* New: Translation for French (fr_FR) language added (Thanks to Serge)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+
 ********************************Version 3.2.1************************************************************
 
 * Fix: Optimize Table & Delete Records button not working

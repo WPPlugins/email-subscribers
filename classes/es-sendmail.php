@@ -325,6 +325,7 @@ class es_cls_sendmail {
 				$content = str_replace('###DATE###', $post_date, $content);
 				break;
 		}
+
 		if ( $settings['es_c_mailtype'] == "WP HTML MAIL" || $settings['es_c_mailtype'] == "PHP HTML MAIL" ) {
 			$content = str_replace("\r\n", "<br />", $content);
 		} else {

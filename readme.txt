@@ -6,7 +6,7 @@ Plugin URI: http://www.storeapps.org/
 Tags: email, email sign-up, email marketing, email newsletter form, email signup, email widget, email newsletter, newsletter, newsletter form, newsletter marketing, newsletter plugin, newsletter sending, newsletter signup, newsletter widget, subscribe, subscribers, subscribe form, subscription, subscription form, subscription, plugin, send, sendmail, marketing, registration form, bulk, feedburner, form, iscrizione, list, mailup, signup, smtp, widget
 Requires at least: 3.4
 Tested up to: 4.6.1
-Stable tag: 3.2.1
+Stable tag: 3.2.2
 License: GPLv3
 
 Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
@@ -138,6 +138,8 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 
 ### Translators
 
+**Translations inside plugin**
+
 * Czech (cs_CZ) - Martin
 * Spanish (es_ES) - David Bravo (bohemme)
 * Dutch (nl_NL) - John van Halderen, Paul't Hoen
@@ -145,6 +147,12 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 * Russian (ru_RU) - Grishin Alexander
 * Serbian (sr_RS) - Ogi Djuraskovic
 * Turkish (tr_TR) - [Erkan ORUÇ](http://designerkan.com/)
+* French (fr_FR) - [Serge](https://profiles.wordpress.org/kalyx)
+
+**Translations on [translate.wordpress.org](https://translate.wordpress.org/)**
+
+* Italian - [daepa](https://profiles.wordpress.org/daepa/) ([it_IT](https://translate.wordpress.org/locale/it/default/wp-plugins/email-subscribers))
+* Lithuanian - [kubandrius](https://profiles.wordpress.org/kubandrius/) ([lt_LT](https://translate.wordpress.org/locale/lt/default/wp-plugins/email-subscribers))
 
 == Installation ==
 
@@ -296,6 +304,13 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 10. Delivery Report Admin page
 
 == Changelog ==
+
+= 3.2.2 (06.10.2016) =
+
+* Fix: Illegal string offset 'es_registered' when syncing existing WordPress Subscribers
+* Fix: Confirmation text for static newsletters on Send Mail page
+* New: Translation for French (fr_FR) language added (Thanks to Serge)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
 
 = 3.2.1 (29.09.2016) =
 
@@ -531,6 +546,13 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * First version
 
 == Upgrade Notice ==
+
+= 3.2.2 (06.10.2016) =
+
+* Fix: Illegal string offset 'es_registered' when syncing existing WordPress Subscribers
+* Fix: Confirmation text for static newsletters on Send Mail page
+* New: Translation for French (fr_FR) language added (Thanks to Serge)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
 
 = 3.2.1 (29.09.2016) =
 

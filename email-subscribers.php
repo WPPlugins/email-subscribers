@@ -3,7 +3,7 @@
  * Plugin Name: Email Subscribers & Newsletters
  * Plugin URI: http://www.storeapps.org/product/email-subscribers/
  * Description: Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
- * Version: 3.2.1
+ * Version: 3.2.2
  * Author: StoreApps
  * Author URI: http://www.storeapps.org/
  * Requires at least: 3.4
@@ -45,7 +45,7 @@ function es_textdomain() {
 add_action( 'plugins_loaded', 'es_textdomain' );
 add_action( 'transition_post_status', array( 'es_cls_sendmail', 'es_prepare_notification' ), 10, 3 );
 
-add_action( 'user_register', 'es_sync_registereduser');
+add_action( 'user_register', 'es_sync_registereduser' );
 
 register_activation_hook( ES_FILE, array( 'es_cls_registerhook', 'es_activation' ) );
 register_deactivation_hook( ES_FILE, array( 'es_cls_registerhook', 'es_deactivation' ) );
