@@ -1,8 +1,18 @@
 Plugin Name	: Email Subscribers & Newsletters
-Plugin URI	: http://www.storeapps.org/
-Author		: Store Apps
-Author URI	: http://www.storeapps.org/
+Plugin URI	: http://www.icegram.com/
+Author		: Icegram
+Author URI	: http://www.icegram.com/
 License		: GPLv3
+
+********************************Version 3.2.3************************************************************
+
+* New: New contributor name has been added
+* Update: Documentation links
+* New: Translation for Lithuanian (lt_LT) language added (Thanks to Andrius)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
+* Update: POT file
 
 ********************************Version 3.2.2************************************************************
 

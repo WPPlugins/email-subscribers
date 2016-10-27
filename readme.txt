@@ -1,13 +1,13 @@
 === Email Subscribers & Newsletters ===
-Contributors: storeapps, niravmehta, Mansi Shah, akash123dhawade
+Contributors: icegram, storeapps, niravmehta, Mansi Shah, akash123dhawade
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CPTHCDC382KVA
-Author URI: http://www.storeapps.org/
-Plugin URI: http://www.storeapps.org/
-Tags: email, email sign-up, email marketing, email newsletter form, email signup, email widget, email newsletter, newsletter, newsletter form, newsletter marketing, newsletter plugin, newsletter sending, newsletter signup, newsletter widget, subscribe, subscribers, subscribe form, subscription, subscription form, subscription, plugin, send, sendmail, marketing, registration form, bulk, feedburner, form, iscrizione, list, mailup, signup, smtp, widget
+Author URI: http://www.icegram.com/
+Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
 Tested up to: 4.6.1
-Stable tag: 3.2.2
+Stable tag: 3.2.3
 License: GPLv3
+License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
 Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
 
@@ -104,7 +104,7 @@ Using Email subscribers you can either choose to send the newsletters/ emails ma
 
 ### Detailed Documentation
 
-Email subscribers has a vast, well documented series of article that can help you understand each feature in detail. Please go ahead and read it incase of any questions : [Email Subscribers Documentation](http://www.storeapps.org/knowledgebase_category/email-subscribers).
+Email subscribers has a vast, well documented series of article that can help you understand each feature in detail. Please go ahead and read it incase of any questions : [Email Subscribers Documentation](http://www.icegram.com/knowledgebase_category/email-subscribers).
 
 > **Hitman of email subscribing** - 
 > the best plugin for getting subscribers.Combine it with any popup and you don’t need anything else.the help (FAQ) section is really detailed.
@@ -148,6 +148,7 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 * Serbian (sr_RS) - Ogi Djuraskovic
 * Turkish (tr_TR) - [Erkan ORUÇ](http://designerkan.com/)
 * French (fr_FR) - [Serge](https://profiles.wordpress.org/kalyx)
+* Lithuanian (lt_LT) - Andrius
 
 **Translations on [translate.wordpress.org](https://translate.wordpress.org/)**
 
@@ -183,83 +184,83 @@ Option 3:
 
 = 1. How to install and activate Email Subscribers on multisite installation? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-install-and-activate-plugin-single-multisite/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-install-and-activate-plugin-single-multisite/).
 
 = 2. How to add subscription box to your website? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-add-subscription-box-to-website/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-add-subscription-box-to-website/).
 
 = 3. How to Import and export email address? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-import-or-export-email-address-to-subscriber-list/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-import-or-export-email-address-to-subscriber-list/).
 
 = 4. How to modify Opt-in mail, Welcome mail, Admin mail contents? =
 
-Refer [here](http://www.storeapps.org/docs/es-general-plugin-settings/).
+Refer [here](http://www.icegram.com/documentation/es-general-plugin-settings/).
 
 = 5. How to change/update/translate any strings from the plugin? =
 
-Refer steps from [here](http://www.storeapps.org/docs/es-how-to-change-update-translate-any-texts-from-email-subscribers/).
+Refer steps from [here](http://www.icegram.com/documentation/es-how-to-change-update-translate-any-texts-from-email-subscribers/).
 
 = 6. How to add unsubscribe link in emails? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-add-unsubscribe-link-in-emails/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-add-unsubscribe-link-in-emails/).
 
 = 7. What are Static Templates and Dynamic Templates? =
 
-Refer [here](http://www.storeapps.org/docs/es-what-are-static-templates-and-dynamic-templates/).
+Refer [here](http://www.icegram.com/documentation/es-what-are-static-templates-and-dynamic-templates/).
 
 = 8. How to Compose and Send Static Newsletter Mails =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-compose-and-send-static-newsletter-mails/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-compose-and-send-static-newsletter-mails/).
 
 = 9. How to Configure and Send notification emails to subscribers when new posts are published? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-configure-and-send-notification-emails-to-subscribers-when-new-posts-are-published/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-configure-and-send-notification-emails-to-subscribers-when-new-posts-are-published/).
 
 = 10. How to Send a sample new post notification email to testgroup/myself? =
 
-Refer [here](http://www.storeapps.org/docs/how-to-send-a-sample-new-post-notification-email-to-testgroup-myself/).
+Refer [here](http://www.icegram.com/documentation/how-to-send-a-sample-new-post-notification-email-to-testgroup-myself/).
 
 = 11. How to check Sent mails? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-check-sent-mails/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-check-sent-mails/).
 
 = 12. How to Add/Update Existing Subscribers Group? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-add-update-existing-subscribers-group/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-add-update-existing-subscribers-group/).
 
 = 13. Emails are not being received by Subscribers =
 
-Check steps from [here](http://www.storeapps.org/docs/es-new-post-notification-emails-are-not-being-received-by-subscribers/).
+Check steps from [here](http://www.icegram.com/documentation/es-new-post-notification-emails-are-not-being-received-by-subscribers/).
 
 = 14. How to show subscribe form inside a popup? = 
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-show-subscribe-form-inside-a-popup/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-show-subscribe-form-inside-a-popup/).
 
 = 15. How to use Rainmaker’s form in Email Subscribers? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-use-rainmakers-form-in-email-subscribers/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-use-rainmakers-form-in-email-subscribers/).
 
 = 16. How to Schedule Cron mails/auto mails? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-schedule-cron-mails/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-schedule-cron-mails/).
 
 = 17. How to Schedule Cron Emails/auto emails for Email Subscribers in cPanel? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-schedule-cron-emails-in-cpanel/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-schedule-cron-emails-in-cpanel/).
 
 = 18. How to Schedule Cron Emails/auto emails in Parallels Plesk? =
 
-Refer [here](http://www.storeapps.org/docs/es-how-to-schedule-cron-emails-in-parallels-plesk/).
+Refer [here](http://www.icegram.com/documentation/es-how-to-schedule-cron-emails-in-parallels-plesk/).
 
 = 19. What to do if Hosting doesn’t support Cron Jobs =
 
-Refer [here](http://www.storeapps.org/docs/es-what-to-do-if-hosting-doesnt-support-cron-jobs/).
+Refer [here](http://www.icegram.com/documentation/es-what-to-do-if-hosting-doesnt-support-cron-jobs/).
 
 = 20. Email Subscribers FAQ =
 
-Refer [here](http://www.storeapps.org/docs/es-faq/). 
+Refer [here](http://www.icegram.com/documentation/es-faq/). 
 
 = 21. How to add group selection in front end subscription box =
 
@@ -304,6 +305,16 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 10. Delivery Report Admin page
 
 == Changelog ==
+
+= 3.2.3 (27.10.2016) =
+
+* New: New contributor name has been added
+* Update: Documentation links
+* New: Translation for Lithuanian (lt_LT) language added (Thanks to Andrius)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
+* Update: POT file
 
 = 3.2.2 (06.10.2016) =
 
@@ -546,6 +557,16 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * First version
 
 == Upgrade Notice ==
+
+= 3.2.3 (27.10.2016) =
+
+* New: New contributor name has been added
+* Update: Documentation links
+* New: Translation for Lithuanian (lt_LT) language added (Thanks to Andrius)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
+* Update: POT file
 
 = 3.2.2 (06.10.2016) =
 

@@ -1,17 +1,18 @@
 <?php
 /**
  * Plugin Name: Email Subscribers & Newsletters
- * Plugin URI: http://www.storeapps.org/product/email-subscribers/
+ * Plugin URI: http://www.icegram.com/
  * Description: Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
- * Version: 3.2.2
- * Author: StoreApps
- * Author URI: http://www.storeapps.org/
+ * Version: 3.2.3
+ * Author: Icegram
+ * Author URI: http://www.icegram.com/
  * Requires at least: 3.4
  * Tested up to: 4.6.1
  * Text Domain: email-subscribers
  * Domain Path: /languages/
  * License: GPLv3
- * Copyright (c) 2015, 2016 StoreApps
+ * License URI: http://www.gnu.org/licenses/gpl-3.0.html
+ * Copyright (c) 2016 Icegram
  */
 
 if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) { die('You are not allowed to call this page directly.'); }
