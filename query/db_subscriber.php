@@ -168,7 +168,7 @@ class es_cls_dbquery {
 		$prefix = $wpdb->prefix;
 		$arrRes = array();
 		$sSql = "SELECT * FROM `".$prefix."es_emaillist` where es_email_mail <> '' ";
-		if($idlist <> "") {
+		if($idlist != "") {
 			$sSql = $sSql . " and es_email_id in (" . $idlist. ");";
 		}
 		$arrRes = $wpdb->get_results($sSql, ARRAY_A);

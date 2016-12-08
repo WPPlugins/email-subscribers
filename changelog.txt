@@ -4,6 +4,16 @@ Author		: Icegram
 Author URI	: http://www.icegram.com/
 License		: GPLv3
 
+********************************Version 3.2.4************************************************************
+
+* New: Bulk update Subscribers Group
+* Fix: Single Opt In subscribers also showing Resend Confirmation link on Subscribers page
+* Fix: Incorrect documentation links
+* Update: Tested upto WordPress 4.7
+* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
+* Update: POT file
+* Tweak: Show only one notice while deleting subscribers
+
 ********************************Version 3.2.3************************************************************
 
 * New: New contributor name has been added

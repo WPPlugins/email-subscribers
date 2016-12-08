@@ -156,7 +156,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 									<?php echo __( 'Select CSV file', ES_TDOMAIN ); ?>
 									<p>
 										<?php echo __( 'Check CSV structure ', ES_TDOMAIN ); ?>
-										<a target="_blank" href="http://www.icegram.com/documentation/es-how-to-import-or-export-email-address-to-subscriber-list/"><?php echo __( 'from here', ES_TDOMAIN ); ?></a>
+										<a target="_blank" href="http://www.icegram.com/documentation/es-how-to-import-or-export-email-addresses/"><?php echo __( 'from here', ES_TDOMAIN ); ?></a>
 									</p>
 								</label>
 							</th>

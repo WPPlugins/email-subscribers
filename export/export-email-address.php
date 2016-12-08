@@ -5,8 +5,8 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 }
 
 if ( !empty($_GET) && !empty($_GET['es']) && $_GET['es'] == 'export' ) {
-	if ( !empty($_SERVER) && !empty($_SERVER['REQUEST_METHOD']) && $_SERVER['REQUEST_METHOD'] == 'POST' ) {
-		$referer = wp_get_referer();
+	if ( !empty($_SERVER) && !empty($_SERVER['REQUEST_METHOD']) && $_SERVER['REQUEST_METHOD'] == 'POST' ) {		// need to handle GET in server request method
+		$referer = wp_get_referer();		// find alternative
 		$siteurl = get_option( 'siteurl' );
 		if( strpos( $referer, $siteurl ) !== false ) {
 			global $wpdb;
