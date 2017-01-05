@@ -5,7 +5,7 @@ Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
 Tested up to: 4.7
-Stable tag: 3.2.4
+Stable tag: 3.2.5
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -149,6 +149,7 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 * Turkish (tr_TR) - [Erkan ORUÇ](http://designerkan.com/)
 * French (fr_FR) - [Serge](https://profiles.wordpress.org/kalyx)
 * Lithuanian (lt_LT) - Andrius
+* Catalan (ca) - Jordi
 
 **Translations on [translate.wordpress.org](https://translate.wordpress.org/)**
 
@@ -307,9 +308,21 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 == Changelog ==
 
+= 3.2.5 (05.01.2017) =
+
+* New: Added action 'es_message_head' for developers to insert custom CSS into subscribe and unsubscribe message
+* New: Translation for Catalan (ca) language added (Thanks to Jordi)
+* Fix: Exporting subscribers was giving 'Unexpected url submit has been detected' error
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Tomas & Martin)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Dutch (nl_NL) language removed
+* Update: Translation for Serbian (sr_RS) language removed
+
 = 3.2.4 (08.12.2016) =
 
-* New: Bulk update Subscribers Group
+* New: Bulk update Subscribers Status
 * Fix: Single Opt In subscribers also showing Resend Confirmation link on Subscribers page
 * Fix: Incorrect documentation links
 * Update: Tested upto WordPress 4.7
@@ -569,9 +582,21 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 == Upgrade Notice ==
 
+= 3.2.5 (05.01.2017) =
+
+* New: Added action 'es_message_head' for developers to insert custom CSS into subscribe and unsubscribe message
+* New: Translation for Catalan (ca) language added (Thanks to Jordi)
+* Fix: Exporting subscribers was giving 'Unexpected url submit has been detected' error
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Tomas & Martin)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Dutch (nl_NL) language removed
+* Update: Translation for Serbian (sr_RS) language removed
+
 = 3.2.4 (08.12.2016) =
 
-* New: Bulk update Subscribers Group
+* New: Bulk update Subscribers Status
 * Fix: Single Opt In subscribers also showing Resend Confirmation link on Subscribers page
 * Fix: Incorrect documentation links
 * Update: Tested upto WordPress 4.7

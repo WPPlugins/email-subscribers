@@ -1,14 +1,14 @@
-# Copyright (C) 2016 Email Subscribers & Newsletters
+# Copyright (C) 2017 Email Subscribers & Newsletters
 # This file is distributed under the same license as the Email Subscribers & Newsletters package.
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.2.4\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.2.5\n"
 "Report-Msgid-Bugs-To: http://www.storeapps.org/support/contact-us/\n"
-"POT-Creation-Date: 2016-12-08 13:02:41+00:00\n"
+"POT-Creation-Date: 2017-01-05 11:04:36+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: Thu, 08 Dec 2016 18:32:41 +0530\n"
+"PO-Revision-Date: Thu, 05 Jan 2017 16:34:36 +0530\n"
 "Last-Translator: Ratnakar Dubey <ratnakar.dubey@storeapps.org>\n"
 "Language-Team: StoreApps <support@storeapps.org>\n"
 
@@ -88,7 +88,8 @@ msgid "Notification"
 msgstr ""
 
 #: classes/es-register.php:151 classes/es-register.php:152
-#: sendmail/sendmail.php:95 sendmail/sendmail.php:193 sendmail/sendmail.php:195
+#: sendmail/sendmail.php:95 sendmail/sendmail.php:193
+#: sendmail/sendmail.php:195
 msgid "Send Email"
 msgstr ""
 
@@ -430,11 +431,11 @@ msgstr ""
 #: compose/compose-add.php:76 compose/compose-edit.php:87
 #: compose/compose-preview.php:29 compose/compose-show.php:67
 #: cron/cron-add.php:75 notification/notification-add.php:108
-#: notification/notification-edit.php:119 notification/notification-show.php:55
-#: roles/roles-add.php:106 sendmail/sendmail.php:96
-#: sentmail/deliverreport-show.php:62 sentmail/sentmail-preview.php:29
-#: sentmail/sentmail-show.php:98 settings/settings-edit.php:199
-#: subscribers/view-subscriber-add.php:116
+#: notification/notification-edit.php:119
+#: notification/notification-show.php:55 roles/roles-add.php:106
+#: sendmail/sendmail.php:96 sentmail/deliverreport-show.php:62
+#: sentmail/sentmail-preview.php:29 sentmail/sentmail-show.php:98
+#: settings/settings-edit.php:199 subscribers/view-subscriber-add.php:116
 #: subscribers/view-subscriber-edit.php:115
 #: subscribers/view-subscriber-export.php:31
 #: subscribers/view-subscriber-import.php:147
@@ -515,7 +516,8 @@ msgid "Template successfully updated. "
 msgstr ""
 
 #: compose/compose-edit.php:86 compose/compose-show.php:66
-#: notification/notification-edit.php:118 notification/notification-show.php:54
+#: notification/notification-edit.php:118
+#: notification/notification-show.php:54
 msgid "Add New"
 msgstr ""
 
@@ -641,8 +643,7 @@ msgid ""
 "a>"
 msgstr ""
 
-#: export/export-email-address.php:32 export/export-email-address.php:36
-#: export/export-email-address.php:39
+#: export/export-email-address.php:33 export/export-email-address.php:37
 msgid "Unexpected url submit has been detected"
 msgstr ""
 
@@ -755,14 +756,14 @@ msgstr ""
 msgid "Commonly Asked Questions"
 msgstr ""
 
-#: job/es-optin.php:56 job/es-optin.php:66 job/es-unsubscribe.php:53
-#: job/es-unsubscribe.php:60
+#: job/es-optin.php:57 job/es-optin.php:67 job/es-unsubscribe.php:54
+#: job/es-unsubscribe.php:61
 msgid ""
 "Oops.. We are getting some technical error. Please try again or contact "
 "admin."
 msgstr ""
 
-#: job/es-optin.php:59
+#: job/es-optin.php:60
 msgid "This email address has already been confirmed."
 msgstr ""
 
@@ -806,51 +807,63 @@ msgstr ""
 msgid "Select"
 msgstr ""
 
-#: notification/notification-add.php:137 notification/notification-edit.php:157
+#: notification/notification-add.php:137
+#: notification/notification-edit.php:157
 msgid "Select Notification Mail Subject"
 msgstr ""
 
-#: notification/notification-add.php:138 notification/notification-edit.php:158
+#: notification/notification-add.php:138
+#: notification/notification-edit.php:158
 msgid "(Use compose menu to create new)"
 msgstr ""
 
-#: notification/notification-add.php:162 notification/notification-edit.php:185
+#: notification/notification-add.php:162
+#: notification/notification-edit.php:185
 msgid "Select Post Categories"
 msgstr ""
 
-#: notification/notification-add.php:189 notification/notification-edit.php:220
+#: notification/notification-add.php:189
+#: notification/notification-edit.php:220
 msgid "Check All"
 msgstr ""
 
-#: notification/notification-add.php:190 notification/notification-edit.php:221
+#: notification/notification-add.php:190
+#: notification/notification-edit.php:221
 msgid "Uncheck All"
 msgstr ""
 
-#: notification/notification-add.php:196 notification/notification-edit.php:228
+#: notification/notification-add.php:196
+#: notification/notification-edit.php:228
 msgid "Select your Custom Post Type"
 msgstr ""
 
-#: notification/notification-add.php:197 notification/notification-edit.php:229
+#: notification/notification-add.php:197
+#: notification/notification-edit.php:229
 msgid "(Optional)"
 msgstr ""
 
-#: notification/notification-add.php:226 notification/notification-edit.php:263
+#: notification/notification-add.php:226
+#: notification/notification-edit.php:263
 msgid "No Custom Post Types Available"
 msgstr ""
 
-#: notification/notification-add.php:233 notification/notification-edit.php:271
+#: notification/notification-add.php:233
+#: notification/notification-edit.php:271
 msgid "Select Notification Status"
 msgstr ""
 
-#: notification/notification-add.php:237 notification/notification-edit.php:276
+#: notification/notification-add.php:237
+#: notification/notification-edit.php:276
 msgid "Send mail immediately when new post is published"
 msgstr ""
 
-#: notification/notification-add.php:238 notification/notification-edit.php:277
+#: notification/notification-add.php:238
+#: notification/notification-edit.php:277
 msgid "Add to cron when new post is published and send via cron job"
 msgstr ""
 
-#: notification/notification-add.php:239 notification/notification-edit.php:278
+#: notification/notification-add.php:239
+#: notification/notification-edit.php:278
 msgid "Disable notification"
 msgstr ""
 
@@ -1800,9 +1813,9 @@ msgstr ""
 msgid "Email Subscribers & Newsletters"
 msgstr ""
 
-#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.4)  #-#-#-#-#
+#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.5)  #-#-#-#-#
 #. Plugin URI of the plugin/theme
-#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.4)  #-#-#-#-#
+#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.5)  #-#-#-#-#
 #. Author URI of the plugin/theme
 msgid "http://www.icegram.com/"
 msgstr ""
