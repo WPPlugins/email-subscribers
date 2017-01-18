@@ -145,23 +145,23 @@ class es_cls_registerhook {
 		add_submenu_page('email-subscribers', __( 'Compose', ES_TDOMAIN ), 
 			__( 'Compose', ES_TDOMAIN ), $es_roles_mail, 'es-compose', array( 'es_cls_intermediate', 'es_compose' ));
 
-		add_submenu_page('email-subscribers', __( 'Notification', ES_TDOMAIN ), 
-			__( 'Notification', ES_TDOMAIN ), $es_roles_notification, 'es-notification', array( 'es_cls_intermediate', 'es_notification' ));
+		add_submenu_page('email-subscribers', __( 'Post Notifications', ES_TDOMAIN ), 
+			__( 'Post Notifications', ES_TDOMAIN ), $es_roles_notification, 'es-notification', array( 'es_cls_intermediate', 'es_notification' ));
 
-		add_submenu_page('email-subscribers', __( 'Send Email', ES_TDOMAIN ), 
-			__( 'Send Email', ES_TDOMAIN ), $es_roles_sendmail, 'es-sendemail', array( 'es_cls_intermediate', 'es_sendemail' ));
+		add_submenu_page('email-subscribers', __( 'Newsletters', ES_TDOMAIN ), 
+			__( 'Newsletters', ES_TDOMAIN ), $es_roles_sendmail, 'es-sendemail', array( 'es_cls_intermediate', 'es_sendemail' ));
 
-		add_submenu_page('email-subscribers', __( 'Cron', ES_TDOMAIN ), 
-			__( 'Cron Mail', ES_TDOMAIN ), $es_roles_sendmail, 'es-cron', array( 'es_cls_intermediate', 'es_cron' ));
+		add_submenu_page('email-subscribers', __( 'Cron Settings', ES_TDOMAIN ), 
+			__( 'Cron Settings', ES_TDOMAIN ), $es_roles_sendmail, 'es-cron', array( 'es_cls_intermediate', 'es_cron' ));
 
-		add_submenu_page('email-subscribers', __( 'Settings', ES_TDOMAIN ), 
-			__( 'Settings', ES_TDOMAIN ), $es_roles_setting, 'es-settings', array( 'es_cls_intermediate', 'es_settings' ));
+		add_submenu_page('email-subscribers', __( 'Email Settings', ES_TDOMAIN ), 
+			__( 'Email Settings', ES_TDOMAIN ), $es_roles_setting, 'es-settings', array( 'es_cls_intermediate', 'es_settings' ));
 
-		add_submenu_page('email-subscribers', __( 'Roles', ES_TDOMAIN ), 
-			__( 'Roles', ES_TDOMAIN ), 'administrator', 'es-roles', array( 'es_cls_intermediate', 'es_roles' ));
+		add_submenu_page('email-subscribers', __( 'User Roles', ES_TDOMAIN ), 
+			__( 'User Roles', ES_TDOMAIN ), 'administrator', 'es-roles', array( 'es_cls_intermediate', 'es_roles' ));
 
-		add_submenu_page('email-subscribers', __( 'Sent Mails', ES_TDOMAIN ), 
-			__( 'Sent Mails', ES_TDOMAIN ), $es_roles_sentmail, 'es-sentmail', array( 'es_cls_intermediate', 'es_sentmail' ));
+		add_submenu_page('email-subscribers', __( 'Reports', ES_TDOMAIN ), 
+			__( 'Reports', ES_TDOMAIN ), $es_roles_sentmail, 'es-sentmail', array( 'es_cls_intermediate', 'es_sentmail' ));
 
 		add_submenu_page('email-subscribers', __( 'Help & Info', ES_TDOMAIN ), 
 			__( '<span style="color:#f18500;font-weight:bolder;">Help & Info', ES_TDOMAIN ), $es_roles_help, 'es-general-information', array( 'es_cls_intermediate', 'es_information' ));

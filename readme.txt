@@ -4,8 +4,8 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
-Tested up to: 4.7
-Stable tag: 3.2.5
+Tested up to: 4.7.1
+Stable tag: 3.2.6
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -196,7 +196,7 @@ Refer [here](http://www.icegram.com/documentation/es-how-to-add-subscription-box
 
 Refer [here](http://www.icegram.com/documentation/es-how-to-import-or-export-email-address-to-subscriber-list/).
 
-= 4. How to modify Opt-in mail, Welcome mail, Admin mail contents? =
+= 4. How to modify the existing email content like Confirmation email, Welcome email, Admin emails? =
 
 Refer [here](http://www.icegram.com/documentation/es-general-plugin-settings/).
 
@@ -212,11 +212,11 @@ Refer [here](http://www.icegram.com/documentation/es-how-to-add-unsubscribe-link
 
 Refer [here](http://www.icegram.com/documentation/es-what-are-static-templates-and-dynamic-templates/).
 
-= 8. How to Compose and Send Static Newsletter Mails =
+= 8. How to Compose and Send Newsletter Emails =
 
 Refer [here](http://www.icegram.com/documentation/es-how-to-compose-and-send-static-newsletter-mails/).
 
-= 9. How to Configure and Send notification emails to subscribers when new posts are published? =
+= 9. How to Configure and Send Post Notification emails to subscribers when new posts are published? =
 
 Refer [here](http://www.icegram.com/documentation/es-how-to-configure-and-send-notification-emails-to-subscribers-when-new-posts-are-published/).
 
@@ -224,7 +224,7 @@ Refer [here](http://www.icegram.com/documentation/es-how-to-configure-and-send-n
 
 Refer [here](http://www.icegram.com/documentation/es-how-to-send-a-sample-new-post-notification-email-to-testgroup-myself/).
 
-= 11. How to check Sent mails? =
+= 11. How to check Sent emails reports? =
 
 Refer [here](http://www.icegram.com/documentation/es-how-to-check-sent-emails/).
 
@@ -244,7 +244,7 @@ Refer [here](http://www.icegram.com/documentation/es-how-to-show-subscribe-form-
 
 Refer [here](http://www.icegram.com/documentation/es-how-to-use-rainmakers-form-in-email-subscribers/).
 
-= 16. How to Schedule Cron mails/auto mails? =
+= 16. How to Schedule Cron Emails/auto mails? =
 
 Refer [here](http://www.icegram.com/documentation/es-how-to-schedule-cron-emails/).
 
@@ -296,7 +296,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 5. Send Mail Admin page
 
-6. Cron Job Detailes Admin page (Schedule mail)
+6. Cron Job Detailes Admin page (Schedule email)
 
 7. Settings Admin page
 
@@ -307,6 +307,16 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 10. Delivery Report Admin page
 
 == Changelog ==
+
+= 3.2.6 (18.01.2017) =
+
+* New: WordPress 4.7.1 compatible
+* New: Changed terminologies of admin menus for better accessibility
+* Fix: Sanitize input fields while submitting subscribe form - Thanks to [Callibrator Pentester](http://hackholics.com/)
+* Fix: Made all admin success notices to be dismissible
+* Update: UI improvements
+* Update: Text correction & improvements
+* Update: POT file
 
 = 3.2.5 (05.01.2017) =
 
@@ -581,6 +591,16 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * First version
 
 == Upgrade Notice ==
+
+= 3.2.6 (18.01.2017) =
+
+* New: WordPress 4.7.1 compatible
+* New: Changed terminologies of admin menus for better accessibility
+* Fix: Sanitize input fields while submitting subscribe form - Thanks to [Callibrator Pentester](http://hackholics.com/)
+* Fix: Made all admin success notices to be dismissible
+* Update: UI improvements
+* Update: Text correction & improvements
+* Update: POT file
 
 = 3.2.5 (05.01.2017) =
 

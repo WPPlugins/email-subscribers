@@ -224,7 +224,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 	
 	if ($es_success_msg == TRUE) {
 		?>
-		<div class="updated fade">
+		<div class="notice notice-success is-dismissible">
 			<p><strong>
 				<?php echo $es_success; ?>
 			</strong></p>
@@ -236,16 +236,14 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 ?>
 
 <div class="wrap">
-	<div id="icon-plugins" class="icon32"></div>
-	<h2><?php echo __( ES_PLUGIN_DISPLAY, ES_TDOMAIN ); ?></h2>
-	<h3>
-		<?php echo __( 'View Subscribers', ES_TDOMAIN ); ?>
+	<h2 style="margin-bottom:1em;">
+		<?php echo __( 'Subscribers', ES_TDOMAIN ); ?>
 		<a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-view-subscribers&amp;ac=add"><?php echo __( 'Add New Subscriber', ES_TDOMAIN ); ?></a>
 		<a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-view-subscribers&amp;ac=import"><?php echo __( 'Import', ES_TDOMAIN ); ?></a>
 		<a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-view-subscribers&amp;ac=export"><?php echo __( 'Export', ES_TDOMAIN ); ?></a>
 		<a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-view-subscribers&amp;ac=sync"><?php echo __( 'Sync', ES_TDOMAIN ); ?></a>
 		<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
-	</h3>
+	</h2>
 	<div class="tool-box">
 		<form name="frm_es_display" method="post" onsubmit="return _es_bulkaction()">
 			<?php
@@ -355,7 +353,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 						<th scope="col"><?php echo __( 'Name', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Group', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Submission Date<br>(YYYY-MM-DD)', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Signup Date<br>(YYYY-MM-DD)', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Action', ES_TDOMAIN ); ?></th>
 					</tr>
 				</thead>
@@ -369,7 +367,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 						<th scope="col"><?php echo __( 'Name', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Group', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Submission Date<br>(YYYY-MM-DD)', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Signup Date<br>(YYYY-MM-DD)', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Action', ES_TDOMAIN ); ?></th>
 					</tr>
 				</tfoot>
