@@ -19,7 +19,7 @@ class es_cls_compose {
 		return $arrRes;
 	}
 
-	public static function es_template_select_type($type = "Static Template") {
+	public static function es_template_select_type($type = "Newsletter") {
 		global $wpdb;
 		$prefix = $wpdb->prefix;
 		$arrRes = array();

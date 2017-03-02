@@ -54,7 +54,7 @@ if( (isset($_GET['es'])) && ($_GET['es'] == "subscribe") ) {
 				$action = es_cls_dbquery::es_view_subscriber_widget($form);
 				if($action == "sus") {
 					$subscribers = array();
-					$subscribers = es_cls_dbquery::es_view_subscriber_one($es_email);
+					$subscribers = es_cls_dbquery::es_view_subscriber_one($es_email,$es_group);
 					if( $data['es_c_optinoption'] == "Double Opt In" ) {
 						es_cls_sendmail::es_sendmail("optin", $template = 0, $subscribers, "optin", 0);
 						echo "subscribed-pending-doubleoptin";

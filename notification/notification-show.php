@@ -47,11 +47,14 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 ?>
 
 <div class="wrap">
-	<h2 style="margin-bottom:1em;">
+	<h2>
 		<?php echo __( 'Post Notifications', ES_TDOMAIN ); ?>  
 		<a class="add-new-h2" href="<?php echo ES_ADMINURL; ?>?page=es-notification&amp;ac=add"><?php echo __( 'Add New', ES_TDOMAIN ); ?></a>
 		<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
 	</h2>
+	<p class="description"  style="margin-bottom:1em;">
+		<?php echo __( 'Use this to setup and send notification emails to your subscribers when a new post is published in your blog.', ES_TDOMAIN ); ?>
+	</p>
 	<div class="tool-box">
 		<?php
 		$myData = array();
@@ -61,17 +64,17 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 			<table width="100%" class="widefat" id="straymanage">
 				<thead>
 					<tr>
-						<th scope="col"><?php echo __( 'Mail Subject', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Email Subject', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Subscribers Group', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Categories / Custom Post', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Post Categories / Custom Post Types', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Notification Status', ES_TDOMAIN ); ?></th>
 					</tr>
 				</thead>
 				<tfoot>
 					<tr>
-						<th scope="col"><?php echo __( 'Mail Subject', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Email Subject', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Subscribers Group', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Categories / Custom Post', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Post Categories / Custom Post Types', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Notification Status', ES_TDOMAIN ); ?></th>
 					</tr>
 				</tfoot>
@@ -105,13 +108,13 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 								</td>
 								<td>
 									<?php 
-									$es_note_cat = str_replace("## -- ##", ", ", $data['es_note_cat']);
+									$es_note_cat = str_replace("## -- ##", ", ", stripslashes($data['es_note_cat']));
 									$es_note_cat = str_replace("##", "", $es_note_cat);
 									$es_note_cat = str_replace("{T}", "", $es_note_cat);
-									$j=0;
+									$j = 0;
 									$category_display = explode(",", $es_note_cat);
 									if(count($category_display) > 0) {
-										for($j=0; $j < count($category_display); $j++) {
+										for($j = 0; $j < count($category_display); $j++) {
 											echo $category_display[$j] . ", ";
 											if (($j > 0) && ($j % 3 == 0)) {
 												echo "<br>";
@@ -123,9 +126,9 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 								<td>
 									<?php 
 									if ($data['es_note_status'] == "Enable") {
-										echo __( 'Send mail immediately when new post is published.', ES_TDOMAIN );
+										echo __( 'Send email immediately', ES_TDOMAIN );
 									} elseif ($data['es_note_status'] == "Cron") {
-										echo __( 'Add to cron and send mail via cron job.', ES_TDOMAIN );
+										echo __( 'Add to cron and send email via cron job', ES_TDOMAIN );
 									} else {
 										echo es_cls_common::es_disp_status($data['es_note_status']);
 									}

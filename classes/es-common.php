@@ -23,7 +23,7 @@ class es_cls_common {
 				$returnstring = __( '<span style="color:#999900;">Nodata</span>', ES_TDOMAIN );
 				break;
 			case "Disable":
-				$returnstring = __( '<span style="color:#FF0000">Disable</span>', ES_TDOMAIN );
+				$returnstring = __( '<span style="color:#FF0000">Disabled</span>', ES_TDOMAIN );
 				break;
 			case "In Queue":
 				$returnstring = __( '<span style="color:#FF0000">In Queue</span>', ES_TDOMAIN );
@@ -31,11 +31,11 @@ class es_cls_common {
 			case "Sent":
 				$returnstring = __( '<span style="color:#00FF00;font-weight:bold;">Sent</span>', ES_TDOMAIN );
 				break;
-			case "Cron Mail":
-				$returnstring = __( '<span style="color:#ffd700;font-weight:bold;">Cron Mail</span>', ES_TDOMAIN );
-				break;	
-			case "Instant Mail":
-				$returnstring = __( '<span style="color:#993399;">Instant Mail</span>', ES_TDOMAIN );
+			case "Cron":
+				$returnstring = __( '<span style="color:#20b2aa;font-weight:bold;">via Cron</span>', ES_TDOMAIN );
+				break;
+			case "Immediately":
+				$returnstring = __( '<span style="color:#993399;">Immediately</span>', ES_TDOMAIN );
 				break;
 			default:
        			$returnstring = $value;

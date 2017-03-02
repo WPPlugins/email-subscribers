@@ -73,17 +73,15 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 			<table width="100%" class="widefat" id="straymanage">
 				<thead>
 					<tr>
-						<th scope="col"><?php echo __( 'Email subject', ES_TDOMAIN ); ?></th>
-						<th scope="col" style="display:none;"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Type', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Email Subject', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Email Template', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Actions', ES_TDOMAIN ); ?></th>
 					</tr>
 				</thead>
 				<tfoot>
 					<tr>
-						<th scope="col"><?php echo __( 'Email subject', ES_TDOMAIN ); ?></th>
-						<th scope="col" style="display:none;"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Type', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Email Subject', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Email Template', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Actions', ES_TDOMAIN ); ?></th>
 					</tr>
 				</tfoot>
@@ -97,7 +95,6 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 							?>
 								<tr class="<?php if ($i&1) { echo'alternate'; } else { echo ''; }?>">
 									<td><?php echo esc_html(stripslashes($data['es_templ_heading'])); ?></td>
-									<td style="display:none;"><?php echo $data['es_templ_status']; ?></td>
 									<td><?php echo $data['es_email_type']; ?></td>
 									<td>
 										<a title="Edit" href="<?php echo ES_ADMINURL; ?>?page=es-compose&amp;ac=edit&amp;did=<?php echo $data['es_templ_id']; ?>"><?php echo __( 'Edit', ES_TDOMAIN ); ?></a> 
@@ -110,7 +107,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 							}
 						} else {
 							?><tr>
-								<td colspan="4" align="center"><?php echo __( 'No records available.', ES_TDOMAIN ); ?></td>
+								<td colspan="3" align="center"><?php echo __( 'No records available.', ES_TDOMAIN ); ?></td>
 							</tr><?php 
 						}
 					?>

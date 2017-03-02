@@ -5,12 +5,12 @@ class es_cls_sendmail {
 		switch($type) {
 			case 'group':
 				$subscribers = es_cls_dbquery::es_view_subscriber_bulk($idlist);
-				es_cls_sendmail::es_sendmail("optin", $template = 0, $subscribers, $action = "optin-group", "Instant Mail");
+				es_cls_sendmail::es_sendmail("optin", $template = 0, $subscribers, $action = "optin-group", "Immediately");
 				break;
 				
 			case 'single':
 				$subscribers = es_cls_dbquery::es_view_subscriber_search($search = "", $id);
-				es_cls_sendmail::es_sendmail("optin", $template = 0, $subscribers, $action = "optin-single", "Instant Mail");
+				es_cls_sendmail::es_sendmail("optin", $template = 0, $subscribers, $action = "optin-single", "Immediately");
 				break;
 		}
 		return true;
@@ -19,7 +19,7 @@ class es_cls_sendmail {
 	public static function es_prepare_welcome($id = 0) {
 		$subscribers = array();
 		$subscribers = es_cls_dbquery::es_view_subscriber_search("", $id);
-		es_cls_sendmail::es_sendmail("welcome", $template = 0, $subscribers, $action = "welcome", 0, "Instant Mail");
+		es_cls_sendmail::es_sendmail("welcome", $template = 0, $subscribers, $action = "welcome", 0, "Immediately");
 	}
 
 	public static function es_prepare_notification( $post_status, $original_post_status, $post_id ) {	
@@ -44,16 +44,16 @@ class es_cls_sendmail {
 				$template = $notification[0]["es_note_templ"];
 				$mailsenttype = $notification[0]["es_note_status"];
 				if($mailsenttype == "Enable") {
-					$mailsenttype = "Instant Mail";
+					$mailsenttype = "Immediately";
 				} elseif($mailsenttype == "Cron") {
-					$mailsenttype = "Cron Mail";
+					$mailsenttype = "Cron";
 				} else {
-					$mailsenttype = "Instant Mail";
+					$mailsenttype = "Immediately";
 				}
 				$subscribers = array();
 				$subscribers = es_cls_notification::es_notification_subscribers($notification);
 				if ( count($subscribers) > 0 ) {
-					es_cls_sendmail::es_sendmail("notification", $template, $subscribers, "notification", $post_id,  $mailsenttype);
+					es_cls_sendmail::es_sendmail( "notification", $template, $subscribers, "Post Notification", $post_id,  $mailsenttype );
 				}
 			}
 		}
@@ -65,7 +65,7 @@ class es_cls_sendmail {
 		$subscribers = array();
 		$subscribers = es_cls_dbquery::es_subscribers_data_in_group( $group );
 
-		es_cls_sendmail::es_sendmail( "newsletter", $template, $subscribers, "manual", 0, $mailsenttype );
+		es_cls_sendmail::es_sendmail( "newsletter", $template, $subscribers, "Newsletter", 0, $mailsenttype );
 	}
 
 	public static function es_prepare_send_cronmail($cronmailqueue = array(), $crondeliveryqueue = array()) {
@@ -184,7 +184,7 @@ class es_cls_sendmail {
 		}
 	}
 
-	public static function es_sendmail($type = "", $template = 0, $subscribers = array(), $action = "", $post_id = 0, $mailsenttype = "Instant Mail") {
+	public static function es_sendmail($type = "", $template = 0, $subscribers = array(), $action = "", $post_id = 0, $mailsenttype = "Immediately") {
 		$data = array();
 		$htmlmail = true;
 		$wpmail = true;
@@ -310,7 +310,7 @@ class es_cls_sendmail {
 
 				$content = str_replace('###POSTLINK-ONLY###', $post_link, $content);
 
-				if($post_link <> "") {
+				if($post_link != "") {
 					$post_link_with_title = "<a href='".$post_link."' target='_blank'>".$post_title."</a>";
 					$content = str_replace('###POSTLINK-WITHTITLE###', $post_link_with_title, $content);
 					
@@ -386,7 +386,7 @@ class es_cls_sendmail {
 						break;
 
 					case 'newsletter':
-						if($mailsenttype <> "Cron Mail") { 					// Cron mail not sending by this method
+						if($mailsenttype != "Cron") { 					// Cron mail not sending by this method
 							$unsublink = $settings['es_c_unsublink'];
 							$unsublink = str_replace("###DBID###", $subscriber["es_email_id"], $unsublink);
 							$unsublink = str_replace("###EMAIL###", $subscriber["es_email_mail"], $unsublink);
@@ -419,7 +419,7 @@ class es_cls_sendmail {
 						break;
 
 					case 'notification':  // notification mail to subscribers
-						if($mailsenttype <> "Cron Mail") { 					// Cron mail not sending by this method
+						if($mailsenttype != "Cron") { 					// Cron mail not sending by this method
 
 							$unsublink = $settings['es_c_unsublink'];				
 							$unsublink = str_replace("###DBID###", $subscriber["es_email_id"], $unsublink);
@@ -460,7 +460,7 @@ class es_cls_sendmail {
 							wp_mail($to, $subject, $content_send . $unsubtext . $viewstslink, $headers);
 						}
 					} else {
-						if($mailsenttype <> "Cron Mail") { 					// Cron mail not sending by this method
+						if($mailsenttype != "Cron") { 					// Cron mail not sending by this method
 							wp_mail($to, $subject, $content_send . $unsubtext . $viewstslink, $headers);
 						}
 					}
@@ -476,7 +476,7 @@ class es_cls_sendmail {
 							mail($to ,$subject, $content_send . $unsubtext . $viewstslink, $headers);
 						}
 					} else {	
-						if($mailsenttype <> "Cron Mail") { 					// Cron mail not sending by this method 
+						if($mailsenttype != "Cron") { 					// Cron mail not sending by this method 
 							mail($to ,$subject, $content_send . $unsubtext . $viewstslink, $headers);
 						}
 					}
@@ -493,15 +493,15 @@ class es_cls_sendmail {
 		if( $type == "newsletter" || $type == "notification" ) {
 			$count = $count - 1;
 			es_cls_sentmail::es_sentmail_ups($sendguid, $subject);
-			if($adminmail <> "") {
+			if($adminmail != "") {
 
 				$subject = get_option('es_c_sentreport_subject', 'nosubjectexists');
 				if ( $subject == "" || $subject == "nosubjectexists") {
 					$subject = es_cls_common::es_sent_report_subject();
 				}
 
-				if($mailsenttype == "Cron Mail") {
-					$subject = $subject . " - Cron mail scheduled";
+				if($mailsenttype == "Cron") {
+					$subject = $subject . " - Cron Email scheduled";
 				}
 
 				if($htmlmail) {

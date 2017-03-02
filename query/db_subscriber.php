@@ -10,7 +10,7 @@ class es_cls_dbquery {
 		$prefix = $wpdb->prefix;
 		$arrRes = array();
 		$sSql = "SELECT * FROM `".$prefix."es_emaillist` where es_email_mail <> '' ";
-		if($search <> "" && $search <> "ALL") {
+		if($search != "" && $search != "ALL") {
 			$letter = explode(',', $search);
 			$length = count($letter);
 			for ($i = 0; $i < $length; $i++) {
@@ -38,12 +38,12 @@ class es_cls_dbquery {
 
 		$prefix = $wpdb->prefix;
 		$view_subscribers_details = array();
-		$sSql = "SELECT * FROM `".$prefix."es_emaillist` WHERE es_email_mail <> '' ";
-		if($search_sts <> "") {
+		$sSql = "SELECT * FROM `".$prefix."es_emaillist` WHERE es_email_mail != '' ";
+		if($search_sts != "") {
 			$sSql = $sSql . " and es_email_status='".$search_sts."'";
 		}
 
-		if($search_group <> "" && $search_group <> "ALL") {
+		if($search_group != "" && $search_group != "ALL") {
 			$sSql = $sSql . ' and es_email_group="'.$search_group.'"';
 		}
 
@@ -109,10 +109,10 @@ class es_cls_dbquery {
 			return "invalid";
 		}
 
-		$es_subscriber_name = sanitize_text_field($data["es_email_name"]);
-		$es_subscriber_status = sanitize_text_field($data["es_email_status"]);
-		$es_subscriber_group = sanitize_text_field($data["es_email_group"]);
-		$es_subscriber_email = sanitize_email($data["es_email_mail"]);
+		$es_subscriber_name = sanitize_text_field(esc_attr($data["es_email_name"]));
+		$es_subscriber_status = sanitize_text_field(esc_attr($data["es_email_status"]));
+		$es_subscriber_group = sanitize_text_field(esc_attr($data["es_email_group"]));
+		$es_subscriber_email = sanitize_email(esc_attr($data["es_email_mail"]));
 
 		$CurrentDate = date('Y-m-d G:i:s');
 		if($action == "insert") {
@@ -141,7 +141,7 @@ class es_cls_dbquery {
 
 					$es_settings = es_cls_settings::es_setting_select();
 					$subscribers = array();
-					$subscribers = self::es_view_subscriber_one($es_subscriber_email);
+					$subscribers = self::es_view_subscriber_one($es_subscriber_email,$es_subscriber_group);
 
 					if( did_action( 'rainmaker_post_lead' ) >= 1 ) {
 						if ( (!empty($es_settings['es_c_optinoption'])) && ($es_settings['es_c_optinoption'] == 'Double Opt In') ) {
@@ -190,11 +190,11 @@ class es_cls_dbquery {
 		return $arrRes;
 	}
 
-	public static function es_view_subscriber_one($mail = "") {
+	public static function es_view_subscriber_one($mail = "", $group = "") {
 		global $wpdb;
 		$prefix = $wpdb->prefix;
 		$arrRes = array();
-		$sSql = $wpdb->prepare("SELECT * FROM `".$prefix."es_emaillist` where es_email_mail = %s", array($mail));
+		$sSql = "SELECT * FROM `".$prefix."es_emaillist` WHERE es_email_mail = '".$mail."' AND es_email_group = '".$group."'";
 		$arrRes = $wpdb->get_results($sSql, ARRAY_A);
 		return $arrRes;
 	}
@@ -270,10 +270,10 @@ class es_cls_dbquery {
 				return "ext";
 			} else {
 				$action = "";
-				$form['es_email_name'] = sanitize_text_field($data["es_email_name"]);
-				$form['es_email_mail'] = sanitize_email($data["es_email_mail"]);
-				$form['es_email_group'] = sanitize_text_field($data["es_email_group"]);
-				$form['es_email_status'] = sanitize_text_field($data["es_email_status"]);
+				$form['es_email_name'] = sanitize_text_field(esc_attr($data["es_email_name"]));
+				$form['es_email_mail'] = sanitize_email(esc_attr($data["es_email_mail"]));
+				$form['es_email_group'] = sanitize_text_field(esc_attr($data["es_email_group"]));
+				$form['es_email_status'] = sanitize_text_field(esc_attr($data["es_email_status"]));
 				$form['es_email_id'] = $arrRes[0]["es_email_id"];
 				$action = es_cls_dbquery::es_view_subscriber_ins($form, $action = "update");
 				return $action;

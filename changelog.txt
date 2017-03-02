@@ -4,6 +4,26 @@ Author		: Icegram
 Author URI	: http://www.icegram.com/
 License		: GPLv3
 
+********************************Version 3.2.7************************************************************
+
+* Fix: Special characters in the post category name was not saving while creating Post Notifications
+* Fix: Post Notification emails were not sent for post categories with special characters in the category name
+* Fix: Multiple confirmation emails were sent when a subscriber subscribed to more than one group
+* Fix: esc_attr when sanitizing input fields submitted via form
+* Update: Renamed a few terms in Compose & Reorts screen for better accessibility
+* Update: Text correction & improvements
+* Update: POT file
+* New: Translation for Swedish (sv_SE) language added (Thanks to Rune Svennelid)
+* New: Translation for Hungarian (hu_HU) language added (Thanks to Zsolt Edelényi)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
+* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Russian (ru_RU) language removed
+* Tweak: Don't show Database id of subscribers on Delivery Report screen
+
 ********************************Version 3.2.6************************************************************
 
 * New: WordPress 4.7.1 compatible
@@ -17,8 +37,8 @@ License		: GPLv3
 ********************************Version 3.2.5************************************************************
 
 * New: Added action 'es_message_head' for developers to insert custom CSS into subscribe and unsubscribe message
-* New: Translation for Catalan (ca) language added (Thanks to Jordi)
 * Fix: Exporting subscribers was giving 'Unexpected url submit has been detected' error
+* New: Translation for Catalan (ca) language added (Thanks to Jordi)
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Tomas & Martin)
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
@@ -32,19 +52,19 @@ License		: GPLv3
 * Fix: Single Opt In subscribers also showing Resend Confirmation link on Subscribers page
 * Fix: Incorrect documentation links
 * Update: Tested upto WordPress 4.7
-* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
 * Update: POT file
+* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
 * Tweak: Show only one notice while deleting subscribers
 
 ********************************Version 3.2.3************************************************************
 
 * New: New contributor name has been added
 * Update: Documentation links
+* Update: POT file
 * New: Translation for Lithuanian (lt_LT) language added (Thanks to Andrius)
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Update: POT file
 
 ********************************Version 3.2.2************************************************************
 
@@ -79,12 +99,12 @@ License		: GPLv3
 * Update: Show 100 entries of subscribers on one page of Delivery Report page
 * Update: Changed the confirmation text shown after subscriber successfully subscribes for Double Opt-In
 * Update: Made text correction & improvements in many places
-* Update: Updated POT file
 * Update: Removed A-Z & 0-9 listings from View Subscriber & Send Mail page
 * Update: Removed listing all subscribers emails on Send Mail page
 * Update: Removed showing Database Id on View Subscribers page
 * Update: Removed comments sync option from Sync Email page
 * Update: Removed unnecessary view-group.js, roles.js & settings.js files
+* Update: POT file
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
@@ -101,7 +121,7 @@ License		: GPLv3
 * Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
 * Fix: Made few strings translatable
 * Update: Text correction in few places
-* Update: Updated POT file
+* Update: POT file
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Russian (ru_RU) language updated (Thanks to Grishin Alexander)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
@@ -118,7 +138,7 @@ License		: GPLv3
 * Fix: Made few strings translatable
 * Fix: Incorrect text domain in few places
 * Update: Revised FAQ links in Help & Info page inside plugin
-* Update: Updated POT file
+* Update: POT file
 * Update: Translation for Russian (ru_RU) language updated (Thanks to Alexander)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUC)
 * Update: Text correction in few places
@@ -133,7 +153,7 @@ License		: GPLv3
 * Fix: Added missing charset to meta tag
 * Update: Moved javascripts to footer
 * Update: Translation for Serbian (sr_RS) language updated (Thanks to Ogi Djuraskovic)
-* Update: Updated POT file
+* Update: POT file
 
 ********************************Version 3.1.2************************************************************
 
@@ -144,7 +164,7 @@ License		: GPLv3
 * Fix: Can't edit settings in admin panel if SSL is enabled
 * Update: Revised the FAQ's in Help & Info page inside plugin
 * Update: Text correction in few places
-* Update: Updated POT file
+* Update: POT file
 * Tweak: Do not allow admin to edit Subscribe, Unsubscribe link in admin settings
 
 ********************************Version 3.1.1************************************************************
@@ -154,7 +174,7 @@ License		: GPLv3
 * Fix: Warnings in console on submitting subscription form in Chrome
 * Update: Revised Help & Info page inside plugin
 * Update: Added translation for missing texts
-* Update: Updated POT file
+* Update: POT file
 * Tweak: Minor tweaks
 
 ********************************Version 3.1************************************************************

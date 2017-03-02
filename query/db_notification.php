@@ -74,7 +74,7 @@ class es_cls_notification {
 						} else {
 							$sSql = $sSql . " or";
 						}
-						$sSql = $sSql . " es_note_cat LIKE '%##" . htmlspecialchars_decode($category[$i]->cat_name). "##%'";
+						$sSql = $sSql . " es_note_cat LIKE '%##" . addslashes(htmlspecialchars_decode($category[$i]->cat_name)). "##%'";	// alternative addslashes(htmlspecialchars_decode(text)) = mysqli_real_escape_string but not working all the time
 						if($i == ($totcategory-1)) {
 							$sSql = $sSql . ")";
 						}

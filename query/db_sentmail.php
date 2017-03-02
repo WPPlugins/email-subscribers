@@ -57,7 +57,7 @@ class es_cls_sentmail {
 		$prefix = $wpdb->prefix;
 		$currentdate = date('Y-m-d G:i:s'); 
 		
-		if($mailsenttype == "Instant Mail") {
+		if($mailsenttype == "Immediately") {
 			$es_sent_status = "Sent";
 		} else {
 			$es_sent_status = "In Queue";
@@ -86,7 +86,7 @@ class es_cls_sentmail {
 		global $wpdb;
 		$prefix = $wpdb->prefix;
 		$arrRes = array();
-		$sSql = "SELECT * FROM `".$prefix."es_sentdetails` where es_sent_type='Cron Mail' and es_sent_status='In Queue'";
+		$sSql = "SELECT * FROM `".$prefix."es_sentdetails` where es_sent_type='Cron' and es_sent_status='In Queue'";
 		$sSql = $sSql . " order by es_sent_id limit 0, 1";
 		$arrRes = $wpdb->get_results($sSql, ARRAY_A);
 		return $arrRes;

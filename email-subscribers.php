@@ -2,12 +2,12 @@
 /**
  * Plugin Name: Email Subscribers & Newsletters
  * Plugin URI: http://www.icegram.com/
- * Description: Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
- * Version: 3.2.6
+ * Description: Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it is published.
+ * Version: 3.2.7
  * Author: Icegram
  * Author URI: http://www.icegram.com/
  * Requires at least: 3.4
- * Tested up to: 4.7.1
+ * Tested up to: 4.7.2
  * Text Domain: email-subscribers
  * Domain Path: /languages/
  * License: GPLv3
@@ -27,7 +27,7 @@ add_action( 'wp_enqueue_scripts', array( 'es_cls_registerhook', 'es_load_widget_
 add_action( 'widgets_init', array( 'es_cls_registerhook', 'es_widget_loading' ) );
 
 // Action to Upgrade Email Subscribers database
-add_action( 'admin_init', array( 'es_cls_registerhook', 'sa_email_subscribers_db_update' ) );
+add_action( 'init', array( 'es_cls_registerhook', 'sa_email_subscribers_db_update' ) );
 
 // Admin Notices
 add_action( 'admin_notices', array( 'es_cls_registerhook', 'es_add_admin_notices' ) );

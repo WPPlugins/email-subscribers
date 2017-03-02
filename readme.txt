@@ -4,8 +4,8 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
-Tested up to: 4.7.1
-Stable tag: 3.2.6
+Tested up to: 4.7.2
+Stable tag: 3.2.7
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -122,7 +122,7 @@ Don’t believe it? Have a look at the review section. The support guys are frie
 
 **Use Email Subscribers with it's Free Addon - Email Subscribers - Group Selector**
 
-Use Email Subscribers with it's free Addon - [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-subscribers-advanced-form/). It will extend Email Subscribers Form functionality by providing an grouping option right next to the form. The user can then subscribe to whichever group most appeals to him. 
+[Email Subscribers - Group Selector](https://wordpress.org/plugins/email-subscribers-advanced-form/) will extend Email Subscribers Form functionality by providing an grouping option right next to the form. The user can then subscribe to whichever group most appeals to him. 
 
 For example: Subscribe either to pop music or to rock music.
 
@@ -140,20 +140,19 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 
 **Translations inside plugin**
 
-* Czech (cs_CZ) - Martin
+* Catalan (ca) - Jordi Jorda
+* Czech (cs_CZ) - Martin & Tomas
 * Spanish (es_ES) - David Bravo (bohemme)
-* Dutch (nl_NL) - John van Halderen, Paul't Hoen
-* Polish (pl_PL) - Witold
-* Russian (ru_RU) - Grishin Alexander
-* Serbian (sr_RS) - Ogi Djuraskovic
-* Turkish (tr_TR) - [Erkan ORUÇ](http://designerkan.com/)
 * French (fr_FR) - [Serge](https://profiles.wordpress.org/kalyx)
+* Hungarian (hu_HU) - Zsolt Edelényi
 * Lithuanian (lt_LT) - Andrius
-* Catalan (ca) - Jordi
+* Polish (pl_PL) - Witold
+* Swedish (sv_SE) - Rune Svennelid
+* Turkish (tr_TR) - [Erkan ORUÇ](http://designerkan.com/)
 
 **Translations on [translate.wordpress.org](https://translate.wordpress.org/)**
 
-* Czech - Tomas , Martin ([(cs_CZ)](https://translate.wordpress.org/locale/cs/default/wp-plugins/email-subscribers))
+* Czech - Martin & Tomas ([(cs_CZ)](https://translate.wordpress.org/locale/cs/default/wp-plugins/email-subscribers))
 * Italian - [daepa](https://profiles.wordpress.org/daepa/) ([it_IT](https://translate.wordpress.org/locale/it/default/wp-plugins/email-subscribers))
 * Lithuanian - [kubandrius](https://profiles.wordpress.org/kubandrius/) ([lt_LT](https://translate.wordpress.org/locale/lt/default/wp-plugins/email-subscribers))
 
@@ -308,6 +307,26 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 == Changelog ==
 
+= 3.2.7 (02.03.2017) = 
+
+* Fix: Special characters in the post category name was not saving while creating Post Notifications
+* Fix: Post Notification emails were not sent for post categories with special characters in the category name
+* Fix: Multiple confirmation emails were sent when a subscriber subscribed to more than one group
+* Fix: esc_attr when sanitizing input fields submitted via form
+* Update: Renamed a few terms in Compose & Reorts screen for better accessibility
+* Update: Text correction & improvements
+* Update: POT file
+* New: Translation for Swedish (sv_SE) language added (Thanks to Rune Svennelid)
+* New: Translation for Hungarian (hu_HU) language added (Thanks to Zsolt Edelényi)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
+* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Russian (ru_RU) language removed
+* Tweak: Don't show Database id of subscribers on Delivery Report screen
+
 = 3.2.6 (18.01.2017) =
 
 * New: WordPress 4.7.1 compatible
@@ -321,8 +340,8 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 = 3.2.5 (05.01.2017) =
 
 * New: Added action 'es_message_head' for developers to insert custom CSS into subscribe and unsubscribe message
-* New: Translation for Catalan (ca) language added (Thanks to Jordi)
 * Fix: Exporting subscribers was giving 'Unexpected url submit has been detected' error
+* New: Translation for Catalan (ca) language added (Thanks to Jordi)
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Tomas & Martin)
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
@@ -336,19 +355,19 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Single Opt In subscribers also showing Resend Confirmation link on Subscribers page
 * Fix: Incorrect documentation links
 * Update: Tested upto WordPress 4.7
-* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
 * Update: POT file
+* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
 * Tweak: Show only one notice while deleting subscribers
 
 = 3.2.3 (27.10.2016) =
 
 * New: New contributor name has been added
 * Update: Documentation links
+* Update: POT file
 * New: Translation for Lithuanian (lt_LT) language added (Thanks to Andrius)
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Update: POT file
 
 = 3.2.2 (06.10.2016) =
 
@@ -383,12 +402,12 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Update: Show 100 entries of subscribers on one page of Delivery Report page
 * Update: Changed the confirmation text shown after subscriber successfully subscribes for Double Opt-In
 * Update: Made text correction & improvements in many places
-* Update: Updated POT file
 * Update: Removed A-Z & 0-9 listings from View Subscriber & Send Mail page
 * Update: Removed listing all subscribers emails on Send Mail page
 * Update: Removed showing Database Id on View Subscribers page
 * Update: Removed comments sync option from Sync Email page
 * Update: Removed unnecessary view-group.js, roles.js & settings.js files
+* Update: POT file
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
@@ -405,7 +424,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
 * Fix: Made few strings translatable
 * Update: Text correction in few places
-* Update: Updated POT file
+* Update: POT file
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Russian (ru_RU) language updated (Thanks to Grishin Alexander)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
@@ -422,7 +441,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Made few strings translatable
 * Fix: Incorrect text domain in few places
 * Update: Revised FAQ links in Help & Info page inside plugin
-* Update: Updated POT file
+* Update: POT file
 * Update: Translation for Russian (ru_RU) language updated (Thanks to Alexander)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUC)
 * Update: Text correction in few places
@@ -437,7 +456,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Added missing charset to meta tag
 * Update: Moved javascripts to footer
 * Update: Translation for Serbian (sr_RS) language updated (Thanks to Ogi Djuraskovic)
-* Update: Updated POT file
+* Update: POT file
 
 = 3.1.2 (22.03.2016) =
 
@@ -448,7 +467,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Can't edit settings in admin panel if SSL is enabled
 * Update: Revised the FAQ's in Help & Info page inside plugin
 * Update: Text correction in few places
-* Update: Updated POT file
+* Update: POT file
 * Tweak: Do not allow admin to edit Subscribe, Unsubscribe link in admin settings
 
 = 3.1.1 (08.03.2016) =
@@ -458,8 +477,8 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Warnings in console on submitting subscription form in Chrome
 * Update: Revised Help & Info page inside plugin
 * Update: Added translation for missing texts
-* Update: Updated POT file
-* Tweaks: Minor tweaks
+* Update: POT file
+* Tweak: Minor tweaks
 
 = 3.1 (09.02.2016) =
 
@@ -469,129 +488,34 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 = 3.0.1 (16.12.2015) =
 
-* New contributor name has been added successfully.
+* New contributor name has been added successfully
 
-= 3.0 =
+= Earlier Versions =
 
-* Tested upto 4.4
-
-= 2.9.2 =
-
-* Add-on plugin available for advanced subscribers form (Users can select interested group in subscribers form).
-* Polish language file added in the language directory.
-* Text Domain slug has been added for Language Packs.
-
-= 2.9.1 =
-
-* Fixed cross-site scripting vulnerabilities and a potential SQL injection.
-
-= 2.9 =
-
-* Tested upto 4.3
-* Option available to add same email address to multiple group name
-* Cron Mail option added. With this option you can schedule cron jobs for newsletter and notification emails. Using this cron option you can schedule mail (example 100 mails per hour)
-* Group Name added in the export list.
-* Mail Type option has been added in the Send Mail admin page. With this option you can add the mails into cron job or you can send the mail immediately.
-* Notification Status option has been added in the notification setup page. With this option you can add notification mails into cron job or you can send the mail immediately when new post is published.
-* Group name filter has been added in the subscriber admin page.
-
-= 2.8 =
-
-* Tested upto 4.2
-* Fixed warning message bug on Roles page
-* Sync Email option has been added in the subscribers admin page. with this option all newly registered email address will be synced automatically into the plugin subscribers group.
-
-= 2.7 =
-
-* Up to plugin version 2.6 only administrator level users can manage this plugin in dashboard. From this version I have introduced new feature  called Roles. The user role can be selected using this Roles Menu. For example, If you want to give Send Email feature to Editor. Go to plugin Roles menu using administrator login and select Editor role to Send Email Menu, So that your Editor level user can access plugin Send Email menu to publish newsletter emails.
-
-= 2.6 =
-
-* Added new option in the Email Import page to select Email Status and Email Group. with this option you can select (or create) group name and emails status when you import the email address.
-
-= 2.5 =
-
-* Now plugin supports custom post type. i.e. With this plugin, you can able to send automatic newsletter/notification emails when you publish custom posts.
-
-= 2.4 =
-
-* Tested upto 4.1
-* Fixed special character bug on Sender of Notification FROM email name.
-
-= 2.3 =
-
-* This warning issue has been fixed (Warning: call_user_func_array() expects parameter 1 to be a valid callback, function 'es_admin_option' not found or invalid function name)
-
-= 2.2 =
-
-* Warning message issue has been fix on notification mails. previously $post object was submitted to notification mail method without filtering post_id.
-* Added new keywords ###POSTLINK-ONLY###, ###POSTLINK-WITHTITLE### for notification mail content.
-	###POSTLINK-ONLY### 		- Use this key word to add post link in the mail content (Post link cannot be clickable)
-	###POSTLINK-WITHTITLE### 	- Use this key word to display post link with title (Clickable post title)
-	###POSTLINK### 				- Use this key word to display clickable post link.
-
-= 2.1 =
-
-* In view subscribers admin page, Filter option and paging moved to the top right corner (Previous version it was in bottom).
-* Plugin tested for multisite installation blogs.
-
-= 2.0 =
-
-* Tested up to WordPress 4.0
-* In view subscribers admin page, new option added to filter the email address based on status.
-* Paging option added on view subscribers admin page. In default it will show only first 200 emails, you have drop down box to navigate another page (i.e. 201 to 400 emails etc..).
-* Warning message fix on email address import page (i.e Strict standards: Only variables should be passed by reference)	- Fixed
-
-= 1.9 =
-
-* New option added in admin setting page to update Sent Mail Report  Subject/Content. For each newsletter mail and notification mail, plugin will send one report mail to admin with default content. Now with this option, admin can update that default mail content.
-
-= 1.8 =
-
-* Bug fixed on Double Opt-In welcome mail check (Previously it was not checking admin setting for welcome mail).
-* Tested up to WordPress 3.9.2
-
-= 1.7 =
-
-* Bug fixed on individual subscriber delete option.
-* Bug fixed on individual subscriber resend confirmation mail option.
-
-= 1.6 =
-
-* Bug fix on Send Mail/Notification warning message (i.e Call to undefined method issue has been fixed)
-* Call to undefined method es_cls_common::es_sent_report_plain() 	- Fixed
-* Call to undefined method es_cls_common::es_sent_report_html() 	- Fixed
-
-= 1.5 =
-
-* Bug fix on admin notification email for new subscribers.
-
-= 1.4 =
-
-* Scheduled published posts issue has been fixed (From this version onwards, Notification emails will be triggered for scheduled posts)
-* Bulk update option for subscribers group in admin view subscribers page.
-
-= 1.3 =
-
-* Fixed small error on mail compose page.
-* Added check for Already Confirmed emails. This is to prevent user clicking optin email link multiple time.
-
-= 1.2 =
-
-* Widget translation issue has been fixed
-* PHP warning message from Subscribers Export page has been removed.
-
-= 1.1 =
-
-* Subscriber admin page, Check ALL & Uncheck All bug fixed.
-* Updated Help documents.
-
-= 1.0 =
-
-* First version
+For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file
 
 == Upgrade Notice ==
 
+= 3.2.7 (02.03.2017) = 
+
+* Fix: Special characters in the post category name was not saving while creating Post Notifications
+* Fix: Post Notification emails were not sent for post categories with special characters in the category name
+* Fix: Multiple confirmation emails were sent when a subscriber subscribed to more than one group
+* Fix: esc_attr when sanitizing input fields submitted via form
+* Update: Renamed a few terms in Compose & Reorts screen for better accessibility
+* Update: Text correction & improvements
+* Update: POT file
+* New: Translation for Swedish (sv_SE) language added (Thanks to Rune Svennelid)
+* New: Translation for Hungarian (hu_HU) language added (Thanks to Zsolt Edelényi)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
+* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Russian (ru_RU) language removed
+* Tweak: Don't show Database id of subscribers on Delivery Report screen
+
 = 3.2.6 (18.01.2017) =
 
 * New: WordPress 4.7.1 compatible
@@ -605,8 +529,8 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 = 3.2.5 (05.01.2017) =
 
 * New: Added action 'es_message_head' for developers to insert custom CSS into subscribe and unsubscribe message
-* New: Translation for Catalan (ca) language added (Thanks to Jordi)
 * Fix: Exporting subscribers was giving 'Unexpected url submit has been detected' error
+* New: Translation for Catalan (ca) language added (Thanks to Jordi)
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Tomas & Martin)
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
@@ -620,19 +544,19 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Single Opt In subscribers also showing Resend Confirmation link on Subscribers page
 * Fix: Incorrect documentation links
 * Update: Tested upto WordPress 4.7
-* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
 * Update: POT file
+* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
 * Tweak: Show only one notice while deleting subscribers
 
 = 3.2.3 (27.10.2016) =
 
 * New: New contributor name has been added
 * Update: Documentation links
+* Update: POT file
 * New: Translation for Lithuanian (lt_LT) language added (Thanks to Andrius)
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Update: POT file
 
 = 3.2.2 (06.10.2016) =
 
@@ -667,12 +591,12 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Update: Show 100 entries of subscribers on one page of Delivery Report page
 * Update: Changed the confirmation text shown after subscriber successfully subscribes for Double Opt-In
 * Update: Made text correction & improvements in many places
-* Update: Updated POT file
 * Update: Removed A-Z & 0-9 listings from View Subscriber & Send Mail page
 * Update: Removed listing all subscribers emails on Send Mail page
 * Update: Removed showing Database Id on View Subscribers page
 * Update: Removed comments sync option from Sync Email page
 * Update: Removed unnecessary view-group.js, roles.js & settings.js files
+* Update: POT file
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
@@ -689,7 +613,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
 * Fix: Made few strings translatable
 * Update: Text correction in few places
-* Update: Updated POT file
+* Update: POT file
 * Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
 * Update: Translation for Russian (ru_RU) language updated (Thanks to Grishin Alexander)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
@@ -706,7 +630,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Made few strings translatable
 * Fix: Incorrect text domain in few places
 * Update: Revised FAQ links in Help & Info page inside plugin
-* Update: Updated POT file
+* Update: POT file
 * Update: Translation for Russian (ru_RU) language updated (Thanks to Alexander)
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUC)
 * Update: Text correction in few places
@@ -721,7 +645,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Added missing charset to meta tag
 * Update: Moved javascripts to footer
 * Update: Translation for Serbian (sr_RS) language updated (Thanks to Ogi Djuraskovic)
-* Update: Updated POT file
+* Update: POT file
 
 = 3.1.2 (22.03.2016) =
 
@@ -732,7 +656,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Can't edit settings in admin panel if SSL is enabled
 * Update: Revised the FAQ's in Help & Info page inside plugin
 * Update: Text correction in few places
-* Update: Updated POT file
+* Update: POT file
 * Tweak: Do not allow admin to edit Subscribe, Unsubscribe link in admin settings
 
 = 3.1.1 (08.03.2016) =
@@ -742,8 +666,8 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Fix: Warnings in console on submitting subscription form in Chrome
 * Update: Revised Help & Info page inside plugin
 * Update: Added translation for missing texts
-* Update: Updated POT file
-* Tweaks: Minor tweaks
+* Update: POT file
+* Tweak: Minor tweaks
 
 = 3.1 (09.02.2016) =
 
@@ -753,123 +677,8 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 = 3.0.1 (16.12.2015) =
 
-* New contributor name has been added successfully.
+* New contributor name has been added successfully
 
-= 3.0 =
+= Earlier Versions =
 
-* Tested upto 4.4
-
-= 2.9.2 =
-
-* Add-on plugin available for advanced subscribers form (Users can select interested group in subscribers form).
-* Polish language file added in the language directory.
-* Text Domain slug has been added for Language Packs.
-
-= 2.9.1 =
-
-* Fixed cross-site scripting vulnerabilities and a potential SQL injection.
-
-= 2.9 =
-
-* Tested upto 4.3
-* Option available to add same email address to multiple group name
-* Cron Mail option added. With this option you can schedule cron jobs for newsletter and notification emails. Using this cron option you can schedule mail (example 100 mails per hour)
-* Group Name added in the export list.
-* Mail Type option has been added in the Send Mail admin page. With this option you can add the mails into cron job or you can send the mail immediately.
-* Notification Status option has been added in the notification setup page. With this option you can add notification mails into cron job or you can send the mail immediately when new post is published.
-* Group name filter has been added in the subscriber admin page.
-
-= 2.8 =
-
-* Tested upto 4.2
-* Fixed warning message bug on Roles page
-* Sync Email option has been added in the subscribers admin page. with this option all newly registered email address will be synced automatically into the plugin subscribers group.
-
-= 2.7 =
-
-* Up to plugin version 2.6 only administrator level users can manage this plugin in dashboard. From this version I have introduced new feature  called Roles. The user role can be selected using this Roles Menu. For example, If you want to give Send Email feature to Editor. Go to plugin Roles menu using administrator login and select Editor role to Send Email Menu, So that your Editor level user can access plugin Send Email menu to publish newsletter emails.
-
-= 2.6 =
-
-* Added new option in the Email Import page to select Email Status and Email Group. with this option you can select (or create) group name and emails status when you import the email address.
-
-= 2.5 =
-
-* Now plugin supports custom post type. i.e. With this plugin, you can able to send automatic newsletter/notification emails when you publish custom posts.
-
-= 2.4 =
-
-* Tested upto 4.1
-* Fixed special character bug on Sender of Notification FROM email name.
-
-= 2.3 =
-
-* This warning issue has been fixed (Warning: call_user_func_array() expects parameter 1 to be a valid callback, function 'es_admin_option' not found or invalid function name)
-
-= 2.2 =
-
-* Warning message issue has been fix on notification mails. previously $post object was submitted to notification mail method without filtering post_id.
-* Added new keywords ###POSTLINK-ONLY###, ###POSTLINK-WITHTITLE### for notification mail content.
-	###POSTLINK-ONLY### 		- Use this key word to add post link in the mail content (Post link cannot be clickable)
-	###POSTLINK-WITHTITLE### 	- Use this key word to display post link with title (Clickable post title)
-	###POSTLINK### 				- Use this key word to display clickable post link.
-
-= 2.1 =
-
-* In view subscribers admin page, Filter option and paging moved to the top right corner (Previous version it was in bottom).
-* Plugin tested for multisite installation blogs.
-
-= 2.0 =
-
-* Tested up to WordPress 4.0
-* In view subscribers admin page, new option added to filter the email address based on status.
-* Paging option added on view subscribers admin page. In default it will show only first 200 emails, you have drop down box to navigate another page (i.e. 201 to 400 emails etc..).
-* Warning message fix on email address import page (i.e Strict standards: Only variables should be passed by reference)	- Fixed
-
-= 1.9 =
-
-* New option added in admin setting page to update Sent Mail Report  Subject/Content. For each newsletter mail and notification mail, plugin will send one report mail to admin with default content. Now with this option, admin can update that default mail content.
-
-= 1.8 =
-
-* Bug fixed on Double Opt-In welcome mail check (Previously it was not checking admin setting for welcome mail).
-* Tested up to WordPress 3.9.2
-
-= 1.7 =
-
-* Bug fixed on individual subscriber delete option.
-* Bug fixed on individual subscriber resend confirmation mail option.
-
-= 1.6 =
-
-* Bug fix on Send Mail/Notification warning message (i.e Call to undefined method issue has been fixed)
-* Call to undefined method es_cls_common::es_sent_report_plain() 	- Fixed
-* Call to undefined method es_cls_common::es_sent_report_html() 	- Fixed
-
-= 1.5 =
-
-* Bug fix on admin notification email for new subscribers.
-
-= 1.4 =
-
-* Scheduled published posts issue has been fixed (From this version onwards, Notification emails will be triggered for scheduled posts)
-* Bulk update option for subscribers group in admin view subscribers page.
-
-= 1.3 =
-
-* Fixed small error on mail compose page.
-* Added check for Already Confirmed emails. This is to prevent user clicking optin email link multiple time.
-
-= 1.2 =
-
-* Widget translation issue has been fixed
-* PHP warning message from Subscribers Export page has been removed.
-
-= 1.1 =
-
-* Subscriber admin page, Check ALL & Uncheck All bug fixed.
-* Updated Help documents.
-
-= 1.0 =
-
-* First version
+For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file

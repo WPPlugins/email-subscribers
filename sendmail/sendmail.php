@@ -109,7 +109,7 @@ if ($es_error_found == TRUE && isset($es_errors[0]) == TRUE) {
 							<option value=''><?php echo __( 'Select', ES_TDOMAIN ); ?></option>
 							<?php
 								$subject = array();
-								$subject = es_cls_compose::es_template_select_type($type = "Static Template");
+								$subject = es_cls_compose::es_template_select_type($type = "Newsletter");
 								$thisselected = "";
 								if(count($subject) > 0) {
 									$i = 1;
@@ -134,8 +134,8 @@ if ($es_error_found == TRUE && isset($es_errors[0]) == TRUE) {
 					<td>
 						<select name="es_sent_type" id="es_sent_type">
 							<option value=''><?php echo __( 'Select', ES_TDOMAIN ); ?></option>
-							<option value='Instant Mail' <?php if($es_sent_type == 'Instant Mail') { echo "selected='selected'" ; } ?>><?php echo __( 'Send mail immediately', ES_TDOMAIN ); ?></option>
-							<option value='Cron Mail' <?php if($es_sent_type == 'Cron Mail') { echo "selected='selected'" ; } ?>><?php echo __( 'Send mail via cron job', ES_TDOMAIN ); ?></option>
+							<option value='Immediately' <?php if($es_sent_type == 'Immediately') { echo "selected='selected'" ; } ?>><?php echo __( 'Send email immediately', ES_TDOMAIN ); ?></option>
+							<option value='Cron' <?php if($es_sent_type == 'Cron') { echo "selected='selected'" ; } ?>><?php echo __( 'Send email via cron job', ES_TDOMAIN ); ?></option>
 						</select>
 					</td>
 				</tr>
@@ -178,7 +178,7 @@ if ($es_error_found == TRUE && isset($es_errors[0]) == TRUE) {
 							} else {
 								echo sprintf(__( 'Recipients : %s', ES_TDOMAIN ), $subscribers_count );
 							}
-							if( $subscribers_count > '100' && $es_sent_type == 'Instant Mail' ) {
+							if( $subscribers_count > '100' && $es_sent_type == 'Immediately' ) {
 								echo __( '<br><br><strong>Your Recipients count is above 100.<br>We strongly recommend that you change above Mail Type to Cron and Send Mail via Cron Job.</strong><br>Click on Help for more information.', ES_TDOMAIN );
 							}
 						?>

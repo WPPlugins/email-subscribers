@@ -2,13 +2,13 @@
 # This file is distributed under the same license as the Email Subscribers & Newsletters package.
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.2.6\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.2.7\n"
 "Report-Msgid-Bugs-To: http://www.storeapps.org/support/contact-us/\n"
-"POT-Creation-Date: 2017-01-18 05:36:03+00:00\n"
+"POT-Creation-Date: 2017-03-02 12:49:44+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: Wed, 18 Jan 2017 11:06:03 +0530\n"
+"PO-Revision-Date: Thu, 02 Mar 2017 18:19:44 +0530\n"
 "Last-Translator: Ratnakar Dubey <ratnakar.dubey@storeapps.org>\n"
 "Language-Team: StoreApps <support@storeapps.org>\n"
 
@@ -37,7 +37,7 @@ msgid "<span style=\"color:#999900;\">Nodata</span>"
 msgstr ""
 
 #: classes/es-common.php:26
-msgid "<span style=\"color:#FF0000\">Disable</span>"
+msgid "<span style=\"color:#FF0000\">Disabled</span>"
 msgstr ""
 
 #: classes/es-common.php:29
@@ -49,24 +49,24 @@ msgid "<span style=\"color:#00FF00;font-weight:bold;\">Sent</span>"
 msgstr ""
 
 #: classes/es-common.php:35
-msgid "<span style=\"color:#ffd700;font-weight:bold;\">Cron Mail</span>"
+msgid "<span style=\"color:#20b2aa;font-weight:bold;\">via Cron</span>"
 msgstr ""
 
 #: classes/es-common.php:38
-msgid "<span style=\"color:#993399;\">Instant Mail</span>"
+msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr ""
 
-#: classes/es-loadwidget.php:24 classes/es-register.php:499
+#: classes/es-loadwidget.php:24 classes/es-register.php:547
 #: subscribers/view-subscriber-show.php:353
 #: subscribers/view-subscriber-show.php:367
 msgid "Name"
 msgstr ""
 
-#: classes/es-loadwidget.php:29 classes/es-register.php:504
+#: classes/es-loadwidget.php:29 classes/es-register.php:552
 msgid "Email *"
 msgstr ""
 
-#: classes/es-loadwidget.php:34 classes/es-register.php:509
+#: classes/es-loadwidget.php:34 classes/es-register.php:557
 msgid "Subscribe"
 msgstr ""
 
@@ -380,37 +380,37 @@ msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request."
 msgstr ""
 
-#: classes/es-register.php:408
+#: classes/es-register.php:456
 msgid ""
 "Email Subscribers recommends free plugin <b>Rainmaker</b> to collect leads "
 "instantly"
 msgstr ""
 
-#: classes/es-register.php:409
+#: classes/es-register.php:457
 msgid "Yes, I want this"
 msgstr ""
 
-#: classes/es-register.php:409
+#: classes/es-register.php:457
 msgid "No, I don't want it"
 msgstr ""
 
-#: classes/es-register.php:544
+#: classes/es-register.php:592
 msgid "Widget Title"
 msgstr ""
 
-#: classes/es-register.php:548
+#: classes/es-register.php:596
 msgid "Display Name Field"
 msgstr ""
 
-#: classes/es-register.php:555
+#: classes/es-register.php:603
 msgid "Short Description"
 msgstr ""
 
-#: classes/es-register.php:557
+#: classes/es-register.php:605
 msgid "Short description about your subscription form."
 msgstr ""
 
-#: classes/es-register.php:560
+#: classes/es-register.php:608
 msgid "Subscriber Group"
 msgstr ""
 
@@ -443,19 +443,19 @@ msgid "Help"
 msgstr ""
 
 #: compose/compose-add.php:77 compose/compose-edit.php:88
-msgid "Select your Mail Type"
+msgid "Select your Mail Template"
 msgstr ""
 
 #: compose/compose-add.php:79 compose/compose-edit.php:90
-msgid "Static Template (For Newsletter Emails)"
+msgid "Newsletter"
 msgstr ""
 
 #: compose/compose-add.php:80 compose/compose-edit.php:91
-msgid "Dynamic Template (For Post Notification Emails)"
+msgid "Post Notification"
 msgstr ""
 
 #: compose/compose-add.php:84 compose/compose-edit.php:95
-msgid "Enter Mail Subject"
+msgid "Enter your Email Subject"
 msgstr ""
 
 #: compose/compose-add.php:86 compose/compose-edit.php:97
@@ -463,7 +463,7 @@ msgid "Keyword: ###POSTTITLE###"
 msgstr ""
 
 #: compose/compose-add.php:88 compose/compose-edit.php:99
-msgid "Enter Content for your Mail"
+msgid "Enter Content for your Email"
 msgstr ""
 
 #: compose/compose-add.php:92 compose/compose-edit.php:103
@@ -478,8 +478,7 @@ msgid "Available Keywords"
 msgstr ""
 
 #: compose/compose-add.php:96 compose/compose-edit.php:107
-#: compose/compose-show.php:77 compose/compose-show.php:85
-#: sentmail/deliverreport-show.php:73 sentmail/deliverreport-show.php:85
+#: sentmail/deliverreport-show.php:72 sentmail/deliverreport-show.php:83
 #: sentmail/sentmail-show.php:112 sentmail/sentmail-show.php:125
 #: subscribers/view-subscriber-show.php:354
 #: subscribers/view-subscriber-show.php:368
@@ -495,8 +494,8 @@ msgid "Please select your mail status"
 msgstr ""
 
 #: compose/compose-add.php:104 compose/compose-edit.php:116
-#: cron/cron-add.php:119 notification/notification-add.php:251
-#: notification/notification-edit.php:291 roles/roles-add.php:206
+#: cron/cron-add.php:119 notification/notification-add.php:252
+#: notification/notification-edit.php:289 roles/roles-add.php:206
 #: subscribers/view-subscriber-edit.php:190
 msgid "Save"
 msgstr ""
@@ -527,8 +526,8 @@ msgstr ""
 msgid "Preview Mail"
 msgstr ""
 
-#: compose/compose-preview.php:39 compose/compose-show.php:103
-#: notification/notification-show.php:96
+#: compose/compose-preview.php:39 compose/compose-show.php:100
+#: notification/notification-show.php:99
 #: subscribers/view-subscriber-show.php:398
 msgid "Edit"
 msgstr ""
@@ -543,33 +542,32 @@ msgstr ""
 msgid "Selected record deleted."
 msgstr ""
 
-#: compose/compose-show.php:76 compose/compose-show.php:84
-msgid "Email subject"
+#: compose/compose-show.php:76 compose/compose-show.php:83
+#: notification/notification-show.php:67 notification/notification-show.php:75
+msgid "Email Subject"
 msgstr ""
 
-#: compose/compose-show.php:78 compose/compose-show.php:86
-#: sentmail/deliverreport-show.php:74 sentmail/deliverreport-show.php:86
-#: sentmail/sentmail-show.php:113 sentmail/sentmail-show.php:126
-msgid "Type"
+#: compose/compose-show.php:77 compose/compose-show.php:84
+msgid "Email Template"
 msgstr ""
 
-#: compose/compose-show.php:79 compose/compose-show.php:87
+#: compose/compose-show.php:78 compose/compose-show.php:85
 msgid "Actions"
 msgstr ""
 
-#: compose/compose-show.php:104 notification/notification-show.php:99
+#: compose/compose-show.php:101 notification/notification-show.php:102
 #: subscribers/view-subscriber-show.php:277
 #: subscribers/view-subscriber-show.php:403
 msgid "Delete"
 msgstr ""
 
-#: compose/compose-show.php:105 sentmail/sentmail-show.php:110
+#: compose/compose-show.php:102 sentmail/sentmail-show.php:110
 #: sentmail/sentmail-show.php:123
 msgid "Preview"
 msgstr ""
 
-#: compose/compose-show.php:113 notification/notification-show.php:139
-#: sentmail/deliverreport-show.php:113 sentmail/sentmail-show.php:166
+#: compose/compose-show.php:110 notification/notification-show.php:142
+#: sentmail/deliverreport-show.php:110 sentmail/sentmail-show.php:166
 #: subscribers/view-subscriber-show.php:426
 msgid "No records available."
 msgstr ""
@@ -817,7 +815,7 @@ msgstr ""
 
 #: notification/notification-add.php:141
 #: notification/notification-edit.php:161
-msgid "Select Notification Mail Subject"
+msgid "Select Notification Email Subject"
 msgstr ""
 
 #: notification/notification-add.php:142
@@ -830,49 +828,51 @@ msgstr ""
 msgid "Select Post Categories"
 msgstr ""
 
-#: notification/notification-add.php:193
+#: notification/notification-add.php:194
 #: notification/notification-edit.php:224
 msgid "Check All"
 msgstr ""
 
-#: notification/notification-add.php:194
+#: notification/notification-add.php:195
 #: notification/notification-edit.php:225
 msgid "Uncheck All"
 msgstr ""
 
-#: notification/notification-add.php:200
+#: notification/notification-add.php:201
 #: notification/notification-edit.php:232
 msgid "Select your Custom Post Type"
 msgstr ""
 
-#: notification/notification-add.php:201
+#: notification/notification-add.php:202
 #: notification/notification-edit.php:233
 msgid "(Optional)"
 msgstr ""
 
-#: notification/notification-add.php:230
+#: notification/notification-add.php:231
 #: notification/notification-edit.php:267
 msgid "No Custom Post Types Available"
 msgstr ""
 
-#: notification/notification-add.php:237
-#: notification/notification-edit.php:275
-msgid "Select Notification Status"
-msgstr ""
-
-#: notification/notification-add.php:241
-#: notification/notification-edit.php:280
-msgid "Send mail immediately when new post is published"
+#: notification/notification-add.php:238
+#: notification/notification-edit.php:274
+msgid "Select Notification Status when a new post is published"
 msgstr ""
 
 #: notification/notification-add.php:242
-#: notification/notification-edit.php:281
-msgid "Add to cron when new post is published and send via cron job"
+#: notification/notification-edit.php:278
+#: notification/notification-show.php:129 sendmail/sendmail.php:137
+msgid "Send email immediately"
 msgstr ""
 
 #: notification/notification-add.php:243
-#: notification/notification-edit.php:282
-msgid "Disable notification"
+#: notification/notification-edit.php:279
+#: notification/notification-show.php:131
+msgid "Add to cron and send email via cron job"
+msgstr ""
+
+#: notification/notification-add.php:244
+#: notification/notification-edit.php:280
+msgid "Disable email notification"
 msgstr ""
 
 #: notification/notification-edit.php:48
@@ -896,28 +896,22 @@ msgstr ""
 msgid "Update Subscribers Group"
 msgstr ""
 
-#: notification/notification-show.php:64 notification/notification-show.php:72
-msgid "Mail Subject"
+#: notification/notification-show.php:56
+msgid ""
+"Use this to setup and send notification emails to your subscribers when a "
+"new post is published in your blog."
 msgstr ""
 
-#: notification/notification-show.php:65 notification/notification-show.php:73
+#: notification/notification-show.php:68 notification/notification-show.php:76
 msgid "Subscribers Group"
 msgstr ""
 
-#: notification/notification-show.php:66 notification/notification-show.php:74
-msgid "Categories / Custom Post"
+#: notification/notification-show.php:69 notification/notification-show.php:77
+msgid "Post Categories / Custom Post Types"
 msgstr ""
 
-#: notification/notification-show.php:67 notification/notification-show.php:75
+#: notification/notification-show.php:70 notification/notification-show.php:78
 msgid "Notification Status"
-msgstr ""
-
-#: notification/notification-show.php:126
-msgid "Send mail immediately when new post is published."
-msgstr ""
-
-#: notification/notification-show.php:128
-msgid "Add to cron and send mail via cron job."
 msgstr ""
 
 #: roles/roles-add.php:52
@@ -1011,12 +1005,8 @@ msgstr ""
 msgid "Select Mail Type"
 msgstr ""
 
-#: sendmail/sendmail.php:137
-msgid "Send mail immediately"
-msgstr ""
-
 #: sendmail/sendmail.php:138
-msgid "Send mail via cron job"
+msgid "Send email via cron job"
 msgstr ""
 
 #: sendmail/sendmail.php:145
@@ -1062,7 +1052,7 @@ msgstr ""
 msgid "Delivery Report"
 msgstr ""
 
-#: sentmail/deliverreport-show.php:70 sentmail/deliverreport-show.php:82
+#: sentmail/deliverreport-show.php:70 sentmail/deliverreport-show.php:81
 #: subscribers/view-subscriber-export.php:36
 #: subscribers/view-subscriber-export.php:44
 #: subscribers/view-subscriber-show.php:351
@@ -1070,24 +1060,25 @@ msgstr ""
 msgid "Sno"
 msgstr ""
 
-#: sentmail/deliverreport-show.php:71 sentmail/deliverreport-show.php:83
+#: sentmail/deliverreport-show.php:71 sentmail/deliverreport-show.php:82
 msgid "Email"
 msgstr ""
 
-#: sentmail/deliverreport-show.php:72 sentmail/deliverreport-show.php:84
+#: sentmail/deliverreport-show.php:73 sentmail/deliverreport-show.php:84
+#: sentmail/sentmail-show.php:113 sentmail/sentmail-show.php:126
+msgid "Sent"
+msgstr ""
+
+#: sentmail/deliverreport-show.php:74 sentmail/deliverreport-show.php:85
 msgid "Sent Date"
 msgstr ""
 
-#: sentmail/deliverreport-show.php:75 sentmail/deliverreport-show.php:87
+#: sentmail/deliverreport-show.php:75 sentmail/deliverreport-show.php:86
 msgid "Viewed Status"
 msgstr ""
 
-#: sentmail/deliverreport-show.php:76 sentmail/deliverreport-show.php:88
+#: sentmail/deliverreport-show.php:76 sentmail/deliverreport-show.php:87
 msgid "Viewed Date"
-msgstr ""
-
-#: sentmail/deliverreport-show.php:77 sentmail/deliverreport-show.php:89
-msgid "Database ID"
 msgstr ""
 
 #: sentmail/sentmail-preview.php:41
@@ -1108,7 +1099,7 @@ msgid "View Reports"
 msgstr ""
 
 #: sentmail/sentmail-show.php:111 sentmail/sentmail-show.php:124
-msgid "Source"
+msgid "Type"
 msgstr ""
 
 #: sentmail/sentmail-show.php:114 sentmail/sentmail-show.php:127
@@ -1173,7 +1164,7 @@ msgstr ""
 msgid "Sender of Notifications"
 msgstr ""
 
-#: settings/settings-edit.php:206
+#: settings/settings-edit.php:205
 msgid ""
 "Choose a FROM name and FROM email address for all the emails to be sent from "
 "this plugin."
@@ -1832,9 +1823,9 @@ msgstr ""
 msgid "Email Subscribers & Newsletters"
 msgstr ""
 
-#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.6)  #-#-#-#-#
+#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.7)  #-#-#-#-#
 #. Plugin URI of the plugin/theme
-#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.6)  #-#-#-#-#
+#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.7)  #-#-#-#-#
 #. Author URI of the plugin/theme
 msgid "http://www.icegram.com/"
 msgstr ""
@@ -1842,7 +1833,7 @@ msgstr ""
 #. Description of the plugin/theme
 msgid ""
 "Add subscription forms on website, send HTML newsletters & automatically "
-"notify subscribers about new blog posts once it gets published."
+"notify subscribers about new blog posts once it is published."
 msgstr ""
 
 #. Author of the plugin/theme

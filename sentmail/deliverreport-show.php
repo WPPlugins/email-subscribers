@@ -69,24 +69,22 @@ if ($sentguid == '') {
 					<tr>
 						<th width="3%" scope="col"><?php echo __( 'Sno', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Email', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Sent Date', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Type', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Sent', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Sent Date', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Viewed Status', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Viewed Date', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Database ID', ES_TDOMAIN ); ?></th>
 					</tr>
 				</thead>
 				<tfoot>
 					<tr>
 						<th width="3%" scope="col"><?php echo __( 'Sno', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Email', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Sent Date', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Type', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Sent', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Sent Date', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Viewed Status', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Viewed Date', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Database ID', ES_TDOMAIN ); ?></th>
 					</tr>
 				</tfoot>
 				<tbody>
@@ -99,12 +97,11 @@ if ($sentguid == '') {
 								<tr class="<?php if ($i&1) { echo 'alternate'; } else { echo ''; }?>">
 									<td align="left"><?php echo $i; ?></td>
 									<td><?php echo $data['es_deliver_emailmail']; ?></td>
-									<td><?php echo $data['es_deliver_sentdate']; ?></td>
 									<td><?php echo es_cls_common::es_disp_status($data['es_deliver_sentstatus']); ?></td>
 									<td><?php echo es_cls_common::es_disp_status($data['es_deliver_senttype']); ?></td>
+									<td><?php echo $data['es_deliver_sentdate']; ?></td>
 									<td><?php echo es_cls_common::es_disp_status($data['es_deliver_status']); ?></td>
 									<td><?php echo $data['es_deliver_viewdate']; ?></td>
-									<td><?php echo $data['es_deliver_emailid']; ?></td>
 								</tr>
 								<?php
 									$i = $i+1;

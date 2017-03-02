@@ -342,6 +342,10 @@ class es_cls_registerhook {
 			es_cls_registerhook::es_upgrade_database_for_3_2();
 		}
 
+		if ( $email_subscribers_current_db_version == '3.2' ) {
+			es_cls_registerhook::es_upgrade_database_for_3_2_7();
+		}
+
 	}
 
 	/**
@@ -360,6 +364,50 @@ class es_cls_registerhook {
 		update_option( 'es_c_emailsubscribers', $es_serialized_data );
 
 		update_option( 'current_sa_email_subscribers_db_version', '3.2' );
+	}
+
+	/**
+	 * To rename a few terms in compose & reports menu 
+	 * ES version 3.2.7 onwards
+	 */
+	public static function es_upgrade_database_for_3_2_7() {
+
+		global $wpdb;
+
+		// Compose table
+		$wpdb->query( "UPDATE {$wpdb->prefix}es_templatetable 
+			           SET es_email_type = 
+			           ( CASE 
+			                WHEN es_email_type = 'Static Template' THEN 'Newsletter'
+			                WHEN es_email_type = 'Dynamic Template' THEN 'Post Notification'
+			                ELSE es_email_type
+			             END ) " );
+
+		// Sent Details table
+		$wpdb->query( "UPDATE {$wpdb->prefix}es_sentdetails
+					   SET es_sent_type = 
+					   ( CASE
+					   		WHEN es_sent_type = 'Instant Mail' THEN 'Immediately'
+					   		WHEN es_sent_type = 'Cron Mail' THEN 'Cron'
+					   		ELSE es_sent_type
+					   	 END ),
+					   	   es_sent_source = 
+					   ( CASE 
+					   		WHEN es_sent_source = 'manual' THEN 'Newsletter'
+							WHEN es_sent_source = 'notification' THEN 'Post Notification'
+							ELSE es_sent_source
+					   END ) " );
+
+		// Delivery Reports table
+		$wpdb->query( "UPDATE {$wpdb->prefix}es_deliverreport
+					   SET es_deliver_senttype = 
+					   ( CASE
+					   		WHEN es_deliver_senttype = 'Instant Mail' THEN 'Immediately'
+							WHEN es_deliver_senttype = 'Cron Mail' THEN 'Cron'
+							ELSE es_deliver_senttype
+					     END ) " );
+
+		update_option( 'current_sa_email_subscribers_db_version', '3.2.7' );
 	}
 
 	// Function to show any notices in admin section
@@ -455,7 +503,7 @@ function es_sync_registereduser( $user_id ) {
 			if($action == "sus") {
 				//Inserted successfully. Below 3 line of code will send WELCOME email to subscribers.
 				$subscribers = array();
-				$subscribers = es_cls_dbquery::es_view_subscriber_one($user_mail);
+				$subscribers = es_cls_dbquery::es_view_subscriber_one($user_mail, $form['es_email_group']);
 				es_cls_sendmail::es_sendmail("welcome", $template = 0, $subscribers, "welcome", 0);
 			}
 		}

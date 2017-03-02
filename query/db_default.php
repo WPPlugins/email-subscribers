@@ -79,7 +79,7 @@ class es_cls_default {
 		if ($result == 0) {
 			$form['es_templ_heading'] = 'New post published ###POSTTITLE###';
 			$es_b = "Hello ###NAME###,\r\n\r\n";
-			$es_b = $es_b . "We have published new blog in our website. ###POSTTITLE###\r\n";
+			$es_b = $es_b . "We have published a new blog in our website. ###POSTTITLE###\r\n";
 			$es_b = $es_b . "###POSTDESC###\r\n";
 			$es_b = $es_b . "You may view the latest post at ";
 			$es_b = $es_b . "###POSTLINK###\r\n";
@@ -88,12 +88,12 @@ class es_cls_default {
 			$es_b = $es_b . "Admin";
 			$form['es_templ_body'] = $es_b;
 			$form['es_templ_status'] = 'Published';
-			$form['es_email_type'] = 'Dynamic Template';
+			$form['es_email_type'] = 'Post Notification';
 			$action = es_cls_compose::es_template_ins($form, $action = "insert");
 
 			$form['es_templ_heading'] = 'Post notification ###POSTTITLE###';
 			$es_b = "Hello ###EMAIL###,\r\n\r\n";
-			$es_b = $es_b . "We have published new blog in our website. ###POSTTITLE###\r\n";
+			$es_b = $es_b . "We have published a new blog in our website. ###POSTTITLE###\r\n";
 			$es_b = $es_b . "###POSTIMAGE###\r\n";
 			$es_b = $es_b . "###POSTFULL###\r\n";
 			$es_b = $es_b . "You may view the latest post at ";
@@ -103,7 +103,7 @@ class es_cls_default {
 			$es_b = $es_b . "Admin";
 			$form['es_templ_body'] = $es_b;
 			$form['es_templ_status'] = 'Published';
-			$form['es_email_type'] = 'Dynamic Template';
+			$form['es_email_type'] = 'Post Notification';
 			$action = es_cls_compose::es_template_ins($form, $action = "insert");
 
 			$Sample = '<strong style="color: #990000"> Email Subscribers</strong><p>Email Subscribers plugin has options to send newsletters to subscribers. It has a separate page with HTML editor to create a HTML newsletter.'; 
@@ -124,7 +124,7 @@ class es_cls_default {
 			$form['es_templ_heading'] = 'Hello World Newsletter';
 			$form['es_templ_body'] = $Sample;
 			$form['es_templ_status'] = 'Published';
-			$form['es_email_type'] = 'Static Template';
+			$form['es_email_type'] = 'Newsletter';
 			$action = es_cls_compose::es_template_ins($form, $action = "insert");
 		}
 		return true;

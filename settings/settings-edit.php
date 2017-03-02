@@ -202,8 +202,8 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					<tr>
 						<th scope="row">
 							<label for="elp"><?php echo __( 'Sender of Notifications', ES_TDOMAIN ); ?>
-							</label>
 								<p class="description"><?php echo __( 'Choose a FROM name and FROM email address for all the emails to be sent from this plugin.', ES_TDOMAIN ); ?></p>
+							</label>
 						</th>
 						<td>
 							<input name="es_c_fromname" type="text" id="es_c_fromname" value="<?php echo stripslashes($form['es_c_fromname']); ?>" maxlength="225" />

@@ -1,17 +1,68 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.2.4\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.2.6\n"
 "Report-Msgid-Bugs-To: http://www.storeapps.org/support/contact-us/\n"
-"POT-Creation-Date: 2016-12-14 01:31+0000\n"
+"POT-Creation-Date: 2017-01-24 01:19+0000\n"
+"PO-Revision-Date: Fri Feb 10 2017 15:03:22 GMT+0530 (IST)\n"
+"Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
+"Language-Team: Catalan\n"
+"Language: Catalan\n"
+"Plural-Forms: nplurals=2; plural=n != 1\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2016-12-14 01:31+0000\n"
-"Last-Translator: Jordi <jjorda@periodistes.org>\n"
-"Language-Team: Catalan\n"
-"Language: ca\n"
-"Plural-Forms: nplurals=2; plural=n != 1\n"
-"X-Generator: Loco - https://localise.biz/"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Loco - https://localise.biz/\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: ..\n"
+"X-Poedit-KeywordsList: _:1;gettext:1;dgettext:2;ngettext:1,2;dngettext:2,3;"
+"__:1;_e:1;_c:1;_n:1,2;_n_noop:1,2;_nc:1,2;__ngettext:1,2;__ngettext_noop:1,2;"
+"_x:1,2c;_ex:1,2c;_nx:1,2,4c;_nx_noop:1,2,3c;_n_js:1,2;_nx_js:1,2,3c;"
+"esc_attr__:1;esc_html__:1;esc_attr_e:1;esc_html_e:1;esc_attr_x:1,2c;"
+"esc_html_x:1,2c;comments_number_link:2,3;t:1;st:1;trans:1;transChoice:1,2\n"
+"X-Loco-Target-Locale: ca_ES"
+
+#: classes/es-register.php:148 classes/es-register.php:149
+#: notification/notification-show.php:51
+msgid "Post Notifications"
+msgstr "Notificacions posteriors"
+
+#: settings/settings-edit.php:335
+msgid ""
+"Default message to display if there is any issue while clicking on "
+"confirmation link from the Double Opt In (confirmation) Emails."
+msgstr ""
+"Missatge predeterminat que es mostra si hi ha algun problema mentre fa clic "
+"a l'enllaç de confirmació de l'adreça de correu electrònic pel Double Opt In "
+"(confirmació)."
+
+#: settings/settings-edit.php:342
+msgid ""
+"Default message to display if there is any issue while clicking on "
+"unsubscribe link from the Emails."
+msgstr ""
+"Missatge predeterminat que es mostra si hi ha algun problema mentre fa clic "
+"a l'enllaç per donar-se de baixa dels correus electrònics."
+
+#: settings/settings-edit.php:350
+msgid ""
+"Enter the admin email addresses that should receive notifications (separated "
+"by comma)."
+msgstr ""
+"Introduïu les adreces de correu electrònic d'administració que han de rebre "
+"notificacions (separades per comes)."
+
+#: settings/settings-edit.php:356
+msgid "Notify Admin about New Subscriber"
+msgstr "Notificar a administradors sobre Nou subscriptor"
+
+#: settings/settings-edit.php:357
+msgid ""
+"To send admin email notifications for the new subscriber. This option must "
+"be set to YES."
+msgstr ""
+"Per enviar notificacions per correu electrònic a l'administrador per un nou "
+"subscrit. Aquesta opció ha d'estar a YES."
 
 #: classes/es-common.php:8
 msgid "<span style=\"color:#006600;font-weight:bold;\">Confirmed</span>"
@@ -57,9 +108,9 @@ msgstr "<span style=\"color:#ffd700;font-weight:bold;\">Cron Mail</span>"
 msgid "<span style=\"color:#993399;\">Instant Mail</span>"
 msgstr "<span style=\"color:#993399;\">Correu instantani</span>"
 
-#: classes/es-loadwidget.php:24 classes/es-register.php:499 
-#: subscribers/view-subscriber-show.php:355 
-#: subscribers/view-subscriber-show.php:369
+#: classes/es-loadwidget.php:24 classes/es-register.php:499
+#: subscribers/view-subscriber-show.php:353
+#: subscribers/view-subscriber-show.php:367
 msgid "Name"
 msgstr "Nom"
 
@@ -76,44 +127,38 @@ msgid "Email Subscribers"
 msgstr "Email Subscribers"
 
 #: classes/es-register.php:142 classes/es-register.php:143
+#: subscribers/view-subscriber-show.php:240
 msgid "Subscribers"
 msgstr "Subscriptors"
 
 #: classes/es-register.php:145 classes/es-register.php:146
+#: compose/compose-show.php:63
 msgid "Compose"
 msgstr "Compondre"
 
-#: classes/es-register.php:148 classes/es-register.php:149 
-#: notification/notification-show.php:53
-msgid "Notification"
-msgstr "Notificació"
+#: classes/es-register.php:151 classes/es-register.php:152
+#: sendmail/sendmail.php:92
+msgid "Newsletters"
+msgstr "Butlletins"
 
-#: classes/es-register.php:151 classes/es-register.php:152 
-#: sendmail/sendmail.php:95 sendmail/sendmail.php:193 sendmail/sendmail.php:195
-msgid "Send Email"
-msgstr "Enviar el correu electrònic"
+#: classes/es-register.php:154 classes/es-register.php:155 cron/cron-add.php:78
+msgid "Cron Settings"
+msgstr "configuració del cron"
 
-#: classes/es-register.php:154
-msgid "Cron"
-msgstr "Cron"
-
-#: classes/es-register.php:155
-msgid "Cron Mail"
-msgstr "Cron Mail"
-
-#: classes/es-register.php:157 classes/es-register.php:158 
-#: settings/settings-edit.php:198
-msgid "Settings"
-msgstr "Configuració"
+#: classes/es-register.php:157 classes/es-register.php:158
+#: settings/settings-edit.php:196
+msgid "Email Settings"
+msgstr "Configuració del email"
 
 #: classes/es-register.php:160 classes/es-register.php:161
-msgid "Roles"
-msgstr "Rols"
+#: roles/roles-add.php:109
+msgid "User Roles"
+msgstr "Funcions d'usuari"
 
-#: classes/es-register.php:163 classes/es-register.php:164 
-#: sentmail/sentmail-show.php:97
-msgid "Sent Mails"
-msgstr "Emails enviats"
+#: classes/es-register.php:163 classes/es-register.php:164
+#: sentmail/sentmail-show.php:95
+msgid "Reports"
+msgstr "Informes"
 
 #: classes/es-register.php:166
 msgid "Help & Info"
@@ -218,8 +263,7 @@ msgstr "Selecciona el grup de subscriptors."
 
 #: classes/es-register.php:209
 msgctxt "notification-enhanced-select"
-msgid ""
-"Please select notification mail subject. Use compose menu to create new."
+msgid "Please select notification mail subject. Use compose menu to create new."
 msgstr ""
 "Seleccioneu l'assumpte del email de notificació. Utilitzeu menú de "
 "composició per crear-ne de nous."
@@ -443,52 +487,52 @@ msgstr "Si us plau, introdueix títol de la plantilla."
 msgid "Template successfully created. "
 msgstr "Plantilla creada correctament."
 
-#: compose/compose-add.php:75 compose/compose-edit.php:85 
-#: compose/compose-show.php:65
-msgid "Compose Mail"
-msgstr "Crea missatge"
+#: compose/compose-add.php:73
+msgid "Add new Email"
+msgstr "Afegir un email nou"
 
-#: compose/compose-add.php:76 compose/compose-edit.php:87 
-#: compose/compose-preview.php:29 compose/compose-show.php:67 
-#: cron/cron-add.php:75 notification/notification-add.php:108 
-#: notification/notification-edit.php:119 
-#: notification/notification-show.php:55 roles/roles-add.php:106 
-#: sendmail/sendmail.php:96 sentmail/deliverreport-show.php:62 
-#: sentmail/sentmail-preview.php:29 sentmail/sentmail-show.php:98 
-#: settings/settings-edit.php:199 subscribers/view-subscriber-add.php:116 
-#: subscribers/view-subscriber-edit.php:115 
-#: subscribers/view-subscriber-export.php:31 
-#: subscribers/view-subscriber-import.php:147 
-#: subscribers/view-subscriber-show.php:247 
-#: subscribers/view-subscriber-sync.php:94
+#: compose/compose-add.php:74 compose/compose-edit.php:85
+#: compose/compose-preview.php:27 compose/compose-show.php:65
+#: cron/cron-add.php:79 notification/notification-add.php:112
+#: notification/notification-edit.php:123
+#: notification/notification-show.php:53 roles/roles-add.php:110
+#: sendmail/sendmail.php:93 sentmail/deliverreport-show.php:60
+#: sentmail/sentmail-preview.php:27 sentmail/sentmail-show.php:96
+#: settings/settings-edit.php:197 subscribers/view-subscriber-add.php:113
+#: subscribers/view-subscriber-edit.php:112
+#: subscribers/view-subscriber-export.php:29
+#: subscribers/view-subscriber-import.php:145
+#: subscribers/view-subscriber-show.php:245
+#: subscribers/view-subscriber-sync.php:91
 msgid "Help"
 msgstr "Ajuda"
 
-#: compose/compose-add.php:79 compose/compose-edit.php:90
+#: compose/compose-add.php:77 compose/compose-edit.php:88
 msgid "Select your Mail Type"
 msgstr "Seleccioneu el Tipus de correu"
 
-#: compose/compose-add.php:81 compose/compose-edit.php:92
-msgid "Static Template (For Newsletter Email)"
-msgstr "Plantilla estàtica (Per Butlletí de correu electrònic)"
+#: compose/compose-add.php:79 compose/compose-edit.php:90
+msgid "Static Template (For Newsletter Emails)"
+msgstr "Plantilla estàtica (per Newsletter Emails)"
 
-#: compose/compose-add.php:82 compose/compose-edit.php:93
-msgid "Dynamic Template (For Notification Email)"
-msgstr "Plantilla dinàmica (per a la notificació per correu electrònic)"
+#: compose/compose-add.php:80 compose/compose-edit.php:91
+msgid "Dynamic Template (For Post Notification Emails)"
+msgstr "Plantilla dinàmica (pels correus electrònics de notificació de correus)"
 
-#: compose/compose-add.php:86 compose/compose-edit.php:97
+#: compose/compose-add.php:84 compose/compose-edit.php:95
 msgid "Enter Mail Subject"
 msgstr "Entra l'assumpte del email"
 
-#: compose/compose-add.php:88 compose/compose-edit.php:99
+#: compose/compose-add.php:86 compose/compose-edit.php:97
 msgid "Keyword: ###POSTTITLE###"
 msgstr "Paraula clau: ###POSTTITLE###"
 
-#: compose/compose-add.php:90 compose/compose-edit.php:101
+#: compose/compose-add.php:88 compose/compose-edit.php:99
 msgid "Enter Content for your Mail"
 msgstr "Introdueixi el contingut del seu correu"
 
-#: compose/compose-add.php:94 compose/compose-edit.php:105
+#: compose/compose-add.php:92 compose/compose-edit.php:103
+#, c-format
 msgid ""
 "%s : ###NAME###, ###EMAIL###, ###DATE###, ###POSTTITLE###, ###POSTLINK###, "
 "###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, "
@@ -498,158 +542,157 @@ msgstr ""
 "###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, "
 "###POSTDESC###, ###POSTFULL###"
 
-#: compose/compose-add.php:94 compose/compose-edit.php:105
+#: compose/compose-add.php:92 compose/compose-edit.php:103
 msgid "Available Keywords"
 msgstr "Paraules clau disponibles"
 
-#: compose/compose-add.php:98 compose/compose-edit.php:109 
-#: compose/compose-show.php:79 compose/compose-show.php:87 
-#: sentmail/deliverreport-show.php:75 sentmail/deliverreport-show.php:87 
-#: sentmail/sentmail-show.php:111 sentmail/sentmail-show.php:124 
-#: subscribers/view-subscriber-show.php:356 
-#: subscribers/view-subscriber-show.php:370
+#: compose/compose-add.php:96 compose/compose-edit.php:107
+#: compose/compose-show.php:77 compose/compose-show.php:85
+#: sentmail/deliverreport-show.php:73 sentmail/deliverreport-show.php:85
+#: sentmail/sentmail-show.php:112 sentmail/sentmail-show.php:125
+#: subscribers/view-subscriber-show.php:354
+#: subscribers/view-subscriber-show.php:368
 msgid "Status"
 msgstr "Estat"
 
-#: compose/compose-add.php:100 compose/compose-edit.php:111
+#: compose/compose-add.php:98 compose/compose-edit.php:109
 msgid "Published"
 msgstr "Publicat"
 
-#: compose/compose-add.php:102 compose/compose-edit.php:113
+#: compose/compose-add.php:100 compose/compose-edit.php:111
 msgid "Please select your mail status"
 msgstr "Si us plau selecciona el teu estat del correu"
 
-#: compose/compose-add.php:106 compose/compose-edit.php:118 
-#: cron/cron-add.php:91 notification/notification-add.php:247 
-#: notification/notification-edit.php:287 roles/roles-add.php:202 
-#: subscribers/view-subscriber-edit.php:192
+#: compose/compose-add.php:104 compose/compose-edit.php:116
+#: cron/cron-add.php:119 notification/notification-add.php:251
+#: notification/notification-edit.php:291 roles/roles-add.php:206
+#: subscribers/view-subscriber-edit.php:190
 msgid "Save"
 msgstr "Desar"
 
-#: compose/compose-edit.php:19 compose/compose-preview.php:17 
-#: compose/compose-show.php:32 notification/notification-edit.php:19 
-#: notification/notification-show.php:20 sentmail/sentmail-preview.php:17 
-#: sentmail/sentmail-show.php:21 settings/settings-edit.php:19 
+#: compose/compose-edit.php:19 compose/compose-preview.php:17
+#: compose/compose-show.php:32 notification/notification-edit.php:19
+#: notification/notification-show.php:20 sentmail/sentmail-preview.php:17
+#: sentmail/sentmail-show.php:21 settings/settings-edit.php:19
 #: subscribers/view-subscriber-edit.php:21
 msgid "Oops, selected details does not exists."
-msgstr "Vaja, dades seleccionades no existeixen."
+msgstr "Vaja, les dades seleccionades no existeixen."
 
 #: compose/compose-edit.php:60
 msgid "Template successfully updated. "
 msgstr "Plantilla actualitzada correctament."
 
-#: compose/compose-edit.php:86 compose/compose-show.php:66 
-#: notification/notification-edit.php:118 notification/notification-show.php:54
+#: compose/compose-edit.php:83
+msgid "Edit Email"
+msgstr "Editar email"
+
+#: compose/compose-edit.php:84 compose/compose-show.php:64
+#: notification/notification-edit.php:122 notification/notification-show.php:52
 msgid "Add New"
 msgstr "Afegir nou"
 
-#: compose/compose-preview.php:28 sentmail/sentmail-preview.php:28
+#: compose/compose-preview.php:26 sentmail/sentmail-preview.php:26
 msgid "Preview Mail"
 msgstr "Visió prèvia del correu"
 
-#: compose/compose-preview.php:41 compose/compose-show.php:105 
-#: notification/notification-show.php:98 
-#: subscribers/view-subscriber-show.php:400
+#: compose/compose-preview.php:39 compose/compose-show.php:103
+#: notification/notification-show.php:96
+#: subscribers/view-subscriber-show.php:398
 msgid "Edit"
 msgstr "Editar"
 
-#: compose/compose-show.php:13 sendmail/sendmail.php:17 
+#: compose/compose-show.php:13 sendmail/sendmail.php:17
 #: subscribers/view-subscriber-show.php:16
 msgid "Click Here"
 msgstr "Clica aquí"
 
-#: compose/compose-show.php:46 notification/notification-show.php:34 
+#: compose/compose-show.php:46 notification/notification-show.php:34
 #: sentmail/sentmail-show.php:35
 msgid "Selected record deleted."
 msgstr "Eliminat el registre seleccionat ."
 
-#: compose/compose-show.php:78 compose/compose-show.php:86
+#: compose/compose-show.php:76 compose/compose-show.php:84
 msgid "Email subject"
 msgstr "Assumpte del email"
 
-#: compose/compose-show.php:80 compose/compose-show.php:88 
-#: sentmail/deliverreport-show.php:76 sentmail/deliverreport-show.php:88 
-#: sentmail/sentmail-show.php:112 sentmail/sentmail-show.php:125
+#: compose/compose-show.php:78 compose/compose-show.php:86
+#: sentmail/deliverreport-show.php:74 sentmail/deliverreport-show.php:86
+#: sentmail/sentmail-show.php:113 sentmail/sentmail-show.php:126
 msgid "Type"
 msgstr "Tipus"
 
-#: compose/compose-show.php:81 compose/compose-show.php:89
+#: compose/compose-show.php:79 compose/compose-show.php:87
 msgid "Actions"
 msgstr "Accions"
 
-#: compose/compose-show.php:106 notification/notification-show.php:101 
-#: subscribers/view-subscriber-show.php:279 
-#: subscribers/view-subscriber-show.php:405
+#: compose/compose-show.php:104 notification/notification-show.php:99
+#: subscribers/view-subscriber-show.php:277
+#: subscribers/view-subscriber-show.php:403
 msgid "Delete"
 msgstr "Esborrar"
 
-#: compose/compose-show.php:107 sentmail/sentmail-show.php:109 
-#: sentmail/sentmail-show.php:122
+#: compose/compose-show.php:105 sentmail/sentmail-show.php:110
+#: sentmail/sentmail-show.php:123
 msgid "Preview"
 msgstr "Vista previa"
 
-#: compose/compose-show.php:115 notification/notification-show.php:141 
-#: sentmail/deliverreport-show.php:115 sentmail/sentmail-show.php:165 
-#: subscribers/view-subscriber-show.php:428
+#: compose/compose-show.php:113 notification/notification-show.php:139
+#: sentmail/deliverreport-show.php:113 sentmail/sentmail-show.php:166
+#: subscribers/view-subscriber-show.php:426
 msgid "No records available."
 msgstr "No hi ha registres disponibles."
 
 #: cron/cron-add.php:23
 msgid "Please enter valid mail count."
-msgstr "Si us plau, introdueixi un compte de correu electrònic vàlid."
+msgstr "Si us plau, introdueix un compte de correu electrònic vàlid."
 
 #: cron/cron-add.php:33
-msgid "Cron details successfully updated."
-msgstr "Detalls del Cron actualitzats amb èxit."
+msgid "Successfully updated."
+msgstr "S'ha actualitzat correctament."
 
-#: cron/cron-add.php:74
-msgid "Cron Details"
-msgstr "Detalls del Cron"
-
-#: cron/cron-add.php:78
+#: cron/cron-add.php:86
 msgid "Cron job URL"
 msgstr "URL  de treball del Cron"
 
-#: cron/cron-add.php:80
+#: cron/cron-add.php:87
 msgid ""
-"This is your cron job URL. It is a readonly field and you are advised not to "
+"This is your Cron Job URL. It is a readonly field and you are advised not to "
 "modify it."
 msgstr ""
-"Aquesta és la URL de la seva feina cron. És un camp de només lectura i se li "
+"Aquesta és la seva URL Cron Job. És un camp de només lectura i se li "
 "recomana no modificar-lo."
 
-#: cron/cron-add.php:82
+#: cron/cron-add.php:96
 msgid "Mail Count"
 msgstr "Comptador d'emails"
 
-#: cron/cron-add.php:84
-msgid ""
-"Enter number of mails you want to send per hour/trigger (Your web host has "
-"limits. We suggest 50 emails per hour to be safe)."
-msgstr ""
-"Introduir el nombre d'emails que voleu enviar per hora / gallet (El seu "
-"amfitrió (hosting) té límits. Suggerim 50 emails per hora per estar segurs)."
+#: cron/cron-add.php:97
+msgid "Number of mails you want to trigger per hour."
+msgstr "Nombre de missatges que desitja desencadenar per hora."
 
-#: cron/cron-add.php:86
+#: cron/cron-add.php:102
+msgid "(Your web host has limits. We suggest 50 emails per hour to be safe)"
+msgstr ""
+"(El seu amfitrió (host) té límits. Suggerim 50 correus electrònics per hora "
+"per estar segur)"
+
+#: cron/cron-add.php:107
 msgid "Admin Report"
 msgstr "Informe d'Administració"
 
-#: cron/cron-add.php:88
+#: cron/cron-add.php:108
 msgid ""
-"Send above mail to admin whenever cron URL is triggered from your server.<br "
-"/>(Available Keywords: ###DATE###, ###SUBJECT###, ###COUNT###)"
+"Email to admin whenever cron URL is triggered from your server. (Keywords: "
+"###DATE###, ###SUBJECT###, ###COUNT###)"
 msgstr ""
-"Enviar correu electrònic a l'administrador cada vegada que s'activa l'URL "
-"cron des del seu servidor <br /> (Paraules clau disponibles: ###DATE###, "
-"###SUBJECT###, ###COUNT###)"
+"Correu electrònic a l'administrador cada vegada que s'activa l'URL cron des "
+"del seu servidor. (Paraules clau: ###DATE###, ###SUBJECT###, ###COUNT###)"
 
-#: cron/cron-add.php:97
-msgid "How to setup auto emails using CRON Job through the cPanel or Plesk?"
-msgstr ""
-"Com configurar els correus automàtics utilitzant CRON a través de l'cPanel o "
-"Plesk?"
+#: cron/cron-add.php:125
+msgid "What is Cron (auto emails) and how to setup Cron Job?"
+msgstr "El que és Cron (correus electrònics automàtics) i com configurar Cron Job?"
 
-#: cron/cron-add.php:98
+#: cron/cron-add.php:126
 msgid ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">What is Cron?</a>"
@@ -657,7 +700,7 @@ msgstr ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">Què és Cron?</a>"
 
-#: cron/cron-add.php:99
+#: cron/cron-add.php:127
 msgid ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
@@ -665,7 +708,7 @@ msgstr ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Configuració del cron en Plesk</a>"
 
-#: cron/cron-add.php:100
+#: cron/cron-add.php:128
 msgid ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
@@ -673,18 +716,16 @@ msgstr ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Configuració del cron a cPanel</a>"
 
-#: cron/cron-add.php:101
+#: cron/cron-add.php:129
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-"
-"do-if-hosting-doesnt-support-cron-jobs/\">Hosting doesnt support cron jobs?"
-"</a>"
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-"
+"if-hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-"
-"do-if-hosting-doesnt-support-cron-jobs/\">El teu allotjament no admet els "
-"treballs de cron?</a>"
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-"
+"if-hosting-doesnt-support-cron-jobs/\">El teu hosting no admet els treballs "
+"de cron?</a>"
 
-#: export/export-email-address.php:32 export/export-email-address.php:36 
-#: export/export-email-address.php:39
+#: export/export-email-address.php:33 export/export-email-address.php:37
 msgid "Unexpected url submit has been detected"
 msgstr "Inesperada URL s'ha detectat al enviar"
 
@@ -693,33 +734,38 @@ msgid "Welcome to Email Subscribers!"
 msgstr "Benvingut a Email Subscribers!"
 
 #: help/help.php:47
-msgid ""
-"Thanks for installing and we hope you will enjoy using Email Subscribers."
-msgstr "Gràcies per instal·lar i esperem que gaudeixi d'Email Subscribers."
+msgid "Thanks for installing and we hope you will enjoy using Email Subscribers."
+msgstr "Gràcies per instal·lar-lo i esperem que gaudeixi d'Email Subscribers."
 
 #: help/help.php:51
 msgid "For more help and tips..."
 msgstr "Per obtenir més ajuda i consells ..."
 
-#: help/help.php:95
+#: help/help.php:66
+#, c-format
+msgid "Like Email Subscribers? Please consider %s."
+msgstr "T'agrada Email Subscribers? Si us plau, consideri %s"
+
+#: help/help.php:66
+msgid "contributing to us"
+msgstr "contribuir amb nosaltres"
+
+#: help/help.php:98
 msgid "Frequently Asked Questions"
 msgstr "Preguntes més freqüents (FAQ)"
 
-#: help/help.php:114 help/help.php:123 help/help.php:126 help/help.php:129 
-#: help/help.php:132 help/help.php:135 help/help.php:138 help/help.php:141 
-#: help/help.php:144 help/help.php:147 help/help.php:150 help/help.php:153 
-#: help/help.php:156 help/help.php:159 help/help.php:162 help/help.php:165 
-#: help/help.php:168 help/help.php:171 help/help.php:174
+#: help/help.php:117 help/help.php:126 help/help.php:129 help/help.php:132
+#: help/help.php:135 help/help.php:138 help/help.php:141 help/help.php:144
+#: help/help.php:147 help/help.php:150 help/help.php:153 help/help.php:156
+#: help/help.php:159 help/help.php:162 help/help.php:165 help/help.php:168
+#: help/help.php:171 help/help.php:174 help/help.php:177
+#, c-format
 msgid "%s"
 msgstr "%s"
 
-#: help/help.php:114
+#: help/help.php:117
 msgid "How to Add Subscription box to website?"
-msgstr "Com afegir quadre de subscripció a la pàgina web?"
-
-#: help/help.php:123
-msgid "How to Import or Export Email Addresses?"
-msgstr "Com importar o exportar adreces d'email?"
+msgstr "Com afegir el quadre de subscripció a la pàgina web?"
 
 #: help/help.php:126
 msgid "General Plugin Settings"
@@ -727,85 +773,89 @@ msgstr "Configuració general del Plugin"
 
 #: help/help.php:126
 msgid ""
-" (How to modify the existing emails content like Opt-in mail, Welcome mail, "
-"Admin mails)"
+" (How to modify the existing email content like Confirmation email, Welcome "
+"email, Admin emails)"
 msgstr ""
-"(Com modificar el contingut de missatges de correu electrònic existents com "
-"Opt-in email, correu de benvinguda, correus d'administració)"
+"(Com modificar el contingut de correu electrònic existent com el correu "
+"electrònic de confirmació, el correu electrònic de benvinguda, missatges de "
+"correu electrònic d'administrador)"
 
 #: help/help.php:129
+msgid "How to Import or Export Email Addresses?"
+msgstr "Com importar o exportar adreces d'email?"
+
+#: help/help.php:132
 msgid "How to change/update/translate any texts from Email Subscribers?"
 msgstr "Com canviar / actualitzar / traduir els textos d'Email Subscribers?"
 
-#: help/help.php:132
+#: help/help.php:135
 msgid "How to add Unsubscribe link in emails?"
 msgstr "Com afegir el link \"Donar-se de baixa\" en els correus electrònics?"
 
-#: help/help.php:135
+#: help/help.php:138
 msgid "What are Static Templates and Dynamic Templates?"
 msgstr "Què són plantilles estàtiques i plantilles dinàmiques?"
 
-#: help/help.php:138
-msgid "How to Compose and Send Static Newsletter Mails?"
-msgstr "How to Compose and Send Static Newsletter Mails?"
-
 #: help/help.php:141
-msgid ""
-"How to Configure and Send notification emails to subscribers when new posts "
-"are published?"
-msgstr ""
-"Com configurar i enviar missatges de notificació als subscriptors quan es "
-"publiquin noves entrades?"
+msgid "How to Compose and Send Newsletter Emails?"
+msgstr "Com redactar i enviar butlletins?"
 
 #: help/help.php:144
+msgid ""
+"How to Configure and Send Post Notification emails to subscribers when new "
+"posts are published?"
+msgstr ""
+"Com configurar i enviar missatges de correu electrònic de notificació de "
+"correus als subscriptors quan es publiquin nous missatges?"
+
+#: help/help.php:147
 msgid "How to Send a sample new post notification email to testgroup/myself?"
 msgstr ""
 "Com enviar un correu electrònic de notificació de mostra de nou post per "
 "TestGroup / a mi mateix?"
 
-#: help/help.php:147
-msgid "How to check Sent mails?"
-msgstr "Com comprovar els correus enviats?"
-
 #: help/help.php:150
+msgid "How to check Sent emails reports?"
+msgstr "Com omprovar els informes dels correus electrònics enviats?"
+
+#: help/help.php:153
 msgid "How to Add/Update Existing Subscribers Group?"
 msgstr "Com afegir / actualitzar un grup de subscriptors existent?"
 
-#: help/help.php:153
+#: help/help.php:156
 msgid "Subscribers are not receiving Emails?"
 msgstr "Els subscriptors no estan rebent missatges de correu electrònic?"
 
-#: help/help.php:156
-msgid "How to show subscribe form inside a popup?"
-msgstr ""
-"Com mostrar el formulari de subscripció a l'interior d'una finestra emergent?"
-
 #: help/help.php:159
+msgid "How to show subscribe form inside a popup?"
+msgstr "Com mostrar el formulari de subscripció a l'interior d'una finestra emergent?"
+
+#: help/help.php:162
 msgid "How to use Rainmaker’s form in Email Subscribers?"
 msgstr "Com utilitzar el formulari Rainmaker a Email Subscribers?"
 
-#: help/help.php:162
+#: help/help.php:165
 msgid "How to Schedule Cron Mails?"
 msgstr "Com programar Cron Mails?"
 
-#: help/help.php:165
+#: help/help.php:168
 msgid "How to Schedule Cron Emails in cPanel?"
 msgstr "Com programar Cron emails a cPanel?"
 
-#: help/help.php:168
+#: help/help.php:171
 msgid "How to Schedule Cron Emails in Parallels Plesk?"
 msgstr "Com programar Cron emails a Parallels Plesk?"
 
-#: help/help.php:171
+#: help/help.php:174
 msgid "What to do if Hosting doesn’t support Cron Jobs?"
 msgstr "Què fer si el teu Hosting no és compatible amb Cron Jobs?"
 
-#: help/help.php:174
+#: help/help.php:177
 msgid "Commonly Asked Questions"
 msgstr "Preguntes comuns"
 
-#: job/es-optin.php:56 job/es-optin.php:66 job/es-unsubscribe.php:53 
-#: job/es-unsubscribe.php:60
+#: job/es-optin.php:57 job/es-optin.php:67 job/es-unsubscribe.php:54
+#: job/es-unsubscribe.php:61
 msgid ""
 "Oops.. We are getting some technical error. Please try again or contact "
 "admin."
@@ -813,7 +863,7 @@ msgstr ""
 "Vaja... Estem rebent algun error tècnic. Intenteu-ho de nou o poseu-vos en "
 "contacte amb l'administrador."
 
-#: job/es-optin.php:59
+#: job/es-optin.php:60
 msgid "This email address has already been confirmed."
 msgstr "Aquesta adreça de correu electrònic ja ha estat confirmada."
 
@@ -826,8 +876,7 @@ msgid "Please select notification status."
 msgstr "Seleccioneu l'estat de la notificació."
 
 #: notification/notification-add.php:44 notification/notification-edit.php:60
-msgid ""
-"Please select notification mail subject. Use compose menu to create new."
+msgid "Please select notification mail subject. Use compose menu to create new."
 msgstr ""
 "Seleccioneu l'assumpte del email de notificació. Utilitzeu menú de "
 "composició per crear-ne de nous."
@@ -840,70 +889,70 @@ msgstr "Seleccioneu les categories de correus."
 msgid "Notification successfully created. "
 msgstr "Notificació creada correctament."
 
-#: notification/notification-add.php:107
+#: notification/notification-add.php:111
 msgid "Add Notification"
 msgstr "Afegir notificació"
 
-#: notification/notification-add.php:115
+#: notification/notification-add.php:119
 msgid "Select Subscribers Group"
 msgstr "Seleccioneu Grup Subscriptors"
 
-#: notification/notification-add.php:119 notification/notification-add.php:143 
-#: notification/notification-edit.php:130 
-#: notification/notification-edit.php:163 sendmail/sendmail.php:109 
-#: sendmail/sendmail.php:136 sendmail/sendmail.php:150 
-#: subscribers/view-subscriber-add.php:163 
-#: subscribers/view-subscriber-edit.php:163 
-#: subscribers/view-subscriber-import.php:191 
-#: subscribers/view-subscriber-sync.php:120
+#: notification/notification-add.php:123 notification/notification-add.php:147
+#: notification/notification-edit.php:134
+#: notification/notification-edit.php:167 sendmail/sendmail.php:109
+#: sendmail/sendmail.php:136 sendmail/sendmail.php:150
+#: subscribers/view-subscriber-add.php:161
+#: subscribers/view-subscriber-edit.php:161
+#: subscribers/view-subscriber-import.php:189
+#: subscribers/view-subscriber-sync.php:118
 msgid "Select"
 msgstr "seleccionar"
 
-#: notification/notification-add.php:137 notification/notification-edit.php:157
+#: notification/notification-add.php:141 notification/notification-edit.php:161
 msgid "Select Notification Mail Subject"
 msgstr "Seleccioneu l'assumpte del correu de notificació"
 
-#: notification/notification-add.php:138 notification/notification-edit.php:158
+#: notification/notification-add.php:142 notification/notification-edit.php:162
 msgid "(Use compose menu to create new)"
 msgstr "(Utilitzeu el menú de composició per crear-ne de nou)"
 
-#: notification/notification-add.php:162 notification/notification-edit.php:185
+#: notification/notification-add.php:166 notification/notification-edit.php:189
 msgid "Select Post Categories"
 msgstr "Seleccioneu categoria de correu"
 
-#: notification/notification-add.php:189 notification/notification-edit.php:220
+#: notification/notification-add.php:193 notification/notification-edit.php:224
 msgid "Check All"
 msgstr "Seleccionar-ho tot"
 
-#: notification/notification-add.php:190 notification/notification-edit.php:221
+#: notification/notification-add.php:194 notification/notification-edit.php:225
 msgid "Uncheck All"
 msgstr "Deseleccionar-ho tot"
 
-#: notification/notification-add.php:196 notification/notification-edit.php:228
+#: notification/notification-add.php:200 notification/notification-edit.php:232
 msgid "Select your Custom Post Type"
 msgstr "Seleccioni el seu tipus personalitzat del Post"
 
-#: notification/notification-add.php:197 notification/notification-edit.php:229
+#: notification/notification-add.php:201 notification/notification-edit.php:233
 msgid "(Optional)"
 msgstr "(Opcional)"
 
-#: notification/notification-add.php:226 notification/notification-edit.php:263
+#: notification/notification-add.php:230 notification/notification-edit.php:267
 msgid "No Custom Post Types Available"
 msgstr "Sense tipus de Post personalitzats disponibles"
 
-#: notification/notification-add.php:233 notification/notification-edit.php:271
+#: notification/notification-add.php:237 notification/notification-edit.php:275
 msgid "Select Notification Status"
 msgstr "Tria un estat de notificació"
 
-#: notification/notification-add.php:237 notification/notification-edit.php:276
+#: notification/notification-add.php:241 notification/notification-edit.php:280
 msgid "Send mail immediately when new post is published"
 msgstr "Enviar correu immediatament quan es publica nova entrada"
 
-#: notification/notification-add.php:238 notification/notification-edit.php:277
+#: notification/notification-add.php:242 notification/notification-edit.php:281
 msgid "Add to cron when new post is published and send via cron job"
 msgstr "Afegir a cron quan es publica nova entrada i enviar a través de cron"
 
-#: notification/notification-add.php:239 notification/notification-edit.php:278
+#: notification/notification-add.php:243 notification/notification-edit.php:282
 msgid "Disable notification"
 msgstr "Desactivar la notificació"
 
@@ -919,36 +968,36 @@ msgstr "Selecciona l'estat de notificació"
 msgid "Notification successfully updated. "
 msgstr "Notificació actualitzada correctament."
 
-#: notification/notification-edit.php:117
+#: notification/notification-edit.php:121
 msgid "Edit Notification"
 msgstr "Editar la notificació"
 
-#: notification/notification-edit.php:126 
-#: subscribers/view-subscriber-show.php:281
+#: notification/notification-edit.php:130
+#: subscribers/view-subscriber-show.php:279
 msgid "Update Subscribers Group"
 msgstr "Actualitzar grups de subscriptors"
 
-#: notification/notification-show.php:66 notification/notification-show.php:74
+#: notification/notification-show.php:64 notification/notification-show.php:72
 msgid "Mail Subject"
 msgstr "Assumpte del email"
 
-#: notification/notification-show.php:67 notification/notification-show.php:75
+#: notification/notification-show.php:65 notification/notification-show.php:73
 msgid "Subscribers Group"
 msgstr "Grups de subscriptors"
 
-#: notification/notification-show.php:68 notification/notification-show.php:76
+#: notification/notification-show.php:66 notification/notification-show.php:74
 msgid "Categories / Custom Post"
 msgstr "Categories / Custom Post"
 
-#: notification/notification-show.php:69 notification/notification-show.php:77
+#: notification/notification-show.php:67 notification/notification-show.php:75
 msgid "Notification Status"
 msgstr "Estat de la notificació"
 
-#: notification/notification-show.php:128
+#: notification/notification-show.php:126
 msgid "Send mail immediately when new post is published."
 msgstr "Enviar correu immediatament quan es publica nova entrada."
 
-#: notification/notification-show.php:130
+#: notification/notification-show.php:128
 msgid "Add to cron and send mail via cron job."
 msgstr "Afegir a cron i enviar correu a través de cron."
 
@@ -956,60 +1005,55 @@ msgstr "Afegir a cron i enviar correu a través de cron."
 msgid "Role Updated. "
 msgstr "Rol actualitzat"
 
-#: roles/roles-add.php:105
-msgid "Roles and Capabilities"
-msgstr "Rols i capacitats"
-
-#: roles/roles-add.php:109
-msgid ""
-"Select user roles who can access following menus. Only Admin can change this."
+#: roles/roles-add.php:113
+msgid "Select user roles who can access following menus. Only Admin can change this."
 msgstr ""
 "Seleccioneu els rols d'usuaris que poden accedir als menús següents. Només "
 "administrador pot canviar això."
 
-#: roles/roles-add.php:116
+#: roles/roles-add.php:120
 msgid "Subscribers Menu"
 msgstr "Menú dels subscriptors"
 
-#: roles/roles-add.php:120 roles/roles-add.php:132 roles/roles-add.php:144 
-#: roles/roles-add.php:156 roles/roles-add.php:168 roles/roles-add.php:180 
-#: roles/roles-add.php:192
+#: roles/roles-add.php:124 roles/roles-add.php:136 roles/roles-add.php:148
+#: roles/roles-add.php:160 roles/roles-add.php:172 roles/roles-add.php:184
+#: roles/roles-add.php:196
 msgid "Administrator Only"
 msgstr "Només l'administrador"
 
-#: roles/roles-add.php:121 roles/roles-add.php:133 roles/roles-add.php:145 
-#: roles/roles-add.php:157 roles/roles-add.php:169 roles/roles-add.php:181 
-#: roles/roles-add.php:193
+#: roles/roles-add.php:125 roles/roles-add.php:137 roles/roles-add.php:149
+#: roles/roles-add.php:161 roles/roles-add.php:173 roles/roles-add.php:185
+#: roles/roles-add.php:197
 msgid "Administrator/Editor"
 msgstr "Administrador/editor"
 
-#: roles/roles-add.php:122 roles/roles-add.php:134 roles/roles-add.php:146 
-#: roles/roles-add.php:158 roles/roles-add.php:170 roles/roles-add.php:182 
-#: roles/roles-add.php:194
+#: roles/roles-add.php:126 roles/roles-add.php:138 roles/roles-add.php:150
+#: roles/roles-add.php:162 roles/roles-add.php:174 roles/roles-add.php:186
+#: roles/roles-add.php:198
 msgid "Administrator/Editor/Author/Contributor"
 msgstr "Administrador/editor/autor/contribuidor"
 
-#: roles/roles-add.php:128
+#: roles/roles-add.php:132
 msgid "Compose Menu"
 msgstr "Manú per compondre"
 
-#: roles/roles-add.php:140
-msgid "Notification Menu"
-msgstr "Menú de notificació"
+#: roles/roles-add.php:144
+msgid "Post Notifications Menu"
+msgstr "Menú de notificacionns"
 
-#: roles/roles-add.php:152
-msgid "Send Email Menu/Cron Menu"
-msgstr "Enviar email Menú / Menú Cron"
+#: roles/roles-add.php:156
+msgid "Newsletters + Cron Settings Menu"
+msgstr "Butlletins + Menu de configuració del Cron"
 
-#: roles/roles-add.php:164
-msgid "Settings Menu"
-msgstr "menú de configuració"
+#: roles/roles-add.php:168
+msgid "Email Settings Menu"
+msgstr "Menú de configuració del email"
 
-#: roles/roles-add.php:176
-msgid "Sent Mails Menu"
-msgstr "Sent Mails Menu"
+#: roles/roles-add.php:180
+msgid "Reports Menu"
+msgstr "menú d'informes"
 
-#: roles/roles-add.php:188
+#: roles/roles-add.php:192
 msgid "Help & Info Menu"
 msgstr "Menú d'ajuda i informació"
 
@@ -1037,6 +1081,12 @@ msgstr "Cliqueu aquí per comprovar les estadístiques"
 msgid "Oops.. We are getting some error. mail not sending."
 msgstr "Vaja... Estem rebent algun error. El correu no s'envia."
 
+#: sendmail/sendmail.php:96
+msgid "Use this to send newsletter emails to your subscribers."
+msgstr ""
+"Utilitzeu aquesta opció per enviar butlletins pel correu electrònic als seus "
+"subscriptors."
+
 #: sendmail/sendmail.php:104
 msgid "Select Mail Subject from available list"
 msgstr "Seleccioneu l'assumpte del correu de la llista disponible"
@@ -1062,18 +1112,23 @@ msgid "Recipients : 0 "
 msgstr "Destinataris: 0"
 
 #: sendmail/sendmail.php:179
+#, c-format
 msgid "Recipients : %s"
 msgstr "Destinataris : %s"
 
 #: sendmail/sendmail.php:182
 msgid ""
 "<br><br><strong>Your Recipients count is above 100.<br>We strongly recommend "
-"that you change above Mail Type to Cron and Send Mail via Cron Job.</strong>"
-"<br>Click on Help for more information."
+"that you change above Mail Type to Cron and Send Mail via Cron Job."
+"</strong><br>Click on Help for more information."
 msgstr ""
 "<br> compten <strong> Els destinataris són superiors a 100. <br> És molt "
 "recomanable que canviï mes Tipus de correu a Cron i enviar-lo via Cron Job. "
 "</ strong> <br> Feu clic a Ajuda per obtenir més informació ."
+
+#: sendmail/sendmail.php:193 sendmail/sendmail.php:195
+msgid "Send Email"
+msgstr "Enviar el correu electrònic"
 
 #: sendmail/sendmail.php:198
 msgid "Reset"
@@ -1091,39 +1146,39 @@ msgstr " &lt;&lt; "
 msgid " &gt;&gt; "
 msgstr " &gt;&gt; "
 
-#: sentmail/deliverreport-show.php:61
+#: sentmail/deliverreport-show.php:59
 msgid "Delivery Report"
 msgstr "Informe de lliurament"
 
-#: sentmail/deliverreport-show.php:72 sentmail/deliverreport-show.php:84 
-#: subscribers/view-subscriber-export.php:38 
-#: subscribers/view-subscriber-export.php:46 
-#: subscribers/view-subscriber-show.php:353 
-#: subscribers/view-subscriber-show.php:367
+#: sentmail/deliverreport-show.php:70 sentmail/deliverreport-show.php:82
+#: subscribers/view-subscriber-export.php:36
+#: subscribers/view-subscriber-export.php:44
+#: subscribers/view-subscriber-show.php:351
+#: subscribers/view-subscriber-show.php:365
 msgid "Sno"
 msgstr "Sno"
 
-#: sentmail/deliverreport-show.php:73 sentmail/deliverreport-show.php:85
+#: sentmail/deliverreport-show.php:71 sentmail/deliverreport-show.php:83
 msgid "Email"
 msgstr "Email"
 
-#: sentmail/deliverreport-show.php:74 sentmail/deliverreport-show.php:86
+#: sentmail/deliverreport-show.php:72 sentmail/deliverreport-show.php:84
 msgid "Sent Date"
 msgstr "data d'enviament"
 
-#: sentmail/deliverreport-show.php:77 sentmail/deliverreport-show.php:89
+#: sentmail/deliverreport-show.php:75 sentmail/deliverreport-show.php:87
 msgid "Viewed Status"
 msgstr "Veure status"
 
-#: sentmail/deliverreport-show.php:78 sentmail/deliverreport-show.php:90
+#: sentmail/deliverreport-show.php:76 sentmail/deliverreport-show.php:88
 msgid "Viewed Date"
 msgstr "Veure data"
 
-#: sentmail/deliverreport-show.php:79 sentmail/deliverreport-show.php:91
+#: sentmail/deliverreport-show.php:77 sentmail/deliverreport-show.php:89
 msgid "Database ID"
 msgstr "ID de registre"
 
-#: sentmail/sentmail-preview.php:43
+#: sentmail/sentmail-preview.php:41
 msgid "Back"
 msgstr "Enrera"
 
@@ -1131,39 +1186,43 @@ msgstr "Enrera"
 msgid "Successfully deleted all reports except latest 10."
 msgstr "S'han eliminat tots els informes excepte els 10 últims."
 
-#: sentmail/sentmail-show.php:108 sentmail/sentmail-show.php:121
+#: sentmail/sentmail-show.php:99
+msgid "It will show reports for all Newsletters & Post Notification emails sent."
+msgstr "Es mostrarà informes de tots els Butlletins & Post notificació enviats."
+
+#: sentmail/sentmail-show.php:109 sentmail/sentmail-show.php:122
 msgid "View Reports"
 msgstr "Veure informes"
 
-#: sentmail/sentmail-show.php:110 sentmail/sentmail-show.php:123
+#: sentmail/sentmail-show.php:111 sentmail/sentmail-show.php:124
 msgid "Source"
 msgstr "Font"
 
-#: sentmail/sentmail-show.php:113 sentmail/sentmail-show.php:126
+#: sentmail/sentmail-show.php:114 sentmail/sentmail-show.php:127
 msgid "Start Date"
 msgstr "Data d'inici"
 
-#: sentmail/sentmail-show.php:114 sentmail/sentmail-show.php:127
+#: sentmail/sentmail-show.php:115 sentmail/sentmail-show.php:128
 msgid "End Date"
 msgstr "Data final"
 
-#: sentmail/sentmail-show.php:115 sentmail/sentmail-show.php:128
+#: sentmail/sentmail-show.php:116 sentmail/sentmail-show.php:129
 msgid "Total"
 msgstr "Total"
 
-#: sentmail/sentmail-show.php:116 sentmail/sentmail-show.php:129 
-#: subscribers/view-subscriber-export.php:41 
-#: subscribers/view-subscriber-export.php:49 
-#: subscribers/view-subscriber-show.php:359 
-#: subscribers/view-subscriber-show.php:373
+#: sentmail/sentmail-show.php:117 sentmail/sentmail-show.php:130
+#: subscribers/view-subscriber-export.php:39
+#: subscribers/view-subscriber-export.php:47
+#: subscribers/view-subscriber-show.php:357
+#: subscribers/view-subscriber-show.php:371
 msgid "Action"
 msgstr "Acció"
 
-#: sentmail/sentmail-show.php:175
+#: sentmail/sentmail-show.php:176
 msgid "Optimize Table & Delete Records"
 msgstr "Optimitzar la taula i eliminar registres"
 
-#: sentmail/sentmail-show.php:184
+#: sentmail/sentmail-show.php:185
 msgid ""
 "Note: Please click on <strong>Optimize Table & Delete Records</strong> "
 "button to delete all reports except latest 10."
@@ -1199,318 +1258,296 @@ msgstr "Configuració guardada"
 msgid "Oops, unable to update."
 msgstr "Vaja, no es pot actualitzar."
 
-#: settings/settings-edit.php:206
-msgid "Sender of notifications"
-msgstr "Remitent de les notificacions"
+#: settings/settings-edit.php:204
+msgid "Sender of Notifications"
+msgstr "Remitent de Notificacions"
 
-#: settings/settings-edit.php:207
+#: settings/settings-edit.php:206
 msgid ""
-"Choose a FROM name and FROM email address for all notifications emails from "
+"Choose a FROM name and FROM email address for all the emails to be sent from "
 "this plugin."
 msgstr ""
-"Triar un nom i una adreça de correu electrònic per a tots els emails de "
-"notificacions d'aquest plugin."
+"Triar un remitent i una adreça de correu electrònic per a tots els correus "
+"electrònics per ser enviats des d'aquest plugin."
 
-#: settings/settings-edit.php:217
-msgid "Mail type"
-msgstr "Tipus de correu"
+#: settings/settings-edit.php:215
+msgid "Mail Type"
+msgstr "tipus de correu"
 
-#: settings/settings-edit.php:218
+#: settings/settings-edit.php:216
 msgid ""
 "Option 1 & 2 is to send mails with default Wordpress method wp_mail(). "
-"Option 3 & 4 is to send mails with PHP method mail()"
+"Option 3 & 4 is to send mails with PHP method mail()."
 msgstr ""
-"Opció 1 i 2 és per a enviar correus pel mètode per defecte de Wordpress "
-"wp_mail (). Opció 3 i 4 és per a enviar correus amb el mètode de PHP ()"
+"Opció 1 i 2 és per a enviar correus amb Wordpress mètode wp_mail () per "
+"defecte. Opció 3 i 4 és per a enviar correus electrònics amb el mètode de "
+"PHP ()."
 
-#: settings/settings-edit.php:222
+#: settings/settings-edit.php:220
 msgid "1. WP HTML MAIL"
 msgstr "1. WP HTML MAIL"
 
-#: settings/settings-edit.php:223
+#: settings/settings-edit.php:221
 msgid "2. WP PLAINTEXT MAIL"
 msgstr "2. WP TEXT PLA MAIL"
 
-#: settings/settings-edit.php:224
+#: settings/settings-edit.php:222
 msgid "3. PHP HTML MAIL"
 msgstr "3. PHP HTML MAIL"
 
-#: settings/settings-edit.php:225
+#: settings/settings-edit.php:223
 msgid "4. PHP PLAINTEXT MAIL"
 msgstr "4. PHP TEXT PLA MAIL"
 
-#: settings/settings-edit.php:232
-msgid "Opt-in option"
-msgstr "Opció d'Opt-in"
+#: settings/settings-edit.php:230
+msgid "Opt-in Option"
+msgstr "Opció Opt-in"
 
-#: settings/settings-edit.php:233
+#: settings/settings-edit.php:231
 msgid ""
-"Double Opt In, means subscribers need to confirm their email address by an "
-"activation link sent them on a activation email message. Single Opt In, "
+"Double Opt In means subscribers need to confirm their email address by an "
+"activation link sent them on a activation email message.<br />Single Opt In "
 "means subscribers do not need to confirm their email address."
 msgstr ""
-"Doble Opt In, vol dir que els subscriptors han de confirmar la seva adreça "
-"de correu electrònic per un enllaç d'activació enviat en un missatge de "
-"correu electrònic d'activació. Single OPT in, vol dir que els subscriptors "
-"no han de confirmar la seva adreça de correu electrònic."
+"Doble OPT in significa que necessiten confirmar la seva adreça de correu "
+"electrònic per un enllaç d'activació que li enviem en un missatge de correu "
+"electrònic d'activació. <br /> Simple OPT in vol dir que no necessiten "
+"confirmar la seva adreça de correu electrònic."
 
-#: settings/settings-edit.php:237
+#: settings/settings-edit.php:235
 msgid "Double Opt In"
 msgstr "Doble Opt In"
 
-#: settings/settings-edit.php:238 subscribers/view-subscriber-add.php:152 
-#: subscribers/view-subscriber-edit.php:151 
-#: subscribers/view-subscriber-import.php:179 
-#: subscribers/view-subscriber-show.php:304 
-#: subscribers/view-subscriber-show.php:331
+#: settings/settings-edit.php:236 subscribers/view-subscriber-add.php:150
+#: subscribers/view-subscriber-edit.php:149
+#: subscribers/view-subscriber-import.php:177
+#: subscribers/view-subscriber-show.php:302
+#: subscribers/view-subscriber-show.php:329
 msgid "Single Opt In"
 msgstr "Opt In sencill"
 
-#: settings/settings-edit.php:244
+#: settings/settings-edit.php:242
 msgid "Image Size"
 msgstr "Mida de la imatge"
 
-#: settings/settings-edit.php:245
+#: settings/settings-edit.php:243
 msgid ""
-"Select image size for ###POSTIMAGE### to be shown in post notification email"
+"Select image size for ###POSTIMAGE### to be shown in the Post Notification "
+"Emails."
 msgstr ""
-"Trieu una mida d'imatge a ### POSTIMAGE ### per mostrar al email de "
-"notificació"
+"Selecciona la mida de la imatge per ###POSTIMAGE### que es mostra en els "
+"missatges de notificació"
 
-#: settings/settings-edit.php:249
+#: settings/settings-edit.php:247
 msgid "Full Size"
 msgstr "mida completa"
 
-#: settings/settings-edit.php:250
+#: settings/settings-edit.php:248
 msgid "Medium Size"
 msgstr "Mida mitjana"
 
-#: settings/settings-edit.php:251
+#: settings/settings-edit.php:249
 msgid "Thumbnail"
 msgstr "Miniatura"
 
-#: settings/settings-edit.php:257
-msgid "Opt-in mail subject (Confirmation mail)"
-msgstr "Assumpte del Opt-in email (Email de confirmació)"
+#: settings/settings-edit.php:255
+msgid "Double Opt In Mail Subject (Confirmation Email)"
+msgstr "Subjecte del email de Double Opt in (Confirmació del email)"
 
-#: settings/settings-edit.php:258
+#: settings/settings-edit.php:256
 msgid ""
-"Enter the subject for Double Opt In mail. This will send whenever subscriber "
-"added email into our database."
+"Enter the subject for the confirmation email to be sent Double Opt In "
+"whenever a user signs up."
 msgstr ""
-"Introduïu l'assumpte del doble OPT in email. Això s'enviarà cada vegada que "
-"un subscriptor afegeixi un correu electrònic a la nostra base de dades."
+"Introduïu l'assumpte del correu electrònic de confirmació que s'enviarà per "
+"Doble Opt In cada vegada que un usuari s'inscriu."
 
-#: settings/settings-edit.php:264
-msgid "Opt-in mail content (Confirmation mail)"
-msgstr "Contingut del Opt-in mail (Email de confirmació)"
+#: settings/settings-edit.php:262
+msgid "Double Opt In Mail Content (Confirmation Email)"
+msgstr "Contingut del correu Double Opt In (correu electrònic de confirmació)"
 
-#: settings/settings-edit.php:265
+#: settings/settings-edit.php:263
 msgid ""
-"Enter the content for Double Opt In mail. This will send whenever subscriber "
-"added email into our database."
+"Enter the content for the confirmation email to be sent for Double Opt In "
+"whenever a user signs up. (Keyword: ###NAME###)"
 msgstr ""
-"Introduir el contingut de Doble Opt in mail. Això s'enviarà cada vegada que "
-"un subscriptor afegeixi un correu electrònic a la nostra base de dades."
+"Introduir el contingut del missatge de confirmació que s'enviarà per Double "
+"OPT In cada vegada que un usuari s'inscriu. (paraula clau: ###NAME###)"
 
-#: settings/settings-edit.php:271
-msgid "Opt-in link (Confirmation link)"
-msgstr "Enllaç Opt-in (Enllaç de confirmació)"
+#: settings/settings-edit.php:269
+msgid "Double Opt In Confirmation Link"
+msgstr "Enllaç de confirmació en Double Opt In"
 
-#: settings/settings-edit.php:272
-msgid "Double Opt In confirmation link. You no need to change this value."
-msgstr ""
-"Enllaç del Double Opt-in de confirmació. Vostè no necessita canviar aquest "
-"valor."
+#: settings/settings-edit.php:270 settings/settings-edit.php:313
+msgid "It is a readonly field and you are advised not to modify it."
+msgstr "És un camp de només lectura i se li recomana no modificar-lo."
 
-#: settings/settings-edit.php:278
-msgid "Text to display after email subscribed successfully"
-msgstr "Text que es mostrarà després que l'email s'hagi subscrit amb èxit"
-
-#: settings/settings-edit.php:279
+#: settings/settings-edit.php:276
 msgid ""
-"This text will display once user clicked email confirmation link from opt-in "
-"(confirmation) email content."
+"Text to display after Email is successfully subscribed from Double Opt In "
+"(confirmation) Email"
 msgstr ""
-"Aquest text es mostrarà un cop que l'usuari hagi fet clic a l'enllaç del "
-"contingut del correu electrònic Opt-in (confirmació)."
+"Text que es mostrarà després que el correu electrònic s'hagi subscrit amb "
+"èxit pel el Doble Opt In (confirmació)"
 
-#: settings/settings-edit.php:286
-msgid "Subscriber welcome email"
-msgstr "Email de benvinguda al subscriptor"
-
-#: settings/settings-edit.php:287
-msgid "To send welcome mail to subscriber, This option must be set to YES."
+#: settings/settings-edit.php:277
+msgid ""
+"This text will be displayed once user clicks on email confirmation link from "
+"the Double Opt In (confirmation) Email."
 msgstr ""
-"Per enviar el correu de benvinguda al subscriptor, aquesta opció ha d'estar "
-"a SI."
+"Aquest text es mostrarà un cop que l'usuari faci clic a l'enllaç de "
+"confirmació del correu electrònic pel Doble Opt In (confirmació)"
 
-#: settings/settings-edit.php:291 settings/settings-edit.php:319 
-#: subscribers/view-subscriber-sync.php:108
+#: settings/settings-edit.php:284
+msgid "Subscriber Welcome Email"
+msgstr " Correu electrònic de benvinguda al subscriptor"
+
+#: settings/settings-edit.php:285
+msgid ""
+"To send welcome email to subscriber after successful signup. This option "
+"must be set to YES."
+msgstr ""
+"Per enviar correu electrònic de benvinguda al subscriptor després del "
+"registre amb èxit. Aquesta opció ha d'estar a YES."
+
+#: settings/settings-edit.php:289 settings/settings-edit.php:362
+#: subscribers/view-subscriber-sync.php:106
 msgid "YES"
 msgstr "Si"
 
-#: settings/settings-edit.php:292 settings/settings-edit.php:320 
-#: subscribers/view-subscriber-sync.php:107
+#: settings/settings-edit.php:290 settings/settings-edit.php:363
+#: subscribers/view-subscriber-sync.php:105
 msgid "NO"
 msgstr "No"
 
-#: settings/settings-edit.php:298
-msgid "Welcome mail subject"
-msgstr "Assumpte del correu de benvinguda"
+#: settings/settings-edit.php:296
+msgid "Subscriber Welcome Email Subject"
+msgstr "Assumpte del correu electrònic de benvinguda"
 
-#: settings/settings-edit.php:299
+#: settings/settings-edit.php:297
 msgid ""
-"Enter the subject for subscriber welcome mail. This will send whenever email "
-"subscribed (confirmed) successfully."
+"Enter the subject for the subscriber welcome email. This will be sent "
+"whenever a user's email is either confirmed (if Double Opt In) / subscribed "
+"(if Single Op In) successfully."
 msgstr ""
-"Introduïu l'assumpte pel correu de benvinguda al subscriptor. Això s'enviarà "
-"sempre que l'email s'hagi subscrit (confirmat) amb èxit."
+"Introduïu l'assumpte per al correu electrònic de benvinguda al subscriptor. "
+"Aquest serà enviat cada vegada que el correu electrònic d'un usuari s'hagi "
+"confirmat (en cas de Double Opt-In) / subscrit (en cas de Single Op In) amb "
+"èxit."
 
-#: settings/settings-edit.php:305
-msgid "Subscriber welcome mail content"
-msgstr "Contingut del email de benvinguda al subscriptor"
+#: settings/settings-edit.php:303
+msgid "Subscriber Welcome Email Content"
+msgstr "Contingut del correu de benvimguda al subscriptor"
 
-#: settings/settings-edit.php:306
+#: settings/settings-edit.php:304
 msgid ""
-"Enter the content for subscriber welcome mail. This will send whenever email "
-"subscribed (confirmed) successfully.  (Keyword: ###NAME###)"
+"Enter the content for the subscriber welcome email whenever a user's email "
+"is either confirmed (if Double Opt In) / subscribed (if Single Opt In) "
+"successfully. (Keyword: ###NAME###)"
 msgstr ""
-"Introduir el contingut del email de benvinguda al subscriptor. Això "
-"s'enviarà sempre que sigui registrat (un cop confirmat) amb èxit. (Paraula "
-"clau: ###NAME###)"
+"Introduïu el contingut pel correu electrònic de benvinguda al subscriptor "
+"cada vegada que l'email d'un usuari s'hagi confirmar (en cas de Double Opt-"
+"In) / subscrit (en cas de Single Opt-In) amb èxit. (Paraula clau: ###NAME###)"
 
-#: settings/settings-edit.php:314
-msgid "Mail to admin"
-msgstr "Correu electrònic a l'administrador"
+#: settings/settings-edit.php:312
+msgid "Unsubscribe Link"
+msgstr "Enllaç per a donar-se de baixa"
 
-#: settings/settings-edit.php:315
+#: settings/settings-edit.php:319
+msgid "Unsubscribe Text in Email"
+msgstr "Text de donar-se de baixa en el correu electrònic"
+
+#: settings/settings-edit.php:320
 msgid ""
-"To send admin notifications for new subscriber, This option must be set to "
-"YES."
+"Enter the text for the unsubscribe link. This text is added with unsubscribe "
+"link in the emails. (Keyword: ###LINK###)"
 msgstr ""
-"Per enviar notificacions a l'administrador per un nou subscriptor, aquesta "
-"opció ha d'estar a SI."
+"Introduïu el text per a l'enllaç de cancel·lació. Aquest text s'afegeix amb "
+"l'enllaç de cancel·lació en els correus electrònics. (Paraula clau: "
+"###LINK###)"
 
 #: settings/settings-edit.php:326
-msgid "Admin email addresses"
-msgstr "Adreces de correu electrònic d'administrador"
+msgid "Text to display after Email is unsubscribed"
+msgstr "Text a mostrar després que el correu electrònic és donat de baixa"
 
 #: settings/settings-edit.php:327
-msgid ""
-"Enter the admin email addresses that should receive notifications (separate "
-"by comma)."
+msgid "This text will be displayed once user clicks on unsubscribe link."
 msgstr ""
-"Introduïu les adreces de correu electrònic dels administradors que han de "
-"rebre notificacions (separats per comes)."
-
-#: settings/settings-edit.php:333
-msgid "Admin mail subject"
-msgstr "Assumpte del email a l'administrador"
+"Aquest text es mostrarà un cop que l'usuari fa clic a l'enllaç per donar-se "
+"de baixa."
 
 #: settings/settings-edit.php:334
-msgid ""
-"Enter the subject for admin mail. This will send whenever new email added "
-"and confirmed into our database."
-msgstr ""
-"Introduïu l'assumpte del correu per l'administrador. Això s'enviarà cada "
-"vegada que un nou email s'afegeixi i confirmi a la base de dades."
-
-#: settings/settings-edit.php:340
-msgid "Admin mail content"
-msgstr "Contingut del email per l'administrador"
+msgid "Error in Confirmation Link"
+msgstr "Error en la confirmació d'enllaç"
 
 #: settings/settings-edit.php:341
-msgid ""
-"Enter the mail content for admin. This will send whenever new email added "
-"and confirmed into our database. (Keyword: ###NAME###, ###EMAIL###)"
-msgstr ""
-"Introduïu el contingut del correu per l'administrador. Això s'enviarà cada "
-"vegada que un nou email s'afegeixi i confirmi a la base de dades. (Paraules "
-"clau: ###NAME###, ###EMAIL###)"
-
-#: settings/settings-edit.php:348
-msgid "Unsubscribe link"
-msgstr "enllaç per cancel·lar"
+msgid "Error in Unsubscribe Link"
+msgstr "Error en el enllaç de donar-se de baixa"
 
 #: settings/settings-edit.php:349
-msgid "Unsubscribe link. You no need to change this value."
-msgstr "enllaç de cancel·lació. Vostè no necessita canviar aquest valor."
+msgid "Admin Email Addresses"
+msgstr "Adreces email dels administradors"
 
-#: settings/settings-edit.php:355
-msgid "Unsubscribe text in mail"
-msgstr "Text per donar-se de baixa en el correu"
-
-#: settings/settings-edit.php:356
-msgid ""
-"Enter the text for unsubscribe link. This text is to add unsubscribe link "
-"with newsletter. (Keyword: ###LINK###)"
-msgstr ""
-"Introdueix el text del enllaç per cancel·lar. Aquest text s'afegirà a "
-"l'enllaç per cancel·lar en el butlletí. (Keyword: ###LINK###)"
-
-#: settings/settings-edit.php:362
-msgid "Text to display after email unsubscribed"
-msgstr "Text que es mostrarà després del correu electrònic cancel·lat"
-
-#: settings/settings-edit.php:363
-msgid ""
-"This text will display once user clicked unsubscribed link from our "
-"newsletter."
-msgstr ""
-"Aquest text es mostrarà un cop que l'usuari cliqui a l'enllaç de baixa del "
-"nostre butlletí de notícies."
+#: settings/settings-edit.php:369
+msgid "Admin Email Subject"
+msgstr "Assumpte pel email als administradors"
 
 #: settings/settings-edit.php:370
-msgid "Message 1"
-msgstr "Missatge 1"
+msgid ""
+"Enter the subject for the admin email. This will be sent whenever a new "
+"email is added and confirmed."
+msgstr ""
+"Introduïu l'assumpte del correu electrònic de l'administrador. Aquest serà "
+"enviat cada vegada que s'afegeix un nou correu electrònic i confirmat."
 
-#: settings/settings-edit.php:371
-msgid "Default message to display if any issue on confirmation link."
-msgstr "Missatge predeterminat per mostrar si falla l'enllaç de confirmació."
+#: settings/settings-edit.php:376
+msgid "Admin Email Content"
+msgstr "Contingut del email als administradors"
 
 #: settings/settings-edit.php:377
-msgid "Message 2"
-msgstr "Missatge 2"
-
-#: settings/settings-edit.php:378
-msgid "Default message to display if any issue on unsubscribe link."
+msgid ""
+"Enter the email content for the admin email. This will be sent whenever a "
+"new email is added and confirmed. (Keyword: ###NAME###, ###EMAIL###)"
 msgstr ""
-"Missatge predeterminat per mostrar si falla l'enllaç per donar-se de baixa."
+"Introduïu el contingut del correu electrònic per al correu de "
+"l'administrador. Aquest serà enviat cada vegada que s'afegeix un nou correu "
+"electrònic i és confirmat. (Paraula clau: ###NAME###, ###EMAIL###)"
+
+#: settings/settings-edit.php:384
+msgid "Sent Report Subject"
+msgstr "Assumpte del informe enviat"
 
 #: settings/settings-edit.php:385
-msgid "Sent report subject"
-msgstr "Assumpte de  l'informe d'enviament del butlletí"
+msgid "Enter the subject for the sent email report. It will be mailed to Admin."
+msgstr ""
+"Introduïu l'assumpte per a l'informe de correu electrònic per enviar. Que "
+"serà enviat a l'administrador."
 
-#: settings/settings-edit.php:386
-msgid "Mail subject for sent mail report."
-msgstr "Assumpte del email amb l'informe d'enviament de butlletí."
+#: settings/settings-edit.php:391
+msgid "Sent Report Content"
+msgstr "Contingut del informe enviat"
 
 #: settings/settings-edit.php:392
-msgid "Sent report content"
-msgstr "Contingut de l'informe enviat"
-
-#: settings/settings-edit.php:393
 msgid ""
-"Mail content for sent mail report. (Keyword: ###COUNT###, ###UNIQUE###, "
-"###STARTTIME###, ###ENDTIME###)"
+"Enter the content for the sent mail report. It will be mailed to Admin. "
+"(Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
 msgstr ""
-"contingut del correu electrònic enviat amb l'informe. (Paraules clau: "
-"###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
+"Introduir el contingut de l'informe electrònic per enviar. Que serà enviat a "
+"l'administrador. (Paraula clau: ###COUNT###, ###UNIQUE###, ###STARTTIME###, "
+"###ENDTIME###)"
 
-#: settings/settings-edit.php:403
+#: settings/settings-edit.php:402
 msgid "Save Settings"
 msgstr "Desa la configuració"
 
-#: subscribers/view-subscriber-add.php:35 
+#: subscribers/view-subscriber-add.php:35
 #: subscribers/view-subscriber-edit.php:53
 msgid "Please enter subscriber email address."
 msgstr "Si us plau, introdueixi l'adreça de correu electrònic del subscriptor."
 
 #: subscribers/view-subscriber-add.php:48
 msgid "Please select or create your group for this email."
-msgstr ""
-"Si us plau seleccioni o creu el seu grup per a aquest correu electrònic."
+msgstr "Si us plau seleccioni o creu el seu grup per a aquest correu electrònic."
 
 #: subscribers/view-subscriber-add.php:55
 msgid ""
@@ -1532,87 +1569,87 @@ msgstr "Aquest subscriptor ja existeix"
 msgid "Invalid Email."
 msgstr "Email no vàlid"
 
-#: subscribers/view-subscriber-add.php:112 
-#: subscribers/view-subscriber-edit.php:111 
-#: subscribers/view-subscriber-export.php:28 
-#: subscribers/view-subscriber-import.php:144 
-#: subscribers/view-subscriber-show.php:243 
-#: subscribers/view-subscriber-sync.php:91
+#: subscribers/view-subscriber-add.php:109
+#: subscribers/view-subscriber-edit.php:108
+#: subscribers/view-subscriber-export.php:26
+#: subscribers/view-subscriber-import.php:142
+#: subscribers/view-subscriber-show.php:241
+#: subscribers/view-subscriber-sync.php:88
 msgid "Add New Subscriber"
 msgstr "Afegir nou subscriptor"
 
-#: subscribers/view-subscriber-add.php:113 
-#: subscribers/view-subscriber-edit.php:112 
-#: subscribers/view-subscriber-export.php:29 
-#: subscribers/view-subscriber-import.php:211 
-#: subscribers/view-subscriber-show.php:244 
-#: subscribers/view-subscriber-sync.php:92
+#: subscribers/view-subscriber-add.php:110
+#: subscribers/view-subscriber-edit.php:109
+#: subscribers/view-subscriber-export.php:27
+#: subscribers/view-subscriber-import.php:209
+#: subscribers/view-subscriber-show.php:242
+#: subscribers/view-subscriber-sync.php:89
 msgid "Import"
 msgstr "Importar"
 
-#: subscribers/view-subscriber-add.php:114 
-#: subscribers/view-subscriber-edit.php:113 
-#: subscribers/view-subscriber-import.php:145 
-#: subscribers/view-subscriber-show.php:245 
-#: subscribers/view-subscriber-sync.php:93
+#: subscribers/view-subscriber-add.php:111
+#: subscribers/view-subscriber-edit.php:110
+#: subscribers/view-subscriber-import.php:143
+#: subscribers/view-subscriber-show.php:243
+#: subscribers/view-subscriber-sync.php:90
 msgid "Export"
 msgstr "Exportar"
 
-#: subscribers/view-subscriber-add.php:115 
-#: subscribers/view-subscriber-edit.php:114 
-#: subscribers/view-subscriber-export.php:30 
-#: subscribers/view-subscriber-import.php:146 
-#: subscribers/view-subscriber-show.php:246 
-#: subscribers/view-subscriber-sync.php:144
+#: subscribers/view-subscriber-add.php:112
+#: subscribers/view-subscriber-edit.php:111
+#: subscribers/view-subscriber-export.php:28
+#: subscribers/view-subscriber-import.php:144
+#: subscribers/view-subscriber-show.php:244
+#: subscribers/view-subscriber-sync.php:142
 msgid "Sync"
 msgstr "Sincronitzar"
 
-#: subscribers/view-subscriber-add.php:124
+#: subscribers/view-subscriber-add.php:122
 msgid "Enter Subscriber's Full name"
 msgstr "Entra el nom complet del subscriptor"
 
-#: subscribers/view-subscriber-add.php:134
+#: subscribers/view-subscriber-add.php:132
 msgid "Enter Subscriber's Email Address"
 msgstr "Entra l'adreça email del subscriptor"
 
-#: subscribers/view-subscriber-add.php:144
+#: subscribers/view-subscriber-add.php:142
 msgid "Select Subscriber's Status"
 msgstr "Selecciona l'estat del subscriptor"
 
-#: subscribers/view-subscriber-add.php:149 
-#: subscribers/view-subscriber-edit.php:148 
-#: subscribers/view-subscriber-import.php:176 
-#: subscribers/view-subscriber-show.php:301 
-#: subscribers/view-subscriber-show.php:328
+#: subscribers/view-subscriber-add.php:147
+#: subscribers/view-subscriber-edit.php:146
+#: subscribers/view-subscriber-import.php:174
+#: subscribers/view-subscriber-show.php:299
+#: subscribers/view-subscriber-show.php:326
 msgid "Confirmed"
 msgstr "Confirmat"
 
-#: subscribers/view-subscriber-add.php:150 
-#: subscribers/view-subscriber-edit.php:149 
-#: subscribers/view-subscriber-import.php:177 
-#: subscribers/view-subscriber-show.php:302 
-#: subscribers/view-subscriber-show.php:329
+#: subscribers/view-subscriber-add.php:148
+#: subscribers/view-subscriber-edit.php:147
+#: subscribers/view-subscriber-import.php:175
+#: subscribers/view-subscriber-show.php:300
+#: subscribers/view-subscriber-show.php:327
 msgid "Unconfirmed"
 msgstr "Per confirmar"
 
-#: subscribers/view-subscriber-add.php:151 
-#: subscribers/view-subscriber-edit.php:150 
-#: subscribers/view-subscriber-import.php:178 
-#: subscribers/view-subscriber-show.php:303 
-#: subscribers/view-subscriber-show.php:330
+#: subscribers/view-subscriber-add.php:149
+#: subscribers/view-subscriber-edit.php:148
+#: subscribers/view-subscriber-import.php:176
+#: subscribers/view-subscriber-show.php:301
+#: subscribers/view-subscriber-show.php:328
 msgid "Unsubscribed"
 msgstr "No subscrit"
 
-#: subscribers/view-subscriber-add.php:159
+#: subscribers/view-subscriber-add.php:157
 msgid "Select (or) Create Group for Subscriber"
 msgstr "Seleccionar (o) Crear grup de subscriptors"
 
-#: subscribers/view-subscriber-add.php:175 
-#: subscribers/view-subscriber-import.php:203
+#: subscribers/view-subscriber-add.php:173
+#: subscribers/view-subscriber-import.php:201
 msgid "(or)"
 msgstr "(o)"
 
-#: subscribers/view-subscriber-add.php:184
+#: subscribers/view-subscriber-add.php:182
 msgid "Add Subscriber"
 msgstr "Afegit subscriptor"
 
@@ -1628,67 +1665,67 @@ msgstr "Dades del subscriptor guardades"
 msgid "Subscriber already exists for this group."
 msgstr "Aquest subscriptor ja existeix en aquest grup"
 
-#: subscribers/view-subscriber-edit.php:110
+#: subscribers/view-subscriber-edit.php:107
 msgid "Edit Subscriber"
 msgstr "Edita subscriptor"
 
-#: subscribers/view-subscriber-edit.php:123
-msgid "Edit Subscriber's Full Name"
-msgstr "Edita el nom complet del subscriptor"
+#: subscribers/view-subscriber-edit.php:121
+msgid "Subscriber's Full Name"
+msgstr "Nom complet del subscriptor"
 
-#: subscribers/view-subscriber-edit.php:133
-msgid "Edit Subscriber's Email Address"
-msgstr "Edita l'adreça email del subscriptor"
+#: subscribers/view-subscriber-edit.php:131
+msgid "Subscriber's Email Address"
+msgstr "Adreça email del subscriptor"
 
-#: subscribers/view-subscriber-edit.php:143
+#: subscribers/view-subscriber-edit.php:141
 msgid "Update Subscriber's Status"
 msgstr "Actualitza l'estat del subscriptor"
 
-#: subscribers/view-subscriber-edit.php:158
+#: subscribers/view-subscriber-edit.php:156
 msgid "Update Subscriber's Group"
 msgstr "Actualitza el grup del subscriptor "
 
-#: subscribers/view-subscriber-export.php:27
+#: subscribers/view-subscriber-export.php:25
 msgid "Export Email Addresses"
 msgstr "Exportar adreces d'email"
 
-#: subscribers/view-subscriber-export.php:39 
-#: subscribers/view-subscriber-export.php:47
+#: subscribers/view-subscriber-export.php:37
+#: subscribers/view-subscriber-export.php:45
 msgid "Type of List to Export"
 msgstr "Tipus de llista per exportar"
 
-#: subscribers/view-subscriber-export.php:40 
-#: subscribers/view-subscriber-export.php:48
+#: subscribers/view-subscriber-export.php:38
+#: subscribers/view-subscriber-export.php:46
 msgid "Total Emails"
 msgstr "Total d'emails"
 
-#: subscribers/view-subscriber-export.php:54
+#: subscribers/view-subscriber-export.php:52
 msgid "1"
 msgstr "1"
 
-#: subscribers/view-subscriber-export.php:55
+#: subscribers/view-subscriber-export.php:53
 msgid "All Subscribers List"
 msgstr "Tota la llista de subscriptors"
 
-#: subscribers/view-subscriber-export.php:57 
-#: subscribers/view-subscriber-export.php:63 
-#: subscribers/view-subscriber-export.php:69
+#: subscribers/view-subscriber-export.php:55
+#: subscribers/view-subscriber-export.php:61
+#: subscribers/view-subscriber-export.php:67
 msgid "Click to Export in CSV"
 msgstr "Feu clic a Exportar a CSV"
 
-#: subscribers/view-subscriber-export.php:60
+#: subscribers/view-subscriber-export.php:58
 msgid "2"
 msgstr "2"
 
-#: subscribers/view-subscriber-export.php:61
+#: subscribers/view-subscriber-export.php:59
 msgid "WordPress Registered Users"
 msgstr "Usuaris registrats de WordPress"
 
-#: subscribers/view-subscriber-export.php:66
+#: subscribers/view-subscriber-export.php:64
 msgid "3"
 msgstr "3"
 
-#: subscribers/view-subscriber-export.php:67
+#: subscribers/view-subscriber-export.php:65
 msgid "Commented Authors"
 msgstr "Autors dels comentaris"
 
@@ -1712,12 +1749,12 @@ msgstr "Aquest email ja existeix"
 msgid "email are invalid."
 msgstr "aquest email no és vàlid"
 
-#: subscribers/view-subscriber-import.php:96 
+#: subscribers/view-subscriber-import.php:96
 #: subscribers/view-subscriber-import.php:125
 msgid "Click here"
 msgstr "Clica aquí"
 
-#: subscribers/view-subscriber-import.php:96 
+#: subscribers/view-subscriber-import.php:96
 #: subscribers/view-subscriber-import.php:125
 msgid " to view details."
 msgstr "per veure els detalls."
@@ -1726,27 +1763,27 @@ msgstr "per veure els detalls."
 msgid "File Upload Failed."
 msgstr "Ha fallat la pujada del fitxer"
 
-#: subscribers/view-subscriber-import.php:143
+#: subscribers/view-subscriber-import.php:141
 msgid "Import Email Addresses"
 msgstr "Importar adreces d'email"
 
-#: subscribers/view-subscriber-import.php:156
+#: subscribers/view-subscriber-import.php:154
 msgid "Select CSV file"
 msgstr "Seleccionar fitxer CSV"
 
-#: subscribers/view-subscriber-import.php:158
+#: subscribers/view-subscriber-import.php:156
 msgid "Check CSV structure "
 msgstr "Comprovi estructura CSV"
 
-#: subscribers/view-subscriber-import.php:159
+#: subscribers/view-subscriber-import.php:157
 msgid "from here"
 msgstr "Des d'aquí"
 
-#: subscribers/view-subscriber-import.php:170
+#: subscribers/view-subscriber-import.php:168
 msgid "Select Subscribers Email Status"
 msgstr "Seleccioni l'estat dels emails dels subscriptors"
 
-#: subscribers/view-subscriber-import.php:186
+#: subscribers/view-subscriber-import.php:184
 msgid "Select (or) Create Group for Subscribers"
 msgstr "Selecciona o crea grup pels subscriptors"
 
@@ -1754,33 +1791,31 @@ msgstr "Selecciona o crea grup pels subscriptors"
 msgid "Selected details does not exists."
 msgstr "Les dades seleccionades no existeixen."
 
-#: subscribers/view-subscriber-show.php:55 
+#: subscribers/view-subscriber-show.php:55
 #: subscribers/view-subscriber-show.php:94
 msgid "Record deleted."
 msgstr "Registre eliminat."
 
 #: subscribers/view-subscriber-show.php:66
-msgid ""
-"To send confirmation email, please change the Opt-in option to Double Opt In."
+msgid "To send confirmation email, please change the Opt-in option to Double Opt In."
 msgstr ""
 "Per enviar correu electrònic de confirmació, si us plau, canvieu l'opció de "
 "Opt-in a Double Opt In."
 
-#: subscribers/view-subscriber-show.php:74 
+#: subscribers/view-subscriber-show.php:74
 #: subscribers/view-subscriber-show.php:133
 msgid "Confirmation emails Resent Successfully."
 msgstr "S'han reenviat correus electrònics de confirmació amb èxit."
 
-#: subscribers/view-subscriber-show.php:99 
-#: subscribers/view-subscriber-show.php:138 
-#: subscribers/view-subscriber-show.php:176 
+#: subscribers/view-subscriber-show.php:99
+#: subscribers/view-subscriber-show.php:138
+#: subscribers/view-subscriber-show.php:176
 #: subscribers/view-subscriber-show.php:215
 msgid "No record was selected."
 msgstr "No has seleccionat cap registre"
 
 #: subscribers/view-subscriber-show.php:114
-msgid ""
-"To send confirmation mail, please change the Opt-in option to Double Opt In."
+msgid "To send confirmation mail, please change the Opt-in option to Double Opt In."
 msgstr ""
 "Per enviar el correu de confirmació, si us plau, canvieu l'opció de Opt-in a "
 "Double Opt In."
@@ -1801,90 +1836,86 @@ msgstr "Estat des subscriptors actualitzat."
 msgid "Please select New Status to update."
 msgstr "Selecciona nou estat per actualitzar"
 
-#: subscribers/view-subscriber-show.php:242
-msgid "View Subscribers"
-msgstr "Veure els subscriptors"
-
-#: subscribers/view-subscriber-show.php:278
+#: subscribers/view-subscriber-show.php:276
 msgid "Bulk Actions"
 msgstr "Accions en bloc"
 
-#: subscribers/view-subscriber-show.php:280 
-#: subscribers/view-subscriber-show.php:413
+#: subscribers/view-subscriber-show.php:278
+#: subscribers/view-subscriber-show.php:411
 msgid "Resend Confirmation"
 msgstr "Reenvia confirmació"
 
-#: subscribers/view-subscriber-show.php:282
+#: subscribers/view-subscriber-show.php:280
 msgid "Update Subscribers Status"
 msgstr "Actualitzar l'estat dels subscriptors"
 
-#: subscribers/view-subscriber-show.php:285
+#: subscribers/view-subscriber-show.php:283
 msgid "Select Group"
 msgstr "Selecciona un grup"
 
-#: subscribers/view-subscriber-show.php:300 
-#: subscribers/view-subscriber-show.php:327
+#: subscribers/view-subscriber-show.php:298
+#: subscribers/view-subscriber-show.php:325
 msgid "All Status"
 msgstr "Tots els estats"
 
-#: subscribers/view-subscriber-show.php:306
+#: subscribers/view-subscriber-show.php:304
 msgid "Apply"
 msgstr "Aplicar"
 
-#: subscribers/view-subscriber-show.php:310
+#: subscribers/view-subscriber-show.php:308
 msgid "All Groups"
 msgstr "Tots els grups"
 
-#: subscribers/view-subscriber-show.php:334
+#: subscribers/view-subscriber-show.php:332
 msgid "1 to 200 emails"
 msgstr "1 a 200 emails"
 
-#: subscribers/view-subscriber-show.php:335
+#: subscribers/view-subscriber-show.php:333
 msgid "201 to 400"
 msgstr "201 a 400"
 
-#: subscribers/view-subscriber-show.php:336
+#: subscribers/view-subscriber-show.php:334
 msgid "401 to 600"
 msgstr "401 a 600"
 
-#: subscribers/view-subscriber-show.php:337
+#: subscribers/view-subscriber-show.php:335
 msgid "601 to 800"
 msgstr "601 a 800"
 
-#: subscribers/view-subscriber-show.php:338
+#: subscribers/view-subscriber-show.php:336
 msgid "801 to 1000"
 msgstr "801 a 1000"
 
-#: subscribers/view-subscriber-show.php:339
+#: subscribers/view-subscriber-show.php:337
 msgid "1001 to 2000"
 msgstr "1001 a 2000"
 
-#: subscribers/view-subscriber-show.php:340
+#: subscribers/view-subscriber-show.php:338
 msgid "2001 to 5000"
 msgstr "2001 a 5000"
 
-#: subscribers/view-subscriber-show.php:341
+#: subscribers/view-subscriber-show.php:339
 msgid "5001 to 10000"
 msgstr "5001 a 10000"
 
-#: subscribers/view-subscriber-show.php:342
+#: subscribers/view-subscriber-show.php:340
 msgid "Display All"
 msgstr "Mostra-ho tot"
 
-#: subscribers/view-subscriber-show.php:354 
-#: subscribers/view-subscriber-show.php:368
+#: subscribers/view-subscriber-show.php:352
+#: subscribers/view-subscriber-show.php:366
 msgid "Email Address"
 msgstr "Adreça del correu electrònic"
 
-#: subscribers/view-subscriber-show.php:357 
-#: subscribers/view-subscriber-show.php:371
+#: subscribers/view-subscriber-show.php:355
+#: subscribers/view-subscriber-show.php:369
 msgid "Group"
 msgstr "Grup"
 
-#: subscribers/view-subscriber-show.php:358 
-#: subscribers/view-subscriber-show.php:372
-msgid "Submission Date<br>(YYYY-MM-DD)"
-msgstr "Data d'enviament (AAAA-MM-DD)"
+#: subscribers/view-subscriber-show.php:356
+#: subscribers/view-subscriber-show.php:370
+msgid "Signup Date<br>(YYYY-MM-DD)"
+msgstr "data de registre<br>(AAAA-MM-DD)"
 
 #: subscribers/view-subscriber-sync.php:35
 msgid "Please select default group to newly registered user."
@@ -1896,16 +1927,15 @@ msgstr ""
 msgid "Emails Successfully Synced."
 msgstr "Els correus electrònics sincronitzats amb èxit ."
 
-#: subscribers/view-subscriber-sync.php:90
+#: subscribers/view-subscriber-sync.php:87
 msgid "Sync Email"
 msgstr "sincronització del correu electrònic"
 
-#: subscribers/view-subscriber-sync.php:102
+#: subscribers/view-subscriber-sync.php:100
 msgid "Sync newly registered users to subscribers list"
-msgstr ""
-"Sincronitzar els usuaris registrats recentment a la llista de subscriptors"
+msgstr "Sincronitzar els usuaris registrats recentment a la llista de subscriptors"
 
-#: subscribers/view-subscriber-sync.php:115
+#: subscribers/view-subscriber-sync.php:113
 msgid "Select group to add newly registered users to"
 msgstr "Seleccionar grup per afegir-hi nous usuaris registrats"
 

@@ -108,9 +108,9 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 					<tr>
 						<th scope="col"><?php echo __( 'View Reports', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Preview', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Source', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Type', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Sent', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Start Date', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'End Date', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Total', ES_TDOMAIN ); ?></th>
@@ -121,9 +121,9 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 					<tr>
 						<th scope="col"><?php echo __( 'View Reports', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Preview', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Source', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Type', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Status', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Sent', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Start Date', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'End Date', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Total', ES_TDOMAIN ); ?></th>

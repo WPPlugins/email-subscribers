@@ -57,8 +57,8 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 			$listcategory = "";
 			$total = count($es_note_cat);
 			if( $total > 0 ) {
-				for($i=0; $i<$total; $i++) {
-					$listcategory = $listcategory . " ##" . $es_note_cat[$i] . "## ";
+				for($i = 0; $i < $total; $i++) {
+					$listcategory = $listcategory . " ##" . wp_specialchars_decode(stripslashes($es_note_cat[$i]),ENT_QUOTES) . "## ";
 					if($i != ($total - 1)) {
 						$listcategory = $listcategory .  "--";
 					}
@@ -138,7 +138,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-	 						<label for="tag-link"><?php echo __( 'Select Notification Mail Subject', ES_TDOMAIN ); ?>
+	 						<label for="tag-link"><?php echo __( 'Select Notification Email Subject', ES_TDOMAIN ); ?>
 								<p class="description"><?php echo __( '(Use compose menu to create new)', ES_TDOMAIN ); ?></p>
 	 						</label>
 	 					</th>
@@ -147,7 +147,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 								<option value=''><?php echo __( 'Select', ES_TDOMAIN ); ?></option>
 								<?php
 								$subject = array();
-								$subject = es_cls_compose::es_template_select_type($type = "Dynamic Template");
+								$subject = es_cls_compose::es_template_select_type($type = "Post Notification");
 								$thisselected = "";
 								if(count($subject) > 0) {
 									$i = 1;
@@ -175,8 +175,9 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 							foreach($categories as $category) {
 								echo "<td style='padding-top:4px;padding-bottom:4px;padding-right:10px;'>";
 								?>
-								<input type="checkbox" value='<?php echo $category->cat_name; ?>' id="es_note_cat[]" name="es_note_cat[]">
-								<?php echo $category->cat_name;
+								<input type="checkbox" value="<?php echo htmlspecialchars($category->cat_name, ENT_QUOTES); ?>" id="es_note_cat[]" name="es_note_cat[]">
+								<?php
+								echo $category->cat_name;
 								if($col > 1) {
 									$col = $col-1;
 									echo "</td><td>"; 
@@ -234,13 +235,13 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 	 				</tr>
 					<tr>
 						<th scope="row">
-							<label for="tag-link"><?php echo __( 'Select Notification Status', ES_TDOMAIN ); ?></label>
+							<label for="tag-link"><?php echo __( 'Select Notification Status when a new post is published', ES_TDOMAIN ); ?></label>
 						</th>
 						<td>
 							<select name="es_note_status" id="es_note_status">
-								<option value='Enable' selected="selected"><?php echo __( 'Send mail immediately when new post is published', ES_TDOMAIN ); ?></option>
-								<option value='Cron'><?php echo __( 'Add to cron when new post is published and send via cron job', ES_TDOMAIN );?></option>
-								<option value='Disable'><?php echo __( 'Disable notification', ES_TDOMAIN ); ?></option>
+								<option value='Enable' selected="selected"><?php echo __( 'Send email immediately', ES_TDOMAIN ); ?></option>
+								<option value='Cron'><?php echo __( 'Add to cron and send email via cron job', ES_TDOMAIN );?></option>
+								<option value='Disable'><?php echo __( 'Disable email notification', ES_TDOMAIN ); ?></option>
 							</select>
 						</td>
 					</tr>

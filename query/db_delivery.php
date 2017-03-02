@@ -34,7 +34,7 @@ class es_cls_delivery {
 		$returnid = 0;
 		$prefix = $wpdb->prefix;
 
-		if($mailsenttype == "Instant Mail") {
+		if($mailsenttype == "Immediately") {
 			$es_sent_status = "Sent";
 			$currentdate = date('Y-m-d G:i:s'); 
 		} else {
@@ -82,7 +82,7 @@ class es_cls_delivery {
 		$arrRes = array();
 		$sSql = "";
 		$sSql = $wpdb->prepare("SELECT * FROM `".$prefix."es_deliverreport` where es_deliver_senttype=%s 
-		and es_deliver_sentstatus=%s and es_deliver_sentguid = %s order by es_deliver_id limit 0, $limit", array("Cron Mail", "In Queue", $sentguid));
+		and es_deliver_sentstatus=%s and es_deliver_sentguid = %s order by es_deliver_id limit 0, $limit", array("Cron", "In Queue", $sentguid));
 		$arrRes = $wpdb->get_results($sSql, ARRAY_A);
 		return $arrRes;
 	}
@@ -91,9 +91,9 @@ class es_cls_delivery {
 		global $wpdb;
 		$prefix = $wpdb->prefix;
 		$result = '0';
-		if($sentguid <> "") {
+		if($sentguid != "") {
 			$sSql = $wpdb->prepare("SELECT COUNT(*) AS `count` FROM `".$prefix."es_deliverreport` WHERE `es_deliver_sentguid` = %s 
-				and es_deliver_senttype=%s and es_deliver_sentstatus = %s", array($sentguid, "Cron Mail", "In Queue"));
+				and es_deliver_senttype=%s and es_deliver_sentstatus = %s", array($sentguid, "Cron", "In Queue"));
 			$result = $wpdb->get_var($sSql);
 		}
 		return $result;
