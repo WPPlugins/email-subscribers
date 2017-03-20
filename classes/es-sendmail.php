@@ -1,4 +1,10 @@
 <?php
+
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
+}
+
 class es_cls_sendmail {
 	public static function es_prepare_optin($type= "", $id = 0, $idlist = "") {
 		$subscribers = array();
@@ -304,7 +310,7 @@ class es_cls_sendmail {
 					}
 				}
 
-				if($post_thumbnail <> "") {
+				if($post_thumbnail != "") {
 					$post_thumbnail_link = "<a href='".$post_link."' target='_blank'>".$post_thumbnail."</a>";
 				}
 

@@ -1,5 +1,10 @@
 <?php
 
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
+}
+
 class es_cls_common {
 	public static function es_disp_status($value) {
 		$returnstring = "";
@@ -106,18 +111,18 @@ class es_cls_common {
 	}
 	
 	public static function es_sent_report_subject() {
-		$report = "Newsletter Sent Report";
+		$report = "Your email has been sent";
 		return $report;
 	}
 
 	public static function es_sent_report_plain() {
 		$report = "";
 		$report = $report. "Hi Admin,\n\n";
-		$report = $report. "Mail has been sent successfully to ###COUNT### email(s). Please find the details below.\n\n";
+		$report = $report. "Email has been sent successfully to ###COUNT### email(s). Please find the details below.\n\n";
 		$report = $report. "Unique ID : ###UNIQUE### \n";
 		$report = $report. "Start Time: ###STARTTIME### \n";
 		$report = $report. "End Time: ###ENDTIME### \n";
-		$report = $report. "For more information, Login to your Dashboard and go to Sent Mails menu in Email Subscribers. \n\n";
+		$report = $report. "For more information, login to your dashboard and go to Reports menu in Email Subscribers. \n\n";
 		$report = $report. "Thank You. \n";
 		return $report;
 	}
@@ -125,11 +130,11 @@ class es_cls_common {
 	public static function es_sent_report_html() {
 		$report = "";
 		$report = $report. "Hi Admin, <br/><br/>";
-		$report = $report. "Mail has been sent successfully to ###COUNT### email(s). Please find the details below.<br/><br/>";
+		$report = $report. "Email has been sent successfully to ###COUNT### email(s). Please find the details below.<br/><br/>";
 		$report = $report. "Unique ID : ###UNIQUE### <br/>";
 		$report = $report. "Start Time: ###STARTTIME### <br/>";
 		$report = $report. "End Time: ###ENDTIME### <br/>";
-		$report = $report. "For more information, Login to your Dashboard and go to Sent Mails menu in Email Subscribers. <br/><br/>";
+		$report = $report. "For more information, login to your dashboard and go to Reports menu in Email Subscribers. <br/><br/>";
 		$report = $report. "Thank You. <br/>";
 		return $report;
 	}

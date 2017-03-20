@@ -1,5 +1,10 @@
 <?php
 
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
+}
+
 class es_cls_intermediate {
 	public static function es_subscribers() {
 		global $wpdb;

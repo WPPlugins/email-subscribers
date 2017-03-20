@@ -1,11 +1,12 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) { 
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 $es_c_email_subscribers_ver = get_option('email-subscribers');
-if ($es_c_email_subscribers_ver <> "2.9") {
+if ($es_c_email_subscribers_ver != "2.9") {
 	?>
 	<div class="error fade">
 		<p>

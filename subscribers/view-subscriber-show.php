@@ -1,7 +1,8 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 if ( !empty( $_POST ) && ! wp_verify_nonce( $_REQUEST['wp_create_nonce'], 'subscriber-nonce' ) ) {
@@ -295,7 +296,7 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 						?>
 					</select>
 					<select name="es_update_status" id="es_update_status" disabled="disabled">
-						<option value=""><?php echo __( 'All Status', ES_TDOMAIN ); ?></option>
+						<option value=""><?php echo __( 'Select Status', ES_TDOMAIN ); ?></option>
 						<option value="Confirmed"><?php echo __( 'Confirmed', ES_TDOMAIN ); ?></option>
 						<option value="Unconfirmed"><?php echo __( 'Unconfirmed', ES_TDOMAIN ); ?></option>
 						<option value="Unsubscribed"><?php echo __( 'Unsubscribed', ES_TDOMAIN ); ?></option>

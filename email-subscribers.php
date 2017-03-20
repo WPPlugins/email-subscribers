@@ -3,11 +3,11 @@
  * Plugin Name: Email Subscribers & Newsletters
  * Plugin URI: http://www.icegram.com/
  * Description: Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it is published.
- * Version: 3.2.7
+ * Version: 3.2.8
  * Author: Icegram
  * Author URI: http://www.icegram.com/
  * Requires at least: 3.4
- * Tested up to: 4.7.2
+ * Tested up to: 4.7.3
  * Text Domain: email-subscribers
  * Domain Path: /languages/
  * License: GPLv3
@@ -15,7 +15,9 @@
  * Copyright (c) 2016, 2017 Icegram
  */
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) { die('You are not allowed to call this page directly.'); }
+if ( preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF']) ) {
+	die('You are not allowed to call this page directly.');
+}
 
 require_once(dirname(__FILE__).DIRECTORY_SEPARATOR.'base'.DIRECTORY_SEPARATOR.'es-defined.php');
 require_once(dirname(__FILE__).DIRECTORY_SEPARATOR.'classes'.DIRECTORY_SEPARATOR.'es-stater.php');

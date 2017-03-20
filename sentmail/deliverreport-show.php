@@ -1,7 +1,8 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 $sentguid = isset($_GET['sentguid']) ? $_GET['sentguid'] : '';
@@ -99,9 +100,25 @@ if ($sentguid == '') {
 									<td><?php echo $data['es_deliver_emailmail']; ?></td>
 									<td><?php echo es_cls_common::es_disp_status($data['es_deliver_sentstatus']); ?></td>
 									<td><?php echo es_cls_common::es_disp_status($data['es_deliver_senttype']); ?></td>
-									<td><?php echo $data['es_deliver_sentdate']; ?></td>
+									<td>
+										<?php
+											if ( $data['es_deliver_sentdate'] != '0000-00-00 00:00:00' ) {
+												echo get_date_from_gmt($data['es_deliver_sentdate'],'Y-m-d H:i:s');
+											} else {
+												echo $data['es_deliver_sentdate'];
+											}
+										?>
+									</td>
 									<td><?php echo es_cls_common::es_disp_status($data['es_deliver_status']); ?></td>
-									<td><?php echo $data['es_deliver_viewdate']; ?></td>
+									<td>
+										<?php
+											if ( $data['es_deliver_viewdate'] != '0000-00-00 00:00:00' ) {
+												echo get_date_from_gmt($data['es_deliver_viewdate'],'Y-m-d H:i:s');
+											} else {
+												echo $data['es_deliver_viewdate'];											
+											}
+										?>
+									</td>
 								</tr>
 								<?php
 									$i = $i+1;

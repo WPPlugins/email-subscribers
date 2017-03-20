@@ -1,5 +1,10 @@
 <?php
 
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
+}
+
 class es_cls_registerhook {
 	public static function es_activation() {
 		global $wpdb;
@@ -103,7 +108,7 @@ class es_cls_registerhook {
 			$cronurl = $home_url . "?es=cron&guid=". $guid;
 			add_option('es_c_cronurl', $cronurl);
 			add_option('es_cron_mailcount', "50");
-			add_option('es_cron_adminmail', "Hi Admin, \r\n\r\nCron URL has been triggered successfully on ###DATE### for the mail ###SUBJECT###. And it sent mail to ###COUNT### recipient. \r\n\r\nThank You");
+			add_option('es_cron_adminmail', "Hi Admin, \r\n\r\nCron URL has been triggered successfully on ###DATE### for the email ###SUBJECT###. And it sent email to ###COUNT### recipient. \r\n\r\nThank You");
 			update_option('email-subscribers', "2.9" );
 		}
 	}
@@ -183,7 +188,7 @@ class es_cls_registerhook {
 						'es_subscriber_confirm_delete'  => _x( 'Are you sure you want to delete selected records?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
 						'es_subscriber_resend_email'    => _x( 'Do you want to resend confirmation email? \nAlso please note, this will update subscriber current status to \'Unconfirmed\'.', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
 						'es_subscriber_new_group'       => _x( 'Please select new subscriber group.', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
-						'es_subscriber_new_status'	=> _x( 'Please select new status for subscribers', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
+						'es_subscriber_new_status'	    => _x( 'Please select new status for subscribers', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
 						'es_subscriber_group_update'    => _x( 'Do you want to update subscribers group?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
 						'es_subscriber_status_update'	=> _x( 'Do you want to update subscribers status?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
 						'es_subscriber_export'          => _x( 'Do you want to export the emails?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
@@ -249,34 +254,34 @@ class es_cls_registerhook {
 		wp_register_script( 'es-widget', ES_URL . 'widget/es-widget.js', '', '', true );
 		wp_enqueue_script( 'es-widget' );
 		$es_select_params = array(
-			'es_email_notice'       => _x( 'Please enter email address.', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_incorrect_email'    => _x( 'Please provide a valid email address.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_email_notice'       => _x( 'Please enter email address', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_incorrect_email'    => _x( 'Please provide a valid email address', 'widget-enhanced-select', ES_TDOMAIN ),
 			'es_load_more'          => _x( 'loading...', 'widget-enhanced-select', ES_TDOMAIN ),
 			'es_ajax_error'         => _x( 'Cannot create XMLHTTP instance', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_success_message'    => _x( 'Subscribed successfully.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_success_message'    => _x( 'Successfully Subscribed.', 'widget-enhanced-select', ES_TDOMAIN ),
 			'es_success_notice'     => _x( 'Your subscription was successful! Within a few minutes, kindly check the mail in your mailbox and confirm your subscription. If you can\'t see the mail in your mailbox, please check your spam folder.', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_email_exists'       => _x( 'Email Address already exists.', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_email_exists'       => _x( 'Email Address already exists!', 'widget-enhanced-select', ES_TDOMAIN ),
 			'es_error'              => _x( 'Oops.. Unexpected error occurred.', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_invalid_email'      => _x( 'Invalid email address.', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_try_later'          => _x( 'Please try after some time.', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_problem_request'    => _x( 'There was a problem with the request.', 'widget-enhanced-select', ES_TDOMAIN )
+			'es_invalid_email'      => _x( 'Invalid email address', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_try_later'          => _x( 'Please try after some time', 'widget-enhanced-select', ES_TDOMAIN ),
+			'es_problem_request'    => _x( 'There was a problem with the request', 'widget-enhanced-select', ES_TDOMAIN )
 		);
 		wp_localize_script( 'es-widget', 'es_widget_notices', $es_select_params );
 
 		wp_register_script( 'es-widget-page', ES_URL . 'widget/es-widget-page.js', '', '', true );
 		wp_enqueue_script( 'es-widget-page' );
 		$es_select_params = array(
-			'es_email_notice'       => _x( 'Please enter email address.', 'widget-page-enhanced-select', ES_TDOMAIN ),
-			'es_incorrect_email'    => _x( 'Please provide a valid email address.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_email_notice'       => _x( 'Please enter email address', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_incorrect_email'    => _x( 'Please provide a valid email address', 'widget-page-enhanced-select', ES_TDOMAIN ),
 			'es_load_more'          => _x( 'loading...', 'widget-page-enhanced-select', ES_TDOMAIN ),
 			'es_ajax_error'         => _x( 'Cannot create XMLHTTP instance', 'widget-page-enhanced-select', ES_TDOMAIN ),
-			'es_success_message'    => _x( 'Subscribed successfully.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_success_message'    => _x( 'Successfully Subscribed.', 'widget-page-enhanced-select', ES_TDOMAIN ),
 			'es_success_notice'     => _x( 'Your subscription was successful! Within a few minutes, kindly check the mail in your mailbox and confirm your subscription. If you can\'t see the mail in your mailbox, please check your spam folder.', 'widget-page-enhanced-select', ES_TDOMAIN ),
-			'es_email_exists'       => _x( 'Email Address already exists.', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_email_exists'       => _x( 'Email Address already exists!', 'widget-page-enhanced-select', ES_TDOMAIN ),
 			'es_error'              => _x( 'Oops.. Unexpected error occurred.', 'widget-page-enhanced-select', ES_TDOMAIN ),
-			'es_invalid_email'      => _x( 'Invalid email address.', 'widget-page-enhanced-select', ES_TDOMAIN ),
-			'es_try_later'          => _x( 'Please try after some time.', 'widget-page-enhanced-select', ES_TDOMAIN ),
-			'es_problem_request'    => _x( 'There was a problem with the request.', 'widget-page-enhanced-select', ES_TDOMAIN )
+			'es_invalid_email'      => _x( 'Invalid email address', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_try_later'          => _x( 'Please try after some time', 'widget-page-enhanced-select', ES_TDOMAIN ),
+			'es_problem_request'    => _x( 'There was a problem with the request', 'widget-page-enhanced-select', ES_TDOMAIN )
 		);
 		wp_localize_script( 'es-widget-page', 'es_widget_page_notices', $es_select_params );
 
@@ -528,6 +533,7 @@ class es_widget_register extends WP_Widget {
 		if ( ! empty( $es_title ) ) {
 			echo $args['before_title'] . $es_title . $args['after_title'];
 		}
+
 		// display widget method
 		$url = home_url();
 
@@ -539,27 +545,29 @@ class es_widget_register extends WP_Widget {
 
 		<div>
 			<form class="es_widget_form">
-			<?php if( $es_desc <> "" ) { ?>
-				<div class="es_caption"><?php echo $es_desc; ?></div>
+				<?php if( $es_desc != "" ) { ?>
+					<div class="es_caption"><?php echo $es_desc; ?></div>
 				<?php } ?>
-				<div class="es_msg"><span id="es_msg"></span></div>
 				<?php if( $es_name == "YES" ) { ?>
-				<div class="es_lablebox"><?php _e('Name', 'email-subscribers'); ?></div>
-				<div class="es_textbox">
-					<input class="es_textbox_class" name="es_txt_name" id="es_txt_name" value="" maxlength="225" type="text">
-				</div>
+					<div class="es_lablebox"><label class="es_widget_form_name"><?php echo __( 'Name', ES_TDOMAIN ); ?></label></div>
+					<div class="es_textbox">
+						<input type="text" class="es_textbox_class" name="es_txt_name" id="es_txt_name" value="" maxlength="225">
+					</div>
 				<?php } ?>
-				<div class="es_lablebox"><?php _e('Email *', 'email-subscribers'); ?></div>
+				<div class="es_lablebox"><label class="es_widget_form_email"><?php echo __( 'Email *', ES_TDOMAIN ); ?></label></div>
 				<div class="es_textbox">
-					<input class="es_textbox_class" name="es_txt_email" id="es_txt_email" onkeypress="if(event.keyCode==13) es_submit_page('<?php echo $url; ?>')" value="" maxlength="225" type="text">
+					<input type="text" class="es_textbox_class" name="es_txt_email" id="es_txt_email" onkeypress="if(event.keyCode==13) es_submit_page('<?php echo $url; ?>')" value="" maxlength="225">
 				</div>
 				<div class="es_button">
-					<input class="es_textbox_button" name="es_txt_button" id="es_txt_button" onClick="return es_submit_page('<?php echo $url; ?>')" value="<?php _e('Subscribe', 'email-subscribers'); ?>" type="button">
+					<input type="button" class="es_textbox_button" name="es_txt_button" id="es_txt_button" onClick="return es_submit_page('<?php echo $url; ?>')" value="<?php echo __( 'Subscribe', ES_TDOMAIN ); ?>">
+				</div>
+				<div class="es_msg" id="es_widget_msg">
+					<span id="es_msg"></span>
 				</div>
 				<?php if( $es_name != "YES" ) { ?>
-					<input name="es_txt_name" id="es_txt_name" value="" type="hidden">
+					<input type="hidden" name="es_txt_name" id="es_txt_name" value="">
 				<?php } ?>
-				<input name="es_txt_group" id="es_txt_group" value="<?php echo $es_group; ?>" type="hidden">
+				<input type="hidden" name="es_txt_group" id="es_txt_group" value="<?php echo $es_group; ?>">
 			</form>
 		</div>
 		<?php
@@ -593,16 +601,15 @@ class es_widget_register extends WP_Widget {
 			<input class="widefat" id="<?php echo $this->get_field_id('es_title'); ?>" name="<?php echo $this->get_field_name('es_title'); ?>" type="text" value="<?php echo $es_title; ?>" />
 		</p>
 		<p>
-			<label for="<?php echo $this->get_field_id('es_name'); ?>"><?php echo __( 'Display Name Field', ES_TDOMAIN ); ?></label>
-			<select class="widefat" id="<?php echo $this->get_field_id('es_name'); ?>" name="<?php echo $this->get_field_name('es_name'); ?>">
-				<option value="YES" <?php $this->es_selected($es_name == 'YES'); ?>>YES</option>
-				<option value="NO" <?php $this->es_selected($es_name == 'NO'); ?>>NO</option>
-			</select>
+			<label for="<?php echo $this->get_field_id('es_desc'); ?>"><?php echo __( 'Short description about subscription form', ES_TDOMAIN ); ?></label>
+			<input class="widefat" id="<?php echo $this->get_field_id('es_desc'); ?>" name="<?php echo $this->get_field_name('es_desc'); ?>" type="text" value="<?php echo $es_desc; ?>" />
 		</p>
 		<p>
-			<label for="<?php echo $this->get_field_id('es_desc'); ?>"><?php echo __( 'Short Description', ES_TDOMAIN ); ?></label>
-			<input class="widefat" id="<?php echo $this->get_field_id('es_desc'); ?>" name="<?php echo $this->get_field_name('es_desc'); ?>" type="text" value="<?php echo $es_desc; ?>" />
-			<?php _e('Short description about your subscription form.', 'email-subscribers'); ?>
+			<label for="<?php echo $this->get_field_id('es_name'); ?>"><?php echo __( 'Display Name Field', ES_TDOMAIN ); ?></label>
+			<select class="widefat" id="<?php echo $this->get_field_id('es_name'); ?>" name="<?php echo $this->get_field_name('es_name'); ?>">
+				<option value="YES" <?php $this->es_selected($es_name == 'YES'); ?>><?php echo __( 'YES', ES_TDOMAIN ); ?></option>
+				<option value="NO" <?php $this->es_selected($es_name == 'NO'); ?>><?php echo __( 'NO', ES_TDOMAIN ); ?></option>
+			</select>
 		</p>
 		<p>
 			<label for="<?php echo $this->get_field_id('es_group'); ?>"><?php echo __( 'Subscriber Group', ES_TDOMAIN ); ?></label>

@@ -1,7 +1,8 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 ?>
@@ -110,7 +111,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 		
 	</style>
 
-	<?php $subbox_code = esc_html( '<?php es_subbox( $namefield = "YES", $desc = "", $group = "" ); ?>' ); ?>
+	<?php $subbox_code = esc_html( '<?php es_subbox( $namefield = "YES", $desc = "", $group = "Public" ); ?>' ); ?>
 
 	<ol class="es_faq_list">
 		<li class="es_faq">

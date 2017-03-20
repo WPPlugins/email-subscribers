@@ -4,13 +4,32 @@ Author		: Icegram
 Author URI	: http://www.icegram.com/
 License		: GPLv3
 
+********************************Version 3.2.8************************************************************
+
+* New: Added label tags to subscribe form
+* New: Show success / error messages below subscribe form instead of above
+* Fix: Single Opt In was sometimes giving 'Please try after some time' error
+* Fix: Re-subscribing same subscriber was not giving 'Email Address already exists' error incase of Single Opt In
+* Fix: Name field was not clearing on successful sign up from subscribe form
+* Fix: Show 'sent reports time' in site's timezone instead of UTC
+* Fix: Show only active (Confirmed & Single Opt In) subscribers while exporting subscribers list
+* Fix: Made few strings translatable
+* Update: Security check in files
+* Update: Code improvements when using $wpdb->prefix for queries
+* Update: Text correction & improvements
+* Update: POT file
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+
 ********************************Version 3.2.7************************************************************
 
 * Fix: Special characters in the post category name was not saving while creating Post Notifications
 * Fix: Post Notification emails were not sent for post categories with special characters in the category name
 * Fix: Multiple confirmation emails were sent when a subscriber subscribed to more than one group
 * Fix: esc_attr when sanitizing input fields submitted via form
-* Update: Renamed a few terms in Compose & Reorts screen for better accessibility
+* Update: Renamed a few terms in Compose & Reports page for better accessibility
 * Update: Text correction & improvements
 * Update: POT file
 * New: Translation for Swedish (sv_SE) language added (Thanks to Rune Svennelid)
@@ -22,7 +41,7 @@ License		: GPLv3
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
 * Update: Translation for Russian (ru_RU) language removed
-* Tweak: Don't show Database id of subscribers on Delivery Report screen
+* Tweak: Don't show Database id of subscribers on Delivery Report page
 
 ********************************Version 3.2.6************************************************************
 
@@ -116,7 +135,7 @@ License		: GPLv3
 ********************************Version 3.1.5************************************************************
 
 * New: Changed Notification Layout
-* New: Created Check,Uncheck All Buttons while selecting categories on the Notification screen
+* New: Created Check,Uncheck All Buttons while selecting categories on the Notification page
 * New: Translation for Czech (cs_CZ) language added (Thanks to Martin)
 * Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
 * Fix: Made few strings translatable
@@ -143,7 +162,7 @@ License		: GPLv3
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUC)
 * Update: Text correction in few places
 * Update: Code Indentation
-* Tweak: Code improvements when using wp_enqueue_script
+* Update: Code improvements when using wp_enqueue_script
 * Tweak: Do not allow admin to edit sample cron job url from Cron Mail Settings
 * Tweak: CSS changes in Help & Info page inside plugin
 

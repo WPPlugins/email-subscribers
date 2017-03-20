@@ -1,18 +1,19 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-  die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 $home_url = home_url('/');
 
-// Total Subscribers (with all status)
+// Total Active Subscribers (without Unsubscribed status)
 $cnt_subscriber = 0;
-$cnt_subscriber = es_cls_dbquery::es_view_subscriber_count(0);
+$cnt_subscriber = es_cls_dbquery::es_active_subscribers();
 
 // WordPress Registered Users
 $cnt_users = 0;
-$cnt_users = $wpdb->get_var( "SELECT count(DISTINCT user_email) from ". $wpdb->prefix . "users" );
+$cnt_users = $wpdb->get_var( "SELECT count(DISTINCT user_email) FROM ". $wpdb->prefix . "users" );
 
 // Users who comments on blog posts
 $cnt_comment_author = 0;
@@ -35,7 +36,7 @@ $cnt_comment_author = $wpdb->get_var( "SELECT count(DISTINCT comment_author_emai
 					<tr>
 						<th scope="col"><?php echo __( 'Sno', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Type of List to Export', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Total Emails', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Total Emails Count', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Action', ES_TDOMAIN ); ?></th>
 					</tr>
 				</thead>
@@ -43,14 +44,14 @@ $cnt_comment_author = $wpdb->get_var( "SELECT count(DISTINCT comment_author_emai
 					<tr>
 						<th scope="col"><?php echo __( 'Sno', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Type of List to Export', ES_TDOMAIN ); ?></th>
-						<th scope="col"><?php echo __( 'Total Emails', ES_TDOMAIN ); ?></th>
+						<th scope="col"><?php echo __( 'Total Emails Count', ES_TDOMAIN ); ?></th>
 						<th scope="col"><?php echo __( 'Action', ES_TDOMAIN ); ?></th>
 					</tr>
 				</tfoot>
 				<tbody>
 					<tr>
 						<td><?php echo __( '1', ES_TDOMAIN ); ?></td>
-						<td><?php echo __( 'All Subscribers List', ES_TDOMAIN ); ?></td>
+						<td><?php echo __( 'Active Subscribers List', ES_TDOMAIN ); ?></td>
 						<td><?php echo $cnt_subscriber; ?></td>
 						<td><a onClick="javascript:_es_exportcsv('<?php echo $home_url. "?es=export"; ?>', 'view_subscriber')" href="javascript:void(0);"><?php echo __( 'Click to Export in CSV', ES_TDOMAIN ); ?></a></td>
 					</tr>

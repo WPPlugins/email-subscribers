@@ -1,7 +1,8 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 if ( ! empty( $_POST ) && ! wp_verify_nonce( $_REQUEST['wp_create_nonce'], 'sendmail-nonce' ) ) {
@@ -101,7 +102,7 @@ if ($es_error_found == TRUE && isset($es_errors[0]) == TRUE) {
 				<tr>
 					<th scope="row">
 						<label for="tag-image">
-							<?php echo __( 'Select Mail Subject from available list', ES_TDOMAIN ); ?>
+							<?php echo __( 'Select Email Subject from available list', ES_TDOMAIN ); ?>
 						</label>
 					</th>
 					<td>
@@ -128,7 +129,7 @@ if ($es_error_found == TRUE && isset($es_errors[0]) == TRUE) {
 				<tr>
 					<th scope="row">
 						<label for="tag-image">
-							<?php echo __( 'Select Mail Type', ES_TDOMAIN ); ?>
+							<?php echo __( 'Select Email Type', ES_TDOMAIN ); ?>
 						</label>
 					</th>
 					<td>
@@ -142,7 +143,7 @@ if ($es_error_found == TRUE && isset($es_errors[0]) == TRUE) {
 				<tr>
 					<th scope="row">
 						<label for="tag-image">
-							<?php echo __( 'Select Subscribers group to Send Mail', ES_TDOMAIN ); ?>
+							<?php echo __( 'Select Subscribers group to Send Email', ES_TDOMAIN ); ?>
 						</label>
 					</th>
 					<td>

@@ -1,5 +1,10 @@
 <?php
 
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
+}
+
 require_once(ES_DIR.'classes'.DIRECTORY_SEPARATOR.'es-register.php');
 require_once(ES_DIR.'classes'.DIRECTORY_SEPARATOR.'es-intermediate.php');
 require_once(ES_DIR.'classes'.DIRECTORY_SEPARATOR.'es-common.php');

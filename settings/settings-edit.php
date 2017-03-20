@@ -1,7 +1,8 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 ?>
@@ -227,7 +228,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					<!-------------------------------------------------------------------------------->
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Opt-in Option', ES_TDOMAIN ); ?>
+							<label for="elp"><?php echo __( 'Opt-In Option', ES_TDOMAIN ); ?>
 							<p class="description"><?php echo __( 'Double Opt In means subscribers need to confirm their email address by an activation link sent them on a activation email message.<br />Single Opt In means subscribers do not need to confirm their email address.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td>			
@@ -252,15 +253,15 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Double Opt In Mail Subject (Confirmation Email)', ES_TDOMAIN ); ?>
-							<p class="description"><?php echo __( 'Enter the subject for the confirmation email to be sent Double Opt In whenever a user signs up.', ES_TDOMAIN ); ?></p></label>
+							<label for="elp"><?php echo __( 'Double Opt In Email Subject (Confirmation Email)', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the subject for the confirmation email to be sent for Double Opt In whenever a user signs up.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_optinsubject" type="text" id="es_c_optinsubject" value="<?php echo esc_html(stripslashes($form['es_c_optinsubject'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __('Double Opt In Mail Content (Confirmation Email)', ES_TDOMAIN); ?>
-							<p class="description"><?php echo __( 'Enter the content for the confirmation email to be sent for Double Opt In whenever a user signs up. (Keyword: ###NAME###)', ES_TDOMAIN ); ?></p></label>
+							<label for="elp"><?php echo __('Double Opt In Email Content (Confirmation Email)', ES_TDOMAIN); ?>
+							<p class="description"><?php echo __( 'Enter the content for the confirmation email to be sent for Double Opt In whenever a user signs up. (Keyword: ###NAME###, ###LINK###)', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_optincontent" rows="10" cols="58" name="es_c_optincontent"><?php echo esc_html(stripslashes($form['es_c_optincontent'])); ?></textarea></td>
 					</tr>
@@ -273,7 +274,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Text to display after Email is successfully subscribed from Double Opt In (confirmation) Email', ES_TDOMAIN ); ?>
+							<label for="elp"><?php echo __( 'Text to display after an email address is successfully subscribed from Double Opt In (confirmation) Email', ES_TDOMAIN ); ?>
 							<p class="description"><?php echo __( 'This text will be displayed once user clicks on email confirmation link from the Double Opt In (confirmation) Email.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_subhtml" rows="4" cols="58" name="es_c_subhtml"><?php echo esc_html(stripslashes($form['es_c_subhtml'])); ?></textarea></td>
@@ -294,14 +295,14 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					<tr>
 						<th scope="row">
 							<label for="elp"><?php echo __( 'Subscriber Welcome Email Subject', ES_TDOMAIN ); ?>
-							<p class="description"><?php echo __( 'Enter the subject for the subscriber welcome email. This will be sent whenever a user\'s email is either confirmed (if Double Opt In) / subscribed (if Single Op In) successfully.', ES_TDOMAIN ); ?></p></label>
+							<p class="description"><?php echo __( 'Enter the subject for the subscriber welcome email. This will be sent whenever a user\'s email is either confirmed (if Double Opt In) / subscribed (if Single Opt In) successfully.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_usermailsubject" type="text" id="es_c_usermailsubject" value="<?php echo esc_html(stripslashes($form['es_c_usermailsubject'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
 							<label for="elp"><?php echo __( 'Subscriber Welcome Email Content', ES_TDOMAIN ); ?>
-							<p class="description"><?php echo __( 'Enter the content for the subscriber welcome email whenever a user\'s email is either confirmed (if Double Opt In) / subscribed (if Single Opt In) successfully. (Keyword: ###NAME###)', ES_TDOMAIN ); ?></p>
+							<p class="description"><?php echo __( 'Enter the content for the subscriber welcome email whenever a user\'s email is either confirmed (if Double Opt In) / subscribed (if Single Opt In) successfully. (Keyword: ###NAME###, ###LINK###)', ES_TDOMAIN ); ?></p>
 						</label>
 						</th>
 						<td><textarea size="100" id="es_c_usermailcontant" rows="10" cols="58" name="es_c_usermailcontant"><?php echo esc_html(stripslashes($form['es_c_usermailcontant'])); ?></textarea></td>
@@ -310,7 +311,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					<tr>
 						<th scope="row">
 							<label for="elp"><?php echo __( 'Unsubscribe Link', ES_TDOMAIN ); ?>
-							<p class="description"><?php echo __( 'It is a readonly field and you are advised not to modify it.', ES_TDOMAIN ); ?></p></label>
+							<p class="description"><?php echo __( 'The unsubscribe link gets added automatically to all emails that are sent from this plugin. It is a readonly field and you are advised not to modify it.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_unsublink" type="text" id="es_c_unsublink" value="<?php echo esc_html(stripslashes($form['es_c_unsublink'])); ?>" size="60" maxlength="225" readonly /></td>
 					</tr>
@@ -323,7 +324,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>	
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Text to display after Email is unsubscribed', ES_TDOMAIN ); ?>
+							<label for="elp"><?php echo __( 'Text to display after an email address is unsubscribed', ES_TDOMAIN ); ?>
 							<p class="description"><?php echo __( 'This text will be displayed once user clicks on unsubscribe link.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_unsubhtml" rows="4" cols="58" name="es_c_unsubhtml"><?php echo esc_html(stripslashes($form['es_c_unsubhtml'])); ?></textarea></td>
@@ -331,14 +332,14 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					<!-------------------------------------------------------------------------------->
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Error in Confirmation Link', ES_TDOMAIN ); ?>
+							<label for="elp"><?php echo __( 'Error in the Confirmation Link', ES_TDOMAIN ); ?>
 							<p class="description"><?php echo __( 'Default message to display if there is any issue while clicking on confirmation link from the Double Opt In (confirmation) Emails.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_message1" rows="4" cols="58" name="es_c_message1"><?php echo esc_html(stripslashes($form['es_c_message1'])); ?></textarea></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Error in Unsubscribe Link', ES_TDOMAIN ); ?>
+							<label for="elp"><?php echo __( 'Error in the Unsubscribe Link', ES_TDOMAIN ); ?>
 							<p class="description"><?php echo __( 'Default message to display if there is any issue while clicking on unsubscribe link from the Emails.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_message2" rows="4" cols="58" name="es_c_message2"><?php echo esc_html(stripslashes($form['es_c_message2'])); ?></textarea></td>
@@ -353,7 +354,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Notify Admin about New Subscriber', ES_TDOMAIN ); ?>
+							<label for="elp"><?php echo __( 'Notify admin when a new subscriber signs up', ES_TDOMAIN ); ?>
 								<p class="description"><?php echo __( 'To send admin email notifications for the new subscriber. This option must be set to YES.', ES_TDOMAIN ); ?></p>
 							</label>
 						</th>
@@ -366,15 +367,15 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Admin Email Subject', ES_TDOMAIN ); ?>
-							<p class="description"><?php echo __( 'Enter the subject for the admin email. This will be sent whenever a new email is added and confirmed.', ES_TDOMAIN ); ?></p></label>
+							<label for="elp"><?php echo __( 'Admin Email Subject when a new subscriber signs up', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the subject for the admin email which will be sent whenever a new email is added and confirmed.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_adminmailsubject" type="text" id="es_c_adminmailsubject" value="<?php echo esc_html(stripslashes($form['es_c_adminmailsubject'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="elp"><?php echo __( 'Admin Email Content', ES_TDOMAIN ); ?>
-							<p class="description"><?php echo __( 'Enter the email content for the admin email. This will be sent whenever a new email is added and confirmed. (Keyword: ###NAME###, ###EMAIL###)', ES_TDOMAIN ); ?></p></label>
+							<label for="elp"><?php echo __( 'Admin Email Content when a new subscriber signs up', ES_TDOMAIN ); ?>
+							<p class="description"><?php echo __( 'Enter the email content for the admin email which will be sent whenever a new email is added and confirmed. (Keyword: ###NAME###, ###EMAIL###)', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_adminmailcontant" rows="10" cols="58" name="es_c_adminmailcontant"><?php echo esc_html(stripslashes($form['es_c_adminmailcontant'])); ?></textarea></td>
 					</tr>
@@ -382,14 +383,14 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					<tr>
 						<th scope="row">
 							<label for="elp"><?php echo __( 'Sent Report Subject', ES_TDOMAIN ); ?>
-							<p class="description"><?php echo __( 'Enter the subject for the sent email report. It will be mailed to Admin.', ES_TDOMAIN ); ?></p></label>
+							<p class="description"><?php echo __( 'Enter the subject for the sent email report. It will be emailed to Admin.', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><input name="es_c_sentreport_subject" type="text" id="es_c_sentreport_subject" value="<?php echo esc_html(stripslashes($form['es_c_sentreport_subject'])); ?>" size="60" maxlength="225" /></td>
 					</tr>
 					<tr>
 						<th scope="row">
 							<label for="elp"><?php echo __( 'Sent Report Content', ES_TDOMAIN ); ?>
-							<p class="description"><?php echo __( 'Enter the content for the sent mail report. It will be mailed to Admin. (Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)', ES_TDOMAIN ); ?></p></label>
+							<p class="description"><?php echo __( 'Enter the content for the sent email report. It will be emailed to Admin. (Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)', ES_TDOMAIN ); ?></p></label>
 						</th>
 						<td><textarea size="100" id="es_c_sentreport" rows="8" cols="58" name="es_c_sentreport"><?php echo esc_html(stripslashes($form['es_c_sentreport'])); ?></textarea></td>
 					</tr>

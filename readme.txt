@@ -4,8 +4,8 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
-Tested up to: 4.7.2
-Stable tag: 3.2.7
+Tested up to: 4.7.3
+Stable tag: 3.2.8
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -152,9 +152,10 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 
 **Translations on [translate.wordpress.org](https://translate.wordpress.org/)**
 
-* Czech - Martin & Tomas ([(cs_CZ)](https://translate.wordpress.org/locale/cs/default/wp-plugins/email-subscribers))
+* Czech - Martin & Tomas ([cs_CZ](https://translate.wordpress.org/locale/cs/default/wp-plugins/email-subscribers))
 * Italian - [daepa](https://profiles.wordpress.org/daepa/) ([it_IT](https://translate.wordpress.org/locale/it/default/wp-plugins/email-subscribers))
 * Lithuanian - [kubandrius](https://profiles.wordpress.org/kubandrius/) ([lt_LT](https://translate.wordpress.org/locale/lt/default/wp-plugins/email-subscribers))
+* Dutch Nederlands - [Erwin](https://profiles.wordpress.org/erwindouwes/) ([nl_NL](https://translate.wordpress.org/locale/nl/default/wp-plugins/email-subscribers))
 
 == Installation ==
 
@@ -307,13 +308,32 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 == Changelog ==
 
-= 3.2.7 (02.03.2017) = 
+= 3.2.8 (20.03.2017) =
+
+* New: Added label tags to subscribe form
+* New: Show success / error messages below subscribe form instead of above
+* Fix: Single Opt In was sometimes giving 'Please try after some time' error
+* Fix: Re-subscribing same subscriber was not giving 'Email Address already exists' error incase of Single Opt In
+* Fix: Name field was not clearing on successful sign up from subscribe form
+* Fix: Show 'sent reports time' in site's timezone instead of UTC
+* Fix: Show only active (Confirmed & Single Opt In) subscribers while exporting subscribers list
+* Fix: Made few strings translatable
+* Update: Security check in files
+* Update: Code improvements when using $wpdb->prefix for queries
+* Update: Text correction & improvements
+* Update: POT file
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+
+= 3.2.7 (02.03.2017) =
 
 * Fix: Special characters in the post category name was not saving while creating Post Notifications
 * Fix: Post Notification emails were not sent for post categories with special characters in the category name
 * Fix: Multiple confirmation emails were sent when a subscriber subscribed to more than one group
 * Fix: esc_attr when sanitizing input fields submitted via form
-* Update: Renamed a few terms in Compose & Reorts screen for better accessibility
+* Update: Renamed a few terms in Compose & Reports page for better accessibility
 * Update: Text correction & improvements
 * Update: POT file
 * New: Translation for Swedish (sv_SE) language added (Thanks to Rune Svennelid)
@@ -325,7 +345,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
 * Update: Translation for Russian (ru_RU) language removed
-* Tweak: Don't show Database id of subscribers on Delivery Report screen
+* Tweak: Don't show Database id of subscribers on Delivery Report page
 
 = 3.2.6 (18.01.2017) =
 
@@ -419,7 +439,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 = 3.1.5 (21.07.2016) =
 
 * New: Changed Notification Layout
-* New: Created Check,Uncheck All Buttons while selecting categories on the Notification screen
+* New: Created Check,Uncheck All Buttons while selecting categories on the Notification page
 * New: Translation for Czech (cs_CZ) language added (Thanks to Martin)
 * Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
 * Fix: Made few strings translatable
@@ -446,7 +466,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUC)
 * Update: Text correction in few places
 * Update: Code Indentation
-* Tweak: Code improvements when using wp_enqueue_script
+* Update: Code improvements when using wp_enqueue_script
 * Tweak: Do not allow admin to edit sample cron job url from Cron Mail Settings
 * Tweak: CSS changes in Help & Info page inside plugin
 
@@ -488,7 +508,7 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 = 3.0.1 (16.12.2015) =
 
-* New contributor name has been added successfully
+* New contributor name has been added successfully.
 
 = Earlier Versions =
 
@@ -496,13 +516,32 @@ For the changelog of earlier versions, please refer to the separate [changelog.t
 
 == Upgrade Notice ==
 
-= 3.2.7 (02.03.2017) = 
+= 3.2.8 (20.03.2017) =
+
+* New: Added label tags to subscribe form
+* New: Show success / error messages below subscribe form instead of above
+* Fix: Single Opt In was sometimes giving 'Please try after some time' error
+* Fix: Re-subscribing same subscriber was not giving 'Email Address already exists' error incase of Single Opt In
+* Fix: Name field was not clearing on successful sign up from subscribe form
+* Fix: Show 'sent reports time' in site's timezone instead of UTC
+* Fix: Show only active (Confirmed & Single Opt In) subscribers while exporting subscribers list
+* Fix: Made few strings translatable
+* Update: Security check in files
+* Update: Code improvements when using $wpdb->prefix for queries
+* Update: Text correction & improvements
+* Update: POT file
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+
+= 3.2.7 (02.03.2017) =
 
 * Fix: Special characters in the post category name was not saving while creating Post Notifications
 * Fix: Post Notification emails were not sent for post categories with special characters in the category name
 * Fix: Multiple confirmation emails were sent when a subscriber subscribed to more than one group
 * Fix: esc_attr when sanitizing input fields submitted via form
-* Update: Renamed a few terms in Compose & Reorts screen for better accessibility
+* Update: Renamed a few terms in Compose & Reports page for better accessibility
 * Update: Text correction & improvements
 * Update: POT file
 * New: Translation for Swedish (sv_SE) language added (Thanks to Rune Svennelid)
@@ -514,7 +553,7 @@ For the changelog of earlier versions, please refer to the separate [changelog.t
 * Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
 * Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
 * Update: Translation for Russian (ru_RU) language removed
-* Tweak: Don't show Database id of subscribers on Delivery Report screen
+* Tweak: Don't show Database id of subscribers on Delivery Report page
 
 = 3.2.6 (18.01.2017) =
 
@@ -608,7 +647,7 @@ For the changelog of earlier versions, please refer to the separate [changelog.t
 = 3.1.5 (21.07.2016) =
 
 * New: Changed Notification Layout
-* New: Created Check,Uncheck All Buttons while selecting categories on the Notification screen
+* New: Created Check,Uncheck All Buttons while selecting categories on the Notification page
 * New: Translation for Czech (cs_CZ) language added (Thanks to Martin)
 * Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
 * Fix: Made few strings translatable
@@ -635,7 +674,7 @@ For the changelog of earlier versions, please refer to the separate [changelog.t
 * Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUC)
 * Update: Text correction in few places
 * Update: Code Indentation
-* Tweak: Code improvements when using wp_enqueue_script
+* Update: Code improvements when using wp_enqueue_script
 * Tweak: Do not allow admin to edit sample cron job url from Cron Mail Settings
 * Tweak: CSS changes in Help & Info page inside plugin
 
@@ -677,7 +716,7 @@ For the changelog of earlier versions, please refer to the separate [changelog.t
 
 = 3.0.1 (16.12.2015) =
 
-* New contributor name has been added successfully
+* New contributor name has been added successfully.
 
 = Earlier Versions =
 

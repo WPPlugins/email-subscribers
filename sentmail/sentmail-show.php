@@ -1,7 +1,8 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 // Form submitted, check the data
@@ -151,8 +152,24 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 								<td><?php echo $data['es_sent_source']; ?></td>
 								<td><?php echo es_cls_common::es_disp_status($data['es_sent_status']); ?></td>
 								<td><?php echo es_cls_common::es_disp_status($data['es_sent_type']); ?></td>
-								<td><?php echo $data['es_sent_starttime']; ?></td>
-								<td><?php echo $data['es_sent_endtime']; ?></td>
+								<td>
+									<?php
+										if ( $data['es_sent_starttime'] != '0000-00-00 00:00:00' ) {
+											echo get_date_from_gmt($data['es_sent_starttime'],'Y-m-d H:i:s');
+										} else {
+											echo $data['es_sent_starttime'];
+										}
+									?>
+								</td>
+								<td>
+									<?php
+										if ( $data['es_sent_endtime'] != '0000-00-00 00:00:00' ) {
+											echo get_date_from_gmt($data['es_sent_endtime'],'Y-m-d H:i:s');
+										} else {
+											echo $data['es_sent_endtime'];
+										}
+									?>
+								</td>
 								<td><?php echo $data['es_sent_count']; ?></td>
 								<td>
 									<a title="Delete Record" onClick="javascript:_es_delete('<?php echo $data['es_sent_id']; ?>')" href="javascript:void(0);">

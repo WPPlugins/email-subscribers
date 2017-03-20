@@ -1,7 +1,8 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 ?>
@@ -51,7 +52,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 
 	$es_cron_adminmail = get_option('es_cron_adminmail', '');
 	if($es_cron_adminmail == "") {
-		add_option('es_cron_adminmail', "Hi Admin, \r\n\r\nCron URL has been triggered successfully on ###DATE### for the mail ###SUBJECT###. And it sent mail to ###COUNT### recipient. \r\n\r\nThank You");
+		add_option('es_cron_adminmail', "Hi Admin, \r\n\r\nCron URL has been triggered successfully on ###DATE### for the email ###SUBJECT###. And it sent email to ###COUNT### recipient. \r\n\r\nThank You");
 		$es_cron_adminmail = get_option('es_cron_adminmail');
 	}
 
@@ -93,8 +94,8 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="tag-image"><?php echo __( 'Mail Count', ES_TDOMAIN ); ?>								
-								<p class="description"><?php echo __( 'Number of mails you want to trigger per hour.', ES_TDOMAIN ); ?></p>
+							<label for="tag-image"><?php echo __( 'Email Count', ES_TDOMAIN ); ?>								
+								<p class="description"><?php echo __( 'Number of emails that you want to trigger per hour.', ES_TDOMAIN ); ?></p>
 							</label>
 						</th>
 						<td>
@@ -104,7 +105,7 @@ if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
 					</tr>
 					<tr>
 						<th scope="row">
-							<label for="tag-image"><?php echo __( 'Admin Report', 'email-subscribers' ); ?>
+							<label for="tag-image"><?php echo __( 'Admin Report', ES_TDOMAIN ); ?>
 								<p class="description"><?php echo __( 'Email to admin whenever cron URL is triggered from your server. (Keywords: ###DATE###, ###SUBJECT###, ###COUNT###)', ES_TDOMAIN ); ?></p>
 							</label>
 						</th>

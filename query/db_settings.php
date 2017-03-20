@@ -1,37 +1,45 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 class es_cls_settings {
 	public static function es_setting_select($id = 1) {
+
 		global $wpdb;
-		$prefix = $wpdb->prefix;
+
 		$arrRes = array();
-		$sSql = "SELECT * FROM `".$prefix."es_pluginconfig` where 1=1";
+
+		$sSql = "SELECT * FROM `".$wpdb->prefix."es_pluginconfig` where 1=1";
 		$sSql = $sSql . " and es_c_id=".$id;
 		$arrRes = $wpdb->get_row($sSql, ARRAY_A);
+
 		return $arrRes;
 	}
 
 	public static function es_setting_count($id = "") {
+
 		global $wpdb;
-		$prefix = $wpdb->prefix;
+
 		$result = '0';
+
 		if($id > 0) {
-			$sSql = $wpdb->prepare("SELECT COUNT(*) AS `count` FROM `".$prefix."es_pluginconfig` WHERE `es_c_id` = %s", array($id));
+			$sSql = $wpdb->prepare("SELECT COUNT(*) AS `count` FROM `".$wpdb->prefix."es_pluginconfig` WHERE `es_c_id` = %s", array($id));
 		} else {
-			$sSql = "SELECT COUNT(*) AS `count` FROM `".$prefix."es_pluginconfig`";
+			$sSql = "SELECT COUNT(*) AS `count` FROM `".$wpdb->prefix."es_pluginconfig`";
 		}
 		$result = $wpdb->get_var($sSql);
+
 		return $result;
 	}
 
 	public static function es_setting_update($data = array()) {
+
 		global $wpdb;
-		$prefix = $wpdb->prefix;
-		$sSql = $wpdb->prepare("UPDATE `".$prefix."es_pluginconfig` SET 
+
+		$sSql = $wpdb->prepare("UPDATE `".$wpdb->prefix."es_pluginconfig` SET 
 			`es_c_fromname` = %s, `es_c_fromemail` = %s, `es_c_mailtype` = %s, `es_c_adminmailoption` = %s, 
 			`es_c_adminemail` = %s, `es_c_adminmailsubject` = %s, `es_c_adminmailcontant` = %s, `es_c_usermailoption` = %s, 
 			`es_c_usermailsubject` = %s, `es_c_usermailcontant` = %s, `es_c_optinoption` = %s, `es_c_optinsubject` = %s, 
@@ -45,6 +53,7 @@ class es_cls_settings {
 			$data["es_c_unsubhtml"], $data["es_c_subhtml"], $data["es_c_message1"], $data["es_c_message2"], 
 			$data["es_c_id"]));
 		$wpdb->query($sSql);
+
 		return "sus";
 	}
 }

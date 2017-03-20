@@ -1,5 +1,10 @@
 <?php
 
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
+}
+
 function es_plugin_query_vars($vars) {
 	$vars[] = 'es';
 	return $vars;

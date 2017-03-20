@@ -1,26 +1,180 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.2.6\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.2.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-01-18 05:36:03+00:00\n"
-"PO-Revision-Date: 2017-02-10 22:37+0100\n"
-"Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
-"Language-Team: StoreApps <support@storeapps.org>\n"
-"Language: cs\n"
-"Plural-Forms: nplurals=3; plural=( n == 1 ) ? 0 : ( n >= 2 && n <= 4 ) ? 1 : 2;\n"
+"POT-Creation-Date: 2017-03-02 12:49:44+00:00\n"
+"PO-Revision-Date: Tue Mar 14 2017 17:34:22 GMT+0530 (IST)\n"
+"Last-Translator: Martin <2mkower@gmail.com>\n"
+"Language-Team: Icegram <hello@icegram.com>\n"
+"Language: Czech\n"
+"Plural-Forms: nplurals=3; plural=( n == 1 ) ? 0 : ( n >= 2 && n <= 4 ) ? 1 : "
+"2\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Generator: Poedit 1.8.11\n"
+"X-Generator: Loco - https://localise.biz/\n"
 "X-Poedit-Basepath: .\n"
-"X-Poedit-KeywordsList: _:1;gettext:1;dgettext:2;ngettext:1,2;dngettext:2,3;__:1;"
-"_e:1;_c:1;_n:1,2;_n_noop:1,2;_nc:1,2;__ngettext:1,2;__ngettext_noop:1,2;_x:1,2c;"
-"_ex:1,2c;_nx:1,2,4c;_nx_noop:1,2,3c;_n_js:1,2;_nx_js:1,2,3c;esc_attr__:1;"
-"esc_html__:1;esc_attr_e:1;esc_html_e:1;esc_attr_x:1,2c;esc_html_x:1,2c;"
-"comments_number_link:2,3;t:1;st:1;trans:1;transChoice:1,2\n"
+"X-Poedit-KeywordsList: _:1;gettext:1;dgettext:2;ngettext:1,2;dngettext:2,3;"
+"__:1;_e:1;_c:1;_n:1,2;_n_noop:1,2;_nc:1,2;__ngettext:1,2;__ngettext_noop:1,2;"
+"_x:1,2c;_ex:1,2c;_nx:1,2,4c;_nx_noop:1,2,3c;_n_js:1,2;_nx_js:1,2,3c;"
+"esc_attr__:1;esc_html__:1;esc_attr_e:1;esc_html_e:1;esc_attr_x:1,2c;"
+"esc_html_x:1,2c;comments_number_link:2,3;t:1;st:1;trans:1;transChoice:1,2\n"
 "X-Loco-Target-Locale: cs_CZ\n"
-"X-Poedit-SearchPath-0: ..\n"
+"X-Poedit-SearchPath-0: .."
+
+#: classes/es-common.php:26
+msgid "<span style=\"color:#FF0000\">Disabled</span>"
+msgstr "<span style=\"color:#FF0000\">Neaktivní</span>"
+
+#: classes/es-common.php:35
+msgid "<span style=\"color:#20b2aa;font-weight:bold;\">via Cron</span>"
+msgstr "<span style=\"color:#20b2aa;font-weight:bold;\">Cron email</span>"
+
+#: classes/es-common.php:38
+msgid "<span style=\"color:#993399;\">Immediately</span>"
+msgstr "<span style=\"color:#993399;\">Okamžitý email</span>"
+
+#: compose/compose-add.php:77 compose/compose-edit.php:88
+msgid "Select your Mail Template"
+msgstr "Vyberte šablonu emailu"
+
+#: compose/compose-add.php:79 compose/compose-edit.php:90
+msgid "Newsletter"
+msgstr "Zpravodaj"
+
+#: compose/compose-add.php:80 compose/compose-edit.php:91
+msgid "Post Notification"
+msgstr "Potvrzení příspěvku"
+
+#: compose/compose-add.php:84 compose/compose-edit.php:95
+msgid "Enter your Email Subject"
+msgstr "Zadejte předmět emailu"
+
+#: compose/compose-add.php:88 compose/compose-edit.php:99
+msgid "Enter Content for your Email"
+msgstr "Zadejte obsah emailu"
+
+#: compose/compose-show.php:76 compose/compose-show.php:83
+#: notification/notification-show.php:67 notification/notification-show.php:75
+msgid "Email Subject"
+msgstr "Předmět emailu"
+
+#: compose/compose-show.php:77 compose/compose-show.php:84
+msgid "Email Template"
+msgstr "Šablona emailu"
+
+#: notification/notification-add.php:141 notification/notification-edit.php:161
+msgid "Select Notification Email Subject"
+msgstr "Vyberte předmět oznamovacího emailu"
+
+#: notification/notification-add.php:238 notification/notification-edit.php:274
+msgid "Select Notification Status when a new post is published"
+msgstr "Vybrat stav potvrzení pro nově publikovaný příspěvek"
+
+#: notification/notification-add.php:242 notification/notification-edit.php:278
+#: notification/notification-show.php:129 sendmail/sendmail.php:137
+msgid "Send email immediately"
+msgstr "Odeslat email okamžitě"
+
+#: notification/notification-add.php:243 notification/notification-edit.php:279
+#: notification/notification-show.php:131
+msgid "Add to cron and send email via cron job"
+msgstr "Přidat do cronu a odeslat cronem"
+
+#: notification/notification-add.php:244 notification/notification-edit.php:280
+msgid "Disable email notification"
+msgstr "Zakázat oznamovací email"
+
+#: notification/notification-show.php:56
+msgid ""
+"Use this to setup and send notification emails to your subscribers when a "
+"new post is published in your blog."
+msgstr ""
+"Slouží k nastavení a odeslání oznamovacího emailu vašim odběratelům, když je "
+"nový příspěvek publikován na vašem webu."
+
+#: notification/notification-show.php:69 notification/notification-show.php:77
+msgid "Post Categories / Custom Post Types"
+msgstr "Kategorie příspěvků / Vlastní typy příspěvků"
+
+#: sendmail/sendmail.php:138
+msgid "Send email via cron job"
+msgstr "Odeslat email cronem"
+
+#: sentmail/deliverreport-show.php:73 sentmail/deliverreport-show.php:84
+#: sentmail/sentmail-show.php:113 sentmail/sentmail-show.php:126
+msgid "Sent"
+msgstr "Odeslal"
+
+#. Description of the plugin/theme
+msgid ""
+"Add subscription forms on website, send HTML newsletters & automatically "
+"notify subscribers about new blog posts once it is published."
+msgstr ""
+"Přidejte formulář přihlášení k zasílání zpravodajů na internetové stránky, "
+"posílejte HTML zpravodaje a automaticky informujte objednatele o nových "
+"příspěvcích, jakmile budou zveřejněny."
+
+#: classes/es-common.php:8
+msgid "<span style=\"color:#006600;font-weight:bold;\">Confirmed</span>"
+msgstr "<span style=\"color:#006600;font-weight:bold;\">Potvrzeno</span>"
+
+#: classes/es-common.php:11
+msgid "<span style=\"color:#FF0000\">Unconfirmed</span>"
+msgstr "<span style=\"color:#FF0000\">Nepotvrzeno</span>"
+
+#: classes/es-common.php:14
+msgid "<span style=\"color:#999900\">Unsubscribed</span>"
+msgstr "<span style=\"color:#999900\">Odhlášen/a</span>"
+
+#: classes/es-common.php:17
+msgid "<span style=\"color:#0000FF\">Single Opt In</span>"
+msgstr "<span style=\"color:#0000FF\">Jednoduché potvrzení</span>"
+
+#: classes/es-common.php:20
+msgid "<span style=\"color:#00CC00;font-weight:bold;\">Viewed</span>"
+msgstr "<span style=\"color:#00CC00;font-weight:bold;\">Zobrazeno</span>"
+
+#: classes/es-common.php:23
+msgid "<span style=\"color:#999900;\">Nodata</span>"
+msgstr "<span style=\"color:#999900;\">Neuvedeno</span>"
+
+#: classes/es-common.php:29
+msgid "<span style=\"color:#FF0000\">In Queue</span>"
+msgstr "<span style=\"color:#FF0000\">Ve frontě</span>"
+
+#: classes/es-common.php:32
+msgid "<span style=\"color:#00FF00;font-weight:bold;\">Sent</span>"
+msgstr "<span style=\"color:#00FF00;font-weight:bold;\">Odesláno</span>"
+
+#: classes/es-loadwidget.php:24 classes/es-register.php:547
+#: subscribers/view-subscriber-show.php:353 subscribers/view-subscriber-show.php:
+#: 367
+msgid "Name"
+msgstr "Jméno"
+
+#: classes/es-loadwidget.php:29 classes/es-register.php:552
+msgid "Email *"
+msgstr "Email *"
+
+#: classes/es-loadwidget.php:34 classes/es-register.php:557
+msgid "Subscribe"
+msgstr "Odebírat"
+
+#: classes/es-register.php:139 classes/es-register.php:140
+msgid "Email Subscribers"
+msgstr "Email Subscribers"
+
+#: classes/es-register.php:142 classes/es-register.php:143
+#: subscribers/view-subscriber-show.php:240
+msgid "Subscribers"
+msgstr "Odběratelé"
+
+#: classes/es-register.php:145 classes/es-register.php:146
+#: compose/compose-show.php:63
+msgid "Compose"
+msgstr "Vytvořit"
 
 #: classes/es-register.php:148 classes/es-register.php:149
 #: notification/notification-show.php:51
@@ -48,447 +202,6 @@ msgstr "Uživatelské úrovně"
 #: sentmail/sentmail-show.php:95
 msgid "Reports"
 msgstr "Přehledy"
-
-#: compose/compose-add.php:73
-msgid "Add new Email"
-msgstr "Přidat nový e-mail"
-
-#: compose/compose-add.php:79 compose/compose-edit.php:90
-msgid "Static Template (For Newsletter Emails)"
-msgstr "Statická šablona (pro e-maily zpravodajů)"
-
-#: compose/compose-add.php:80 compose/compose-edit.php:91
-msgid "Dynamic Template (For Post Notification Emails)"
-msgstr "Dynamická šablona (pro e-mailová oznámení)"
-
-#: compose/compose-edit.php:83
-msgid "Edit Email"
-msgstr "Upravit e-mail"
-
-#: cron/cron-add.php:33
-msgid "Successfully updated."
-msgstr "Úspěšně upraveno."
-
-#: cron/cron-add.php:87
-msgid ""
-"This is your Cron Job URL. It is a readonly field and you are advised not to "
-"modify it."
-msgstr ""
-"Toto je URL vašeho cronu. Pole je pouze pro čtení, nedoporučujeme vám jej "
-"upravovat."
-
-#: cron/cron-add.php:97
-msgid "Number of mails you want to trigger per hour."
-msgstr "Zadejte počet emailů, které chcete poslat za hodinu pomocí trigeru."
-
-#: cron/cron-add.php:102
-msgid "(Your web host has limits. We suggest 50 emails per hour to be safe)"
-msgstr "(Web host má své limity. Doporučujeme odesílat nejvíce 50 mailů za hodinu.)"
-
-#: cron/cron-add.php:108
-msgid ""
-"Email to admin whenever cron URL is triggered from your server. (Keywords: "
-"###DATE###, ###SUBJECT###, ###COUNT###)"
-msgstr ""
-"Poslat administrátorovi výše uvedený email kdykoli zapracuje cron URL ve vašem "
-"serveru <br /> (klíčová slova: ###DATE###, ###SUBJECT###, ###COUNT###)"
-
-#: cron/cron-add.php:125
-msgid "What is Cron (auto emails) and how to setup Cron Job?"
-msgstr "Co je to cron (automatický e-mail) a jak nastavit cron?"
-
-#: cron/cron-add.php:129
-msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
-"hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?</a>"
-msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
-"hosting-doesnt-support-cron-jobs/\">Hosting nepodporuje crony?</a>"
-
-#: help/help.php:66
-#, c-format
-msgid "Like Email Subscribers? Please consider %s."
-msgstr "Zvažte like pro Email Subscribers %s."
-
-#: help/help.php:66
-msgid "contributing to us"
-msgstr "kontaktujte nás"
-
-#: help/help.php:126
-msgid ""
-" (How to modify the existing email content like Confirmation email, Welcome email, "
-"Admin emails)"
-msgstr ""
-"(Jak upravit existující obsah potvrzovacího emailu, uvítacího emailu, emailu pro "
-"administrátora) "
-
-#: help/help.php:141
-msgid "How to Compose and Send Newsletter Emails?"
-msgstr "Jak vytvářet a odesílat emaily zpravodajů?"
-
-#: help/help.php:144
-msgid ""
-"How to Configure and Send Post Notification emails to subscribers when new posts "
-"are published?"
-msgstr ""
-"Jak nastavit a odesílat emailová oznámení odběratelům, jakmile jsou publikovány "
-"nové příspěvky?"
-
-#: help/help.php:150
-msgid "How to check Sent emails reports?"
-msgstr "Jak zkontrolovat přehled odeslaných emailů?"
-
-#: roles/roles-add.php:144
-msgid "Post Notifications Menu"
-msgstr "Oznámení o příspěvcích"
-
-#: roles/roles-add.php:156
-msgid "Newsletters + Cron Settings Menu"
-msgstr "Zpravodaje + Menu nastavení cronu"
-
-#: roles/roles-add.php:168
-msgid "Email Settings Menu"
-msgstr "Menu nastavení emailu"
-
-#: roles/roles-add.php:180
-msgid "Reports Menu"
-msgstr "Menu přehledů"
-
-#: sendmail/sendmail.php:96
-msgid "Use this to send newsletter emails to your subscribers."
-msgstr "Použijete při odeslání emailů svým odběratelům."
-
-#: sentmail/sentmail-show.php:99
-msgid "It will show reports for all Newsletters & Post Notification emails sent."
-msgstr "Zobrazí přehledy všech odeslaných zpravodajů a oznámení o příspěvcích."
-
-#: settings/settings-edit.php:204
-msgid "Sender of Notifications"
-msgstr "Odesílatel oznámení"
-
-#: settings/settings-edit.php:206
-msgid ""
-"Choose a FROM name and FROM email address for all the emails to be sent from this "
-"plugin."
-msgstr ""
-"Vyberte jméno a emailovou adresu ODESÍLATELE pro všechny oznamovací emaily z "
-"tohoto pluginu."
-
-#: settings/settings-edit.php:215
-msgid "Mail Type"
-msgstr "Typ emailu"
-
-#: settings/settings-edit.php:216
-msgid ""
-"Option 1 & 2 is to send mails with default Wordpress method wp_mail(). Option 3 & "
-"4 is to send mails with PHP method mail()."
-msgstr ""
-"Varianty 1 a 2 odesílají emaily výchozí Wordpress metodou wp_mail(). Varianty 3 a "
-"4 odesílají emaily PHP metodou mail()"
-
-#: settings/settings-edit.php:230
-msgid "Opt-in Option"
-msgstr "Nastavení potvrzení"
-
-#: settings/settings-edit.php:231
-msgid ""
-"Double Opt In means subscribers need to confirm their email address by an "
-"activation link sent them on a activation email message.<br />Single Opt In means "
-"subscribers do not need to confirm their email address."
-msgstr ""
-"Dvojité potvrzení, znamená, že požadujete aby odběratelé potvrdili svou emailovou "
-"adresu aktivačním odkazem zaslaným v aktivační emailové zprávě. Jednoduché "
-"potvrzení, znamená že odběratelé nemusí potvrdit svou emailovou adresu."
-
-#: settings/settings-edit.php:243
-msgid ""
-"Select image size for ###POSTIMAGE### to be shown in the Post Notification Emails."
-msgstr ""
-"Vyberte velikost obrázku ###POSTIMAGE###, který se zobrazí v emailu oznámení "
-"příspěvku"
-
-#: settings/settings-edit.php:255
-msgid "Double Opt In Mail Subject (Confirmation Email)"
-msgstr "Nastavení předmětu emailu (Potvrzovací email)"
-
-#: settings/settings-edit.php:256
-msgid ""
-"Enter the subject for the confirmation email to be sent Double Opt In whenever a "
-"user signs up."
-msgstr ""
-"Zadejte předmět potvrzovacího emailu pro odeslání uživateli při přihlášení "
-"dvojitým potvrzením."
-
-#: settings/settings-edit.php:262
-msgid "Double Opt In Mail Content (Confirmation Email)"
-msgstr "Nastavení obsahu emailu (Potvrzovací email)"
-
-#: settings/settings-edit.php:263
-msgid ""
-"Enter the content for the confirmation email to be sent for Double Opt In whenever "
-"a user signs up. (Keyword: ###NAME###)"
-msgstr ""
-"Zadejte obsah potvrzovacího emailu pro odeslání uživateli při přihlášení dvojitým "
-"potvrzením. (Klíčové slovo: ###NAME###)"
-
-#: settings/settings-edit.php:269
-msgid "Double Opt In Confirmation Link"
-msgstr "Potvrzovací odkaz pro dvojité potvrzení. Není nutné tuto hodnotu měnit."
-
-#: settings/settings-edit.php:270 settings/settings-edit.php:313
-msgid "It is a readonly field and you are advised not to modify it."
-msgstr "Toto je pole pouze pro čtení a doporučujeme hodnotu neupravovat."
-
-#: settings/settings-edit.php:276
-msgid ""
-"Text to display after Email is successfully subscribed from Double Opt In "
-"(confirmation) Email"
-msgstr "Text se zobrazí po úspěšném přihlášení emailu při dvojitém potvrzení emailu"
-
-#: settings/settings-edit.php:277
-msgid ""
-"This text will be displayed once user clicks on email confirmation link from the "
-"Double Opt In (confirmation) Email."
-msgstr ""
-"Tento text bude zobrazen po kliknutí na odkaz v potvrzovacím emailu při dvojitém "
-"potvrzení."
-
-#: settings/settings-edit.php:284
-msgid "Subscriber Welcome Email"
-msgstr "Uvítací email pro odběratele"
-
-#: settings/settings-edit.php:285
-msgid ""
-"To send welcome email to subscriber after successful signup. This option must be "
-"set to YES."
-msgstr ""
-"Chcete-li odeslat uvítací email odběrateli po úspěšné registraci musí být tato "
-"volba nastavena na hodnotu ANO."
-
-#: settings/settings-edit.php:296
-msgid "Subscriber Welcome Email Subject"
-msgstr "Předmět uvítacího emailu pro odběratele"
-
-#: settings/settings-edit.php:297
-msgid ""
-"Enter the subject for the subscriber welcome email. This will be sent whenever a "
-"user's email is either confirmed (if Double Opt In) / subscribed (if Single Op In) "
-"successfully."
-msgstr ""
-"Zadejte předmět uvítacího emailu. Bude odeslán jestliže uživatelský email bude "
-"úspěšně potvrzen (dvojité potvrzení) / přihlášen (jednoduché potvrzení)."
-
-#: settings/settings-edit.php:303
-msgid "Subscriber Welcome Email Content"
-msgstr "Obsah uvítacího emailu pro odběratele"
-
-#: settings/settings-edit.php:304
-msgid ""
-"Enter the content for the subscriber welcome email whenever a user's email is "
-"either confirmed (if Double Opt In) / subscribed (if Single Opt In) successfully. "
-"(Keyword: ###NAME###)"
-msgstr ""
-"Zadejte předmět uvítacího emailu. Bude odeslán jestliže uživatelský email bude "
-"úspěšně potvrzen (dvojité potvrzení) / přihlášen (jednoduché potvrzení). (Klíčové "
-"slovo: ###NAME###)"
-
-#: settings/settings-edit.php:312
-msgid "Unsubscribe Link"
-msgstr "Odhlašovací odkaz"
-
-#: settings/settings-edit.php:319
-msgid "Unsubscribe Text in Email"
-msgstr "Text emailu pro odhlášení"
-
-#: settings/settings-edit.php:320
-msgid ""
-"Enter the text for the unsubscribe link. This text is added with unsubscribe link "
-"in the emails. (Keyword: ###LINK###)"
-msgstr ""
-"Zadejte text odkazu pro odhlášení. Tento text je přidán do odkazu pro odhlášení ve "
-"zpravodaji. (Klíčové slovo: ###LINK###)"
-
-#: settings/settings-edit.php:326
-msgid "Text to display after Email is unsubscribed"
-msgstr "Text bude zobrazen po odhlášení emailu"
-
-#: settings/settings-edit.php:327
-msgid "This text will be displayed once user clicks on unsubscribe link."
-msgstr "Tento text bude zobrazen při prvním kliknutí na odhlašovací odkaz"
-
-#: settings/settings-edit.php:334
-msgid "Error in Confirmation Link"
-msgstr "Chybové hlášení potvrzovacího odkazu"
-
-#: settings/settings-edit.php:335
-msgid ""
-"Default message to display if there is any issue while clicking on confirmation "
-"link from the Double Opt In (confirmation) Emails."
-msgstr ""
-"Základní zpráva k zobrazení po kliknutí na potvrzovací odkaz při dvojitém "
-"potvrzení emailu."
-
-#: settings/settings-edit.php:341
-msgid "Error in Unsubscribe Link"
-msgstr "Chybové hlášení odhlašovacího odkazu"
-
-#: settings/settings-edit.php:342
-msgid ""
-"Default message to display if there is any issue while clicking on unsubscribe "
-"link from the Emails."
-msgstr "Základní zpráva k zobrazení po kliknutí na odhlašovací odkaz v emailu."
-
-#: settings/settings-edit.php:349
-msgid "Admin Email Addresses"
-msgstr "Emailová adresa administrátora"
-
-#: settings/settings-edit.php:350
-msgid ""
-"Enter the admin email addresses that should receive notifications (separated by "
-"comma)."
-msgstr ""
-"Zadejte emailové adresy administrátorů, kteří by měli přijímat oznámení (oddělené "
-"čárkou)."
-
-#: settings/settings-edit.php:356
-msgid "Notify Admin about New Subscriber"
-msgstr "Oznámení administrátorovi o novém odběrateli"
-
-#: settings/settings-edit.php:357
-msgid ""
-"To send admin email notifications for the new subscriber. This option must be set "
-"to YES."
-msgstr ""
-"Pro odeslání oznámení administrátorovi o novém odběrateli, je nutné volbu nastavit "
-"na ANO."
-
-#: settings/settings-edit.php:369
-msgid "Admin Email Subject"
-msgstr "Subjekt emailu pro administrátora"
-
-#: settings/settings-edit.php:370
-msgid ""
-"Enter the subject for the admin email. This will be sent whenever a new email is "
-"added and confirmed."
-msgstr ""
-"Zadejte předmět pro email administrátorovi. Bude posílán kdykoli bude nový email "
-"přidán nebo potvrzen."
-
-#: settings/settings-edit.php:376
-msgid "Admin Email Content"
-msgstr "Obsah emailu pro administrátora"
-
-#: settings/settings-edit.php:377
-msgid ""
-"Enter the email content for the admin email. This will be sent whenever a new "
-"email is added and confirmed. (Keyword: ###NAME###, ###EMAIL###)"
-msgstr ""
-"Zadejte obsah emailu pro administrátora. Ten bude posílán kdykoli bude nový email "
-"přidán a potvrzen. (Klíčové slovo: ###NAME###, ###EMAIL###)"
-
-#: settings/settings-edit.php:384
-msgid "Sent Report Subject"
-msgstr "Předmět emailu pro hlášení o odeslání"
-
-#: settings/settings-edit.php:385
-msgid "Enter the subject for the sent email report. It will be mailed to Admin."
-msgstr ""
-"Zadejte předmět emailu s přehledem o odeslání. Bude odesílán administrátorovi."
-
-#: settings/settings-edit.php:391
-msgid "Sent Report Content"
-msgstr "Obsah hlášení o odeslání"
-
-#: settings/settings-edit.php:392
-msgid ""
-"Enter the content for the sent mail report. It will be mailed to Admin. (Keyword: "
-"###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
-msgstr ""
-"Zadejte obsah emailu s přehledem. Bude odesílán administrátorovi. (Klíčová slova: "
-"###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
-
-#: subscribers/view-subscriber-edit.php:121
-msgid "Subscriber's Full Name"
-msgstr "Celé jména odběratele"
-
-#: subscribers/view-subscriber-edit.php:131
-msgid "Subscriber's Email Address"
-msgstr "Emailová adresa odběratele"
-
-#: subscribers/view-subscriber-show.php:356 subscribers/view-subscriber-show.php:370
-msgid "Signup Date<br>(YYYY-MM-DD)"
-msgstr "Datum přihlášení<br>(YYYY-MM-DD)"
-
-#: classes/es-common.php:8
-msgid "<span style=\"color:#006600;font-weight:bold;\">Confirmed</span>"
-msgstr "<span style=\"color:#006600;font-weight:bold;\">Potvrzeno</span>"
-
-#: classes/es-common.php:11
-msgid "<span style=\"color:#FF0000\">Unconfirmed</span>"
-msgstr "<span style=\"color:#FF0000\">Nepotvrzeno</span>"
-
-#: classes/es-common.php:14
-msgid "<span style=\"color:#999900\">Unsubscribed</span>"
-msgstr "<span style=\"color:#999900\">Odhlášen/a</span>"
-
-#: classes/es-common.php:17
-msgid "<span style=\"color:#0000FF\">Single Opt In</span>"
-msgstr "<span style=\"color:#0000FF\">Jednoduché potvrzení</span>"
-
-#: classes/es-common.php:20
-msgid "<span style=\"color:#00CC00;font-weight:bold;\">Viewed</span>"
-msgstr "<span style=\"color:#00CC00;font-weight:bold;\">Zobrazeno</span>"
-
-#: classes/es-common.php:23
-msgid "<span style=\"color:#999900;\">Nodata</span>"
-msgstr "<span style=\"color:#999900;\">Neuvedeno</span>"
-
-#: classes/es-common.php:26
-msgid "<span style=\"color:#FF0000\">Disable</span>"
-msgstr "<span style=\"color:#FF0000\">Neaktivní</span>"
-
-#: classes/es-common.php:29
-msgid "<span style=\"color:#FF0000\">In Queue</span>"
-msgstr "<span style=\"color:#FF0000\">Ve frontě</span>"
-
-#: classes/es-common.php:32
-msgid "<span style=\"color:#00FF00;font-weight:bold;\">Sent</span>"
-msgstr "<span style=\"color:#00FF00;font-weight:bold;\">Odesláno</span>"
-
-#: classes/es-common.php:35
-msgid "<span style=\"color:#ffd700;font-weight:bold;\">Cron Mail</span>"
-msgstr "<span style=\"color:#ffd700;font-weight:bold;\">Cron zpráva</span>"
-
-#: classes/es-common.php:38
-msgid "<span style=\"color:#993399;\">Instant Mail</span>"
-msgstr "<span style=\"color:#993399;\">Okamžitá zpráva</span>"
-
-#: classes/es-loadwidget.php:24 classes/es-register.php:499
-#: subscribers/view-subscriber-show.php:353 subscribers/view-subscriber-show.php:367
-msgid "Name"
-msgstr "Jméno"
-
-#: classes/es-loadwidget.php:29 classes/es-register.php:504
-msgid "Email *"
-msgstr "Email *"
-
-#: classes/es-loadwidget.php:34 classes/es-register.php:509
-msgid "Subscribe"
-msgstr "Odebírat"
-
-#: classes/es-register.php:139 classes/es-register.php:140
-msgid "Email Subscribers"
-msgstr "Email odběratele"
-
-#: classes/es-register.php:142 classes/es-register.php:143
-#: subscribers/view-subscriber-show.php:240
-msgid "Subscribers"
-msgstr "Odběratelé"
-
-#: classes/es-register.php:145 classes/es-register.php:146
-#: compose/compose-show.php:63
-msgid "Compose"
-msgstr "Vytvořit"
 
 #: classes/es-register.php:166
 msgid "Help & Info"
@@ -531,8 +244,8 @@ msgstr "Skutečně chcete smazat vybrané záznamy?"
 #: classes/es-register.php:184
 msgctxt "view-subscriber-enhanced-select"
 msgid ""
-"Do you want to resend confirmation email? \\nAlso please note, this will update "
-"subscriber current status to 'Unconfirmed'."
+"Do you want to resend confirmation email? \\nAlso please note, this will "
+"update subscriber current status to 'Unconfirmed'."
 msgstr ""
 "Chcete znovu odeslat potvrzovací email? \\nUpozorňujeme, že bude aktualizován "
 "současný stav odběratele na „Nepotvrzeno“."
@@ -565,10 +278,11 @@ msgstr "Chcete exportovat emaily?"
 #: classes/es-register.php:190
 msgctxt "view-subscriber-enhanced-select"
 msgid ""
-"Please select only csv file. Please check official website for csv structure.."
+"Please select only csv file. Please check official website for csv structure."
+"."
 msgstr ""
-"Použijte výhradně soubor ve formátu CSV. Zkontrolujte strukturu csv souboru na "
-"oficiálních internetových stránkách..."
+"Použijte výhradně soubor ve formátu CSV. Zkontrolujte strukturu csv souboru "
+"na oficiálních internetových stránkách..."
 
 #: classes/es-register.php:198
 msgctxt "compose-enhanced-select"
@@ -594,7 +308,8 @@ msgstr "Vyberte skupinu odběratelů."
 msgctxt "notification-enhanced-select"
 msgid "Please select notification mail subject. Use compose menu to create new."
 msgstr ""
-"Vyberte předmět oznamovacího emailu. Pro vytvoření nového použijte menu „Vytvořit“."
+"Vyberte předmět oznamovacího emailu. Pro vytvoření nového použijte menu "
+"„Vytvořit“."
 
 #: classes/es-register.php:210
 msgctxt "notification-enhanced-select"
@@ -619,7 +334,8 @@ msgstr "Vyberte typ zprávy."
 #: classes/es-register.php:221
 msgctxt "sendmail-enhanced-select"
 msgid ""
-"Have you double checked your selected group? If so, let's go ahead and send this."
+"Have you double checked your selected group? If so, let's go ahead and send "
+"this."
 msgstr "Zkontrolovali jste si vybranou skupinu? Jestli ano, formulář můžete odeslat."
 
 #: classes/es-register.php:229
@@ -670,13 +386,13 @@ msgstr "Úspěnšně jste se přihlásili k odběru."
 #: classes/es-register.php:257
 msgctxt "widget-enhanced-select"
 msgid ""
-"Your subscription was successful! Within a few minutes, kindly check the mail in "
-"your mailbox and confirm your subscription. If you can't see the mail in your "
-"mailbox, please check your spam folder."
+"Your subscription was successful! Within a few minutes, kindly check the "
+"mail in your mailbox and confirm your subscription. If you can't see the "
+"mail in your mailbox, please check your spam folder."
 msgstr ""
-"Úspěšně jste se přihlásili k odběru! Během několika minut zkontrolujte emaily ve "
-"své schránce a potvrďte registraci. Pokud email nenajdete, zkontrolujte prosím "
-"složku se spamem."
+"Úspěšně jste se přihlásili k odběru! Během několika minut zkontrolujte "
+"emaily ve své schránce a potvrďte registraci. Pokud email nenajdete, "
+"zkontrolujte prosím složku se spamem."
 
 #: classes/es-register.php:258
 msgctxt "widget-enhanced-select"
@@ -731,13 +447,13 @@ msgstr "Úspěnšně jste se přihlásili k odběru."
 #: classes/es-register.php:274
 msgctxt "widget-page-enhanced-select"
 msgid ""
-"Your subscription was successful! Within a few minutes, kindly check the mail in "
-"your mailbox and confirm your subscription. If you can't see the mail in your "
-"mailbox, please check your spam folder."
+"Your subscription was successful! Within a few minutes, kindly check the "
+"mail in your mailbox and confirm your subscription. If you can't see the "
+"mail in your mailbox, please check your spam folder."
 msgstr ""
-"Úspěšně jste se přihlásili k odběru! Během několika minut zkontrolujte emaily ve "
-"své schránce a potvrďte registraci. Pokud email nenajdete, zkontrolujte prosím "
-"složku se spamem."
+"Úspěšně jste se přihlásili k odběru! Během několika minut zkontrolujte "
+"emaily ve své schránce a potvrďte registraci. Pokud email nenajdete, "
+"zkontrolujte prosím složku se spamem."
 
 #: classes/es-register.php:275
 msgctxt "widget-page-enhanced-select"
@@ -764,39 +480,39 @@ msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request."
 msgstr "Došlo k potížím s požadavkem."
 
-#: classes/es-register.php:408
+#: classes/es-register.php:456
 msgid ""
 "Email Subscribers recommends free plugin <b>Rainmaker</b> to collect leads "
 "instantly"
 msgstr ""
-"Email Subscribers doporučuje bezplatný plugin <b>Rainmaker</b> k okamžitému zběru "
-"potenciálních zákazníků"
+"Email Subscribers doporučuje bezplatný plugin <b>Rainmaker</b> k okamžitému "
+"zběru potenciálních zákazníků"
 
-#: classes/es-register.php:409
+#: classes/es-register.php:457
 msgid "Yes, I want this"
 msgstr "Ano, chci ho."
 
-#: classes/es-register.php:409
+#: classes/es-register.php:457
 msgid "No, I don't want it"
 msgstr "Ne, nechci ho."
 
-#: classes/es-register.php:544
+#: classes/es-register.php:592
 msgid "Widget Title"
 msgstr "Nadpis widgetu"
 
-#: classes/es-register.php:548
+#: classes/es-register.php:596
 msgid "Display Name Field"
 msgstr "Zobrazit pole „Jméno“"
 
-#: classes/es-register.php:555
+#: classes/es-register.php:603
 msgid "Short Description"
 msgstr "Stručný popis"
 
-#: classes/es-register.php:557
+#: classes/es-register.php:605
 msgid "Short description about your subscription form."
 msgstr "Krátký popis vašeho přihlašovacího formuláře."
 
-#: classes/es-register.php:560
+#: classes/es-register.php:608
 msgid "Subscriber Group"
 msgstr "Skupina odběratelů"
 
@@ -808,6 +524,10 @@ msgstr "Vyberte šablonu záhlaví."
 msgid "Template successfully created. "
 msgstr "Šablona byla úspěšně vytvořena."
 
+#: compose/compose-add.php:73
+msgid "Add new Email"
+msgstr "Přidat nový e-mail"
+
 #: compose/compose-add.php:74 compose/compose-edit.php:85
 #: compose/compose-preview.php:27 compose/compose-show.php:65 cron/cron-add.php:79
 #: notification/notification-add.php:112 notification/notification-edit.php:123
@@ -815,48 +535,37 @@ msgstr "Šablona byla úspěšně vytvořena."
 #: sendmail/sendmail.php:93 sentmail/deliverreport-show.php:60
 #: sentmail/sentmail-preview.php:27 sentmail/sentmail-show.php:96
 #: settings/settings-edit.php:197 subscribers/view-subscriber-add.php:113
-#: subscribers/view-subscriber-edit.php:112 subscribers/view-subscriber-export.php:29
+#: subscribers/view-subscriber-edit.php:112 subscribers/view-subscriber-export.
+#: php:29
 #: subscribers/view-subscriber-import.php:145
 #: subscribers/view-subscriber-show.php:245 subscribers/view-subscriber-sync.php:91
 msgid "Help"
 msgstr "Nápověda"
 
-#: compose/compose-add.php:77 compose/compose-edit.php:88
-msgid "Select your Mail Type"
-msgstr "Vyberte typ zprávy."
-
-#: compose/compose-add.php:84 compose/compose-edit.php:95
-msgid "Enter Mail Subject"
-msgstr "Zadejte předmět zprávy"
-
 #: compose/compose-add.php:86 compose/compose-edit.php:97
 msgid "Keyword: ###POSTTITLE###"
 msgstr "Klíčové slovo: ###POSTTITLE###"
-
-#: compose/compose-add.php:88 compose/compose-edit.php:99
-msgid "Enter Content for your Mail"
-msgstr "Zadejte obsah zprávy"
 
 #: compose/compose-add.php:92 compose/compose-edit.php:103
 #, c-format
 msgid ""
 "%s : ###NAME###, ###EMAIL###, ###DATE###, ###POSTTITLE###, ###POSTLINK###, "
-"###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, ###POSTDESC###, "
-"###POSTFULL###"
+"###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, "
+"###POSTDESC###, ###POSTFULL###"
 msgstr ""
 "%s : ###NAME###, ###EMAIL###, ###DATE###, ###POSTTITLE###, ###POSTLINK###, "
-"###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, ###POSTDESC###, "
-"###POSTFULL###"
+"###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, "
+"###POSTDESC###, ###POSTFULL###"
 
 #: compose/compose-add.php:92 compose/compose-edit.php:103
 msgid "Available Keywords"
 msgstr "Dostupná klíčová slova"
 
 #: compose/compose-add.php:96 compose/compose-edit.php:107
-#: compose/compose-show.php:77 compose/compose-show.php:85
-#: sentmail/deliverreport-show.php:73 sentmail/deliverreport-show.php:85
+#: sentmail/deliverreport-show.php:72 sentmail/deliverreport-show.php:83
 #: sentmail/sentmail-show.php:112 sentmail/sentmail-show.php:125
-#: subscribers/view-subscriber-show.php:354 subscribers/view-subscriber-show.php:368
+#: subscribers/view-subscriber-show.php:354 subscribers/view-subscriber-show.php:
+#: 368
 msgid "Status"
 msgstr "Stav"
 
@@ -869,7 +578,7 @@ msgid "Please select your mail status"
 msgstr "Vyberte stav zprávy"
 
 #: compose/compose-add.php:104 compose/compose-edit.php:116 cron/cron-add.php:119
-#: notification/notification-add.php:251 notification/notification-edit.php:291
+#: notification/notification-add.php:252 notification/notification-edit.php:289
 #: roles/roles-add.php:206 subscribers/view-subscriber-edit.php:190
 msgid "Save"
 msgstr "Uložit"
@@ -886,6 +595,10 @@ msgstr "Vybrané podrobnosti neexistují."
 msgid "Template successfully updated. "
 msgstr "Šablona byla úspěšně aktualizována."
 
+#: compose/compose-edit.php:83
+msgid "Edit Email"
+msgstr "Upravit e-mail"
+
 #: compose/compose-edit.php:84 compose/compose-show.php:64
 #: notification/notification-edit.php:122 notification/notification-show.php:52
 msgid "Add New"
@@ -895,8 +608,8 @@ msgstr "Vytvoit"
 msgid "Preview Mail"
 msgstr "Náhled emailu"
 
-#: compose/compose-preview.php:39 compose/compose-show.php:103
-#: notification/notification-show.php:96 subscribers/view-subscriber-show.php:398
+#: compose/compose-preview.php:39 compose/compose-show.php:100
+#: notification/notification-show.php:99 subscribers/view-subscriber-show.php:398
 msgid "Edit"
 msgstr "Upravit"
 
@@ -910,32 +623,23 @@ msgstr "Klikněte zde"
 msgid "Selected record deleted."
 msgstr "Vybraný záznam byl smazán."
 
-#: compose/compose-show.php:76 compose/compose-show.php:84
-msgid "Email subject"
-msgstr "Předmět emailu"
-
-#: compose/compose-show.php:78 compose/compose-show.php:86
-#: sentmail/deliverreport-show.php:74 sentmail/deliverreport-show.php:86
-#: sentmail/sentmail-show.php:113 sentmail/sentmail-show.php:126
-msgid "Type"
-msgstr "Typ"
-
-#: compose/compose-show.php:79 compose/compose-show.php:87
+#: compose/compose-show.php:78 compose/compose-show.php:85
 msgid "Actions"
 msgstr "Akce"
 
-#: compose/compose-show.php:104 notification/notification-show.php:99
-#: subscribers/view-subscriber-show.php:277 subscribers/view-subscriber-show.php:403
+#: compose/compose-show.php:101 notification/notification-show.php:102
+#: subscribers/view-subscriber-show.php:277 subscribers/view-subscriber-show.php:
+#: 403
 msgid "Delete"
 msgstr "Smazat"
 
-#: compose/compose-show.php:105 sentmail/sentmail-show.php:110
+#: compose/compose-show.php:102 sentmail/sentmail-show.php:110
 #: sentmail/sentmail-show.php:123
 msgid "Preview"
 msgstr "Náhled"
 
-#: compose/compose-show.php:113 notification/notification-show.php:139
-#: sentmail/deliverreport-show.php:113 sentmail/sentmail-show.php:166
+#: compose/compose-show.php:110 notification/notification-show.php:142
+#: sentmail/deliverreport-show.php:110 sentmail/sentmail-show.php:166
 #: subscribers/view-subscriber-show.php:426
 msgid "No records available."
 msgstr "Žádné záznamy nejsou k dispozici."
@@ -944,17 +648,49 @@ msgstr "Žádné záznamy nejsou k dispozici."
 msgid "Please enter valid mail count."
 msgstr "Zadejte platný počet emailů."
 
+#: cron/cron-add.php:33
+msgid "Successfully updated."
+msgstr "Úspěšně upraveno."
+
 #: cron/cron-add.php:86
 msgid "Cron job URL"
 msgstr "URL cronu"
+
+#: cron/cron-add.php:87
+msgid ""
+"This is your Cron Job URL. It is a readonly field and you are advised not to "
+"modify it."
+msgstr ""
+"Toto je URL vašeho cronu. Pole je pouze pro čtení, nedoporučujeme vám jej "
+"upravovat."
 
 #: cron/cron-add.php:96
 msgid "Mail Count"
 msgstr "Počet zpráv"
 
+#: cron/cron-add.php:97
+msgid "Number of mails you want to trigger per hour."
+msgstr "Zadejte počet emailů, které chcete poslat za hodinu pomocí trigeru."
+
+#: cron/cron-add.php:102
+msgid "(Your web host has limits. We suggest 50 emails per hour to be safe)"
+msgstr "(Web host má své limity. Doporučujeme odesílat nejvíce 50 mailů za hodinu.)"
+
 #: cron/cron-add.php:107
 msgid "Admin Report"
 msgstr "Hlášení pro administrátora"
+
+#: cron/cron-add.php:108
+msgid ""
+"Email to admin whenever cron URL is triggered from your server. (Keywords: "
+"###DATE###, ###SUBJECT###, ###COUNT###)"
+msgstr ""
+"Poslat administrátorovi výše uvedený email kdykoli zapracuje cron URL ve "
+"vašem serveru <br /> (klíčová slova: ###DATE###, ###SUBJECT###, ###COUNT###)"
+
+#: cron/cron-add.php:125
+msgid "What is Cron (auto emails) and how to setup Cron Job?"
+msgstr "Co je to cron (automatický e-mail) a jak nastavit cron?"
 
 #: cron/cron-add.php:126
 msgid ""
@@ -978,6 +714,14 @@ msgstr ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Nastavení cronu v cPanel</a>"
 
+#: cron/cron-add.php:129
+msgid ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-"
+"if-hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?</a>"
+msgstr ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-"
+"if-hosting-doesnt-support-cron-jobs/\">Hosting nepodporuje crony?</a>"
+
 #: export/export-email-address.php:33 export/export-email-address.php:37
 msgid "Unexpected url submit has been detected"
 msgstr "Byla zjištěna neočekávaná URL adresa"
@@ -993,6 +737,15 @@ msgstr "Děkujeme vám za instalaci a doufáme, že se vám Email Subscribers bu
 #: help/help.php:51
 msgid "For more help and tips..."
 msgstr "Pro další pomoc a rady..."
+
+#: help/help.php:66
+#, c-format
+msgid "Like Email Subscribers? Please consider %s."
+msgstr "Zvažte like pro Email Subscribers %s."
+
+#: help/help.php:66
+msgid "contributing to us"
+msgstr "kontaktujte nás"
 
 #: help/help.php:98
 msgid "Frequently Asked Questions"
@@ -1015,6 +768,14 @@ msgstr "Jak na web přidat přihlašovací formulář?"
 msgid "General Plugin Settings"
 msgstr "Základní nastavení pluginu"
 
+#: help/help.php:126
+msgid ""
+" (How to modify the existing email content like Confirmation email, Welcome "
+"email, Admin emails)"
+msgstr ""
+"(Jak upravit existující obsah potvrzovacího emailu, uvítacího emailu, emailu "
+"pro administrátora) "
+
 #: help/help.php:129
 msgid "How to Import or Export Email Addresses?"
 msgstr "Jak importovat nebo exportovat emailové adresy?"
@@ -1031,9 +792,25 @@ msgstr "Jak do emailů přidat odkaz pro odhlášení?"
 msgid "What are Static Templates and Dynamic Templates?"
 msgstr "Co je statická šablona a dynamická šablona?"
 
+#: help/help.php:141
+msgid "How to Compose and Send Newsletter Emails?"
+msgstr "Jak vytvářet a odesílat emaily zpravodajů?"
+
+#: help/help.php:144
+msgid ""
+"How to Configure and Send Post Notification emails to subscribers when new "
+"posts are published?"
+msgstr ""
+"Jak nastavit a odesílat emailová oznámení odběratelům, jakmile jsou "
+"publikovány nové příspěvky?"
+
 #: help/help.php:147
 msgid "How to Send a sample new post notification email to testgroup/myself?"
 msgstr "Jak poslat ukázku nového oznamovacího emailu testovací skupině/sobě?"
+
+#: help/help.php:150
+msgid "How to check Sent emails reports?"
+msgstr "Jak zkontrolovat přehled odeslaných emailů?"
 
 #: help/help.php:153
 msgid "How to Add/Update Existing Subscribers Group?"
@@ -1074,9 +851,11 @@ msgstr "Nejčastější dotazy"
 #: job/es-optin.php:57 job/es-optin.php:67 job/es-unsubscribe.php:54
 #: job/es-unsubscribe.php:61
 msgid ""
-"Oops.. We are getting some technical error. Please try again or contact admin."
+"Oops.. We are getting some technical error. Please try again or contact "
+"admin."
 msgstr ""
-"Nastala technická chyba. Zkuste to prosím znovu nebo se obraťte na administrátora."
+"Nastala technická chyba. Zkuste to prosím znovu nebo se obraťte na "
+"administrátora."
 
 #: job/es-optin.php:60
 msgid "This email address has already been confirmed."
@@ -1093,7 +872,8 @@ msgstr "Vyberte stav oznámení."
 #: notification/notification-add.php:44 notification/notification-edit.php:60
 msgid "Please select notification mail subject. Use compose menu to create new."
 msgstr ""
-"Vyberte předmět oznamovacího emailu. Pro vytvoření nového použijte menu „Vytvořit“."
+"Vyberte předmět oznamovacího emailu. Pro vytvoření nového použijte menu "
+"„Vytvořit“."
 
 #: notification/notification-add.php:50 notification/notification-edit.php:66
 msgid "Please select post categories."
@@ -1120,10 +900,6 @@ msgstr "Vyberte skupinu odběratelů"
 msgid "Select"
 msgstr "Vybrat"
 
-#: notification/notification-add.php:141 notification/notification-edit.php:161
-msgid "Select Notification Mail Subject"
-msgstr "Vyberte předmět oznamovací zprávy"
-
 #: notification/notification-add.php:142 notification/notification-edit.php:162
 msgid "(Use compose menu to create new)"
 msgstr "(Pro nový předmět použijte menu „Vytvořit“)"
@@ -1132,42 +908,25 @@ msgstr "(Pro nový předmět použijte menu „Vytvořit“)"
 msgid "Select Post Categories"
 msgstr "Vyberte rubriky příspěvků"
 
-#: notification/notification-add.php:193 notification/notification-edit.php:224
+#: notification/notification-add.php:194 notification/notification-edit.php:224
 msgid "Check All"
 msgstr "Označit vše"
 
-#: notification/notification-add.php:194 notification/notification-edit.php:225
+#: notification/notification-add.php:195 notification/notification-edit.php:225
 msgid "Uncheck All"
 msgstr "Odznačit vše"
 
-#: notification/notification-add.php:200 notification/notification-edit.php:232
+#: notification/notification-add.php:201 notification/notification-edit.php:232
 msgid "Select your Custom Post Type"
 msgstr "Vyberte vlastní typ obsahu"
 
-#: notification/notification-add.php:201 notification/notification-edit.php:233
+#: notification/notification-add.php:202 notification/notification-edit.php:233
 msgid "(Optional)"
 msgstr "(nepovinné)"
 
-#: notification/notification-add.php:230 notification/notification-edit.php:267
+#: notification/notification-add.php:231 notification/notification-edit.php:267
 msgid "No Custom Post Types Available"
 msgstr "Vlastní typ obsahu není dostupný"
-
-#: notification/notification-add.php:237 notification/notification-edit.php:275
-msgid "Select Notification Status"
-msgstr "Vyberte stav oznámení"
-
-#: notification/notification-add.php:241 notification/notification-edit.php:280
-msgid "Send mail immediately when new post is published"
-msgstr "Odeslat zprávu ihned, jakmile je publikován nový příspěvek"
-
-#: notification/notification-add.php:242 notification/notification-edit.php:281
-msgid "Add to cron when new post is published and send via cron job"
-msgstr ""
-"Přidat do cronu, když je nový příspěvek zveřejněn a odeslat prostřednictvím cronu"
-
-#: notification/notification-add.php:243 notification/notification-edit.php:282
-msgid "Disable notification"
-msgstr "Zakázat oznámení "
 
 #: notification/notification-edit.php:48
 msgid "Please select subscribers group"
@@ -1189,29 +948,13 @@ msgstr "Upravit oznámení"
 msgid "Update Subscribers Group"
 msgstr "Upravit skupinu odběratelů"
 
-#: notification/notification-show.php:64 notification/notification-show.php:72
-msgid "Mail Subject"
-msgstr "Předmět emailu"
-
-#: notification/notification-show.php:65 notification/notification-show.php:73
+#: notification/notification-show.php:68 notification/notification-show.php:76
 msgid "Subscribers Group"
 msgstr "Skupina odběratelů"
 
-#: notification/notification-show.php:66 notification/notification-show.php:74
-msgid "Categories / Custom Post"
-msgstr "Rubriky / Vlastní příspěvek"
-
-#: notification/notification-show.php:67 notification/notification-show.php:75
+#: notification/notification-show.php:70 notification/notification-show.php:78
 msgid "Notification Status"
 msgstr "Stav oznámení"
-
-#: notification/notification-show.php:126
-msgid "Send mail immediately when new post is published."
-msgstr "Odešle zprávu ihned, jakmile je publikován nový příspěvek."
-
-#: notification/notification-show.php:128
-msgid "Add to cron and send mail via cron job."
-msgstr "Přidá se do cronu a odešle zprávu cronem."
 
 #: roles/roles-add.php:52
 msgid "Role Updated. "
@@ -1249,6 +992,22 @@ msgstr "Administrátor/Editor/Autor/Spolupracovník"
 msgid "Compose Menu"
 msgstr "Menu vytvořit"
 
+#: roles/roles-add.php:144
+msgid "Post Notifications Menu"
+msgstr "Oznámení o příspěvcích"
+
+#: roles/roles-add.php:156
+msgid "Newsletters + Cron Settings Menu"
+msgstr "Zpravodaje + Menu nastavení cronu"
+
+#: roles/roles-add.php:168
+msgid "Email Settings Menu"
+msgstr "Menu nastavení emailu"
+
+#: roles/roles-add.php:180
+msgid "Reports Menu"
+msgstr "Menu přehledů"
+
 #: roles/roles-add.php:192
 msgid "Help & Info Menu"
 msgstr "Menu Nápověda"
@@ -1277,6 +1036,10 @@ msgstr "Klikněte zde pro kontrolu statistik"
 msgid "Oops.. We are getting some error. mail not sending."
 msgstr "Nastala chyba. Zprávy se neodesílají."
 
+#: sendmail/sendmail.php:96
+msgid "Use this to send newsletter emails to your subscribers."
+msgstr "Použijete při odeslání emailů svým odběratelům."
+
 #: sendmail/sendmail.php:104
 msgid "Select Mail Subject from available list"
 msgstr "Vyberte předmět zprávy ze seznamu"
@@ -1284,14 +1047,6 @@ msgstr "Vyberte předmět zprávy ze seznamu"
 #: sendmail/sendmail.php:131
 msgid "Select Mail Type"
 msgstr "Vyberte typ emailu"
-
-#: sendmail/sendmail.php:137
-msgid "Send mail immediately"
-msgstr "Odeslat zprávu okamžitě"
-
-#: sendmail/sendmail.php:138
-msgid "Send mail via cron job"
-msgstr "Odeslat zprávu cronem "
 
 #: sendmail/sendmail.php:145
 msgid "Select Subscribers group to Send Mail"
@@ -1308,13 +1063,13 @@ msgstr "Příjemců: %s"
 
 #: sendmail/sendmail.php:182
 msgid ""
-"<br><br><strong>Your Recipients count is above 100.<br>We strongly recommend that "
-"you change above Mail Type to Cron and Send Mail via Cron Job.</strong><br>Click "
-"on Help for more information."
+"<br><br><strong>Your Recipients count is above 100.<br>We strongly recommend "
+"that you change above Mail Type to Cron and Send Mail via Cron Job."
+"</strong><br>Click on Help for more information."
 msgstr ""
-"<br><br><strong>Váš počet příjemců je vyšší než 100.<br>Důrazně doporučujeme, "
-"abyste výše změnili typ emailu na cron a zprávy odeslali přes cron.</"
-"strong><br>Pro více informací klikněte na nápovědu."
+"<br><br><strong>Váš počet příjemců je vyšší než 100.<br>Důrazně doporučujeme,"
+" abyste výše změnili typ emailu na cron a zprávy odeslali přes cron."
+"</strong><br>Pro více informací klikněte na nápovědu."
 
 #: sendmail/sendmail.php:193 sendmail/sendmail.php:195
 msgid "Send Email"
@@ -1340,32 +1095,29 @@ msgstr " &gt;&gt; "
 msgid "Delivery Report"
 msgstr "Hlášení o doručení"
 
-#: sentmail/deliverreport-show.php:70 sentmail/deliverreport-show.php:82
+#: sentmail/deliverreport-show.php:70 sentmail/deliverreport-show.php:81
 #: subscribers/view-subscriber-export.php:36
-#: subscribers/view-subscriber-export.php:44 subscribers/view-subscriber-show.php:351
+#: subscribers/view-subscriber-export.php:44 subscribers/view-subscriber-show.php:
+#: 351
 #: subscribers/view-subscriber-show.php:365
 msgid "Sno"
 msgstr "Číslo"
 
-#: sentmail/deliverreport-show.php:71 sentmail/deliverreport-show.php:83
+#: sentmail/deliverreport-show.php:71 sentmail/deliverreport-show.php:82
 msgid "Email"
 msgstr "Email"
 
-#: sentmail/deliverreport-show.php:72 sentmail/deliverreport-show.php:84
+#: sentmail/deliverreport-show.php:74 sentmail/deliverreport-show.php:85
 msgid "Sent Date"
 msgstr "Datum odeslání"
 
-#: sentmail/deliverreport-show.php:75 sentmail/deliverreport-show.php:87
+#: sentmail/deliverreport-show.php:75 sentmail/deliverreport-show.php:86
 msgid "Viewed Status"
 msgstr "Stav zobrazení"
 
-#: sentmail/deliverreport-show.php:76 sentmail/deliverreport-show.php:88
+#: sentmail/deliverreport-show.php:76 sentmail/deliverreport-show.php:87
 msgid "Viewed Date"
 msgstr "Datum zobrazení"
-
-#: sentmail/deliverreport-show.php:77 sentmail/deliverreport-show.php:89
-msgid "Database ID"
-msgstr "ID databáze"
 
 #: sentmail/sentmail-preview.php:41
 msgid "Back"
@@ -1375,13 +1127,17 @@ msgstr "Zpět"
 msgid "Successfully deleted all reports except latest 10."
 msgstr "Úspěšně smazány všechny sestavy kromě posledních 10."
 
+#: sentmail/sentmail-show.php:99
+msgid "It will show reports for all Newsletters & Post Notification emails sent."
+msgstr "Zobrazí přehledy všech odeslaných zpravodajů a oznámení o příspěvcích."
+
 #: sentmail/sentmail-show.php:109 sentmail/sentmail-show.php:122
 msgid "View Reports"
 msgstr "Zobrazit hlášení"
 
 #: sentmail/sentmail-show.php:111 sentmail/sentmail-show.php:124
-msgid "Source"
-msgstr "Zdroj"
+msgid "Type"
+msgstr "Typ"
 
 #: sentmail/sentmail-show.php:114 sentmail/sentmail-show.php:127
 msgid "Start Date"
@@ -1397,7 +1153,8 @@ msgstr "Celkem"
 
 #: sentmail/sentmail-show.php:117 sentmail/sentmail-show.php:130
 #: subscribers/view-subscriber-export.php:39
-#: subscribers/view-subscriber-export.php:47 subscribers/view-subscriber-show.php:357
+#: subscribers/view-subscriber-export.php:47 subscribers/view-subscriber-show.php:
+#: 357
 #: subscribers/view-subscriber-show.php:371
 msgid "Action"
 msgstr "Akce"
@@ -1408,11 +1165,11 @@ msgstr "Optimalizovat tabulku a smazat záznamy"
 
 #: sentmail/sentmail-show.php:185
 msgid ""
-"Note: Please click on <strong>Optimize Table & Delete Records</strong> button to "
-"delete all reports except latest 10."
+"Note: Please click on <strong>Optimize Table & Delete Records</strong> "
+"button to delete all reports except latest 10."
 msgstr ""
-"Poznámka: Klikněte na tlačítko <strong>Optimalizace tabulek a Smazání záznamů</"
-"strong> pro vymazání všech zpráv kromě posledních 10."
+"Poznámka: Klikněte na tlačítko <strong>Optimalizace tabulek a Smazání "
+"záznamů</strong> pro vymazání všech zpráv kromě posledních 10."
 
 #: settings/setting-sync.php:15
 msgid "Table sync completed successfully."
@@ -1442,6 +1199,30 @@ msgstr "Nastavení bylo uloženo."
 msgid "Oops, unable to update."
 msgstr "Nelze aktualizovat."
 
+#: settings/settings-edit.php:204
+msgid "Sender of Notifications"
+msgstr "Odesílatel oznámení"
+
+#: settings/settings-edit.php:205
+msgid ""
+"Choose a FROM name and FROM email address for all the emails to be sent from "
+"this plugin."
+msgstr ""
+"Vyberte jméno a emailovou adresu ODESÍLATELE pro všechny oznamovací emaily z "
+"tohoto pluginu."
+
+#: settings/settings-edit.php:215
+msgid "Mail Type"
+msgstr "Typ emailu"
+
+#: settings/settings-edit.php:216
+msgid ""
+"Option 1 & 2 is to send mails with default Wordpress method wp_mail(). "
+"Option 3 & 4 is to send mails with PHP method mail()."
+msgstr ""
+"Varianty 1 a 2 odesílají emaily výchozí Wordpress metodou wp_mail(). "
+"Varianty 3 a 4 odesílají emaily PHP metodou mail()"
+
 #: settings/settings-edit.php:220
 msgid "1. WP HTML MAIL"
 msgstr "1. WP HTML ZPRÁVA"
@@ -1458,6 +1239,21 @@ msgstr "3. PHP HTML ZPRÁVA"
 msgid "4. PHP PLAINTEXT MAIL"
 msgstr "4. PHP PROSTÝ TEXT"
 
+#: settings/settings-edit.php:230
+msgid "Opt-in Option"
+msgstr "Nastavení potvrzení"
+
+#: settings/settings-edit.php:231
+msgid ""
+"Double Opt In means subscribers need to confirm their email address by an "
+"activation link sent them on a activation email message.<br />Single Opt In "
+"means subscribers do not need to confirm their email address."
+msgstr ""
+"Dvojité potvrzení, znamená, že požadujete aby odběratelé potvrdili svou "
+"emailovou adresu aktivačním odkazem zaslaným v aktivační emailové zprávě. "
+"Jednoduché potvrzení, znamená že odběratelé nemusí potvrdit svou emailovou "
+"adresu."
+
 #: settings/settings-edit.php:235
 msgid "Double Opt In"
 msgstr "Dvojí potvrzení"
@@ -1465,13 +1261,22 @@ msgstr "Dvojí potvrzení"
 #: settings/settings-edit.php:236 subscribers/view-subscriber-add.php:150
 #: subscribers/view-subscriber-edit.php:149
 #: subscribers/view-subscriber-import.php:177
-#: subscribers/view-subscriber-show.php:302 subscribers/view-subscriber-show.php:329
+#: subscribers/view-subscriber-show.php:302 subscribers/view-subscriber-show.php:
+#: 329
 msgid "Single Opt In"
 msgstr "Jednoduché potvrzení"
 
 #: settings/settings-edit.php:242
 msgid "Image Size"
 msgstr "Velikost obrázku"
+
+#: settings/settings-edit.php:243
+msgid ""
+"Select image size for ###POSTIMAGE### to be shown in the Post Notification "
+"Emails."
+msgstr ""
+"Vyberte velikost obrázku ###POSTIMAGE###, který se zobrazí v emailu oznámení "
+"příspěvku"
 
 #: settings/settings-edit.php:247
 msgid "Full Size"
@@ -1485,6 +1290,64 @@ msgstr "Střední velikost"
 msgid "Thumbnail"
 msgstr "Náhled"
 
+#: settings/settings-edit.php:255
+msgid "Double Opt In Mail Subject (Confirmation Email)"
+msgstr "Nastavení předmětu emailu (Potvrzovací email)"
+
+#: settings/settings-edit.php:256
+msgid ""
+"Enter the subject for the confirmation email to be sent Double Opt In "
+"whenever a user signs up."
+msgstr ""
+"Zadejte předmět potvrzovacího emailu pro odeslání uživateli při přihlášení "
+"dvojitým potvrzením."
+
+#: settings/settings-edit.php:262
+msgid "Double Opt In Mail Content (Confirmation Email)"
+msgstr "Nastavení obsahu emailu (Potvrzovací email)"
+
+#: settings/settings-edit.php:263
+msgid ""
+"Enter the content for the confirmation email to be sent for Double Opt In "
+"whenever a user signs up. (Keyword: ###NAME###)"
+msgstr ""
+"Zadejte obsah potvrzovacího emailu pro odeslání uživateli při přihlášení "
+"dvojitým potvrzením. (Klíčové slovo: ###NAME###)"
+
+#: settings/settings-edit.php:269
+msgid "Double Opt In Confirmation Link"
+msgstr "Potvrzovací odkaz pro dvojité potvrzení. Není nutné tuto hodnotu měnit."
+
+#: settings/settings-edit.php:270 settings/settings-edit.php:313
+msgid "It is a readonly field and you are advised not to modify it."
+msgstr "Toto je pole pouze pro čtení a doporučujeme hodnotu neupravovat."
+
+#: settings/settings-edit.php:276
+msgid ""
+"Text to display after Email is successfully subscribed from Double Opt In "
+"(confirmation) Email"
+msgstr "Text se zobrazí po úspěšném přihlášení emailu při dvojitém potvrzení emailu"
+
+#: settings/settings-edit.php:277
+msgid ""
+"This text will be displayed once user clicks on email confirmation link from "
+"the Double Opt In (confirmation) Email."
+msgstr ""
+"Tento text bude zobrazen po kliknutí na odkaz v potvrzovacím emailu při "
+"dvojitém potvrzení."
+
+#: settings/settings-edit.php:284
+msgid "Subscriber Welcome Email"
+msgstr "Uvítací email pro odběratele"
+
+#: settings/settings-edit.php:285
+msgid ""
+"To send welcome email to subscriber after successful signup. This option "
+"must be set to YES."
+msgstr ""
+"Chcete-li odeslat uvítací email odběrateli po úspěšné registraci musí být "
+"tato volba nastavena na hodnotu ANO."
+
 #: settings/settings-edit.php:289 settings/settings-edit.php:362
 #: subscribers/view-subscriber-sync.php:106
 msgid "YES"
@@ -1494,6 +1357,149 @@ msgstr "ANO"
 #: subscribers/view-subscriber-sync.php:105
 msgid "NO"
 msgstr "NE"
+
+#: settings/settings-edit.php:296
+msgid "Subscriber Welcome Email Subject"
+msgstr "Předmět uvítacího emailu pro odběratele"
+
+#: settings/settings-edit.php:297
+msgid ""
+"Enter the subject for the subscriber welcome email. This will be sent "
+"whenever a user's email is either confirmed (if Double Opt In) / subscribed "
+"(if Single Op In) successfully."
+msgstr ""
+"Zadejte předmět uvítacího emailu. Bude odeslán jestliže uživatelský email "
+"bude úspěšně potvrzen (dvojité potvrzení) / přihlášen (jednoduché potvrzení)."
+
+#: settings/settings-edit.php:303
+msgid "Subscriber Welcome Email Content"
+msgstr "Obsah uvítacího emailu pro odběratele"
+
+#: settings/settings-edit.php:304
+msgid ""
+"Enter the content for the subscriber welcome email whenever a user's email "
+"is either confirmed (if Double Opt In) / subscribed (if Single Opt In) "
+"successfully. (Keyword: ###NAME###)"
+msgstr ""
+"Zadejte předmět uvítacího emailu. Bude odeslán jestliže uživatelský email "
+"bude úspěšně potvrzen (dvojité potvrzení) / přihlášen (jednoduché potvrzení)."
+" (Klíčové slovo: ###NAME###)"
+
+#: settings/settings-edit.php:312
+msgid "Unsubscribe Link"
+msgstr "Odhlašovací odkaz"
+
+#: settings/settings-edit.php:319
+msgid "Unsubscribe Text in Email"
+msgstr "Text emailu pro odhlášení"
+
+#: settings/settings-edit.php:320
+msgid ""
+"Enter the text for the unsubscribe link. This text is added with unsubscribe "
+"link in the emails. (Keyword: ###LINK###)"
+msgstr ""
+"Zadejte text odkazu pro odhlášení. Tento text je přidán do odkazu pro "
+"odhlášení ve zpravodaji. (Klíčové slovo: ###LINK###)"
+
+#: settings/settings-edit.php:326
+msgid "Text to display after Email is unsubscribed"
+msgstr "Text bude zobrazen po odhlášení emailu"
+
+#: settings/settings-edit.php:327
+msgid "This text will be displayed once user clicks on unsubscribe link."
+msgstr "Tento text bude zobrazen při prvním kliknutí na odhlašovací odkaz"
+
+#: settings/settings-edit.php:334
+msgid "Error in Confirmation Link"
+msgstr "Chybové hlášení potvrzovacího odkazu"
+
+#: settings/settings-edit.php:335
+msgid ""
+"Default message to display if there is any issue while clicking on "
+"confirmation link from the Double Opt In (confirmation) Emails."
+msgstr ""
+"Základní zpráva k zobrazení po kliknutí na potvrzovací odkaz při dvojitém "
+"potvrzení emailu."
+
+#: settings/settings-edit.php:341
+msgid "Error in Unsubscribe Link"
+msgstr "Chybové hlášení odhlašovacího odkazu"
+
+#: settings/settings-edit.php:342
+msgid ""
+"Default message to display if there is any issue while clicking on "
+"unsubscribe link from the Emails."
+msgstr "Základní zpráva k zobrazení po kliknutí na odhlašovací odkaz v emailu."
+
+#: settings/settings-edit.php:349
+msgid "Admin Email Addresses"
+msgstr "Emailová adresa administrátora"
+
+#: settings/settings-edit.php:350
+msgid ""
+"Enter the admin email addresses that should receive notifications (separated "
+"by comma)."
+msgstr ""
+"Zadejte emailové adresy administrátorů, kteří by měli přijímat oznámení "
+"(oddělené čárkou)."
+
+#: settings/settings-edit.php:356
+msgid "Notify Admin about New Subscriber"
+msgstr "Oznámení administrátorovi o novém odběrateli"
+
+#: settings/settings-edit.php:357
+msgid ""
+"To send admin email notifications for the new subscriber. This option must "
+"be set to YES."
+msgstr ""
+"Pro odeslání oznámení administrátorovi o novém odběrateli, je nutné volbu "
+"nastavit na ANO."
+
+#: settings/settings-edit.php:369
+msgid "Admin Email Subject"
+msgstr "Subjekt emailu pro administrátora"
+
+#: settings/settings-edit.php:370
+msgid ""
+"Enter the subject for the admin email. This will be sent whenever a new "
+"email is added and confirmed."
+msgstr ""
+"Zadejte předmět pro email administrátorovi. Bude posílán kdykoli bude nový "
+"email přidán nebo potvrzen."
+
+#: settings/settings-edit.php:376
+msgid "Admin Email Content"
+msgstr "Obsah emailu pro administrátora"
+
+#: settings/settings-edit.php:377
+msgid ""
+"Enter the email content for the admin email. This will be sent whenever a "
+"new email is added and confirmed. (Keyword: ###NAME###, ###EMAIL###)"
+msgstr ""
+"Zadejte obsah emailu pro administrátora. Ten bude posílán kdykoli bude nový "
+"email přidán a potvrzen. (Klíčové slovo: ###NAME###, ###EMAIL###)"
+
+#: settings/settings-edit.php:384
+msgid "Sent Report Subject"
+msgstr "Předmět emailu pro hlášení o odeslání"
+
+#: settings/settings-edit.php:385
+msgid "Enter the subject for the sent email report. It will be mailed to Admin."
+msgstr ""
+"Zadejte předmět emailu s přehledem o odeslání. Bude odesílán "
+"administrátorovi."
+
+#: settings/settings-edit.php:391
+msgid "Sent Report Content"
+msgstr "Obsah hlášení o odeslání"
+
+#: settings/settings-edit.php:392
+msgid ""
+"Enter the content for the sent mail report. It will be mailed to Admin. "
+"(Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
+msgstr ""
+"Zadejte obsah emailu s přehledem. Bude odesílán administrátorovi. (Klíčová "
+"slova: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
 
 #: settings/settings-edit.php:402
 msgid "Save Settings"
@@ -1509,10 +1515,11 @@ msgstr "Vyberte nebo vytvořte skupinu pro tento email."
 
 #: subscribers/view-subscriber-add.php:55
 msgid ""
-"Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in the "
-"group name."
+"Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in "
+"the group name."
 msgstr ""
-"Chyba: Speciální znaky (['^$%&*()}{@#~?><>,|=_+\\\"]) v názvu skupiny nelze použít."
+"Chyba: Speciální znaky (['^$%&*()}{@#~?><>,|=_+\\\"]) v názvu skupiny nelze "
+"použít."
 
 #: subscribers/view-subscriber-add.php:65
 msgid "Subscriber has been saved."
@@ -1549,7 +1556,8 @@ msgstr "Export"
 #: subscribers/view-subscriber-add.php:112 subscribers/view-subscriber-edit.php:111
 #: subscribers/view-subscriber-export.php:28
 #: subscribers/view-subscriber-import.php:144
-#: subscribers/view-subscriber-show.php:244 subscribers/view-subscriber-sync.php:142
+#: subscribers/view-subscriber-show.php:244 subscribers/view-subscriber-sync.php:
+#: 142
 msgid "Sync"
 msgstr "Synchronizovat"
 
@@ -1567,19 +1575,22 @@ msgstr "Vyberte stav odběratele"
 
 #: subscribers/view-subscriber-add.php:147 subscribers/view-subscriber-edit.php:146
 #: subscribers/view-subscriber-import.php:174
-#: subscribers/view-subscriber-show.php:299 subscribers/view-subscriber-show.php:326
+#: subscribers/view-subscriber-show.php:299 subscribers/view-subscriber-show.php:
+#: 326
 msgid "Confirmed"
 msgstr "Potvrzeno"
 
 #: subscribers/view-subscriber-add.php:148 subscribers/view-subscriber-edit.php:147
 #: subscribers/view-subscriber-import.php:175
-#: subscribers/view-subscriber-show.php:300 subscribers/view-subscriber-show.php:327
+#: subscribers/view-subscriber-show.php:300 subscribers/view-subscriber-show.php:
+#: 327
 msgid "Unconfirmed"
 msgstr "Nepotvrzeno"
 
 #: subscribers/view-subscriber-add.php:149 subscribers/view-subscriber-edit.php:148
 #: subscribers/view-subscriber-import.php:176
-#: subscribers/view-subscriber-show.php:301 subscribers/view-subscriber-show.php:328
+#: subscribers/view-subscriber-show.php:301 subscribers/view-subscriber-show.php:
+#: 328
 msgid "Unsubscribed"
 msgstr "Zrušen odběr"
 
@@ -1587,7 +1598,8 @@ msgstr "Zrušen odběr"
 msgid "Select (or) Create Group for Subscriber"
 msgstr "Vyberte (nebo) vytvořte skupinu pro odběratele"
 
-#: subscribers/view-subscriber-add.php:173 subscribers/view-subscriber-import.php:201
+#: subscribers/view-subscriber-add.php:173 subscribers/view-subscriber-import.php:
+#: 201
 msgid "(or)"
 msgstr "(nebo)"
 
@@ -1610,6 +1622,14 @@ msgstr "Odběratel již v této skupině existuje."
 #: subscribers/view-subscriber-edit.php:107
 msgid "Edit Subscriber"
 msgstr "Upravit odběratele"
+
+#: subscribers/view-subscriber-edit.php:121
+msgid "Subscriber's Full Name"
+msgstr "Celé jména odběratele"
+
+#: subscribers/view-subscriber-edit.php:131
+msgid "Subscriber's Email Address"
+msgstr "Emailová adresa odběratele"
 
 #: subscribers/view-subscriber-edit.php:141
 msgid "Update Subscriber's Status"
@@ -1665,10 +1685,11 @@ msgstr "Autoři komentářů"
 
 #: subscribers/view-subscriber-import.php:43
 msgid ""
-"Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in the "
-"Group name."
+"Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in "
+"the Group name."
 msgstr ""
-"Chyba: Speciální znaky (['^$%&*()}{@#~?><>,|=_+\\\"]) v názvu skupiny nelze použít."
+"Chyba: Speciální znaky (['^$%&*()}{@#~?><>,|=_+\\\"]) v názvu skupiny nelze "
+"použít."
 
 #: subscribers/view-subscriber-import.php:91
 msgid "email imported."
@@ -1731,14 +1752,16 @@ msgstr "Záznam byl smazán."
 #: subscribers/view-subscriber-show.php:66
 msgid "To send confirmation email, please change the Opt-in option to Double Opt In."
 msgstr ""
-"Chcete-li odeslat potvrzovací email, změňte možnost potvrzení na dvojité potvrzení."
+"Chcete-li odeslat potvrzovací email, změňte možnost potvrzení na dvojité "
+"potvrzení."
 
 #: subscribers/view-subscriber-show.php:74 subscribers/view-subscriber-show.php:133
 msgid "Confirmation emails Resent Successfully."
 msgstr "Potvrzovací emaily úspěšně odeslány."
 
 #: subscribers/view-subscriber-show.php:99 subscribers/view-subscriber-show.php:138
-#: subscribers/view-subscriber-show.php:176 subscribers/view-subscriber-show.php:215
+#: subscribers/view-subscriber-show.php:176 subscribers/view-subscriber-show.php:
+#: 215
 msgid "No record was selected."
 msgstr "Není vybrán žádný záznam."
 
@@ -1768,7 +1791,8 @@ msgstr "Vyberte nový stav ke změně."
 msgid "Bulk Actions"
 msgstr "Hromadné úpravy"
 
-#: subscribers/view-subscriber-show.php:278 subscribers/view-subscriber-show.php:411
+#: subscribers/view-subscriber-show.php:278 subscribers/view-subscriber-show.php:
+#: 411
 msgid "Resend Confirmation"
 msgstr "Znovu odeslat povtrzení"
 
@@ -1780,7 +1804,8 @@ msgstr "Změna stavu odběratele"
 msgid "Select Group"
 msgstr "Vyberte skupinu"
 
-#: subscribers/view-subscriber-show.php:298 subscribers/view-subscriber-show.php:325
+#: subscribers/view-subscriber-show.php:298 subscribers/view-subscriber-show.php:
+#: 325
 msgid "All Status"
 msgstr "Všechny stavy"
 
@@ -1828,13 +1853,20 @@ msgstr "5001 - 10000"
 msgid "Display All"
 msgstr "Zobrazit vše"
 
-#: subscribers/view-subscriber-show.php:352 subscribers/view-subscriber-show.php:366
+#: subscribers/view-subscriber-show.php:352 subscribers/view-subscriber-show.php:
+#: 366
 msgid "Email Address"
 msgstr "Emailová adresa"
 
-#: subscribers/view-subscriber-show.php:355 subscribers/view-subscriber-show.php:369
+#: subscribers/view-subscriber-show.php:355 subscribers/view-subscriber-show.php:
+#: 369
 msgid "Group"
 msgstr "Skupina"
+
+#: subscribers/view-subscriber-show.php:356 subscribers/view-subscriber-show.php:
+#: 370
+msgid "Signup Date<br>(YYYY-MM-DD)"
+msgstr "Datum přihlášení<br>(YYYY-MM-DD)"
 
 #: subscribers/view-subscriber-sync.php:35
 msgid "Please select default group to newly registered user."
@@ -1866,14 +1898,6 @@ msgstr "Email Subscribers & Newsletters"
 #. Author URI of the plugin/theme
 msgid "http://www.icegram.com/"
 msgstr "http://www.icegram.com/"
-
-#. Description of the plugin/theme
-msgid ""
-"Add subscription forms on website, send HTML newsletters & automatically notify "
-"subscribers about new blog posts once it gets published."
-msgstr ""
-"Přidejte přihlašovací formulář na internetové stránky, posílejte HTML zpravodaje a "
-"automaticky informujte odběratele o nových příspěvcích, jakmile budou zveřejněny. "
 
 #. Author of the plugin/theme
 msgid "Icegram"

@@ -1,5 +1,10 @@
 <?php
 
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
+}
+
 class es_cls_widget {
 	public static function load_subscription($arr) {
 		$es_name = trim($arr['es_name']);
@@ -19,24 +24,24 @@ class es_cls_widget {
 		if( $es_desc != "" ) {
 			$es = $es . '<div class="es_caption">'.$es_desc.'</div>';
 		}
-		$es = $es . '<div class="es_msg"><span id="es_msg_pg"></span></div>';
 		if( $es_name == "YES" ) {
-			$es = $es . '<div class="es_lablebox">'.__('Name', 'email-subscribers').'</div>';
+			$es = $es . '<div class="es_lablebox"><label class="es_shortcode_form_name">'.__( 'Name', ES_TDOMAIN ).'</label></div>';
 			$es = $es . '<div class="es_textbox">';
-				$es = $es . '<input class="es_textbox_class" name="es_txt_name_pg" id="es_txt_name_pg" value="" maxlength="225" type="text">';
+				$es = $es . '<input type="text" class="es_textbox_class" name="es_txt_name_pg" id="es_txt_name_pg" value="" maxlength="225">';
 			$es = $es . '</div>';
 		}
-		$es = $es . '<div class="es_lablebox">'.__('Email *', 'email-subscribers').'</div>';
+		$es = $es . '<div class="es_lablebox"><label class="es_shortcode_form_email">'.__( 'Email *', ES_TDOMAIN ).'</label></div>';
 		$es = $es . '<div class="es_textbox">';
-			$es = $es . '<input class="es_textbox_class" name="es_txt_email_pg" id="es_txt_email_pg" onkeypress="if(event.keyCode==13) es_submit_pages('.$url.')" value="" maxlength="225" type="text">';
+			$es = $es . '<input type="text" class="es_textbox_class" name="es_txt_email_pg" id="es_txt_email_pg" onkeypress="if(event.keyCode==13) es_submit_pages('.$url.')" value="" maxlength="225">';
 		$es = $es . '</div>';
 		$es = $es . '<div class="es_button">';
-			$es = $es . '<input class="es_textbox_button" name="es_txt_button_pg" id="es_txt_button_pg" onClick="return es_submit_pages('.$url.')" value="'.__('Subscribe', 'email-subscribers').'" type="button">';
+			$es = $es . '<input type="button" class="es_textbox_button" name="es_txt_button_pg" id="es_txt_button_pg" onClick="return es_submit_pages('.$url.')" value="'.__( 'Subscribe', ES_TDOMAIN ).'" >';
 		$es = $es . '</div>';
+		$es = $es . '<div class="es_msg" id="es_shortcode_msg"><span id="es_msg_pg"></span></div>';
 		if( $es_name != "YES" ) {
-			$es = $es . '<input name="es_txt_name_pg" id="es_txt_name_pg" value="" type="hidden">';
+			$es = $es . '<input type="hidden" name="es_txt_name_pg" id="es_txt_name_pg" value="">';
 		}
-		$es = $es . '<input name="es_txt_group_pg" id="es_txt_group_pg" value="'.$es_group.'" type="hidden">';
+		$es = $es . '<input type="hidden" name="es_txt_group_pg" id="es_txt_group_pg" value="'.$es_group.'">';
 
 		$es = $es . '</form>';
 		$es = $es . '</div>';

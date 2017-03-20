@@ -1,7 +1,8 @@
 <?php
 
-if(preg_match('#' . basename(__FILE__) . '#', $_SERVER['PHP_SELF'])) {
-	die('You are not allowed to call this page directly.');
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; 
 }
 
 if( (isset($_GET['es'])) && ($_GET['es'] == "subscribe") ) {
@@ -58,8 +59,10 @@ if( (isset($_GET['es'])) && ($_GET['es'] == "subscribe") ) {
 					if( $data['es_c_optinoption'] == "Double Opt In" ) {
 						es_cls_sendmail::es_sendmail("optin", $template = 0, $subscribers, "optin", 0);
 						echo "subscribed-pending-doubleoptin";
-					} else if( $data['es_c_usermailoption'] == "YES" ) {
-						es_cls_sendmail::es_sendmail("welcome", $template = 0, $subscribers, "welcome", 0);
+					} else {
+						if ( $data['es_c_usermailoption'] == "YES" ) {
+							es_cls_sendmail::es_sendmail("welcome", $template = 0, $subscribers, "welcome", 0);
+						}
 						echo "subscribed-successfully";
 					}
 				}
