@@ -1,11 +1,11 @@
 === Email Subscribers & Newsletters ===
-Contributors: icegram, storeapps, niravmehta, Mansi Shah, akash123dhawade
+Contributors: icegram, storeapps, niravmehta, Mansi Shah, akash123dhawade, ravioza
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CPTHCDC382KVA
 Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
 Tested up to: 4.7.3
-Stable tag: 3.2.8
+Stable tag: 3.2.9
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -308,6 +308,14 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 == Changelog ==
 
+= 3.2.9 (23.03.2017) =
+
+* New: Use [Icegram](https://wordpress.org/plugins/icegram/) to increase Subscribers list
+* Fix: Multiple subscribe forms were not working on same page
+* Update: Form submission process
+* Update: POT file
+* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
+
 = 3.2.8 (20.03.2017) =
 
 * New: Added label tags to subscribe form
@@ -515,6 +523,14 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file
 
 == Upgrade Notice ==
+
+= 3.2.9 (23.03.2017) =
+
+* New: Use [Icegram](https://wordpress.org/plugins/icegram/) to increase Subscribers list
+* Fix: Multiple subscribe forms were not working on same page
+* Update: Form submission process
+* Update: POT file
+* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
 
 = 3.2.8 (20.03.2017) =
 

@@ -2,13 +2,13 @@
 # This file is distributed under the same license as the Email Subscribers & Newsletters package.
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.2.8\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.2.9\n"
 "Report-Msgid-Bugs-To: http://www.storeapps.org/support/contact-us/\n"
-"POT-Creation-Date: 2017-03-20 04:54:56+00:00\n"
+"POT-Creation-Date: 2017-03-23 12:08:22+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: Mon, 20 Mar 2017 10:24:56 +0530\n"
+"PO-Revision-Date: Thu, 23 Mar 2017 17:38:22 +0530\n"
 "Last-Translator: Ratnakar Dubey <ratnakar.dubey@storeapps.org>\n"
 "Language-Team: StoreApps <support@storeapps.org>\n"
 
@@ -64,17 +64,17 @@ msgstr ""
 msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr ""
 
-#: classes/es-loadwidget.php:28 classes/es-register.php:552
+#: classes/es-loadwidget.php:28 classes/es-register.php:568
 #: subscribers/view-subscriber-show.php:354
 #: subscribers/view-subscriber-show.php:368
 msgid "Name"
 msgstr ""
 
-#: classes/es-loadwidget.php:33 classes/es-register.php:557
+#: classes/es-loadwidget.php:33 classes/es-register.php:573
 msgid "Email *"
 msgstr ""
 
-#: classes/es-loadwidget.php:38 classes/es-register.php:562
+#: classes/es-loadwidget.php:38 classes/es-register.php:578
 msgid "Subscribe"
 msgstr ""
 
@@ -390,41 +390,41 @@ msgstr ""
 
 #: classes/es-register.php:461
 msgid ""
-"Email Subscribers recommends free plugin <b>Rainmaker</b> to collect leads "
-"instantly"
+"<b>FREE</b> plugin: Quickly grow your subscribers list with beautiful and "
+"high converting optins."
 msgstr ""
 
 #: classes/es-register.php:462
-msgid "Yes, I want this"
+msgid "Try Icegram"
 msgstr ""
 
 #: classes/es-register.php:462
-msgid "No, I don't want it"
+msgid "No, I don't need it"
 msgstr ""
 
-#: classes/es-register.php:600
+#: classes/es-register.php:616
 msgid "Widget Title"
 msgstr ""
 
-#: classes/es-register.php:604
+#: classes/es-register.php:620
 msgid "Short description about subscription form"
 msgstr ""
 
-#: classes/es-register.php:608
+#: classes/es-register.php:624
 msgid "Display Name Field"
 msgstr ""
 
-#: classes/es-register.php:610 settings/settings-edit.php:290
+#: classes/es-register.php:626 settings/settings-edit.php:290
 #: settings/settings-edit.php:363 subscribers/view-subscriber-sync.php:107
 msgid "YES"
 msgstr ""
 
-#: classes/es-register.php:611 settings/settings-edit.php:291
+#: classes/es-register.php:627 settings/settings-edit.php:291
 #: settings/settings-edit.php:364 subscribers/view-subscriber-sync.php:106
 msgid "NO"
 msgstr ""
 
-#: classes/es-register.php:615
+#: classes/es-register.php:631
 msgid "Subscriber Group"
 msgstr ""
 
@@ -688,7 +688,7 @@ msgstr ""
 #: help/help.php:136 help/help.php:139 help/help.php:142 help/help.php:145
 #: help/help.php:148 help/help.php:151 help/help.php:154 help/help.php:157
 #: help/help.php:160 help/help.php:163 help/help.php:166 help/help.php:169
-#: help/help.php:172 help/help.php:175 help/help.php:178
+#: help/help.php:172 help/help.php:175 help/help.php:178 help/help.php:180
 msgid "%s"
 msgstr ""
 
@@ -773,6 +773,10 @@ msgid "What to do if Hosting doesn’t support Cron Jobs?"
 msgstr ""
 
 #: help/help.php:178
+msgid "CSS Help"
+msgstr ""
+
+#: help/help.php:180
 msgid "Commonly Asked Questions"
 msgstr ""
 
@@ -1837,9 +1841,9 @@ msgstr ""
 msgid "Email Subscribers & Newsletters"
 msgstr ""
 
-#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.8)  #-#-#-#-#
+#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.9)  #-#-#-#-#
 #. Plugin URI of the plugin/theme
-#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.8)  #-#-#-#-#
+#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.9)  #-#-#-#-#
 #. Author URI of the plugin/theme
 msgid "http://www.icegram.com/"
 msgstr ""

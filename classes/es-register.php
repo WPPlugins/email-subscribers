@@ -445,22 +445,38 @@ class es_cls_registerhook {
 		</style>
 
 		<?php
-		// $active_plugins =  get_option( 'active_plugins', array() );
-
+		// To show IG recommendation
 		$active_plugins = (array) get_option('active_plugins', array());
 		if (is_multisite()) {
 			$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
 		}
 
-		$es_rm_notice_email_subscribers = get_option( 'es_rm_notice_email_subscribers' );
+		$es_ig_notice_email_subscribers = get_option( 'es_ig_notice_email_subscribers' );
 
-		if ( in_array('icegram-rainmaker/icegram-rainmaker.php', $active_plugins) || array_key_exists('icegram-rainmaker/icegram-rainmaker.php', $active_plugins) || !empty($es_rm_notice_email_subscribers) ) {
+		if ( in_array('icegram/icegram.php', $active_plugins) || array_key_exists('icegram/icegram.php', $active_plugins) || !empty($es_ig_notice_email_subscribers) ) {
 			return;
 		} else {
-			$url = wp_nonce_url(self_admin_url('update.php?action=install-plugin&plugin=' . 'icegram-rainmaker'), 'install-plugin_' . 'icegram-rainmaker');
-				$admin_notice_text_for_rm = __( 'Email Subscribers recommends free plugin <b>Rainmaker</b> to collect leads instantly', ES_TDOMAIN );
-				echo '<div class="notice notice-warning"><p>'.$admin_notice_text_for_rm.'<a style="display:inline-block" class="es-admin-btn" href="'.$url.'">'.__( 'Yes, I want this', ES_TDOMAIN ).'</a><a style="display:inline-block" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_rm_notice">'.__( 'No, I don\'t want it', ES_TDOMAIN ).'</a></p></div>';
+			$url = wp_nonce_url(self_admin_url('update.php?action=install-plugin&plugin=' . 'icegram'), 'install-plugin_' . 'icegram');
+			$url .= '&utm_source=ig_promo&utm_medium=banner&utm_campaign=inapp_es&utm_term=es';
+			$admin_notice_text_for_ig = __( '<b>FREE</b> plugin: Quickly grow your subscribers list with beautiful and high converting optins.', ES_TDOMAIN );
+			echo '<div class="notice notice-warning"><p>'.$admin_notice_text_for_ig.'<a style="display:inline-block" class="es-admin-btn" href="'.$url.'">'.__( 'Try Icegram', ES_TDOMAIN ).'</a><a style="display:inline-block" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_ig_notice">'.__( 'No, I don\'t need it', ES_TDOMAIN ).'</a></p></div>';
 		}
+
+		// To show RM recommendation
+		// $active_plugins = (array) get_option('active_plugins', array());
+		// if (is_multisite()) {
+		// 	$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
+		// }
+
+		// $es_rm_notice_email_subscribers = get_option( 'es_rm_notice_email_subscribers' );
+
+		// if ( in_array('icegram-rainmaker/icegram-rainmaker.php', $active_plugins) || array_key_exists('icegram-rainmaker/icegram-rainmaker.php', $active_plugins) || !empty($es_rm_notice_email_subscribers) ) {
+		// 	return;
+		// } else {
+		// 	$url = wp_nonce_url(self_admin_url('update.php?action=install-plugin&plugin=' . 'icegram-rainmaker'), 'install-plugin_' . 'icegram-rainmaker');
+		// 		$admin_notice_text_for_rm = __( 'Email Subscribers recommends free plugin <b>Rainmaker</b> to collect leads instantly', ES_TDOMAIN );
+		// 		echo '<div class="notice notice-warning"><p>'.$admin_notice_text_for_rm.'<a style="display:inline-block" class="es-admin-btn" href="'.$url.'">'.__( 'Yes, I want this', ES_TDOMAIN ).'</a><a style="display:inline-block" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_rm_notice">'.__( 'No, I don\'t want it', ES_TDOMAIN ).'</a></p></div>';
+		// }
 	}
 
 	// Function to dismiss any admin notice
@@ -544,30 +560,30 @@ class es_widget_register extends WP_Widget {
 		?>
 
 		<div>
-			<form class="es_widget_form">
+			<form class="es_widget_form" es_form_id="es_widget_form">
 				<?php if( $es_desc != "" ) { ?>
 					<div class="es_caption"><?php echo $es_desc; ?></div>
 				<?php } ?>
 				<?php if( $es_name == "YES" ) { ?>
 					<div class="es_lablebox"><label class="es_widget_form_name"><?php echo __( 'Name', ES_TDOMAIN ); ?></label></div>
 					<div class="es_textbox">
-						<input type="text" class="es_textbox_class" name="es_txt_name" id="es_txt_name" value="" maxlength="225">
+						<input type="text" id="es_txt_name" class="es_textbox_class" name="es_txt_name" value="" maxlength="225">
 					</div>
 				<?php } ?>
 				<div class="es_lablebox"><label class="es_widget_form_email"><?php echo __( 'Email *', ES_TDOMAIN ); ?></label></div>
 				<div class="es_textbox">
-					<input type="text" class="es_textbox_class" name="es_txt_email" id="es_txt_email" onkeypress="if(event.keyCode==13) es_submit_page('<?php echo $url; ?>')" value="" maxlength="225">
+					<input type="text" id="es_txt_email" class="es_textbox_class" name="es_txt_email" onkeypress="if(event.keyCode==13) es_submit_page(event,'<?php echo $url; ?>')" value="" maxlength="225">
 				</div>
 				<div class="es_button">
-					<input type="button" class="es_textbox_button" name="es_txt_button" id="es_txt_button" onClick="return es_submit_page('<?php echo $url; ?>')" value="<?php echo __( 'Subscribe', ES_TDOMAIN ); ?>">
+					<input type="button" id="es_txt_button" class="es_textbox_button es_submit_button" name="es_txt_button" onClick="return es_submit_page(event,'<?php echo $url; ?>')" value="<?php echo __( 'Subscribe', ES_TDOMAIN ); ?>">
 				</div>
 				<div class="es_msg" id="es_widget_msg">
 					<span id="es_msg"></span>
 				</div>
 				<?php if( $es_name != "YES" ) { ?>
-					<input type="hidden" name="es_txt_name" id="es_txt_name" value="">
+					<input type="hidden" id="es_txt_name" name="es_txt_name" value="">
 				<?php } ?>
-				<input type="hidden" name="es_txt_group" id="es_txt_group" value="<?php echo $es_group; ?>">
+				<input type="hidden" id="es_txt_group" name="es_txt_group" value="<?php echo $es_group; ?>">
 			</form>
 		</div>
 		<?php

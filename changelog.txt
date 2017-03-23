@@ -4,6 +4,14 @@ Author		: Icegram
 Author URI	: http://www.icegram.com/
 License		: GPLv3
 
+********************************Version 3.2.9************************************************************
+
+* New: Use [Icegram](https://wordpress.org/plugins/icegram/) to increase Subscribers list
+* Fix: Multiple subscribe forms were not working on same page
+* Update: Form submission process
+* Update: POT file
+* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
+
 ********************************Version 3.2.8************************************************************
 
 * New: Added label tags to subscribe form
