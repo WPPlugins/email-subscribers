@@ -4,8 +4,8 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
-Tested up to: 4.7.4
-Stable tag: 3.2.10
+Tested up to: 4.7.5
+Stable tag: 3.2.11
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -153,10 +153,10 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 
 **Translations on [translate.wordpress.org](https://translate.wordpress.org/)**
 
+* Dutch Nederlands - [Erwin](https://profiles.wordpress.org/erwindouwes/) , [mesan00](https://profiles.wordpress.org/mesan00) ([nl_NL](https://translate.wordpress.org/locale/nl/default/wp-plugins/email-subscribers))
 * Czech - Martin & Tomas ([cs_CZ](https://translate.wordpress.org/locale/cs/default/wp-plugins/email-subscribers))
 * Italian - [daepa](https://profiles.wordpress.org/daepa/) ([it_IT](https://translate.wordpress.org/locale/it/default/wp-plugins/email-subscribers))
 * Lithuanian - [kubandrius](https://profiles.wordpress.org/kubandrius/) ([lt_LT](https://translate.wordpress.org/locale/lt/default/wp-plugins/email-subscribers))
-* Dutch Nederlands - [Erwin](https://profiles.wordpress.org/erwindouwes/) ([nl_NL](https://translate.wordpress.org/locale/nl/default/wp-plugins/email-subscribers))
 
 == Installation ==
 
@@ -308,6 +308,13 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 10 Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.2.11 (05.06.2017) =
+
+* Fix: Export filters was not generating correct data
+* Update: POT file
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Tweak: Do not show confirm notice while exporting subscribers
 
 = 3.2.10 (11.05.2017) =
 
@@ -543,6 +550,13 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.2.11 (05.06.2017) =
+
+* Fix: Export filters was not generating correct data
+* Update: POT file
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Tweak: Do not show confirm notice while exporting subscribers
 
 = 3.2.10 (11.05.2017) =
 

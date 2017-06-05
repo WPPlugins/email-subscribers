@@ -4,6 +4,13 @@ Author		: Icegram
 Author URI	: http://www.icegram.com/
 License		: GPLv3
 
+********************************Version 3.2.11************************************************************
+
+* Fix: Export filters was not generating correct data
+* Update: POT file
+* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
+* Tweak: Do not show confirm notice while exporting subscribers
+
 ********************************Version 3.2.10************************************************************
 
 * New: Admin can now include user subscribed group name in the Welcome Email (Email Subscribers v3.2.10+)

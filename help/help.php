@@ -111,7 +111,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		
 	</style>
 
-	<?php $subbox_code = esc_html( '<?php es_subbox( $namefield = "YES", $desc = "", $group = "Public" ); ?>' ); ?>
+	<?php $subbox_code = esc_html( '<?php es_subbox($namefield = "YES", $desc = "", $group = "Public"); ?>' ); ?>
 
 	<ol class="es_faq_list">
 		<li class="es_faq">

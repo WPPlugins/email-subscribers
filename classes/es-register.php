@@ -191,7 +191,6 @@ class es_cls_registerhook {
 						'es_subscriber_new_status'	    => _x( 'Please select new status for subscribers', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
 						'es_subscriber_group_update'    => _x( 'Do you want to update subscribers group?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
 						'es_subscriber_status_update'	=> _x( 'Do you want to update subscribers status?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
-						'es_subscriber_export'          => _x( 'Do you want to export the emails?', 'view-subscriber-enhanced-select', ES_TDOMAIN ),
 						'es_subscriber_csv_file'        => _x( 'Please select only csv file. Please check official website for csv structure..', 'view-subscriber-enhanced-select', ES_TDOMAIN )
 					);
 					wp_localize_script( 'es-view-subscribers', 'es_view_subscriber_notices', $es_select_params );
@@ -381,24 +380,24 @@ class es_cls_registerhook {
 
 		// Compose table
 		$wpdb->query( "UPDATE {$wpdb->prefix}es_templatetable 
-			           SET es_email_type = 
-			           ( CASE 
-			                WHEN es_email_type = 'Static Template' THEN 'Newsletter'
-			                WHEN es_email_type = 'Dynamic Template' THEN 'Post Notification'
-			                ELSE es_email_type
-			             END ) " );
+					   SET es_email_type = 
+					   ( CASE 
+							WHEN es_email_type = 'Static Template' THEN 'Newsletter'
+							WHEN es_email_type = 'Dynamic Template' THEN 'Post Notification'
+							ELSE es_email_type
+						 END ) " );
 
 		// Sent Details table
 		$wpdb->query( "UPDATE {$wpdb->prefix}es_sentdetails
 					   SET es_sent_type = 
 					   ( CASE
-					   		WHEN es_sent_type = 'Instant Mail' THEN 'Immediately'
-					   		WHEN es_sent_type = 'Cron Mail' THEN 'Cron'
-					   		ELSE es_sent_type
-					   	 END ),
-					   	   es_sent_source = 
+							WHEN es_sent_type = 'Instant Mail' THEN 'Immediately'
+							WHEN es_sent_type = 'Cron Mail' THEN 'Cron'
+							ELSE es_sent_type
+						 END ),
+						   es_sent_source = 
 					   ( CASE 
-					   		WHEN es_sent_source = 'manual' THEN 'Newsletter'
+							WHEN es_sent_source = 'manual' THEN 'Newsletter'
 							WHEN es_sent_source = 'notification' THEN 'Post Notification'
 							ELSE es_sent_source
 					   END ) " );
@@ -407,10 +406,10 @@ class es_cls_registerhook {
 		$wpdb->query( "UPDATE {$wpdb->prefix}es_deliverreport
 					   SET es_deliver_senttype = 
 					   ( CASE
-					   		WHEN es_deliver_senttype = 'Instant Mail' THEN 'Immediately'
+							WHEN es_deliver_senttype = 'Instant Mail' THEN 'Immediately'
 							WHEN es_deliver_senttype = 'Cron Mail' THEN 'Cron'
 							ELSE es_deliver_senttype
-					     END ) " );
+						 END ) " );
 
 		update_option( 'current_sa_email_subscribers_db_version', '3.2.7' );
 	}
