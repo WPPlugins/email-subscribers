@@ -63,30 +63,3 @@ CREATE TABLE IF NOT EXISTS es_deliverreport (
   es_deliver_senttype VARCHAR(25) NOT NULL default 'Immediately',
   PRIMARY KEY  (es_deliver_id)
 ) ENGINE=MyISAM /*!40100 DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci*/;
-
--- SQLQUERY ---
-
-CREATE TABLE IF NOT EXISTS es_pluginconfig (
-  es_c_id INT unsigned NOT NULL AUTO_INCREMENT,
-  es_c_fromname VARCHAR(255) NOT NULL,
-  es_c_fromemail VARCHAR(255) NOT NULL,
-  es_c_mailtype VARCHAR(255) NOT NULL,
-  es_c_adminmailoption VARCHAR(255) NOT NULL,
-  es_c_adminemail VARCHAR(255) NOT NULL,
-  es_c_adminmailsubject VARCHAR(255) NOT NULL,
-  es_c_adminmailcontant TEXT NULL,
-  es_c_usermailoption VARCHAR(255) NOT NULL,
-  es_c_usermailsubject VARCHAR(255) NOT NULL,
-  es_c_usermailcontant TEXT NULL,
-  es_c_optinoption VARCHAR(255) NOT NULL,
-  es_c_optinsubject VARCHAR(255) NOT NULL,
-  es_c_optincontent TEXT NULL,
-  es_c_optinlink VARCHAR(255) NOT NULL,
-  es_c_unsublink  VARCHAR(255) NOT NULL,
-  es_c_unsubtext TEXT NULL,
-  es_c_unsubhtml TEXT NULL,
-  es_c_subhtml TEXT NULL,
-  es_c_message1 TEXT NULL,
-  es_c_message2 TEXT NULL,
-  PRIMARY KEY  (es_c_id)
-) ENGINE=MyISAM /*!40100 DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci*/;

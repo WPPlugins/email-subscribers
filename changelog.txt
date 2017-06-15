@@ -4,6 +4,16 @@ Author		: Icegram
 Author URI	: http://www.icegram.com/
 License		: GPLv3
 
+********************************Version 3.3************************************************************
+
+* New: Merged Roles and Cron menu into Settings
+* New: Tab structure for Settings
+* Fix: Javacript error on saving composed email template
+* Update: Moved settings data from custom table to WordPress options table
+* Update: Do not allow to assign roles for Help & Info and Settings menu
+* Update: Text correction at few places
+* Update: POT file
+
 ********************************Version 3.2.11************************************************************
 
 * Fix: Export filters was not generating correct data
@@ -272,8 +282,8 @@ License		: GPLv3
 
 ********************************Version 2.7************************************************************
 
-* Up to plugin version 2.6 only administrator level users can manage this plugin in dashboard. From this version I have introduced new feature called Roles. 
-* The user role can be selected using this Roles Menu. For example, If you want to give Send Email feature to Editor. Go to plugin Roles menu 
+* Up to plugin version 2.6 only administrator level users can manage this plugin in dashboard. From this version I have introduced new feature called Roles.
+* The user role can be selected using this Roles Menu. For example, If you want to give Send Email feature to Editor. Go to plugin Roles menu
 using administrator login and select Editor role to Send Email Menu, So that your Editor level user can access plugin Send Email menu to publish newsletter emails.
 
 ********************************Version 2.6************************************************************
@@ -315,7 +325,7 @@ using administrator login and select Editor role to Send Email Menu, So that you
 
 ********************************Version 1.9************************************************************
 
-* New option added in admin setting page to update Sent Mail Report  Subject/Content. For each newsletter mail and notification mail, 
+* New option added in admin setting page to update Sent Mail Report  Subject/Content. For each newsletter mail and notification mail,
 plugin will send one report mail to admin with default content. Now with this option, admin can update that default mail content.
 
 ********************************Version 1.8************************************************************
@@ -362,7 +372,7 @@ Call to undefined method es_cls_common::es_sent_report_html() 	- Fixed
 
 First version.
 
-Email subscribers plugin has options to send newsletters to subscribers. It has a separate page with HTML editor to create a HTML newsletter. 
-Also have options to send notification email to subscribers when new posts are published to your blog. Separate page available to include and 
-exclude categories to send notifications. Using plugin Import and Export options admins can easily import registered users and commenters to 
+Email subscribers plugin has options to send newsletters to subscribers. It has a separate page with HTML editor to create a HTML newsletter.
+Also have options to send notification email to subscribers when new posts are published to your blog. Separate page available to include and
+exclude categories to send notifications. Using plugin Import and Export options admins can easily import registered users and commenters to
 subscriptions list.

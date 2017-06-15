@@ -2,7 +2,7 @@
 
 // Exit if accessed directly
 if ( ! defined( 'ABSPATH' ) ) {
-	exit; 
+	exit;
 }
 
 class es_cls_default {
@@ -10,53 +10,44 @@ class es_cls_default {
 
 		global $wpdb;
 
-		$result = es_cls_settings::es_setting_count(0);
-		if ($result == 0) {
-			$admin_email = get_option('admin_email');
-			$blogname = get_option('blogname');
+		$admin_email = get_option('admin_email');
+		$blogname = get_option('blogname');
 
-			if($admin_email == "") {
-				$admin_email = "admin@gmail.com";
-			}
+		if($admin_email == "") {
+			$admin_email = "admin@gmail.com";
+		}
 
-			$home_url = home_url('/');
-			$optinlink = $home_url . "?es=optin&db=###DBID###&email=###EMAIL###&guid=###GUID###";
-			$unsublink = $home_url . "?es=unsubscribe&db=###DBID###&email=###EMAIL###&guid=###GUID###"; 
+		$home_url = home_url('/');
+		$optinlink = $home_url . "?es=optin&db=###DBID###&email=###EMAIL###&guid=###GUID###";
+		$unsublink = $home_url . "?es=unsubscribe&db=###DBID###&email=###EMAIL###&guid=###GUID###";
 
-			$es_c_fromname = "Admin";
-			$es_c_fromemail = $admin_email;
-			$es_c_mailtype = "WP HTML MAIL";
-			$es_c_adminmailoption = "YES";
-			$es_c_adminemail = $admin_email;
-			$es_c_adminmailsubject = $blogname . " New email subscription";
-			$es_c_adminmailcontant = "Hi Admin, \r\n\r\nWe have received a request to subscribe new email address to receive emails from our website. \r\n\r\nEmail: ###EMAIL### \r\nName : ###NAME### \r\n\r\nThank You\r\n".$blogname;
-			$es_c_usermailoption = "YES";
-			$es_c_usermailsubject = $blogname . " Welcome to our newsletter";
-			$es_c_usermailcontant = "Hi ###NAME###, \r\n\r\nWe have received a request to subscribe this email address to receive newsletter from our website in group ###GROUP###. \r\n\r\nThank You\r\n".$blogname." \r\n\r\n No longer interested in emails from ".$blogname."?. Please <a href='###LINK###'>click here</a> to unsubscribe";
-			$es_c_optinoption = "Double Opt In";
-			$es_c_optinsubject = $blogname . " confirm subscription";
-			$es_c_optincontent = "Hi ###NAME###, \r\n\r\nA subscription request for this email address was received. Please confirm it by <a href='###LINK###'>clicking here</a>.\r\n\r\nIf you still cannot subscribe, please click this link : \r\n ###LINK### \r\n\r\nThank You\r\n".$blogname;
-			$es_c_optinlink = $optinlink;
-			$es_c_unsublink = $unsublink;
-			$es_c_unsubtext = "No longer interested in emails from ".$blogname."?. Please <a href='###LINK###'>click here</a> to unsubscribe";
-			$es_c_unsubhtml = "Thank You, You have been successfully unsubscribed. You will no longer hear from us.";
-			$es_c_subhtml = "Thank You, You have been successfully subscribed.";
-			$es_c_message1 = "Oops.. This subscription cant be completed, sorry. The email address is blocked or already subscribed. Thank you.";
-			$es_c_message2 = "Oops.. We are getting some technical error. Please try again or contact admin.";
+		$default = array();
+		$default['ig_es_fromname'] = "Admin";
+		$default['ig_es_fromemail'] = $admin_email;
+		$default['ig_es_emailtype'] = "WP HTML MAIL";
+		$default['ig_es_notifyadmin'] = "YES";
+		$default['ig_es_adminemail'] = $admin_email;
+		$default['ig_es_admin_new_sub_subject'] = $blogname . " New email subscription";
+		$default['ig_es_admin_new_sub_content'] = "Hi Admin, \r\n\r\nWe have received a request to subscribe new email address to receive emails from our website. \r\n\r\nEmail: ###EMAIL### \r\nName : ###NAME### \r\n\r\nThank You\r\n".$blogname;
+		$default['ig_es_welcomeemail'] = "YES";
+		$default['ig_es_welcomesubject'] = $blogname . " Welcome to our newsletter";
+		$default['ig_es_welcomecontent'] = "Hi ###NAME###, \r\n\r\nWe have received a request to subscribe this email address to receive newsletter from our website in group ###GROUP###. \r\n\r\nThank You\r\n".$blogname." \r\n\r\n No longer interested in emails from ".$blogname."?. Please <a href='###LINK###'>click here</a> to unsubscribe";
+		$default['ig_es_optintype'] = "Double Opt In";
+		$default['ig_es_confirmsubject'] = $blogname . " confirm subscription";
+		$default['ig_es_confirmcontent'] = "Hi ###NAME###, \r\n\r\nA subscription request for this email address was received. Please confirm it by <a href='###LINK###'>clicking here</a>.\r\n\r\nIf you still cannot subscribe, please click this link : \r\n ###LINK### \r\n\r\nThank You\r\n".$blogname;
+		$default['ig_es_optinlink'] = $optinlink;
+		$default['ig_es_unsublink'] = $unsublink;
+		$default['ig_es_unsubcontent'] = "No longer interested in emails from ".$blogname."?. Please <a href='###LINK###'>click here</a> to unsubscribe";
+		$default['ig_es_unsubtext'] = "Thank You, You have been successfully unsubscribed. You will no longer hear from us.";
+		$default['ig_es_successmsg'] = "Thank You, You have been successfully subscribed.";
+		$default['ig_es_suberror'] = "Oops.. This subscription cant be completed, sorry. The email address is blocked or already subscribed. Thank you.";
+		$default['ig_es_unsuberror'] = "Oops.. We are getting some technical error. Please try again or contact admin.";
 
-			$sSql = $wpdb->prepare("INSERT INTO `".$wpdb->prefix."es_pluginconfig` 
-					(`es_c_fromname`,`es_c_fromemail`, `es_c_mailtype`, `es_c_adminmailoption`, `es_c_adminemail`, `es_c_adminmailsubject`,
-					`es_c_adminmailcontant`,`es_c_usermailoption`, `es_c_usermailsubject`, `es_c_usermailcontant`, `es_c_optinoption`, `es_c_optinsubject`,
-					`es_c_optincontent`,`es_c_optinlink`, `es_c_unsublink`, `es_c_unsubtext`, `es_c_unsubhtml`, `es_c_subhtml`, `es_c_message1`, `es_c_message2`)
-					VALUES(%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)", 
-					array($es_c_fromname,$es_c_fromemail, $es_c_mailtype, $es_c_adminmailoption, $es_c_adminemail, $es_c_adminmailsubject,
-					$es_c_adminmailcontant,$es_c_usermailoption, $es_c_usermailsubject, $es_c_usermailcontant, $es_c_optinoption, $es_c_optinsubject,
-					$es_c_optincontent,$es_c_optinlink, $es_c_unsublink, $es_c_unsubtext, $es_c_unsubhtml, $es_c_subhtml, $es_c_message1, $es_c_message2));
-			$wpdb->query($sSql);
+		foreach ( $default as $option_name => $option_value ) {
+			update_option( $option_name, $option_value );
 		}
 
 		return true;
-
 	}
 
 	public static function es_subscriber_default() {
@@ -85,7 +76,7 @@ class es_cls_default {
 		if ($result == 0) {
 			$form['es_templ_heading'] = 'New post published ###POSTTITLE###';
 			$es_b = "Hello ###NAME###,\r\n\r\n";
-			$es_b = $es_b . "We have published a new blog in our website. ###POSTTITLE###\r\n";
+			$es_b = $es_b . "We have published a new blog on our website. ###POSTTITLE###\r\n";
 			$es_b = $es_b . "###POSTDESC###\r\n";
 			$es_b = $es_b . "You may view the latest post at ";
 			$es_b = $es_b . "###POSTLINK###\r\n";
@@ -99,7 +90,7 @@ class es_cls_default {
 
 			$form['es_templ_heading'] = 'Post notification ###POSTTITLE###';
 			$es_b = "Hello ###EMAIL###,\r\n\r\n";
-			$es_b = $es_b . "We have published a new blog in our website. ###POSTTITLE###\r\n";
+			$es_b = $es_b . "We have published a new blog on our website. ###POSTTITLE###\r\n";
 			$es_b = $es_b . "###POSTIMAGE###\r\n";
 			$es_b = $es_b . "###POSTFULL###\r\n";
 			$es_b = $es_b . "You may view the latest post at ";
@@ -112,7 +103,7 @@ class es_cls_default {
 			$form['es_email_type'] = 'Post Notification';
 			$action = es_cls_compose::es_template_ins($form, $action = "insert");
 
-			$Sample = '<strong style="color: #990000"> Email Subscribers</strong><p>Email Subscribers plugin has options to send newsletters to subscribers. It has a separate page with HTML editor to create a HTML newsletter.'; 
+			$Sample = '<strong style="color: #990000"> Email Subscribers</strong><p>Email Subscribers plugin has options to send newsletters to subscribers. It has a separate page with HTML editor to create a HTML newsletter.';
 			$Sample .= ' Also have options to send notification email to subscribers when new posts are published to your blog. Separate page available to include and exclude categories to send notifications.';
 			$Sample .= ' Using plugin Import and Export options admins can easily import registered users and commenters to subscriptions list.</p>';
 			$Sample .= ' <strong style="color: #990000">Plugin Features</strong><ol>';
@@ -136,7 +127,7 @@ class es_cls_default {
 
 		return true;
 	}
-	
+
 	public static function es_notifications_default() {
 
 		$result = es_cls_notification::es_notification_count(0);
@@ -147,7 +138,7 @@ class es_cls_default {
 
 			$listcategory = "";
 			$args = array( 'hide_empty' => 0, 'orderby' => 'name', 'order' => 'ASC' );
-			$categories = get_categories($args); 
+			$categories = get_categories($args);
 			$total = count($categories);
 			$i = 1;
 			foreach($categories as $category) {
@@ -162,6 +153,5 @@ class es_cls_default {
 		}
 
 		return true;
-
 	}
 }

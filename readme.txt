@@ -4,8 +4,8 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
-Tested up to: 4.7.5
-Stable tag: 3.2.11
+Tested up to: 4.8
+Stable tag: 3.3
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -24,12 +24,12 @@ Email Subscribers is a fully featured subscription plugin specially created keep
 
 **Easily Collect Leads On Your Website** : Insert a neat looking subscription anywhere on your website. This subscription box is beautifully designed and grabs audiences attention instantly.
 
-**Send Automated Updates when a Post is published** : Save on time by automating the process of sending emails each time a blog post is published. 
+**Send Automated Updates when a Post is published** : Save on time by automating the process of sending emails each time a blog post is published.
 
 **Quickly Create, Schedule and Send Newsletters** : Create beautiful newsletters using the HTML editor and send them to your subscribers either manually or via cron.
 
-> **Complete Plugin. Configured within 5 minutes. Works 100%** - 
-I am very satisfied with this easy and complete plugin/widget. In 5 minutes or less I configured it and is working 100%. I had to delete what I was using from jetpack because it just stop working and I could not figured out why. So this one seems to be the right for me. Thanks 
+> **Complete Plugin. Configured within 5 minutes. Works 100%** -
+I am very satisfied with this easy and complete plugin/widget. In 5 minutes or less I configured it and is working 100%. I had to delete what I was using from jetpack because it just stop working and I could not figured out why. So this one seems to be the right for me. Thanks
 > - [Vsoraya](https://wordpress.org/support/topic/perfect-and-easy-9/)
 
 ### Complete Feature List of Email Subscribers
@@ -50,7 +50,7 @@ I am very satisfied with this easy and complete plugin/widget. In 5 minutes or l
 * **Ability to control user access** (Roles and Capabilities).
 * Easy **Integration with [Icegram](https://wordpress.org/plugins/icegram/) and [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/)** plugin
 
-> **Best Email Subscriber Plugin!!** - 
+> **Best Email Subscriber Plugin!!** -
 > I have tried quite a few subscribe by email type plugins and this by far blows them all out of the water. Beautiful emails and and great backend design for the admin. This works so nice and works well with SMTP solutions
 > - [Mike Price](https://wordpress.org/support/topic/best-email-subscriber-plugin/)
 
@@ -70,7 +70,7 @@ Go to Dashboard->Appearance->Widgets. Drag and drop the Email Subscribers widget
 
 `<?php es_subbox( $namefield = "YES", $desc = "", $group = "" ); ?>`
 
-> **Great Plugin** - 
+> **Great Plugin** -
 > Works as expected. Great way to build an email list on your own site. It allows my clients to manage their own lists via login. I love the automatic notifications to subscribers when new posts are created. Looking forward to a “premium” paid version that includes email templates.
 > - [jj9617](https://wordpress.org/support/topic/great-plugin-10646/)
 
@@ -78,7 +78,7 @@ Go to Dashboard->Appearance->Widgets. Drag and drop the Email Subscribers widget
 
 As soon as you publish a new blogpost, email subscribers will automatically send the people on your list a notification, informing them about the new blogpost.
 
-> **Great product and support** - 
+> **Great product and support** -
 > I highly recommend this product. It does everything it says it will do, is easily adaptable to your website, and Mansi’s level of support is fantastic. Unlike some of the other similar plugins, this one gives you total control over who requests to subscribe to your newsletter or blog.
 > - [ForPm](https://wordpress.org/support/topic/great-product-and-support-11/)
 
@@ -86,7 +86,7 @@ As soon as you publish a new blogpost, email subscribers will automatically send
 
 Once you setup a ‘New blogpost’ notification mail, you won’t have to look at it ever again. Email Subscribers will detect everytime a new blog article is published on your website and then send an notification email to your list informing them about the article.
 
-> **Easy to use but super powerfull** - 
+> **Easy to use but super powerfull** -
 > **Easy to configure, tweak and manage**. And works like a charm
 > - [Aleksander](https://wordpress.org/support/topic/easy-to-use-but-super-powerfull/)
 
@@ -94,7 +94,7 @@ Once you setup a ‘New blogpost’ notification mail, you won’t have to look 
 
 Email subscribers has a HTML editor which lets you create elegant newsletter, emails and send them to your subscribers. You can add images, infographics, links, content etc and make your newsletters engaging for your subscribers.
 
-> **Impressive and simple** - 
+> **Impressive and simple** -
 > Found this plugin, most impressed, simple to set up, easy to use and the support is overwhelming
 > - [Closeburn](https://wordpress.org/support/topic/impressive-and-simple/)
 
@@ -106,7 +106,7 @@ Using Email subscribers you can either choose to send the newsletters/ emails ma
 
 Email subscribers has a vast, well documented series of article that can help you understand each feature in detail. Please go ahead and read it incase of any questions : [Email Subscribers Documentation](http://www.icegram.com/knowledgebase_category/email-subscribers).
 
-> **Hitman of email subscribing** - 
+> **Hitman of email subscribing** -
 > the best plugin for getting subscribers.Combine it with any popup and you don’t need anything else.the help (FAQ) section is really detailed.
 > - [DrowsyReader](https://wordpress.org/support/topic/hitman-of-email-subscribing/)
 
@@ -114,7 +114,7 @@ Email subscribers has a vast, well documented series of article that can help yo
 
 Don’t believe it? Have a look at the review section. The support guys are friendly and ever willing to assist you with whatever be your query. Feel free to contact them with both pre-sales, after-sales questions.
 
-> **Lightning support** - 
+> **Lightning support** -
 > Had 3 questions about the plugin, got extensive support with each one. Continue doing what you’re doing! Thanks a lot! 5/5
 > - [DomLaurin](https://wordpress.org/support/topic/lightning-support/)
 
@@ -122,7 +122,7 @@ Don’t believe it? Have a look at the review section. The support guys are frie
 
 **Use Email Subscribers with it's Free Addon - Email Subscribers - Group Selector**
 
-[Email Subscribers - Group Selector](https://wordpress.org/plugins/email-subscribers-advanced-form/) will extend Email Subscribers Form functionality by providing an grouping option right next to the form. The user can then subscribe to whichever group most appeals to him. 
+[Email Subscribers - Group Selector](https://wordpress.org/plugins/email-subscribers-advanced-form/) will extend Email Subscribers Form functionality by providing an grouping option right next to the form. The user can then subscribe to whichever group most appeals to him.
 
 For example: Subscribe either to pop music or to rock music.
 
@@ -237,7 +237,7 @@ Refer [here](http://www.icegram.com/documentation/es-how-to-add-update-existing-
 
 Check steps from [here](http://www.icegram.com/documentation/es-subscribers-are-not-receiving-emails/).
 
-= 14. How to show subscribe form inside a popup? = 
+= 14. How to show subscribe form inside a popup? =
 
 Refer [here](http://www.icegram.com/documentation/es-how-to-show-subscribe-form-inside-a-popup/).
 
@@ -263,25 +263,25 @@ Refer [here](http://www.icegram.com/documentation/es-what-to-do-if-hosting-doesn
 
 = 20. Email Subscribers FAQ =
 
-Refer [here](http://www.icegram.com/documentation/es-faq/). 
+Refer [here](http://www.icegram.com/documentation/es-faq/).
 
 = 21. How to add group selection in front end subscription box =
 
 Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-subscribers-advanced-form/) add-on.
 
-= How to install and activate the plugin? and How to setup subscription box widget?﻿ =
+= Video : How to install and activate the plugin? and How to setup subscription box widget?﻿ =
 
 [youtube http://www.youtube.com/watch?v=xTlvNCTF46k]
 
-= How to compose Newsletter and How to Send Newsletter Emails to subscribers? =
+= Video : How to compose Newsletter and How to Send Newsletter Emails to subscribers? =
 
 [youtube http://www.youtube.com/watch?v=_Gwxvs9oAIs]
 
-= How to setup notification mail when news posts are published in the blog? =
+= Video : How to setup notification mail when news posts are published in the blog? =
 
 [youtube http://www.youtube.com/watch?v=-qd4HvXRW7k]
 
-= How to Import & Export email address? =
+= Video : How to Import & Export email address? =
 
 [youtube http://www.youtube.com/watch?v=SZEJCijAS1o]
 
@@ -289,25 +289,37 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 
 1. Front Page - Subscription Form
 
-2. Admin page - Subscribers Management 
+2. Admin page - Subscribers
 
-3. Admin page - Compose Email 
+3. Admin page - Compose Email
 
-4. Admin page - Post Notifications Management 
+4. Admin page - Post Notifications
 
 5. Admin page - Newsletters
 
-6. Admin page - Cron Job Settings & Details (Schedule email)
+6. Admin page - Settings Tab 1 - Admin related Settings
 
-7. Admin page - Email Settings 
+7. Admin page - Settings Tab 2 - Signup Confirmation related Settings
 
-8. Admin page - User Roles Management 
+8. Admin page - Settings Tab 3 - User Roles related Settings
 
-9. Admin page - Reports of all emails sent 
+9. Admin page - Settings Tab 4 - Cron Job (Schedule Email) related Settings
 
-10 Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
+10. Admin page - Reports of all Newsletter & Post Notification emails sent
+
+11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.3 (13.06.2017) =
+
+* New: Merged Roles and Cron menu into Settings
+* New: Tab structure for Settings
+* Fix: Javacript error on saving composed email template
+* Update: Moved settings data from custom table to WordPress options table
+* Update: Do not allow to assign roles for Help & Info and Settings menu
+* Update: Text correction at few places
+* Update: POT file
 
 = 3.2.11 (05.06.2017) =
 
@@ -550,6 +562,16 @@ Use [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-sub
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.3 (13.06.2017) =
+
+* New: Merged Roles and Cron menu into Settings
+* New: Tab structure for Settings
+* Fix: Javacript error on saving composed email template
+* Update: Moved settings data from custom table to WordPress options table
+* Update: Do not allow to assign roles for Help & Info and Settings menu
+* Update: Text correction at few places
+* Update: POT file
 
 = 3.2.11 (05.06.2017) =
 
