@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.2.9\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-03-20 04:54:56+00:00\n"
-"PO-Revision-Date: 2017-04-19 12:32+0000\n"
-"Last-Translator: Andrius <kubandrius@gmail.com>\n"
+"POT-Creation-Date: 2017-06-13 09:40:46+00:00\n"
+"PO-Revision-Date: 2017-06-16 13:56+0000\n"
+"Last-Translator: \n"
 "Language-Team: Lithuanian\n"
 "Language: lt-LT\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10 >= 2 "
@@ -25,176 +25,223 @@ msgstr ""
 "X-Loco-Target-Locale: lt_LT\n"
 "X-Loco-Parser: loco_parse_po"
 
-#: classes/es-register.php:267
-msgctxt "widget-enhanced-select"
-msgid "There was a problem with the request"
-msgstr "Iškilo problema dėl užklausos"
+#: classes/es-register.php:720
+msgid "Used Post Notifications more often than Newsletter"
+msgstr "Naudojo įrašų pranešimus dažniau nei naujienlaiškį"
 
-#: classes/es-register.php:284
-msgctxt "widget-page-enhanced-select"
-msgid "There was a problem with the request"
-msgstr "Iškilo problema dėl užklausos"
+#: classes/es-register.php:722
+msgid "Used Newsletter more often than Post Notifications"
+msgstr "Naudojo naujienlaiškį dažniau nei įrašų pranešimus"
 
-#: classes/es-register.php:604
-msgid "Short description about subscription form"
-msgstr "Trumpas prenumeratos formos aprašymas"
+#: classes/es-register.php:724
+msgid "Used Post Notification &amp; Newsletter equally"
+msgstr "Naudojo įrašų pranešimus ir naujienlaiškį vienodai"
 
-#: cron/cron-add.php:97
-msgid "Email Count"
-msgstr "Laiškų skaičius"
+#: classes/es-register.php:728
+msgid "Have "
+msgstr "Turi"
 
-#: cron/cron-add.php:98
-msgid "Number of emails that you want to trigger per hour."
-msgstr "Laiškų, kuriuos norite išsiųsti per valandą, skaičius"
+#: classes/es-register.php:728
+msgid " Active Subscribers"
+msgstr "Aktyvūs prenumeratoriai"
 
-#: sendmail/sendmail.php:105
-msgid "Select Email Subject from available list"
-msgstr "Pasirinkite laiško temą iš sąrašo"
+#: classes/es-register.php:729
+msgid "Post "
+msgstr "Įrašas"
 
-#: sendmail/sendmail.php:132
-msgid "Select Email Type"
-msgstr "Pasirinkite laiško tipą"
+#: classes/es-register.php:729
+msgid " blog per week"
+msgstr "įrašų per savaitę"
 
-#: sendmail/sendmail.php:146
-msgid "Select Subscribers group to Send Email"
-msgstr "Pasirinkite prenumeratorių grupę, kuriai siųsti laišką"
+#: classes/es-register.php:733
+msgid "Send mails via Cron"
+msgstr "Siųsti laišką naudojant periodines užduotis (cron)"
 
-#: settings/settings-edit.php:231
-msgid "Opt-In Option"
-msgstr "Prenumeratos patvirtinimas"
+#: classes/es-register.php:735
+msgid "Send mails Immediately"
+msgstr "Siųsti laiškus nedelsiant"
 
-#: settings/settings-edit.php:256
-msgid "Double Opt In Email Subject (Confirmation Email)"
-msgstr "Dvigubo patvirtinimo laiško tema (Patvirtinimo laiškas)"
+#: classes/es-register.php:745
+msgid "How soon do you want these new features?"
+msgstr "Kaip greitai jūs norite šių naujų funkcijų?"
 
-#: settings/settings-edit.php:257
+#: classes/es-register.php:749
+msgid "Beautiful Email Designs"
+msgstr "Gražūs laiškų dizainai"
+
+#: classes/es-register.php:750 classes/es-register.php:755 
+#: classes/es-register.php:764 classes/es-register.php:769
+msgid "Right now!"
+msgstr "Dabar!"
+
+#: classes/es-register.php:751 classes/es-register.php:756 
+#: classes/es-register.php:765 classes/es-register.php:770
+msgid "Soon"
+msgstr "Greitai"
+
+#: classes/es-register.php:752 classes/es-register.php:757 
+#: classes/es-register.php:766 classes/es-register.php:771
+msgid "Later"
+msgstr "Vėliau"
+
+#: classes/es-register.php:754
+msgid "Spam Check, Scheduling... (Better Email Delivery)"
+msgstr "Šlamšto tikrinimas, nustatymas... (geresnis laiškų pristatymas)"
+
+#: classes/es-register.php:763
+msgid "Discard Fake / Bouncing Emails"
+msgstr "Išmesti neteisingus / neveikiančius el. pašto adresus"
+
+#: classes/es-register.php:768
+msgid "Advanced Reporting"
+msgstr "Detalesnės ataskaitos"
+
+#: classes/es-register.php:791
+msgid "Thank you!"
+msgstr "Ačiū!"
+
+#: classes/es-register.php:792
+msgid "No issues, have a nice day!"
+msgstr "Jokių problemų, gražios dienos!"
+
+#: help/help.php:67
+#, c-format
 msgid ""
-"Enter the subject for the confirmation email to be sent for Double Opt In "
-"whenever a user signs up."
+"Like Email Subscribers? If yes, then consider %s to support further "
+"developments."
 msgstr ""
-"Įrašykite dvigubo patvirtinimo laiško, kuris bus siunčiamas, kai vartotojas "
-"užsisakys prenumeratą, temą"
+"Patinka Email Subscribers? Jei taip, apsvarstykite %s paremti tolimesnį "
+"vystymą."
 
-#: settings/settings-edit.php:263
-msgid "Double Opt In Email Content (Confirmation Email)"
-msgstr "Dvigubo patvirtinimo laiško turinys (Patvirtinimo laiškas)"
+#: help/help.php:67
+msgid "donating to us"
+msgstr "dovanojant mums"
 
-#: settings/settings-edit.php:264
-msgid ""
-"Enter the content for the confirmation email to be sent for Double Opt In "
-"whenever a user signs up. (Keyword: ###NAME###, ###LINK###)"
-msgstr ""
-"Įveskite dvigubo patvirtinimo laiško, kuris bus siunčiamas, kai vartotojas "
-"užsisakys prenumeratą, turinį. (Raktažodis: ###NAME###, ###LINK###)"
+#: help/help.php:139
+msgid "What are the keywords available in the Post Notification template?"
+msgstr "Kokie galimi raktažodžiai pranešimuose apie įrašus?"
 
-#: settings/settings-edit.php:277
-msgid ""
-"Text to display after an email address is successfully subscribed from "
-"Double Opt In (confirmation) Email"
-msgstr ""
-"Rodomas tekstas po sėkmingos prenumeratos patvirtinimo iš dvigubo "
-"patvirtinimo laiško."
+#: help/help.php:178
+msgid "CSS Help"
+msgstr "CSS pagalba"
 
-#: settings/settings-edit.php:298
-msgid ""
-"Enter the subject for the subscriber welcome email. This will be sent "
-"whenever a user's email is either confirmed (if Double Opt In) / subscribed "
-"(if Single Opt In) successfully."
-msgstr ""
-"Įrašykite prenumeratoriaus pasveikinimo laiško temą. Jis bus siunčiamas, kai "
-"vartotojo el. pašto adresas patvirtinamas (Dvigubo patvirtinimo atveju) arba "
-"užsiregistruoja (Viengubo patvirtinimo atveju) sėkmingai."
+#: settings/settings-edit.php:23
+msgid "Admin"
+msgstr "Administratorius"
 
-#: settings/settings-edit.php:305
+#: settings/settings-edit.php:24
+msgid "Signup Confirmation"
+msgstr "Registracijos patvirtinimas"
+
+#: settings/settings-edit.php:26
+msgid "Cron"
+msgstr "Periodinės užduotys (cron)"
+
+#: settings/settings-edit.php:228
 msgid ""
 "Enter the content for the subscriber welcome email whenever a user's email "
 "is either confirmed (if Double Opt In) / subscribed (if Single Opt In) "
-"successfully. (Keyword: ###NAME###, ###LINK###)"
+"successfully. (Keyword: ###NAME###, ###GROUP###, ###LINK###)"
 msgstr ""
-"Įrašykite prenumeratoriaus pasveikinimo laiško turinį. Jis bus siunčiamas, "
-"kai vartotojo el. pašto adresas patvirtinamas (Dvigubo patvirtinimo atveju) "
-"arba užsiregistruoja (Viengubo patvirtinimo atveju) sėkmingai. (Raktažodis: "
-"###NAME###, ###LINK###)"
+"Įveskite prenumeratoriaus sveikinimo laiško turinį, kuris bus siunčiamas, "
+"kai prenumeratoriaus el. pašto adresas patvirtinimas (dvigubo patvirtinimo "
+"atveju) arba prenumerata sėkminga (viengubo patvirtinimo atveju). "
+"(Raktažodis: ###NAME###, ###GROUP###, ###LINK###)"
 
-#: settings/settings-edit.php:314
-msgid ""
-"The unsubscribe link gets added automatically to all emails that are sent "
-"from this plugin. It is a readonly field and you are advised not to modify "
-"it."
+#: subscribers/view-subscriber-export.php:62
+msgid "All Subscribers"
+msgstr "Visi prenumeratoriai"
+
+#: subscribers/view-subscriber-export.php:68
+msgid "Active Subscribers (Status: Confirmed & Single Opt In)"
 msgstr ""
-"Prenumeratos atsisakymo nuoroda prideda automatiškai visuose el. pašto "
-"laiškuose, kurie siunčiami šio įskiepio. Šis laukas tik skaitymui ir "
-"nerekomenduojame jo keisti."
+"Aktyvūs prenumeratoriai (Statusas: Patvirtinta ir viengubas patvirtinimas)"
 
-#: settings/settings-edit.php:327
-msgid "Text to display after an email address is unsubscribed"
-msgstr "Rodomas tekstas po el. pašto adreso prenumeratos atšaukimo."
-
-#: settings/settings-edit.php:335
-msgid "Error in the Confirmation Link"
-msgstr "Patvirtinimo nuorodos klaida"
-
-#: settings/settings-edit.php:342
-msgid "Error in the Unsubscribe Link"
-msgstr "Prenumeratos atsisakymo nuorodos klaida"
-
-#: settings/settings-edit.php:357
-msgid "Notify admin when a new subscriber signs up"
-msgstr "Informuoti administratorių, kai naujas prenumeratorius užsiregistruoja"
-
-#: settings/settings-edit.php:370
-msgid "Admin Email Subject when a new subscriber signs up"
-msgstr "Laiško administratoriui, kai prenumeratorius užsiregistruoja, tema"
-
-#: settings/settings-edit.php:371
-msgid ""
-"Enter the subject for the admin email which will be sent whenever a new "
-"email is added and confirmed."
+#: subscribers/view-subscriber-export.php:74
+msgid "Inactive Subscribers (Status: Unconfirmed & Unsubscribed)"
 msgstr ""
-"Įrašykite laiško administratoriui, kuris siunčiamas kai naujas el. pašto "
-"adresas pridedamas ir patvirtinamas, temą."
+"Neaktyvūs prenumeratoriai (Statusas: Nepatvirtintas ir Nutraukė prenumeratą)"
 
-#: settings/settings-edit.php:377
-msgid "Admin Email Content when a new subscriber signs up"
-msgstr "Laiško administratoriui, kai prenumeratorius užsiregistruoja, turinys"
+#: subscribers/view-subscriber-export.php:79
+msgid "4"
+msgstr "4"
 
-#: settings/settings-edit.php:378
-msgid ""
-"Enter the email content for the admin email which will be sent whenever a "
-"new email is added and confirmed. (Keyword: ###NAME###, ###EMAIL###)"
-msgstr ""
-"Įrašykite laiško administratoriui, kuris siunčiamas kai naujas el. pašto "
-"adresas pridedamas ir patvirtinamas, turinį. (Raktažodis: ###NAME###, "
-"###EMAIL###)"
+#: subscribers/view-subscriber-export.php:85
+msgid "5"
+msgstr "5"
 
-#: settings/settings-edit.php:386
-msgid ""
-"Enter the subject for the sent email report. It will be emailed to Admin."
-msgstr ""
-"Įrašykite siųstų laiškų ataskaitos laiško temą. Jis bus siunčiamas "
-"administratoriui."
+#: subscribers/view-subscriber-show.php:252
+#, c-format
+msgid "Total Subscribers: %s"
+msgstr "Prenumeratorių iš viso: %s"
 
-#: settings/settings-edit.php:393
-msgid ""
-"Enter the content for the sent email report. It will be emailed to Admin. "
-"(Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
-msgstr ""
-"Įrašykite siųstų laiškų ataskaitos laiško turinį. Jis bus siunčiamas "
-"administratoriui. (Raktažodis: ###COUNT###, ###UNIQUE###, ###STARTTIME###, "
-"###ENDTIME###)"
+#: subscribers/view-subscriber-show.php:254
+#, c-format
+msgid "Active Subscribers: %s"
+msgstr "Aktyvių prenumeratorių: %s"
 
-#: subscribers/view-subscriber-export.php:39 
-#: subscribers/view-subscriber-export.php:47
-msgid "Total Emails Count"
-msgstr "Laiškų skaičius iš viso"
+#: subscribers/view-subscriber-show.php:342
+msgid "1 to 500 emails"
+msgstr "Nuo 1 iki 500 laiškų"
 
-#: subscribers/view-subscriber-export.php:54
-msgid "Active Subscribers List"
-msgstr "Aktyvių prenumeratorių sąrašas"
+#: subscribers/view-subscriber-show.php:343
+msgid "501 to 1000"
+msgstr "Nuo 501 iki 1000"
 
-#: subscribers/view-subscriber-show.php:299
-msgid "Select Status"
-msgstr "Pasirinkite būseną"
+#: subscribers/view-subscriber-show.php:344
+msgid "1001 to 1500"
+msgstr "Nuo 1001 iki 1500"
+
+#: subscribers/view-subscriber-show.php:345
+msgid "1501 to 2000"
+msgstr "Nuo 1501 iki 2000"
+
+#: subscribers/view-subscriber-show.php:346
+msgid "2001 to 4000"
+msgstr "Nuo 2001 iki 4000"
+
+#: subscribers/view-subscriber-show.php:347
+msgid "4001 to 6000"
+msgstr "Nuo 4001 iki 6000"
+
+#: subscribers/view-subscriber-show.php:348
+msgid "6001 to 10000"
+msgstr "Nuo 6001 iki 10000"
+
+#: subscribers/view-subscriber-show.php:364 
+#: subscribers/view-subscriber-show.php:377
+msgid "Signup Date & Time<br>(Y-M-D H:I:S)"
+msgstr "Registracijos data ir laikas<br>(Y-M-D H:I:S)"
+
+#: classes/es-register.php:155 classes/es-register.php:156 
+#: settings/settings-edit.php:41
+msgid "Settings"
+msgstr "Nustatymai"
+
+#: classes/es-register.php:192
+msgctxt "compose-enhanced-select"
+msgid "Please enter the Email Subject."
+msgstr "Prašome įvesti laiško temą"
+
+#: classes/es-register.php:707
+msgid "is getting even better!"
+msgstr "dar geriau!"
+
+#: classes/es-register.php:708
+msgid "But I need you to"
+msgstr "Bet man reikia jums"
+
+#: classes/es-register.php:708
+msgid "help me prioritize"
+msgstr "padėti man nustatyti prioritetus"
+
+#: classes/es-register.php:708
+msgid "Please send your response today."
+msgstr "Prašome atsiųsti savo atsakymą šiandien."
+
+#: classes/es-register.php:715
+msgid "Here's how you use ES:"
+msgstr "Štai kaip jūs naudojate ES:"
 
 #: base/es-defined.php:32
 msgid ""
@@ -207,66 +254,6 @@ msgstr ""
 "target=\"_blank\" href=\"https://wordpress.org/support/plugin/email-"
 "subscribers/reviews/?filter=5#new-post\">&#9733;&#9733;&#9733;&#9733;&#9733;"
 "</a> reitingu. Icegram dėkoja iš anksto!"
-
-#: classes/es-register.php:257
-msgctxt "widget-enhanced-select"
-msgid "Please enter email address"
-msgstr "Prašome įvesti el. pašto adresą"
-
-#: classes/es-register.php:258
-msgctxt "widget-enhanced-select"
-msgid "Please provide a valid email address"
-msgstr "Prašome nurodyti teisingą el. pašto adresą"
-
-#: classes/es-register.php:261
-msgctxt "widget-enhanced-select"
-msgid "Successfully Subscribed."
-msgstr "Užsiprenumeravote sėkmingai."
-
-#: classes/es-register.php:263
-msgctxt "widget-enhanced-select"
-msgid "Email Address already exists!"
-msgstr "El. pašto adresas jau egzistuoja!"
-
-#: classes/es-register.php:265
-msgctxt "widget-enhanced-select"
-msgid "Invalid email address"
-msgstr "Neteisingas el. pašto adresas"
-
-#: classes/es-register.php:266
-msgctxt "widget-enhanced-select"
-msgid "Please try after some time"
-msgstr "Bandykite vėliau"
-
-#: classes/es-register.php:274
-msgctxt "widget-page-enhanced-select"
-msgid "Please enter email address"
-msgstr "Prašome įvesti el. pašto adresą"
-
-#: classes/es-register.php:275
-msgctxt "widget-page-enhanced-select"
-msgid "Please provide a valid email address"
-msgstr "Prašome nurodyti teisingą el. pašto adresą"
-
-#: classes/es-register.php:278
-msgctxt "widget-page-enhanced-select"
-msgid "Successfully Subscribed."
-msgstr "Užsiprenumeravote sėkmingai."
-
-#: classes/es-register.php:280
-msgctxt "widget-page-enhanced-select"
-msgid "Email Address already exists!"
-msgstr "El. pašto adresas jau egzistuoja!"
-
-#: classes/es-register.php:282
-msgctxt "widget-page-enhanced-select"
-msgid "Invalid email address"
-msgstr "Neteisingas el. pašto adresas"
-
-#: classes/es-register.php:283
-msgctxt "widget-page-enhanced-select"
-msgid "Please try after some time"
-msgstr "Bandykite vėliau"
 
 #: classes/es-common.php:13
 msgid "<span style=\"color:#006600;font-weight:bold;\">Confirmed</span>"
@@ -314,104 +301,91 @@ msgstr ""
 msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr "<span style=\"color:#993399;\">Nedelsiant</span>"
 
-#: classes/es-loadwidget.php:28 classes/es-register.php:552 
-#: subscribers/view-subscriber-show.php:354 
-#: subscribers/view-subscriber-show.php:368
+#: classes/es-loadwidget.php:28 classes/es-register.php:961 
+#: subscribers/view-subscriber-show.php:361 
+#: subscribers/view-subscriber-show.php:374
 msgid "Name"
 msgstr "Vardas"
 
-#: classes/es-loadwidget.php:33 classes/es-register.php:557
+#: classes/es-loadwidget.php:33 classes/es-register.php:966
 msgid "Email *"
 msgstr "El. paštas *"
 
-#: classes/es-loadwidget.php:38 classes/es-register.php:562
+#: classes/es-loadwidget.php:38 classes/es-register.php:971
 msgid "Subscribe"
 msgstr "Prenumeruoti"
 
 #. Name of the plugin
-#: classes/es-register.php:144 classes/es-register.php:145
+#: classes/es-register.php:140 classes/es-register.php:141 
+#: classes/es-register.php:707
 msgid "Email Subscribers"
 msgstr "Email Subscribers"
 
-#: classes/es-register.php:147 classes/es-register.php:148 
+#: classes/es-register.php:143 classes/es-register.php:144 
 #: subscribers/view-subscriber-show.php:241
 msgid "Subscribers"
 msgstr "Prenumeratoriai"
 
-#: classes/es-register.php:150 classes/es-register.php:151 
+#: classes/es-register.php:146 classes/es-register.php:147 
 #: compose/compose-show.php:64
 msgid "Compose"
 msgstr "Kurti naują"
 
-#: classes/es-register.php:153 classes/es-register.php:154 
+#: classes/es-register.php:149 classes/es-register.php:150 
 #: notification/notification-show.php:52
 msgid "Post Notifications"
 msgstr "Pranešimai apie įrašus"
 
-#: classes/es-register.php:156 classes/es-register.php:157 
-#: sendmail/sendmail.php:93
+#: classes/es-register.php:152 classes/es-register.php:153 
+#: sendmail/sendmail.php:93 settings/settings-edit.php:318
 msgid "Newsletters"
-msgstr "Naujienlaiškiai"
+msgstr "Naujienlaiškio siuntimas"
 
-#: classes/es-register.php:159 classes/es-register.php:160 cron/cron-add.php:79
-msgid "Cron Settings"
-msgstr "Periodinių užduočių (cron) nustatymai"
-
-#: classes/es-register.php:162 classes/es-register.php:163 
-#: settings/settings-edit.php:197
-msgid "Email Settings"
-msgstr "El. pašto nustatymai"
-
-#: classes/es-register.php:165 classes/es-register.php:166 
-#: roles/roles-add.php:110
-msgid "User Roles"
-msgstr "Vartotojo vaidmenys"
-
-#: classes/es-register.php:168 classes/es-register.php:169 
+#: classes/es-register.php:158 classes/es-register.php:159 
 #: sentmail/sentmail-show.php:96
 msgid "Reports"
 msgstr "Ataskaitos"
 
-#: classes/es-register.php:171
+#: classes/es-register.php:161
 msgid "Help & Info"
 msgstr "Pagalba ir informacija"
 
-#: classes/es-register.php:172
+#: classes/es-register.php:162
 msgid "<span style=\"color:#f18500;font-weight:bolder;\">Help & Info"
 msgstr ""
 "<span style=\"color:#f18500;font-weight:bolder;\">Pagalba ir informacija"
 
-#: classes/es-register.php:183
+#: classes/es-register.php:173
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please enter subscriber email address."
 msgstr "Prašome įvesti prenumeratoriaus el. pašto adresą."
 
-#: classes/es-register.php:184
+#: classes/es-register.php:174
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select subscriber email status."
 msgstr "Prašome pasirinkti prenumeratoriaus el. pašto statusą."
 
-#: classes/es-register.php:185
+#: classes/es-register.php:175
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select or create group for this subscriber."
 msgstr "Prašome pasirinkti arba sukurti grupę šiam prenumeratoriui."
 
-#: classes/es-register.php:186
+#: classes/es-register.php:176
 msgctxt "view-subscriber-enhanced-select"
 msgid "Do you want to delete this record?"
 msgstr "Ar norite ištrinti šį įrašą?"
 
-#: classes/es-register.php:187
+#: classes/es-register.php:177
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select the bulk action."
 msgstr "Prašome pasirinkti masinį veiksmą."
 
-#: classes/es-register.php:188
+#: classes/es-register.php:178
 msgctxt "view-subscriber-enhanced-select"
 msgid "Are you sure you want to delete selected records?"
 msgstr "Ar tikrai norite trinti pasirinktus įrašus?"
 
-#: classes/es-register.php:189
+#: classes/es-register.php:179
 msgctxt "view-subscriber-enhanced-select"
 msgid ""
 "Do you want to resend confirmation email? \\nAlso please note, this will "
@@ -421,32 +395,27 @@ msgstr ""
 "kad bus prenumeratoriaus dabartinis statusas bus pakeistas į "
 "\"Nepatvirtinta\"."
 
-#: classes/es-register.php:190
+#: classes/es-register.php:180
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select new subscriber group."
 msgstr "Prašome pasirinkti naują prenumeratorių grupę."
 
-#: classes/es-register.php:191
+#: classes/es-register.php:181
 msgctxt "view-subscriber-enhanced-select"
 msgid "Please select new status for subscribers"
 msgstr "Prašome pasirinkti naują prenumeratorių statusą"
 
-#: classes/es-register.php:192
+#: classes/es-register.php:182
 msgctxt "view-subscriber-enhanced-select"
 msgid "Do you want to update subscribers group?"
 msgstr "Ar norite atnaujinti prenumeratorių grupę?"
 
-#: classes/es-register.php:193
+#: classes/es-register.php:183
 msgctxt "view-subscriber-enhanced-select"
 msgid "Do you want to update subscribers status?"
 msgstr "Ar norite atnaujinti prenumeratorių statusą?"
 
-#: classes/es-register.php:194
-msgctxt "view-subscriber-enhanced-select"
-msgid "Do you want to export the emails?"
-msgstr "Ar norite eksportuoti el. pašto adresus?"
-
-#: classes/es-register.php:195
+#: classes/es-register.php:184
 msgctxt "view-subscriber-enhanced-select"
 msgid ""
 "Please select only csv file. Please check official website for csv structure."
@@ -455,27 +424,17 @@ msgstr ""
 "Prašome pasirinkti tik CSV failą. CSV struktūrą pasitikrinkite oficialioje "
 "svetainėje."
 
-#: classes/es-register.php:203
-msgctxt "compose-enhanced-select"
-msgid "Please enter name for configuration."
-msgstr "Prašome įvesti konfiguracijos pavadinimą."
-
-#: classes/es-register.php:204
-msgctxt "compose-enhanced-select"
-msgid "Please select template for this configuration."
-msgstr "Prašome pasirinkti šios konfiguracijos šabloną."
-
-#: classes/es-register.php:205
+#: classes/es-register.php:193
 msgctxt "compose-enhanced-select"
 msgid "Do you want to delete this record?"
 msgstr "Ar norite ištrinti šį įrašą?"
 
-#: classes/es-register.php:213
+#: classes/es-register.php:201
 msgctxt "notification-enhanced-select"
 msgid "Please select subscribers group."
 msgstr "Prašome pasirinkti prenumeratorių grupę."
 
-#: classes/es-register.php:214
+#: classes/es-register.php:202
 msgctxt "notification-enhanced-select"
 msgid ""
 "Please select notification mail subject. Use compose menu to create new."
@@ -483,27 +442,27 @@ msgstr ""
 "Prašome pasirinkti pranešimo laiško temą. Norėdami sukurti naują, naudokite "
 "meniu \"Sukurti\"."
 
-#: classes/es-register.php:215
+#: classes/es-register.php:203
 msgctxt "notification-enhanced-select"
 msgid "Please select notification status."
 msgstr "Prašome pasirinkti pranešimo statusą."
 
-#: classes/es-register.php:216
+#: classes/es-register.php:204
 msgctxt "notification-enhanced-select"
 msgid "Do you want to delete this record?"
 msgstr "Ar norite ištrinti šį įrašą?"
 
-#: classes/es-register.php:224
+#: classes/es-register.php:212
 msgctxt "sendmail-enhanced-select"
 msgid "Please select your mail subject."
 msgstr "Prašome pasirinkti laiško temą."
 
-#: classes/es-register.php:225
+#: classes/es-register.php:213
 msgctxt "sendmail-enhanced-select"
 msgid "Please select your mail type."
 msgstr "Prašome pasirinkti laiško tipą."
 
-#: classes/es-register.php:226
+#: classes/es-register.php:214
 msgctxt "sendmail-enhanced-select"
 msgid ""
 "Have you double checked your selected group? If so, let's go ahead and send "
@@ -512,64 +471,114 @@ msgstr ""
 "Ar du kartus patikrinote pasirinktą grupę? Jei taip, tęskite toliau ir "
 "siųskite tai."
 
-#: classes/es-register.php:234
+#: classes/es-register.php:222
 msgctxt "sentmail-enhanced-select"
 msgid "Do you want to delete this record?"
 msgstr "Ar norite ištrinti šį įrašą?"
 
-#: classes/es-register.php:235
+#: classes/es-register.php:223
 msgctxt "sentmail-enhanced-select"
 msgid "Do you want to delete all records except latest 10?"
 msgstr "Ar norite ištrinti visus, išskyrus 10 naujausių, įrašus?"
 
-#: classes/es-register.php:243
+#: classes/es-register.php:231
 msgctxt "cron-enhanced-select"
 msgid "Please select enter number of mails you want to send per hour/trigger."
 msgstr ""
 "Prašome pasirinkti laiškų kiekį, kurį norite siųsti per valandą/veiksmą."
 
-#: classes/es-register.php:244
+#: classes/es-register.php:232
 msgctxt "cron-enhanced-select"
 msgid "Please enter the mail count, only number."
 msgstr "Prašome įvesti laiškų kiekį (tik skaičius)."
 
-#: classes/es-register.php:259
+#: classes/es-register.php:245
+msgctxt "widget-enhanced-select"
+msgid "Please enter email address"
+msgstr "Prašome įvesti el. pašto adresą"
+
+#: classes/es-register.php:246
+msgctxt "widget-enhanced-select"
+msgid "Please provide a valid email address"
+msgstr "Prašome nurodyti teisingą el. pašto adresą"
+
+#: classes/es-register.php:247
 msgctxt "widget-enhanced-select"
 msgid "loading..."
 msgstr "kraunasi..."
 
-#: classes/es-register.php:260
+#: classes/es-register.php:248
 msgctxt "widget-enhanced-select"
 msgid "Cannot create XMLHTTP instance"
 msgstr "Nepavyko sukurti XMLHTTP instancijos"
+
+#: classes/es-register.php:249
+msgctxt "widget-enhanced-select"
+msgid "Successfully Subscribed."
+msgstr "Užsiprenumeravote sėkmingai."
+
+#: classes/es-register.php:250
+msgctxt "widget-enhanced-select"
+msgid ""
+"Your subscription was successful! Within a few minutes, kindly check the "
+"mail in your mailbox and confirm your subscription. If you can't see the "
+"mail in your mailbox, please check your spam folder."
+msgstr ""
+"Jūsų prenumerata pavyko! Per keletą minučių patikrinkite patvirtinimo laišką "
+"savo pašto dėžutė ir patvirtinkite savo prenumeratą. Jei negalite rasti savo "
+"pašto dėžutėje laiško, patikrinkite savo šlamšto aplanką."
+
+#: classes/es-register.php:251
+msgctxt "widget-enhanced-select"
+msgid "Email Address already exists!"
+msgstr "El. pašto adresas jau egzistuoja!"
+
+#: classes/es-register.php:252
+msgctxt "widget-enhanced-select"
+msgid "Oops.. Unexpected error occurred."
+msgstr "Oi.. įvyko netikėta klaida."
+
+#: classes/es-register.php:253
+msgctxt "widget-enhanced-select"
+msgid "Invalid email address"
+msgstr "Neteisingas el. pašto adresas"
+
+#: classes/es-register.php:254
+msgctxt "widget-enhanced-select"
+msgid "Please try after some time"
+msgstr "Bandykite vėliau"
+
+#: classes/es-register.php:255
+msgctxt "widget-enhanced-select"
+msgid "There was a problem with the request"
+msgstr "Iškilo problema dėl užklausos"
 
 #: classes/es-register.php:262
-msgctxt "widget-enhanced-select"
-msgid ""
-"Your subscription was successful! Within a few minutes, kindly check the "
-"mail in your mailbox and confirm your subscription. If you can't see the "
-"mail in your mailbox, please check your spam folder."
-msgstr ""
-"Jūsų prenumerata pavyko! Per keletą minučių patikrinkite patvirtinimo laišką "
-"savo pašto dėžutė ir patvirtinkite savo prenumeratą. Jei negalite rasti savo "
-"pašto dėžutėje laiško, patikrinkite savo šlamšto aplanką."
+msgctxt "widget-page-enhanced-select"
+msgid "Please enter email address"
+msgstr "Prašome įvesti el. pašto adresą"
+
+#: classes/es-register.php:263
+msgctxt "widget-page-enhanced-select"
+msgid "Please provide a valid email address"
+msgstr "Prašome nurodyti teisingą el. pašto adresą"
 
 #: classes/es-register.php:264
-msgctxt "widget-enhanced-select"
-msgid "Oops.. Unexpected error occurred."
-msgstr "Oi.. įvyko netikėta klaida."
-
-#: classes/es-register.php:276
 msgctxt "widget-page-enhanced-select"
 msgid "loading..."
 msgstr "kraunasi..."
 
-#: classes/es-register.php:277
+#: classes/es-register.php:265
 msgctxt "widget-page-enhanced-select"
 msgid "Cannot create XMLHTTP instance"
 msgstr "Nepavyko sukurti XMLHTTP instancijos"
 
-#: classes/es-register.php:279
+#: classes/es-register.php:266
+msgctxt "widget-page-enhanced-select"
+msgid "Successfully Subscribed."
+msgstr "Užsiprenumeravote sėkmingai."
+
+#: classes/es-register.php:267
 msgctxt "widget-page-enhanced-select"
 msgid ""
 "Your subscription was successful! Within a few minutes, kindly check the "
@@ -580,46 +589,54 @@ msgstr ""
 "savo pašto dėžutė ir patvirtinkite savo prenumeratą. Jei negalite rasti savo "
 "pašto dėžutėje laiško, patikrinkite savo šlamšto aplanką."
 
-#: classes/es-register.php:281
+#: classes/es-register.php:268
+msgctxt "widget-page-enhanced-select"
+msgid "Email Address already exists!"
+msgstr "El. pašto adresas jau egzistuoja!"
+
+#: classes/es-register.php:269
 msgctxt "widget-page-enhanced-select"
 msgid "Oops.. Unexpected error occurred."
 msgstr "Oi.. įvyko netikėta klaida."
 
-#: classes/es-register.php:461
-msgid ""
-"Email Subscribers recommends free plugin <b>Rainmaker</b> to collect leads "
-"instantly"
-msgstr ""
-"Email Subscribers rekomenduoja nemokamą įskiepį <b>Rainmaker</b> iš karto "
-"rinkti potencialius klientus."
+#: classes/es-register.php:270
+msgctxt "widget-page-enhanced-select"
+msgid "Invalid email address"
+msgstr "Neteisingas el. pašto adresas"
 
-#: classes/es-register.php:462
-msgid "Yes, I want this"
-msgstr "Taip, aš to noriu"
+#: classes/es-register.php:271
+msgctxt "widget-page-enhanced-select"
+msgid "Please try after some time"
+msgstr "Bandykite vėliau"
 
-#: classes/es-register.php:462
-msgid "No, I don't want it"
-msgstr "Ne, aš to nenoriu"
+#: classes/es-register.php:272
+msgctxt "widget-page-enhanced-select"
+msgid "There was a problem with the request"
+msgstr "Iškilo problema dėl užklausos"
 
-#: classes/es-register.php:600
+#: classes/es-register.php:1009
 msgid "Widget Title"
 msgstr "Valdiklio pavadinimas"
 
-#: classes/es-register.php:608
+#: classes/es-register.php:1013
+msgid "Short description about subscription form"
+msgstr "Trumpas prenumeratos formos aprašymas"
+
+#: classes/es-register.php:1017
 msgid "Display Name Field"
 msgstr "Rodyti vardo lauką"
 
-#: classes/es-register.php:610 settings/settings-edit.php:290 
-#: settings/settings-edit.php:363 subscribers/view-subscriber-sync.php:107
+#: classes/es-register.php:1019 settings/settings-edit.php:140 
+#: settings/settings-edit.php:213 subscribers/view-subscriber-sync.php:107
 msgid "YES"
 msgstr "Taip"
 
-#: classes/es-register.php:611 settings/settings-edit.php:291 
-#: settings/settings-edit.php:364 subscribers/view-subscriber-sync.php:106
+#: classes/es-register.php:1020 settings/settings-edit.php:141 
+#: settings/settings-edit.php:214 subscribers/view-subscriber-sync.php:106
 msgid "NO"
 msgstr "Ne"
 
-#: classes/es-register.php:615
+#: classes/es-register.php:1024
 msgid "Subscriber Group"
 msgstr "Prenumeratoriaus grupė"
 
@@ -637,14 +654,14 @@ msgstr "Pridėti naują el. paštą"
 
 #: compose/compose-add.php:75 compose/compose-edit.php:86 
 #: compose/compose-preview.php:28 compose/compose-show.php:66 
-#: cron/cron-add.php:80 notification/notification-add.php:113 
+#: notification/notification-add.php:113 
 #: notification/notification-edit.php:124 
-#: notification/notification-show.php:54 roles/roles-add.php:111 
-#: sendmail/sendmail.php:94 sentmail/deliverreport-show.php:61 
-#: sentmail/sentmail-preview.php:28 sentmail/sentmail-show.php:97 
-#: settings/settings-edit.php:198 subscribers/view-subscriber-add.php:114 
+#: notification/notification-show.php:54 sendmail/sendmail.php:94 
+#: sentmail/deliverreport-show.php:61 sentmail/sentmail-preview.php:28 
+#: sentmail/sentmail-show.php:97 settings/settings-edit.php:42 
+#: subscribers/view-subscriber-add.php:114 
 #: subscribers/view-subscriber-edit.php:113 
-#: subscribers/view-subscriber-export.php:30 
+#: subscribers/view-subscriber-export.php:38 
 #: subscribers/view-subscriber-import.php:146 
 #: subscribers/view-subscriber-show.php:246 
 #: subscribers/view-subscriber-sync.php:92
@@ -693,8 +710,8 @@ msgstr "Galimi raktažodžiai"
 #: compose/compose-add.php:97 compose/compose-edit.php:108 
 #: sentmail/deliverreport-show.php:73 sentmail/deliverreport-show.php:84 
 #: sentmail/sentmail-show.php:113 sentmail/sentmail-show.php:126 
-#: subscribers/view-subscriber-show.php:355 
-#: subscribers/view-subscriber-show.php:369
+#: subscribers/view-subscriber-show.php:362 
+#: subscribers/view-subscriber-show.php:375
 msgid "Status"
 msgstr "Statusas"
 
@@ -707,8 +724,8 @@ msgid "Please select your mail status"
 msgstr "Prašome pasirinkti laiško statusą."
 
 #: compose/compose-add.php:105 compose/compose-edit.php:117 
-#: cron/cron-add.php:120 notification/notification-add.php:253 
-#: notification/notification-edit.php:290 roles/roles-add.php:207 
+#: notification/notification-add.php:253 
+#: notification/notification-edit.php:290 
 #: subscribers/view-subscriber-edit.php:191
 msgid "Save"
 msgstr "Saugoti"
@@ -716,8 +733,7 @@ msgstr "Saugoti"
 #: compose/compose-edit.php:20 compose/compose-preview.php:18 
 #: compose/compose-show.php:33 notification/notification-edit.php:20 
 #: notification/notification-show.php:21 sentmail/sentmail-preview.php:18 
-#: sentmail/sentmail-show.php:22 settings/settings-edit.php:20 
-#: subscribers/view-subscriber-edit.php:22
+#: sentmail/sentmail-show.php:22 subscribers/view-subscriber-edit.php:22
 msgid "Oops, selected details does not exists."
 msgstr "Oi, pažymėti duomenys neegzistuoja."
 
@@ -740,7 +756,7 @@ msgstr "Peržiūrėti laišką"
 
 #: compose/compose-preview.php:40 compose/compose-show.php:101 
 #: notification/notification-show.php:100 
-#: subscribers/view-subscriber-show.php:399
+#: subscribers/view-subscriber-show.php:404
 msgid "Edit"
 msgstr "Redaguoti"
 
@@ -768,8 +784,8 @@ msgid "Actions"
 msgstr "Veiksmai"
 
 #: compose/compose-show.php:102 notification/notification-show.php:103 
-#: subscribers/view-subscriber-show.php:278 
-#: subscribers/view-subscriber-show.php:404
+#: subscribers/view-subscriber-show.php:287 
+#: subscribers/view-subscriber-show.php:409
 msgid "Delete"
 msgstr "Trinti"
 
@@ -780,92 +796,11 @@ msgstr "Peržiūra"
 
 #: compose/compose-show.php:111 notification/notification-show.php:143 
 #: sentmail/deliverreport-show.php:127 sentmail/sentmail-show.php:183 
-#: subscribers/view-subscriber-show.php:427
+#: subscribers/view-subscriber-show.php:432
 msgid "No records available."
 msgstr "Nėra įrašų."
 
-#: cron/cron-add.php:24
-msgid "Please enter valid mail count."
-msgstr "Prašome įvesti teisingą laiškų kiekį."
-
-#: cron/cron-add.php:34
-msgid "Successfully updated."
-msgstr "Sėkmingai atnaujinta."
-
-#: cron/cron-add.php:87
-msgid "Cron job URL"
-msgstr "Periodinių užduočių (cron) adresas"
-
-#: cron/cron-add.php:88
-msgid ""
-"This is your Cron Job URL. It is a readonly field and you are advised not to "
-"modify it."
-msgstr ""
-"Tai jūsų periodinės užduoties (cron) adresas. Laukas tik skaitymui ir "
-"patartina jo nekeisti."
-
-#: cron/cron-add.php:103
-msgid "(Your web host has limits. We suggest 50 emails per hour to be safe)"
-msgstr ""
-"(Jūsų serveris turi limitą. Saugumo dėlei, mes siūlome 50 laiškų per valandą "
-"limitą)"
-
-#: cron/cron-add.php:108
-msgid "Admin Report"
-msgstr "Administratoriaus ataskaita"
-
-#: cron/cron-add.php:109
-msgid ""
-"Email to admin whenever cron URL is triggered from your server. (Keywords: "
-"###DATE###, ###SUBJECT###, ###COUNT###)"
-msgstr ""
-"Siųsti laišką administratoriui, kai periodinės užduoties (cron) adresas yra "
-"aktyvuojamas serveryje. (Raktažodžiai: ###DATE###, ###SUBJECT###, "
-"###COUNT###)"
-
-#: cron/cron-add.php:126
-msgid "What is Cron (auto emails) and how to setup Cron Job?"
-msgstr ""
-"Kas yra periodinės užduotys (cron)(automatiniai laiškai) ir kaip jas "
-"nustatyti?"
-
-#: cron/cron-add.php:127
-msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
-"schedule-cron-emails/\">What is Cron?</a>"
-msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
-"schedule-cron-emails/\">Kas yra periodinės užduotys (cron)?</a>"
-
-#: cron/cron-add.php:128
-msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
-"schedule-cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
-msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
-"schedule-cron-emails-in-parallels-plesk/\">Periodinių užduočių (cron job) "
-"nustatymas Plesk</a>"
-
-#: cron/cron-add.php:129
-msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
-"schedule-cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
-msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
-"schedule-cron-emails-in-cpanel/\">Periodinių užduočių (cron job) nustatymas "
-"cPanel</a>"
-
-#: cron/cron-add.php:130
-msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-"
-"do-if-hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?"
-"</a>"
-msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-"
-"do-if-hosting-doesnt-support-cron-jobs/\">Serveris nepalaiko periodinių "
-"užduočių (cron job)?</a>"
-
-#: export/export-email-address.php:33 export/export-email-address.php:37
+#: export/export-email-address.php:45 export/export-email-address.php:49
 msgid "Unexpected url submit has been detected"
 msgstr "Buvo aptiktas nenumatytas nuorodos pateikimas"
 
@@ -884,15 +819,6 @@ msgstr ""
 msgid "For more help and tips..."
 msgstr "Norėdami gauti daugiau pagalbos ir patarimų..."
 
-#: help/help.php:67
-#, c-format
-msgid "Like Email Subscribers? Please consider %s."
-msgstr "Patinka Email Subscribers? Apsvarstykite %s."
-
-#: help/help.php:67
-msgid "contributing to us"
-msgstr "prisidedant prie mūsų"
-
 #: help/help.php:99
 msgid "Frequently Asked Questions"
 msgstr "Dažnai užduodami klausimai"
@@ -901,7 +827,7 @@ msgstr "Dažnai užduodami klausimai"
 #: help/help.php:136 help/help.php:139 help/help.php:142 help/help.php:145 
 #: help/help.php:148 help/help.php:151 help/help.php:154 help/help.php:157 
 #: help/help.php:160 help/help.php:163 help/help.php:166 help/help.php:169 
-#: help/help.php:172 help/help.php:175 help/help.php:178
+#: help/help.php:172 help/help.php:175 help/help.php:178 help/help.php:180
 #, c-format
 msgid "%s"
 msgstr "%s"
@@ -934,10 +860,6 @@ msgstr ""
 #: help/help.php:136
 msgid "How to add Unsubscribe link in emails?"
 msgstr "Kaip pridėti prenumeratos atsisakymo nuorodą laiškuose?"
-
-#: help/help.php:139
-msgid "What are Static Templates and Dynamic Templates?"
-msgstr "Kas yra statiniai ir dinaminiai šablonai?"
 
 #: help/help.php:142
 msgid "How to Compose and Send Newsletter Emails?"
@@ -994,12 +916,12 @@ msgstr ""
 msgid "What to do if Hosting doesn’t support Cron Jobs?"
 msgstr "Ką daryti jei serveris nepalaiko periodinių užduočių (cron job)?"
 
-#: help/help.php:178
+#: help/help.php:180
 msgid "Commonly Asked Questions"
 msgstr "Dažniausiai užduodami klausimai"
 
-#: job/es-optin.php:58 job/es-optin.php:68 job/es-unsubscribe.php:55 
-#: job/es-unsubscribe.php:62
+#: job/es-optin.php:58 job/es-optin.php:68 job/es-unsubscribe.php:54 
+#: job/es-unsubscribe.php:61
 msgid ""
 "Oops.. We are getting some technical error. Please try again or contact "
 "admin."
@@ -1124,7 +1046,7 @@ msgid "Edit Notification"
 msgstr "Redaguoti pranešimą"
 
 #: notification/notification-edit.php:131 
-#: subscribers/view-subscriber-show.php:280
+#: subscribers/view-subscriber-show.php:289
 msgid "Update Subscribers Group"
 msgstr "Atnaujinti prenumeratorių grupę"
 
@@ -1147,63 +1069,6 @@ msgstr "Įrašo kategorijos / Pasirinktiniai įrašo tipai"
 #: notification/notification-show.php:71 notification/notification-show.php:79
 msgid "Notification Status"
 msgstr "Pranešimo statusas"
-
-#: roles/roles-add.php:53
-msgid "Role Updated. "
-msgstr "Vaidmuo atnaujintas."
-
-#: roles/roles-add.php:114
-msgid ""
-"Select user roles who can access following menus. Only Admin can change this."
-msgstr ""
-"Pasirinkite vartotojo vaidmenis, kurie gali pasiekti šiuos meniu. Tik "
-"administratorius gali tai pakeisti."
-
-#: roles/roles-add.php:121
-msgid "Subscribers Menu"
-msgstr "Prenumeratorių meniu"
-
-#: roles/roles-add.php:125 roles/roles-add.php:137 roles/roles-add.php:149 
-#: roles/roles-add.php:161 roles/roles-add.php:173 roles/roles-add.php:185 
-#: roles/roles-add.php:197
-msgid "Administrator Only"
-msgstr "Tik administratoriui"
-
-#: roles/roles-add.php:126 roles/roles-add.php:138 roles/roles-add.php:150 
-#: roles/roles-add.php:162 roles/roles-add.php:174 roles/roles-add.php:186 
-#: roles/roles-add.php:198
-msgid "Administrator/Editor"
-msgstr "Administratorius/redaktorius"
-
-#: roles/roles-add.php:127 roles/roles-add.php:139 roles/roles-add.php:151 
-#: roles/roles-add.php:163 roles/roles-add.php:175 roles/roles-add.php:187 
-#: roles/roles-add.php:199
-msgid "Administrator/Editor/Author/Contributor"
-msgstr "Administratorius/redaktorius/autorius/pagalbininkas"
-
-#: roles/roles-add.php:133
-msgid "Compose Menu"
-msgstr "Kurti meniu"
-
-#: roles/roles-add.php:145
-msgid "Post Notifications Menu"
-msgstr "Pranešimų apie įrašus meniu"
-
-#: roles/roles-add.php:157
-msgid "Newsletters + Cron Settings Menu"
-msgstr "Naujienlaiškiai ir periodinių užduočių (cron) nustatymų meniu"
-
-#: roles/roles-add.php:169
-msgid "Email Settings Menu"
-msgstr "El. pašto nustatymų meniu"
-
-#: roles/roles-add.php:181
-msgid "Reports Menu"
-msgstr "Ataskaitų meniu"
-
-#: roles/roles-add.php:193
-msgid "Help & Info Menu"
-msgstr "Pagalbos ir informacijos meniu"
 
 #: sendmail/sendmail.php:40
 msgid "Please select your mail subject."
@@ -1233,9 +1098,21 @@ msgstr "Oi.. Iškilo šiek tiek klaidų. Laiškas nesiunčiamas."
 msgid "Use this to send newsletter emails to your subscribers."
 msgstr "Naudokite naujienlaiškių savo prenumeratoriams siuntimui."
 
+#: sendmail/sendmail.php:105
+msgid "Select Email Subject from available list"
+msgstr "Pasirinkite laiško temą iš sąrašo"
+
+#: sendmail/sendmail.php:132
+msgid "Select Email Type"
+msgstr "Pasirinkite laiško tipą"
+
 #: sendmail/sendmail.php:139
 msgid "Send email via cron job"
 msgstr "Siųsti laišką naudojant periodines užduotis (cron job)"
+
+#: sendmail/sendmail.php:146
+msgid "Select Subscribers group to Send Email"
+msgstr "Pasirinkite prenumeratorių grupę, kuriai siųsti laišką"
 
 #: sendmail/sendmail.php:178
 msgid "Recipients : 0 "
@@ -1282,10 +1159,8 @@ msgid "Delivery Report"
 msgstr "Pristatymo ataskaita"
 
 #: sentmail/deliverreport-show.php:71 sentmail/deliverreport-show.php:82 
-#: subscribers/view-subscriber-export.php:37 
 #: subscribers/view-subscriber-export.php:45 
-#: subscribers/view-subscriber-show.php:352 
-#: subscribers/view-subscriber-show.php:366
+#: subscribers/view-subscriber-export.php:53
 msgid "Sno"
 msgstr "Nr."
 
@@ -1346,10 +1221,10 @@ msgid "Total"
 msgstr "Viso"
 
 #: sentmail/sentmail-show.php:118 sentmail/sentmail-show.php:131 
-#: subscribers/view-subscriber-export.php:40 
 #: subscribers/view-subscriber-export.php:48 
-#: subscribers/view-subscriber-show.php:358 
-#: subscribers/view-subscriber-show.php:372
+#: subscribers/view-subscriber-export.php:56 
+#: subscribers/view-subscriber-show.php:365 
+#: subscribers/view-subscriber-show.php:378
 msgid "Action"
 msgstr "Veiksmas"
 
@@ -1377,27 +1252,19 @@ msgstr "Sinchronizuoti įskiepio lenteles"
 msgid "Click to sync tables"
 msgstr "Spauskite jei norite sinchronizuoti lenteles"
 
-#: settings/settings-edit.php:117
-msgid "Please enter sender of notifications from name."
-msgstr "Prašome įvesti pranešimų siuntėjo vardą."
+#: settings/settings-edit.php:25
+msgid "User Roles"
+msgstr "Vartotojo vaidmenys"
 
-#: settings/settings-edit.php:122
-msgid "Please enter sender of notifications from email."
-msgstr "Prašome įvesti pranešimų siuntėjo el. paštą."
+#: settings/settings-edit.php:64
+msgid "Save Settings"
+msgstr "Išsaugoti nustatymus"
 
-#: settings/settings-edit.php:155
-msgid "Settings Saved."
-msgstr "Nustatymai išsaugoti."
-
-#: settings/settings-edit.php:158
-msgid "Oops, unable to update."
-msgstr "Oi, negalima atnaujinti."
-
-#: settings/settings-edit.php:205
+#: settings/settings-edit.php:76
 msgid "Sender of Notifications"
 msgstr "Pranešimų siuntėjas"
 
-#: settings/settings-edit.php:206
+#: settings/settings-edit.php:77
 msgid ""
 "Choose a FROM name and FROM email address for all the emails to be sent from "
 "this plugin."
@@ -1405,11 +1272,11 @@ msgstr ""
 "Pasirinkite siuntėjo vardą ir elektroninio pašto adresą visiems šio įskiepio "
 "siunčiamiems laiškams."
 
-#: settings/settings-edit.php:216
+#: settings/settings-edit.php:87
 msgid "Mail Type"
 msgstr "Laiško tipas"
 
-#: settings/settings-edit.php:217
+#: settings/settings-edit.php:88
 msgid ""
 "Option 1 & 2 is to send mails with default Wordpress method wp_mail(). "
 "Option 3 & 4 is to send mails with PHP method mail()."
@@ -1417,23 +1284,27 @@ msgstr ""
 "1 ir 2 variantai naudoja standartinį Wordpress metodą wp_mail(). 3 ir 4 "
 "variantai naudoja PHP metodą mail()."
 
-#: settings/settings-edit.php:221
+#: settings/settings-edit.php:92
 msgid "1. WP HTML MAIL"
 msgstr "1. WP HTML laiškas"
 
-#: settings/settings-edit.php:222
+#: settings/settings-edit.php:93
 msgid "2. WP PLAINTEXT MAIL"
 msgstr "2. WP paprasto teksto laiškas"
 
-#: settings/settings-edit.php:223
+#: settings/settings-edit.php:94
 msgid "3. PHP HTML MAIL"
 msgstr "3. PHP HTML laiškas"
 
-#: settings/settings-edit.php:224
+#: settings/settings-edit.php:95
 msgid "4. PHP PLAINTEXT MAIL"
 msgstr "4. PHP paprasto teksto laiškas"
 
-#: settings/settings-edit.php:232
+#: settings/settings-edit.php:102
+msgid "Opt-In Option"
+msgstr "Prenumeratos patvirtinimas"
+
+#: settings/settings-edit.php:103
 msgid ""
 "Double Opt In means subscribers need to confirm their email address by an "
 "activation link sent them on a activation email message.<br />Single Opt In "
@@ -1444,23 +1315,23 @@ msgstr ""
 "patvirtinimas reiškia, kad prenumeratoriai neturi patvirtinti savo el. pašto "
 "adreso."
 
-#: settings/settings-edit.php:236
+#: settings/settings-edit.php:107
 msgid "Double Opt In"
 msgstr "Dvigubas patvirtinimas"
 
-#: settings/settings-edit.php:237 subscribers/view-subscriber-add.php:151 
+#: settings/settings-edit.php:108 subscribers/view-subscriber-add.php:151 
 #: subscribers/view-subscriber-edit.php:150 
 #: subscribers/view-subscriber-import.php:178 
-#: subscribers/view-subscriber-show.php:303 
-#: subscribers/view-subscriber-show.php:330
+#: subscribers/view-subscriber-show.php:312 
+#: subscribers/view-subscriber-show.php:339
 msgid "Single Opt In"
 msgstr "Viengubas patvirtinimas"
 
-#: settings/settings-edit.php:243
+#: settings/settings-edit.php:114
 msgid "Image Size"
 msgstr "Paveikslėlio dydis"
 
-#: settings/settings-edit.php:244
+#: settings/settings-edit.php:115
 msgid ""
 "Select image size for ###POSTIMAGE### to be shown in the Post Notification "
 "Emails."
@@ -1468,97 +1339,23 @@ msgstr ""
 "Pasirinkite vaizdo dydį ###POSTIMAGE###, kuris bus rodomas pranešimų apie "
 "įrašus laiškuose."
 
-#: settings/settings-edit.php:248
+#: settings/settings-edit.php:119
 msgid "Full Size"
 msgstr "Visas dydis"
 
-#: settings/settings-edit.php:249
+#: settings/settings-edit.php:120
 msgid "Medium Size"
 msgstr "Vidutinis dydis"
 
-#: settings/settings-edit.php:250
+#: settings/settings-edit.php:121
 msgid "Thumbnail"
 msgstr "Miniatiūra"
 
-#: settings/settings-edit.php:270
-msgid "Double Opt In Confirmation Link"
-msgstr "Dvigubo patvirtinimo nuoroda"
-
-#: settings/settings-edit.php:271
-msgid "It is a readonly field and you are advised not to modify it."
-msgstr "Laukas tik skaitymui ir patartina jo nekeisti."
-
-#: settings/settings-edit.php:278
-msgid ""
-"This text will be displayed once user clicks on email confirmation link from "
-"the Double Opt In (confirmation) Email."
-msgstr ""
-"Šis tekstas bus rodomas, kai vartotojas paspaus ant dvigubo patvirtinimo "
-"laiške esančios nuorodos."
-
-#: settings/settings-edit.php:285
-msgid "Subscriber Welcome Email"
-msgstr "Prenumeratoriaus pasveikinimo laiškas"
-
-#: settings/settings-edit.php:286
-msgid ""
-"To send welcome email to subscriber after successful signup. This option "
-"must be set to YES."
-msgstr ""
-"Norėdami išsiųsti pasveikinimo laišką prenumeratoriui po sėkmingos "
-"registracijos, turite nustatyti TAIP."
-
-#: settings/settings-edit.php:297
-msgid "Subscriber Welcome Email Subject"
-msgstr "Prenumeratoriaus pasveikinimo laiško tema"
-
-#: settings/settings-edit.php:304
-msgid "Subscriber Welcome Email Content"
-msgstr "Prenumeratoriaus pasveikinimo laiško turinys"
-
-#: settings/settings-edit.php:313
-msgid "Unsubscribe Link"
-msgstr "Prenumeratos atsisakymo nuoroda"
-
-#: settings/settings-edit.php:320
-msgid "Unsubscribe Text in Email"
-msgstr "Prenumeratos atsisakymo tekstas laiške"
-
-#: settings/settings-edit.php:321
-msgid ""
-"Enter the text for the unsubscribe link. This text is added with unsubscribe "
-"link in the emails. (Keyword: ###LINK###)"
-msgstr ""
-"Įveskite prenumeratos atsisakymo nuorodos tekstą. Jis bus pridėtas kartu su "
-"prenumeratos atsisakymo nuoroda visuose laiškuose. (Raktažodis: ###LINK###)"
-
-#: settings/settings-edit.php:328
-msgid "This text will be displayed once user clicks on unsubscribe link."
-msgstr ""
-"Šis tekstas bus rodomas, kai vartotojas paspaus ant prenumeratos atsisakymo "
-"nuorodos."
-
-#: settings/settings-edit.php:336
-msgid ""
-"Default message to display if there is any issue while clicking on "
-"confirmation link from the Double Opt In (confirmation) Emails."
-msgstr ""
-"Numatytoji žinutė, kuri rodoma, jei kyla kokių nors problemų paspaudus ant "
-"patvirtinimo nuorodos dvigubo patvirtinimo laiške."
-
-#: settings/settings-edit.php:343
-msgid ""
-"Default message to display if there is any issue while clicking on "
-"unsubscribe link from the Emails."
-msgstr ""
-"Numatytoji žinutė, kuri rodoma, jei kyla problemų paspaudus ant laiškuose "
-"rodomos prenumeratos atsisakymo nuorodos."
-
-#: settings/settings-edit.php:350
+#: settings/settings-edit.php:127
 msgid "Admin Email Addresses"
 msgstr "Administratorių el. pašto adresai"
 
-#: settings/settings-edit.php:351
+#: settings/settings-edit.php:128
 msgid ""
 "Enter the admin email addresses that should receive notifications (separated "
 "by comma)."
@@ -1566,7 +1363,11 @@ msgstr ""
 "Įveskite Administratorių elektroninio pašto adresus, kuriais turėtų būti "
 "siunčiami pranešimai (atskiriant kableliu)."
 
-#: settings/settings-edit.php:358
+#: settings/settings-edit.php:134
+msgid "Notify admin when a new subscriber signs up"
+msgstr "Informuoti administratorių, kai naujas prenumeratorius užsiregistruoja"
+
+#: settings/settings-edit.php:135
 msgid ""
 "To send admin email notifications for the new subscriber. This option must "
 "be set to YES."
@@ -1574,17 +1375,334 @@ msgstr ""
 "Norėdami siųsti pranešimus administratoriams apie naujus prenumeratorius, "
 "turite nustatyti TAIP."
 
-#: settings/settings-edit.php:385
+#: settings/settings-edit.php:147
+msgid "Admin Email Subject when a new subscriber signs up"
+msgstr "Laiško administratoriui, kai prenumeratorius užsiregistruoja, tema"
+
+#: settings/settings-edit.php:148
+msgid ""
+"Enter the subject for the admin email which will be sent whenever a new "
+"email is added and confirmed."
+msgstr ""
+"Įrašykite laiško administratoriui, kuris siunčiamas kai naujas el. pašto "
+"adresas pridedamas ir patvirtinamas, temą."
+
+#: settings/settings-edit.php:154
+msgid "Admin Email Content when a new subscriber signs up"
+msgstr "Laiško administratoriui, kai prenumeratorius užsiregistruoja, turinys"
+
+#: settings/settings-edit.php:155
+msgid ""
+"Enter the email content for the admin email which will be sent whenever a "
+"new email is added and confirmed. (Keyword: ###NAME###, ###EMAIL###)"
+msgstr ""
+"Įrašykite laiško administratoriui, kuris siunčiamas kai naujas el. pašto "
+"adresas pridedamas ir patvirtinamas, turinį. (Raktažodis: ###NAME###, "
+"###EMAIL###)"
+
+#: settings/settings-edit.php:162
 msgid "Sent Report Subject"
 msgstr "Išsiųstų laiškų ataskaitos tema"
 
-#: settings/settings-edit.php:392
+#: settings/settings-edit.php:163
+msgid ""
+"Enter the subject for the sent email report. It will be emailed to Admin."
+msgstr ""
+"Įrašykite siųstų laiškų ataskaitos laiško temą. Jis bus siunčiamas "
+"administratoriui."
+
+#: settings/settings-edit.php:169
 msgid "Sent Report Content"
 msgstr "Išsiųstų laiškų ataskaitos turinys"
 
-#: settings/settings-edit.php:403
-msgid "Save Settings"
-msgstr "Išsaugoti nustatymus"
+#: settings/settings-edit.php:170
+msgid ""
+"Enter the content for the sent email report. It will be emailed to Admin. "
+"(Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
+msgstr ""
+"Įrašykite siųstų laiškų ataskaitos laiško turinį. Jis bus siunčiamas "
+"administratoriui. (Raktažodis: ###COUNT###, ###UNIQUE###, ###STARTTIME###, "
+"###ENDTIME###)"
+
+#: settings/settings-edit.php:179
+msgid "Double Opt In Email Subject (Confirmation Email)"
+msgstr "Dvigubo patvirtinimo laiško tema (Patvirtinimo laiškas)"
+
+#: settings/settings-edit.php:180
+msgid ""
+"Enter the subject for the confirmation email to be sent for Double Opt In "
+"whenever a user signs up."
+msgstr ""
+"Įrašykite dvigubo patvirtinimo laiško, kuris bus siunčiamas, kai vartotojas "
+"užsisakys prenumeratą, temą"
+
+#: settings/settings-edit.php:186
+msgid "Double Opt In Email Content (Confirmation Email)"
+msgstr "Dvigubo patvirtinimo laiško turinys (Patvirtinimo laiškas)"
+
+#: settings/settings-edit.php:187
+msgid ""
+"Enter the content for the confirmation email to be sent for Double Opt In "
+"whenever a user signs up. (Keyword: ###NAME###, ###LINK###)"
+msgstr ""
+"Įveskite dvigubo patvirtinimo laiško, kuris bus siunčiamas, kai vartotojas "
+"užsisakys prenumeratą, turinį. (Raktažodis: ###NAME###, ###LINK###)"
+
+#: settings/settings-edit.php:193
+msgid "Double Opt In Confirmation Link"
+msgstr "Dvigubo patvirtinimo nuoroda"
+
+#: settings/settings-edit.php:194
+msgid "It is a readonly field and you are advised not to modify it."
+msgstr "Laukas tik skaitymui ir patartina jo nekeisti."
+
+#: settings/settings-edit.php:200
+msgid ""
+"Text to display after an email address is successfully subscribed from "
+"Double Opt In (confirmation) Email"
+msgstr ""
+"Rodomas tekstas po sėkmingos prenumeratos patvirtinimo iš dvigubo "
+"patvirtinimo laiško."
+
+#: settings/settings-edit.php:201
+msgid ""
+"This text will be displayed once user clicks on email confirmation link from "
+"the Double Opt In (confirmation) Email."
+msgstr ""
+"Šis tekstas bus rodomas, kai vartotojas paspaus ant dvigubo patvirtinimo "
+"laiške esančios nuorodos."
+
+#: settings/settings-edit.php:208
+msgid "Subscriber Welcome Email"
+msgstr "Prenumeratoriaus pasveikinimo laiškas"
+
+#: settings/settings-edit.php:209
+msgid ""
+"To send welcome email to subscriber after successful signup. This option "
+"must be set to YES."
+msgstr ""
+"Norėdami išsiųsti pasveikinimo laišką prenumeratoriui po sėkmingos "
+"registracijos, turite nustatyti TAIP."
+
+#: settings/settings-edit.php:220
+msgid "Subscriber Welcome Email Subject"
+msgstr "Prenumeratoriaus pasveikinimo laiško tema"
+
+#: settings/settings-edit.php:221
+msgid ""
+"Enter the subject for the subscriber welcome email. This will be sent "
+"whenever a user's email is either confirmed (if Double Opt In) / subscribed "
+"(if Single Opt In) successfully."
+msgstr ""
+"Įrašykite prenumeratoriaus pasveikinimo laiško temą. Jis bus siunčiamas, kai "
+"vartotojo el. pašto adresas patvirtinamas (Dvigubo patvirtinimo atveju) arba "
+"užsiregistruoja (Viengubo patvirtinimo atveju) sėkmingai."
+
+#: settings/settings-edit.php:227
+msgid "Subscriber Welcome Email Content"
+msgstr "Prenumeratoriaus pasveikinimo laiško turinys"
+
+#: settings/settings-edit.php:236
+msgid "Unsubscribe Link"
+msgstr "Prenumeratos atsisakymo nuoroda"
+
+#: settings/settings-edit.php:237
+msgid ""
+"The unsubscribe link gets added automatically to all emails that are sent "
+"from this plugin. It is a readonly field and you are advised not to modify "
+"it."
+msgstr ""
+"Prenumeratos atsisakymo nuoroda prideda automatiškai visuose el. pašto "
+"laiškuose, kurie siunčiami šio įskiepio. Šis laukas tik skaitymui ir "
+"nerekomenduojame jo keisti."
+
+#: settings/settings-edit.php:243
+msgid "Unsubscribe Text in Email"
+msgstr "Prenumeratos atsisakymo tekstas laiške"
+
+#: settings/settings-edit.php:244
+msgid ""
+"Enter the text for the unsubscribe link. This text is added with unsubscribe "
+"link in the emails. (Keyword: ###LINK###)"
+msgstr ""
+"Įveskite prenumeratos atsisakymo nuorodos tekstą. Jis bus pridėtas kartu su "
+"prenumeratos atsisakymo nuoroda visuose laiškuose. (Raktažodis: ###LINK###)"
+
+#: settings/settings-edit.php:250
+msgid "Text to display after an email address is unsubscribed"
+msgstr "Rodomas tekstas po el. pašto adreso prenumeratos atšaukimo."
+
+#: settings/settings-edit.php:251
+msgid "This text will be displayed once user clicks on unsubscribe link."
+msgstr ""
+"Šis tekstas bus rodomas, kai vartotojas paspaus ant prenumeratos atsisakymo "
+"nuorodos."
+
+#: settings/settings-edit.php:258
+msgid "Error in the Confirmation Link"
+msgstr "Patvirtinimo nuorodos klaida"
+
+#: settings/settings-edit.php:259
+msgid ""
+"Default message to display if there is any issue while clicking on "
+"confirmation link from the Double Opt In (confirmation) Emails."
+msgstr ""
+"Numatytoji žinutė, kuri rodoma, jei kyla kokių nors problemų paspaudus ant "
+"patvirtinimo nuorodos dvigubo patvirtinimo laiške."
+
+#: settings/settings-edit.php:265
+msgid "Error in the Unsubscribe Link"
+msgstr "Prenumeratos atsisakymo nuorodos klaida"
+
+#: settings/settings-edit.php:266
+msgid ""
+"Default message to display if there is any issue while clicking on "
+"unsubscribe link from the Emails."
+msgstr ""
+"Numatytoji žinutė, kuri rodoma, jei kyla problemų paspaudus ant laiškuose "
+"rodomos prenumeratos atsisakymo nuorodos."
+
+#: settings/settings-edit.php:276
+msgid ""
+"Select user roles who can access following menus. Only Admin can change this."
+msgstr ""
+"Pasirinkite vartotojo vaidmenis, kurie gali pasiekti šiuos meniu. Tik "
+"administratorius gali tai pakeisti."
+
+#: settings/settings-edit.php:282
+msgid "Subscribers Menu"
+msgstr "Prenumeratorių meniu"
+
+#: settings/settings-edit.php:286 settings/settings-edit.php:298 
+#: settings/settings-edit.php:310 settings/settings-edit.php:322 
+#: settings/settings-edit.php:334
+msgid "Administrator Only"
+msgstr "Tik administratoriui"
+
+#: settings/settings-edit.php:287 settings/settings-edit.php:299 
+#: settings/settings-edit.php:311 settings/settings-edit.php:323 
+#: settings/settings-edit.php:335
+msgid "Administrator/Editor"
+msgstr "Administratorius/redaktorius"
+
+#: settings/settings-edit.php:288 settings/settings-edit.php:300 
+#: settings/settings-edit.php:312 settings/settings-edit.php:324 
+#: settings/settings-edit.php:336
+msgid "Administrator/Editor/Author/Contributor"
+msgstr "Administratorius/redaktorius/autorius/pagalbininkas"
+
+#: settings/settings-edit.php:294
+msgid "Compose Menu"
+msgstr "Kurti meniu"
+
+#: settings/settings-edit.php:306
+msgid "Post Notifications Menu"
+msgstr "Pranešimų apie įrašus meniu"
+
+#: settings/settings-edit.php:330
+msgid "Reports Menu"
+msgstr "Ataskaitų meniu"
+
+#: settings/settings-edit.php:345
+msgid "Cron job URL"
+msgstr "Periodinių užduočių (cron) adresas"
+
+#: settings/settings-edit.php:346
+msgid ""
+"This is your Cron Job URL. It is a readonly field and you are advised not to "
+"modify it."
+msgstr ""
+"Tai jūsų periodinės užduoties (cron) adresas. Laukas tik skaitymui ir "
+"patartina jo nekeisti."
+
+#: settings/settings-edit.php:355
+msgid "Email Count"
+msgstr "Laiškų skaičius"
+
+#: settings/settings-edit.php:356
+msgid "Number of emails that you want to trigger per hour."
+msgstr "Laiškų, kuriuos norite išsiųsti per valandą, skaičius"
+
+#: settings/settings-edit.php:361
+msgid "(Your web host has limits. We suggest 50 emails per hour to be safe)"
+msgstr ""
+"(Jūsų serveris turi limitą. Saugumo dėlei, mes siūlome 50 laiškų per valandą "
+"limitą)"
+
+#: settings/settings-edit.php:366
+msgid "Admin Report"
+msgstr "Administratoriaus ataskaita"
+
+#: settings/settings-edit.php:367
+msgid ""
+"Email to admin whenever cron URL is triggered from your server. (Keywords: "
+"###DATE###, ###SUBJECT###, ###COUNT###)"
+msgstr ""
+"Siųsti laišką administratoriui, kai periodinės užduoties (cron) adresas yra "
+"aktyvuojamas serveryje. (Raktažodžiai: ###DATE###, ###SUBJECT###, "
+"###COUNT###)"
+
+#: settings/settings-edit.php:377
+msgid "What is Cron (auto emails) and how to setup Cron Job?"
+msgstr ""
+"Kas yra periodinės užduotys (cron)(automatiniai laiškai) ir kaip jas "
+"nustatyti?"
+
+#: settings/settings-edit.php:378
+msgid ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"schedule-cron-emails/\">What is Cron?</a>"
+msgstr ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"schedule-cron-emails/\">Kas yra periodinės užduotys (cron)?</a>"
+
+#: settings/settings-edit.php:379
+msgid ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"schedule-cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
+msgstr ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"schedule-cron-emails-in-parallels-plesk/\">Periodinių užduočių (cron job) "
+"nustatymas Plesk</a>"
+
+#: settings/settings-edit.php:380
+msgid ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"schedule-cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
+msgstr ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"schedule-cron-emails-in-cpanel/\">Periodinių užduočių (cron job) nustatymas "
+"cPanel</a>"
+
+#: settings/settings-edit.php:381
+msgid ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-"
+"do-if-hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?"
+"</a>"
+msgstr ""
+"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-"
+"do-if-hosting-doesnt-support-cron-jobs/\">Serveris nepalaiko periodinių "
+"užduočių (cron job)?</a>"
+
+#: settings/settings-edit.php:495
+msgid "Please enter sender of notifications from name."
+msgstr "Prašome įvesti pranešimų siuntėjo vardą."
+
+#: settings/settings-edit.php:500
+msgid "Please enter sender of notifications from email."
+msgstr "Prašome įvesti pranešimų siuntėjo el. paštą."
+
+#: settings/settings-edit.php:544
+msgid "Please enter valid mail count."
+msgstr "Prašome įvesti teisingą laiškų kiekį."
+
+#: settings/settings-edit.php:557
+msgid "Settings Saved."
+msgstr "Nustatymai išsaugoti."
+
+#: settings/settings-edit.php:560
+msgid "Oops, unable to update."
+msgstr "Oi, negalima atnaujinti."
 
 #: subscribers/view-subscriber-add.php:36 
 #: subscribers/view-subscriber-edit.php:54
@@ -1617,7 +1735,7 @@ msgstr "Neteisingas el. paštas."
 
 #: subscribers/view-subscriber-add.php:110 
 #: subscribers/view-subscriber-edit.php:109 
-#: subscribers/view-subscriber-export.php:27 
+#: subscribers/view-subscriber-export.php:35 
 #: subscribers/view-subscriber-import.php:143 
 #: subscribers/view-subscriber-show.php:242 
 #: subscribers/view-subscriber-sync.php:89
@@ -1626,7 +1744,7 @@ msgstr "Pridėti naują prenumeratorių"
 
 #: subscribers/view-subscriber-add.php:111 
 #: subscribers/view-subscriber-edit.php:110 
-#: subscribers/view-subscriber-export.php:28 
+#: subscribers/view-subscriber-export.php:36 
 #: subscribers/view-subscriber-import.php:210 
 #: subscribers/view-subscriber-show.php:243 
 #: subscribers/view-subscriber-sync.php:90
@@ -1643,7 +1761,7 @@ msgstr "Eksportuoti"
 
 #: subscribers/view-subscriber-add.php:113 
 #: subscribers/view-subscriber-edit.php:112 
-#: subscribers/view-subscriber-export.php:29 
+#: subscribers/view-subscriber-export.php:37 
 #: subscribers/view-subscriber-import.php:145 
 #: subscribers/view-subscriber-show.php:245 
 #: subscribers/view-subscriber-sync.php:143
@@ -1665,24 +1783,24 @@ msgstr "Pasirinkite prenumeratoriaus statusą"
 #: subscribers/view-subscriber-add.php:148 
 #: subscribers/view-subscriber-edit.php:147 
 #: subscribers/view-subscriber-import.php:175 
-#: subscribers/view-subscriber-show.php:300 
-#: subscribers/view-subscriber-show.php:327
+#: subscribers/view-subscriber-show.php:309 
+#: subscribers/view-subscriber-show.php:336
 msgid "Confirmed"
 msgstr "Patvirtinta"
 
 #: subscribers/view-subscriber-add.php:149 
 #: subscribers/view-subscriber-edit.php:148 
 #: subscribers/view-subscriber-import.php:176 
-#: subscribers/view-subscriber-show.php:301 
-#: subscribers/view-subscriber-show.php:328
+#: subscribers/view-subscriber-show.php:310 
+#: subscribers/view-subscriber-show.php:337
 msgid "Unconfirmed"
 msgstr "Nepatvirtintas"
 
 #: subscribers/view-subscriber-add.php:150 
 #: subscribers/view-subscriber-edit.php:149 
 #: subscribers/view-subscriber-import.php:177 
-#: subscribers/view-subscriber-show.php:302 
-#: subscribers/view-subscriber-show.php:329
+#: subscribers/view-subscriber-show.php:311 
+#: subscribers/view-subscriber-show.php:338
 msgid "Unsubscribed"
 msgstr "Nutraukė prenumeratą"
 
@@ -1731,38 +1849,45 @@ msgstr "Atnaujinti prenumeratoriaus statusą"
 msgid "Update Subscriber's Group"
 msgstr "Atnaujinti prenumeratoriaus grupę"
 
-#: subscribers/view-subscriber-export.php:26
+#: subscribers/view-subscriber-export.php:34
 msgid "Export Email Addresses"
 msgstr "Eksportuoti el. pašto adresus"
 
-#: subscribers/view-subscriber-export.php:38 
-#: subscribers/view-subscriber-export.php:46
+#: subscribers/view-subscriber-export.php:46 
+#: subscribers/view-subscriber-export.php:54
 msgid "Type of List to Export"
 msgstr "Sąrašo eksportuoti tipas"
 
-#: subscribers/view-subscriber-export.php:53
+#: subscribers/view-subscriber-export.php:47 
+#: subscribers/view-subscriber-export.php:55
+msgid "Total Emails Count"
+msgstr "Laiškų skaičius iš viso"
+
+#: subscribers/view-subscriber-export.php:61
 msgid "1"
 msgstr "1"
 
-#: subscribers/view-subscriber-export.php:56 
-#: subscribers/view-subscriber-export.php:62 
-#: subscribers/view-subscriber-export.php:68
+#: subscribers/view-subscriber-export.php:64 
+#: subscribers/view-subscriber-export.php:70 
+#: subscribers/view-subscriber-export.php:76 
+#: subscribers/view-subscriber-export.php:82 
+#: subscribers/view-subscriber-export.php:88
 msgid "Click to Export in CSV"
 msgstr "Norėdami eksportuoti CSV, spauskite čia"
 
-#: subscribers/view-subscriber-export.php:59
+#: subscribers/view-subscriber-export.php:67
 msgid "2"
 msgstr "2"
 
-#: subscribers/view-subscriber-export.php:60
-msgid "WordPress Registered Users"
-msgstr "WordPress registruoti vartotojai"
-
-#: subscribers/view-subscriber-export.php:65
+#: subscribers/view-subscriber-export.php:73
 msgid "3"
 msgstr "3"
 
-#: subscribers/view-subscriber-export.php:66
+#: subscribers/view-subscriber-export.php:80
+msgid "WordPress Registered Users"
+msgstr "WordPress registruoti vartotojai"
+
+#: subscribers/view-subscriber-export.php:86
 msgid "Commented Authors"
 msgstr "Komentuoti autoriai"
 
@@ -1875,85 +2000,52 @@ msgstr "Prenumeratorių būsena atnaujinta."
 msgid "Please select New Status to update."
 msgstr "Prašome pasirinkti naują būseną atnaujinimui."
 
-#: subscribers/view-subscriber-show.php:277
+#: subscribers/view-subscriber-show.php:286
 msgid "Bulk Actions"
 msgstr "Masiniai veiksmai"
 
-#: subscribers/view-subscriber-show.php:279 
-#: subscribers/view-subscriber-show.php:412
+#: subscribers/view-subscriber-show.php:288 
+#: subscribers/view-subscriber-show.php:417
 msgid "Resend Confirmation"
 msgstr "Persiųsti patvirtinimą dar kartą"
 
-#: subscribers/view-subscriber-show.php:281
+#: subscribers/view-subscriber-show.php:290
 msgid "Update Subscribers Status"
 msgstr "Atnaujinti prenumeratorių būseną"
 
-#: subscribers/view-subscriber-show.php:284
+#: subscribers/view-subscriber-show.php:293
 msgid "Select Group"
 msgstr "Pasirinkti grupę"
 
-#: subscribers/view-subscriber-show.php:305
+#: subscribers/view-subscriber-show.php:308
+msgid "Select Status"
+msgstr "Pasirinkite būseną"
+
+#: subscribers/view-subscriber-show.php:314
 msgid "Apply"
 msgstr "Tinkinti"
 
-#: subscribers/view-subscriber-show.php:309
+#: subscribers/view-subscriber-show.php:318
 msgid "All Groups"
 msgstr "Visos grupės"
 
-#: subscribers/view-subscriber-show.php:326
+#: subscribers/view-subscriber-show.php:335
 msgid "All Status"
 msgstr "Visos būsenos"
 
-#: subscribers/view-subscriber-show.php:333
-msgid "1 to 200 emails"
-msgstr "Nuo 1 iki 200 laiškų"
-
-#: subscribers/view-subscriber-show.php:334
-msgid "201 to 400"
-msgstr "Nuo 201 iki 400"
-
-#: subscribers/view-subscriber-show.php:335
-msgid "401 to 600"
-msgstr "Nuo 401 iki 600"
-
-#: subscribers/view-subscriber-show.php:336
-msgid "601 to 800"
-msgstr "Nuo 601 iki 800"
-
-#: subscribers/view-subscriber-show.php:337
-msgid "801 to 1000"
-msgstr "Nuo 801 iki 1000"
-
-#: subscribers/view-subscriber-show.php:338
-msgid "1001 to 2000"
-msgstr "Nuo 1001 iki 2000"
-
-#: subscribers/view-subscriber-show.php:339
-msgid "2001 to 5000"
-msgstr "Nuo 2001 iki 5000"
-
-#: subscribers/view-subscriber-show.php:340
-msgid "5001 to 10000"
-msgstr "Nuo 5001 iki 10000"
-
-#: subscribers/view-subscriber-show.php:341
+#: subscribers/view-subscriber-show.php:349
 msgid "Display All"
 msgstr "Rodyti visus"
 
-#: subscribers/view-subscriber-show.php:353 
-#: subscribers/view-subscriber-show.php:367
+#: subscribers/view-subscriber-show.php:360 
+#: subscribers/view-subscriber-show.php:373
 msgid "Email Address"
 msgstr "El. pašto adresas"
 
-#: subscribers/view-subscriber-show.php:356 
-#: subscribers/view-subscriber-show.php:370
+#: subscribers/view-subscriber-show.php:363 
+#: subscribers/view-subscriber-show.php:376
 msgid "Group"
 msgstr "Grupė"
-
-#: subscribers/view-subscriber-show.php:357 
-#: subscribers/view-subscriber-show.php:371
-msgid "Signup Date<br>(YYYY-MM-DD)"
-msgstr "Prenumeratos data<br>(YYYY-MM-DD)"
 
 #: subscribers/view-subscriber-sync.php:36
 msgid "Please select default group to newly registered user."

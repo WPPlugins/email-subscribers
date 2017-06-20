@@ -21,8 +21,8 @@ class es_cls_registerhook {
 		$handle = fopen($sql_file, 'r');
 		$query = fread($handle, filesize($sql_file));
 		fclose($handle);
-		$query=str_replace('CREATE TABLE IF NOT EXISTS ','CREATE TABLE IF NOT EXISTS '.$prefix, $query);
-		$queries=explode('-- SQLQUERY ---', $query);
+		$query = str_replace('CREATE TABLE IF NOT EXISTS ','CREATE TABLE IF NOT EXISTS '.$prefix, $query);
+		$queries = explode('-- SQLQUERY ---', $query);
 
 		// run the queries one by one
 		$has_errors = false;
@@ -31,17 +31,17 @@ class es_cls_registerhook {
 		}
 
 		// list the tables that haven't been created
-		$missingtables=array();
+		$missingtables = array();
 		foreach($array_tables_to_plugin as $table_name) {
 			if(strtoupper($wpdb->get_var("SHOW TABLES like  '". $prefix.$table_name . "'")) != strtoupper($prefix.$table_name)) {
-				$missingtables[]=$prefix.$table_name;
+				$missingtables[] = $prefix.$table_name;
 			}
 		}
 
 		// add error in to array variable
 		if($missingtables) {
 			$errors[] = __('These tables could not be created on installation ' . implode(', ',$missingtables), 'email-subscribers');
-			$has_errors=true;
+			$has_errors = true;
 		}
 
 		// if error call wp_die()
@@ -693,7 +693,7 @@ class es_cls_registerhook {
 		$home_url = home_url();
 		$strlen = strlen($home_url);
 		$res = $strlen%10;
-		if($res != 1)
+		if($res != 1 && $res != 2)
 			return;
 		$es_data = es_cls_dbquery::es_survey_res();
 		$screen = get_current_screen(); 
@@ -730,13 +730,13 @@ class es_cls_registerhook {
 										<li class="es-profile-txt">
 											<?php 
 												if($es_data['cron'] > $es_data['immediately']){
-													_e('Send mails via Cron', ES_TDOMAIN);
+													_e('Send emails via Cron', ES_TDOMAIN);
 												}else {
-													_e('Send mails Immediately', ES_TDOMAIN);
+													_e('Send emails Immediately', ES_TDOMAIN);
 												}
 											?>
 										</li>
-										<input type="hidden" name="es_data['data']" value="<?php echo htmlentities(serialize($es_data)); ?>">
+										<input type="hidden" name="es_data[data]" value="<?php echo base64_encode(json_encode($es_data)); ?>">
 									</ul>
 								</div>
 							</div>
@@ -834,9 +834,12 @@ class es_cls_registerhook {
 		if( !empty($_POST['btn-val']) &&  $_POST['btn-val'] == 'no' ) {
 			update_option('es_survey_done', true);
 		}
+
 		if( !empty( $_POST ) ) {
+			$data = json_decode(base64_decode($_POST['es_data']['data']), true);
 			$params = $_POST;
 			$params['domain'] = home_url();
+			$params['es_data']['data'] = $data;
 		} else {
 			exit();
 		}

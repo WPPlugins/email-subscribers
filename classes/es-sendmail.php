@@ -384,6 +384,7 @@ class es_cls_sendmail {
 						$adminmailcontant = stripslashes($settings['ig_es_admin_new_sub_content']);
 						$adminmailcontant = str_replace("###NAME###", $name , $adminmailcontant);
 						$adminmailcontant = str_replace("###EMAIL###", $to, $adminmailcontant);
+						$adminmailcontant = str_replace("###GROUP###", $group, $adminmailcontant);
 
 						if ( $settings['ig_es_emailtype'] == "WP HTML MAIL" || $settings['ig_es_emailtype'] == "PHP HTML MAIL" ) {
 							$adminmailcontant = nl2br($adminmailcontant);
@@ -475,7 +476,7 @@ class es_cls_sendmail {
 					}
 
 					// Admin mails
-					if($type == "welcome" && $adminmail <> "" && $es_c_adminmailoption == "YES") {
+					if($type == "welcome" && $adminmail != "" && $es_c_adminmailoption == "YES") {
 						wp_mail($adminmail, $adminmailsubject, $adminmailcontant, $headers);
 					}
 				} else {		// PHP Mail

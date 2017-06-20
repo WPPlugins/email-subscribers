@@ -4,6 +4,15 @@ Author		: Icegram
 Author URI	: http://www.icegram.com/
 License		: GPLv3
 
+********************************Version 3.3.1************************************************************
+
+* New: Admin can now include user subscribed group name in the Welcome Email (Email Subscribers v3.3.1+)
+* Update: Documentation links
+* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
+* Update: POT file
+
 ********************************Version 3.3************************************************************
 
 * New: Merged Roles and Cron menu into Settings

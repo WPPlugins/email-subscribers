@@ -54,7 +54,7 @@ if( (isset($_GET['es'])) && ($_GET['es'] == "subscribe") ) {
 				}
 
 				$action = es_cls_dbquery::es_view_subscriber_widget($form);
-				if($action == "sus") {
+				if( $action == "sus" ) {
 					$subscribers = array();
 					$subscribers = es_cls_dbquery::es_view_subscriber_one($es_email,$es_group);
 					if( $es_optintype == "Double Opt In" ) {
