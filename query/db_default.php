@@ -73,52 +73,41 @@ class es_cls_default {
 	public static function es_template_default() {
 
 		$result = es_cls_compose::es_template_count(0);
+
 		if ($result == 0) {
-			$form['es_templ_heading'] = 'New post published ###POSTTITLE###';
+
+			// Adding a sample Post Notification content
 			$es_b = "Hello ###NAME###,\r\n\r\n";
-			$es_b = $es_b . "We have published a new blog on our website. ###POSTTITLE###\r\n";
-			$es_b = $es_b . "###POSTDESC###\r\n";
-			$es_b = $es_b . "You may view the latest post at ";
-			$es_b = $es_b . "###POSTLINK###\r\n";
-			$es_b = $es_b . "You received this e-mail because you asked to be notified when new updates are posted.\r\n\r\n";
-			$es_b = $es_b . "Thanks & Regards\r\n";
-			$es_b = $es_b . "Admin";
+			$es_b .= "We have published a new blog article on our website : ###POSTTITLE###\r\n";
+			$es_b .= "###POSTIMAGE###\r\n\r\n";
+			$es_b .= "You can view it from this link : ";
+			$es_b .= "###POSTLINK###\r\n\r\n";
+			$es_b .= "Thanks & Regards,\r\n";
+			$es_b .= "Admin\r\n\r\n";
+			$es_b .= "You received this email because in the past you have provided us your email address : ###EMAIL### to receive notifications when new updates are posted.";
+
+			$form['es_templ_heading'] = 'New Post Published - ###POSTTITLE###';
 			$form['es_templ_body'] = $es_b;
 			$form['es_templ_status'] = 'Published';
 			$form['es_email_type'] = 'Post Notification';
 			$action = es_cls_compose::es_template_ins($form, $action = "insert");
 
-			$form['es_templ_heading'] = 'Post notification ###POSTTITLE###';
-			$es_b = "Hello ###EMAIL###,\r\n\r\n";
-			$es_b = $es_b . "We have published a new blog on our website. ###POSTTITLE###\r\n";
-			$es_b = $es_b . "###POSTIMAGE###\r\n";
-			$es_b = $es_b . "###POSTFULL###\r\n";
-			$es_b = $es_b . "You may view the latest post at ";
-			$es_b = $es_b . "###POSTLINK###\r\n";
-			$es_b = $es_b . "You received this e-mail because you asked to be notified when new updates are posted.\r\n\r\n";
-			$es_b = $es_b . "Thanks & Regards\r\n";
-			$es_b = $es_b . "Admin";
-			$form['es_templ_body'] = $es_b;
-			$form['es_templ_status'] = 'Published';
-			$form['es_email_type'] = 'Post Notification';
-			$action = es_cls_compose::es_template_ins($form, $action = "insert");
-
-			$Sample = '<strong style="color: #990000"> Email Subscribers</strong><p>Email Subscribers plugin has options to send newsletters to subscribers. It has a separate page with HTML editor to create a HTML newsletter.';
-			$Sample .= ' Also have options to send notification email to subscribers when new posts are published to your blog. Separate page available to include and exclude categories to send notifications.';
-			$Sample .= ' Using plugin Import and Export options admins can easily import registered users and commenters to subscriptions list.</p>';
+			// Adding a sample Newsletter content
+			$Sample = '<strong style="color: #990000">What can you achieve using Email Subscribers?</strong><p>Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it is published.';
+			$Sample .= ' You can also Import or Export subscribers from any list to Email Subscribers.</p>';
 			$Sample .= ' <strong style="color: #990000">Plugin Features</strong><ol>';
-			$Sample .= ' <li>Send notification email to subscribers when new posts are published.</li>';
-			$Sample .= ' <li>Subscription box.</li><li>Double opt-in and single opt-in facility for subscriber.</li>';
-			$Sample .= ' <li>Email notification to admin when user signs up (Optional).</li>';
-			$Sample .= ' <li>Automatic welcome mail to subscriber (Optional).</li>';
-			$Sample .= ' <li>Unsubscribe link in the mail.</li>';
-			$Sample .= ' <li>Import/Export subscriber emails.</li>';
-			$Sample .= ' <li>HTML editor to compose newsletter.</li>';
+			$Sample .= ' <li>Send notification emails to subscribers when new blog posts are published.</li>';
+			$Sample .= ' <li>Subscribe form available with 3 options to setup.</li>';
+			$Sample .= ' <li>Double Opt-In and Single Opt-In support.</li>';
+			$Sample .= ' <li>Email notification to admin when a new user signs up (Optional).</li>';
+			$Sample .= ' <li>Automatic welcome email to subscriber.</li>';
+			$Sample .= ' <li>Auto add unsubscribe link in the email.</li>';
+			$Sample .= ' <li>Import/Export subscriber emails to migrate to any lists.</li>';
+			$Sample .= ' <li>Default WordPress editor to compose emails.</li>';
 			$Sample .= ' </ol>';
-			$Sample .= ' <p>Plugin live demo and video tutorial available on the official website. Check official website for more information.</p>';
-			$Sample .= ' <strong>Thanks & Regards</strong><br>Admin';
+			$Sample .= ' <strong>Thanks & Regards,</strong><br>Admin';
 
-			$form['es_templ_heading'] = 'Hello World Newsletter';
+			$form['es_templ_heading'] = 'Welcome To Email Subscribers';
 			$form['es_templ_body'] = $Sample;
 			$form['es_templ_status'] = 'Published';
 			$form['es_email_type'] = 'Newsletter';

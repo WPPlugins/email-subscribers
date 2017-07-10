@@ -3,7 +3,7 @@
  * Plugin Name: Email Subscribers & Newsletters
  * Plugin URI: http://www.icegram.com/
  * Description: Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it is published.
- * Version: 3.3.1
+ * Version: 3.3.2
  * Author: Icegram
  * Author URI: http://www.icegram.com/
  * Requires at least: 3.4
@@ -33,7 +33,6 @@ add_action( 'init', array( 'es_cls_registerhook', 'sa_email_subscribers_db_updat
 
 // Admin Notices
 add_action( 'admin_notices', array( 'es_cls_registerhook', 'es_add_admin_notices' ) );
-add_action( 'admin_init', array( 'es_cls_registerhook', 'dismiss_admin_notice' ) );
 
 add_shortcode( 'email-subscribers', 'es_shortcode' );
 

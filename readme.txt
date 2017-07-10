@@ -5,7 +5,7 @@ Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
 Tested up to: 4.8
-Stable tag: 3.3.1
+Stable tag: 3.3.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -148,6 +148,7 @@ If you like Email Subscribers, please leave a [5 star](https://wordpress.org/sup
 * French (fr_FR) - [Serge](https://profiles.wordpress.org/kalyx)
 * Hungarian (hu_HU) - Zsolt Edelényi
 * Lithuanian (lt_LT) - Andrius
+* Norwegian (nb_NO) - Helge Rosseboe
 * Polish (pl_PL) - Witold
 * Swedish (sv_SE) - Rune Svennelid
 * Turkish (tr_TR) - [Erkan ORUÇ](http://designerkan.com/)
@@ -308,14 +309,28 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 
 == Changelog ==
 
+= 3.3.2 (10.07.2017) =
+
+* New: Improvements in default Post Notification & Newsletter templates created on first install of plugin
+* Update: Mention while creating emails (under Compose) that Available Keywords are for Post Notifications only
+* Update: POT file
+* New: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
+* Update: Translation for Swedish (sv_SE) language updated (Thanks to Rune Svennelid)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
+* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
+
 = 3.3.1 (19.06.2017) =
 
 * New: Admin can now include user subscribed group name in the Welcome Email (Email Subscribers v3.3.1+)
 * Update: Documentation links
+* Update: POT file
 * Update: Translation for French (fr_FR) language updated (Thanks to Serge)
 * Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
 * Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Update: POT file
 
 = 3.3 (13.06.2017) =
 
@@ -569,14 +584,28 @@ For the changelog of earlier versions, please refer to the separate [changelog.t
 
 == Upgrade Notice ==
 
+= 3.3.2 (10.07.2017) =
+
+* New: Improvements in default Post Notification & Newsletter templates created on first install of plugin
+* Update: Mention while creating emails (under Compose) that Available Keywords are for Post Notifications only
+* Update: POT file
+* New: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)
+* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
+* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
+* Update: Translation for Swedish (sv_SE) language updated (Thanks to Rune Svennelid)
+* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
+* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
+* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
+
 = 3.3.1 (19.06.2017) =
 
 * New: Admin can now include user subscribed group name in the Welcome Email (Email Subscribers v3.3.1+)
 * Update: Documentation links
+* Update: POT file
 * Update: Translation for French (fr_FR) language updated (Thanks to Serge)
 * Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
 * Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Update: POT file
 
 = 3.3 (13.06.2017) =
 

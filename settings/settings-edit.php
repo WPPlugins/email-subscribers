@@ -29,7 +29,8 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 			return apply_filters( 'es_settings_tabs', $tabs );
 		}
 
-		public function es_display_nav_tabs() { ?>
+		public function es_display_nav_tabs() {
+			?>
 			<style>
 				.form-table th {
 					width: 450px;
@@ -37,40 +38,44 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 			</style>
 
 			<div class="wrap">
-			 	<h2>
+				<h2>
 					<?php echo __( 'Settings', ES_TDOMAIN ); ?>
-		            <a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
+					<a class="add-new-h2" target="_blank" href="<?php echo ES_FAV; ?>"><?php echo __( 'Help', ES_TDOMAIN ); ?></a>
 				</h2>
 				<div id="icon-options-general" class="icon32"><br /></div>
-			   	<h2 id="es-tabs" class="nav-tab-wrapper">
-			   	<?php foreach ($this->nav_tabs as $tab => $name ) { ?>
+				<h2 id="es-tabs" class="nav-tab-wrapper">
+				<?php foreach ( $this->nav_tabs as $tab => $name ) { ?>
 					<a class="nav-tab" id=<?php echo $tab; ?> href='#'><?php echo $name; ?></a>
 				<?php } ?>
-				</h2> <?php
+				</h2>
+				<?php
 		}
 
-		public function es_display_settings() { ?>
-				<form name="es_form" id="es_form" method="post" action="#">
-					<table class="es-settings form-table">
-						<tbody>
-							<?php $this->display_admin_settings(); ?>
-							<?php $this->display_signup_confirmation_settings(); ?>
-							<?php $this->display_roles_setting(); ?>
-							<?php $this->display_cron_settings(); ?>
-						</tbody>
-					</table>
-					<input type="hidden" name="es_form_submit" value="yes"/>
-					<p style="padding-top:10px;">
-						<input type="submit" name="publish" id="es-save-settings" class="button-primary" value="<?php echo __( 'Save Settings', ES_TDOMAIN ); ?>" />
-					</p>
-					<?php wp_nonce_field('es_form_edit'); ?>
-				</form>
-				<div style="height:10px;"></div>
+		public function es_display_settings() {
+			?>
+			<form name="es_form" id="es_form" method="post" action="#">
+				<table class="es-settings form-table">
+					<tbody>
+						<?php $this->display_admin_settings(); ?>
+						<?php $this->display_signup_confirmation_settings(); ?>
+						<?php $this->display_roles_setting(); ?>
+						<?php $this->display_cron_settings(); ?>
+					</tbody>
+				</table>
+				<input type="hidden" name="es_form_submit" value="yes"/>
+				<p style="padding-top:10px;">
+					<input type="submit" name="publish" id="es-save-settings" class="button-primary" value="<?php echo __( 'Save Settings', ES_TDOMAIN ); ?>" />
+				</p>
+				<?php wp_nonce_field('es_form_edit'); ?>
+			</form>
+			<div style="height:10px;"></div>
 				<p class="description"><?php echo ES_OFFICIAL; ?></p>
-		    </div> <?php
+			</div>
+			<?php
 		}
 
-		public function display_admin_settings() { ?>
+		public function display_admin_settings() {
+			?>
 			<tr class="es-admin active-settings">
 				<th scope="row">
 					<label for="elp"><?php echo __( 'Sender of Notifications', ES_TDOMAIN ); ?>
@@ -170,10 +175,12 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 					<p class="description"><?php echo __( 'Enter the content for the sent email report. It will be emailed to Admin. (Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)', ES_TDOMAIN ); ?></p></label>
 				</th>
 				<td><textarea size="100" id="es_c_sentreport" rows="8" cols="58" name="es_c_sentreport"><?php echo esc_html(stripslashes($this->form['ig_es_sentreport'])); ?></textarea></td>
-			</tr> <?php
+			</tr>
+			<?php
 		}
 
-		public function display_signup_confirmation_settings() { ?>
+		public function display_signup_confirmation_settings() {
+			?>
 			<tr class="es-signup-confirmation hidden">
 				<th scope="row">
 					<label for="elp"><?php echo __( 'Double Opt In Email Subject (Confirmation Email)', ES_TDOMAIN ); ?>
@@ -266,10 +273,12 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 					<p class="description"><?php echo __( 'Default message to display if there is any issue while clicking on unsubscribe link from the Emails.', ES_TDOMAIN ); ?></p></label>
 				</th>
 				<td><textarea size="100" id="es_c_message2" rows="4" cols="58" name="es_c_message2"><?php echo esc_html(stripslashes($this->form['ig_es_unsuberror'])); ?></textarea></td>
-			</tr> <?php
+			</tr>
+			<?php
 		}
 
-		public function display_roles_setting() { ?>
+		public function display_roles_setting() {
+			?>
 			<tr class="es-roles hidden">
 				<td colspan=2>
 					<p class="description">
@@ -336,10 +345,12 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 						<option value='edit_posts' <?php if($this->form['es_roles_sentmail'] == 'edit_posts') { echo "selected='selected'" ; } ?>><?php echo __( 'Administrator/Editor/Author/Contributor', ES_TDOMAIN ); ?></option>
 					</select>
 				</td>
-			</tr> <?php
+			</tr>
+			<?php
 		}
 
-		public function display_cron_settings() { ?>
+		public function display_cron_settings() {
+			?>
 			<tr class="es-cron hidden">
 				<th scope="row">
 					<label for="tag-image"><?php echo __( 'Cron job URL', ES_TDOMAIN ); ?>
@@ -373,13 +384,13 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 			</tr>
 			<tr class="es-cron hidden">
 				<td colspan=2>
-				<div class="tool-box">
-					<h3><?php echo __( 'What is Cron (auto emails) and how to setup Cron Job?', ES_TDOMAIN ); ?></h3>
-					<li><?php echo __( '<a target="_blank" href="http://www.icegram.com/documentation/es-how-to-schedule-cron-emails/">What is Cron?</a>', ES_TDOMAIN ); ?></li>
-					<li><?php echo __( '<a target="_blank" href="http://www.icegram.com/documentation/es-how-to-schedule-cron-emails-in-parallels-plesk/">Setup cron job in Plesk</a>', ES_TDOMAIN ); ?></li>
-					<li><?php echo __( '<a target="_blank" href="http://www.icegram.com/documentation/es-how-to-schedule-cron-emails-in-cpanel/">Setup cron job in cPanal</a>', ES_TDOMAIN ); ?></li>
-					<li><?php echo __( '<a target="_blank" href="http://www.icegram.com/documentation/es-what-to-do-if-hosting-doesnt-support-cron-jobs/">Hosting does not support cron jobs?</a>', ES_TDOMAIN ); ?></li><br>
-				</div>
+					<div class="tool-box">
+						<h3><?php echo __( 'What is Cron (auto emails) and how to setup Cron Job?', ES_TDOMAIN ); ?></h3>
+						<li><?php echo __( '<a target="_blank" href="http://www.icegram.com/documentation/es-how-to-schedule-cron-emails/">What is Cron?</a>', ES_TDOMAIN ); ?></li>
+						<li><?php echo __( '<a target="_blank" href="http://www.icegram.com/documentation/es-how-to-schedule-cron-emails-in-parallels-plesk/">Setup cron job in Plesk</a>', ES_TDOMAIN ); ?></li>
+						<li><?php echo __( '<a target="_blank" href="http://www.icegram.com/documentation/es-how-to-schedule-cron-emails-in-cpanel/">Setup cron job in cPanal</a>', ES_TDOMAIN ); ?></li>
+						<li><?php echo __( '<a target="_blank" href="http://www.icegram.com/documentation/es-what-to-do-if-hosting-doesnt-support-cron-jobs/">Hosting does not support cron jobs?</a>', ES_TDOMAIN ); ?></li><br>
+					</div>
 				</td>
 			</tr>
 			<?php

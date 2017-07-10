@@ -657,39 +657,9 @@ class es_cls_registerhook {
 		</style>
 
 		<?php
-		// To show IG recommendation
-		// $active_plugins = (array) get_option('active_plugins', array());
-		// if (is_multisite()) {
-		// 	$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
-		// }
-
-		// $es_ig_notice_email_subscribers = get_option( 'es_ig_notice_email_subscribers' );
-
-		// if ( in_array('icegram/icegram.php', $active_plugins) || array_key_exists('icegram/icegram.php', $active_plugins) || !empty($es_ig_notice_email_subscribers) ) {
-		// 	return;
-		// } else {
-		// 	$url = wp_nonce_url(self_admin_url('update.php?action=install-plugin&plugin=' . 'icegram'), 'install-plugin_' . 'icegram');
-		// 	$admin_notice_text_for_ig = __( '<b>FREE</b> plugin: Quickly grow your subscribers list with beautiful and high converting optins.', ES_TDOMAIN );
-		// 	echo '<div class="notice notice-warning"><p>'.$admin_notice_text_for_ig.'<a style="display:inline-block" class="es-admin-btn" href="'.$url.'">'.__( 'Try Icegram', ES_TDOMAIN ).'</a><a style="display:inline-block" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_ig_notice">'.__( 'No, I don\'t need it', ES_TDOMAIN ).'</a></p></div>';
-		// }
-
-		// To show RM recommendation
-		// $active_plugins = (array) get_option('active_plugins', array());
-		// if (is_multisite()) {
-		// 	$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
-		// }
-
-		// $es_rm_notice_email_subscribers = get_option( 'es_rm_notice_email_subscribers' );
-
-		// if ( in_array('icegram-rainmaker/icegram-rainmaker.php', $active_plugins) || array_key_exists('icegram-rainmaker/icegram-rainmaker.php', $active_plugins) || !empty($es_rm_notice_email_subscribers) ) {
-		// 	return;
-		// } else {
-		// 	$url = wp_nonce_url(self_admin_url('update.php?action=install-plugin&plugin=' . 'icegram-rainmaker'), 'install-plugin_' . 'icegram-rainmaker');
-		// 		$admin_notice_text_for_rm = __( 'Email Subscribers recommends free plugin <b>Rainmaker</b> to collect leads instantly', ES_TDOMAIN );
-		// 		echo '<div class="notice notice-warning"><p>'.$admin_notice_text_for_rm.'<a style="display:inline-block" class="es-admin-btn" href="'.$url.'">'.__( 'Yes, I want this', ES_TDOMAIN ).'</a><a style="display:inline-block" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_rm_notice">'.__( 'No, I don\'t want it', ES_TDOMAIN ).'</a></p></div>';
-		// }
 
 		// 13th June 17
+		// updated on 5th July 17 - 0.2
 		$home_url = home_url();
 		$strlen = strlen($home_url);
 		$res = $strlen%10;
@@ -736,13 +706,20 @@ class es_cls_registerhook {
 												}
 											?>
 										</li>
-										<input type="hidden" name="es_data[data]" value="<?php echo base64_encode(json_encode($es_data)); ?>">
+										<input type="hidden" name="es_data[data][post_notification]" value="<?php echo $es_data['post_notification']; ?>">
+										<input type="hidden" name="es_data[data][newsletter]" value="<?php echo $es_data['newsletter']; ?>">
+										<input type="hidden" name="es_data[data][cron]" value="<?php echo $es_data['cron']; ?>">
+										<input type="hidden" name="es_data[data][immediately]" value="<?php echo $es_data['immediately']; ?>">
+										<input type="hidden" name="es_data[data][es_active_subscribers]" value="<?php echo $es_data['es_active_subscribers']; ?>">
+										<input type="hidden" name="es_data[data][es_total_subscribers]" value="<?php echo $es_data['es_total_subscribers']; ?>">
+										<input type="hidden" name="es_data[data][es_avg_post_cnt]" value="<?php echo $es_data['es_avg_post_cnt']; ?>">
+										<input type="hidden" name="es_data[es-survey-version]" value="0.2">
 									</ul>
 								</div>
 							</div>
 						</div>
 						<div class="es-form-field es-right">
-							<div style="font-size: 1.218em;padding-bottom: 0.5em;display: block;font-weight: bold;color: #ffd3a2;"><?php echo __('How soon do you want these new features?', ES_TDOMAIN); ?></div>
+							<div style="font-size: 1.218em;padding-bottom: 0.5em;display: block;font-weight: bold;color: #ffd3a2;"><?php echo __( 'How soon do you want these new features?', ES_TDOMAIN ); ?></div>
 							<div class="es-right-info">
 								<div class="es-left">
 									<ul style="margin-top:0;">
@@ -830,19 +807,23 @@ class es_cls_registerhook {
 	}
 
 	public static function es_submit_survey() {
+
 		$url = 'http://www.icegram.com/wp-admin/admin-ajax.php';
+
 		if( !empty($_POST['btn-val']) &&  $_POST['btn-val'] == 'no' ) {
 			update_option('es_survey_done', true);
+			exit();
 		}
 
 		if( !empty( $_POST ) ) {
-			$data = json_decode(base64_decode($_POST['es_data']['data']), true);
+			// $data = $_POST['es_data']['data'];
 			$params = $_POST;
 			$params['domain'] = home_url();
-			$params['es_data']['data'] = $data;
+			// $params['es_data']['data'] = $data;
 		} else {
 			exit();
 		}
+
 		$method = 'POST';
 		$qs = http_build_query( $params );
 
@@ -873,20 +854,6 @@ class es_cls_registerhook {
 			}
 		}
 		exit();
-	}
-
-	// Function to dismiss any admin notice
-	public static function dismiss_admin_notice() {
-
-		if(isset($_GET['dismiss_admin_notice']) && $_GET['dismiss_admin_notice'] == '1' && isset($_GET['option_name'])) {
-			$option_name = sanitize_text_field($_GET['option_name']);
-			update_option( $option_name.'_email_subscribers', 'no' );
-
-			$referer = wp_get_referer();
-			wp_safe_redirect( $referer );
-			exit();
-		}
-
 	}
 
 }

@@ -362,18 +362,22 @@ class es_cls_dbquery {
 		$query = new WP_Query( $args );
 		$posts = $query->posts;
 		$avg_post = (round((count($posts)/4)) > 1 ) ? round((count($posts)/4)) : 1 ;
-		
+
 		$sSql = "SELECT  
 					SUM((CASE WHEN 	es_sent_source = 'Post Notification' THEN 1 ELSE 0 END)) AS post_notification,
 					SUM((CASE WHEN 	es_sent_source = 'Newsletter' THEN 1 ELSE 0 END)) AS newsletter,
 					SUM((CASE WHEN 	es_sent_type = 'Cron' THEN 1 ELSE 0 END)) AS cron,
 					SUM((CASE WHEN 	es_sent_type = 'Immediately' THEN 1 ELSE 0 END)) AS immediately
 				FROM ".$wpdb->prefix . "es_sentdetails";
-		$es_survey_res = $wpdb->get_results( $sSql, ARRAY_A );
+		$es_query_res = $wpdb->get_results( $sSql, ARRAY_A );
 
 		$total_subscribers = es_cls_dbquery::es_view_subscriber_count(0);
 		$active_subscribers = es_cls_dbquery::es_active_subscribers();
-		$es_survey_res = $es_survey_res[0];
+
+		$es_survey_res['post_notification'] = (!empty($es_query_res[0]['post_notification'])) ? $es_query_res[0]['post_notification'] : 0;
+		$es_survey_res['newsletter'] = (!empty($es_query_res[0]['newsletter'])) ? $es_query_res[0]['newsletter'] : 0;
+		$es_survey_res['cron'] = (!empty($es_query_res[0]['cron'])) ? $es_query_res[0]['cron'] : 0;
+		$es_survey_res['immediately'] = (!empty($es_query_res[0]['immediately'])) ? $es_query_res[0]['immediately'] : 0;
 		$es_survey_res['es_active_subscribers']	= $active_subscribers;	
 		$es_survey_res['es_total_subscribers'] = $total_subscribers;
 		$es_survey_res['es_avg_post_cnt'] = $avg_post;				

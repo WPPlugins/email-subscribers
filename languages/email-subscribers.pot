@@ -2,13 +2,13 @@
 # This file is distributed under the same license as the Email Subscribers & Newsletters package.
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.3.1\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.3.2\n"
 "Report-Msgid-Bugs-To: http://www.storeapps.org/support/contact-us/\n"
-"POT-Creation-Date: 2017-06-19 12:27:32+00:00\n"
+"POT-Creation-Date: 2017-07-10 11:57:27+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: Mon, 19 Jun 2017 17:57:32 +0530\n"
+"PO-Revision-Date: Mon, 10 Jul 2017 17:27:27 +0530\n"
 "Last-Translator: Ratnakar Dubey <ratnakar.dubey@storeapps.org>\n"
 "Language-Team: StoreApps <support@storeapps.org>\n"
 
@@ -64,22 +64,22 @@ msgstr ""
 msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr ""
 
-#: classes/es-loadwidget.php:28 classes/es-register.php:964
+#: classes/es-loadwidget.php:28 classes/es-register.php:931
 #: subscribers/view-subscriber-show.php:361
 #: subscribers/view-subscriber-show.php:374
 msgid "Name"
 msgstr ""
 
-#: classes/es-loadwidget.php:33 classes/es-register.php:969
+#: classes/es-loadwidget.php:33 classes/es-register.php:936
 msgid "Email *"
 msgstr ""
 
-#: classes/es-loadwidget.php:38 classes/es-register.php:974
+#: classes/es-loadwidget.php:38 classes/es-register.php:941
 msgid "Subscribe"
 msgstr ""
 
 #: classes/es-register.php:140 classes/es-register.php:141
-#: classes/es-register.php:707
+#: classes/es-register.php:677
 msgid "Email Subscribers"
 msgstr ""
 
@@ -99,12 +99,12 @@ msgid "Post Notifications"
 msgstr ""
 
 #: classes/es-register.php:152 classes/es-register.php:153
-#: sendmail/sendmail.php:93 settings/settings-edit.php:318
+#: sendmail/sendmail.php:93 settings/settings-edit.php:327
 msgid "Newsletters"
 msgstr ""
 
 #: classes/es-register.php:155 classes/es-register.php:156
-#: settings/settings-edit.php:41
+#: settings/settings-edit.php:42
 msgid "Settings"
 msgstr ""
 
@@ -369,128 +369,128 @@ msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request"
 msgstr ""
 
-#: classes/es-register.php:707
+#: classes/es-register.php:677
 msgid "is getting even better!"
 msgstr ""
 
-#: classes/es-register.php:708
+#: classes/es-register.php:678
 msgid "But I need you to"
 msgstr ""
 
-#: classes/es-register.php:708
+#: classes/es-register.php:678
 msgid "help me prioritize"
 msgstr ""
 
-#: classes/es-register.php:708
+#: classes/es-register.php:678
 msgid "Please send your response today."
 msgstr ""
 
-#: classes/es-register.php:715
+#: classes/es-register.php:685
 msgid "Here's how you use ES:"
 msgstr ""
 
-#: classes/es-register.php:720
+#: classes/es-register.php:690
 msgid "Used Post Notifications more often than Newsletter"
 msgstr ""
 
-#: classes/es-register.php:722
+#: classes/es-register.php:692
 msgid "Used Newsletter more often than Post Notifications"
 msgstr ""
 
-#: classes/es-register.php:724
+#: classes/es-register.php:694
 msgid "Used Post Notification &amp; Newsletter equally"
 msgstr ""
 
-#: classes/es-register.php:728
+#: classes/es-register.php:698
 msgid "Have "
 msgstr ""
 
-#: classes/es-register.php:728
+#: classes/es-register.php:698
 msgid " Active Subscribers"
 msgstr ""
 
-#: classes/es-register.php:729
+#: classes/es-register.php:699
 msgid "Post "
 msgstr ""
 
-#: classes/es-register.php:729
+#: classes/es-register.php:699
 msgid " blog per week"
 msgstr ""
 
-#: classes/es-register.php:733
+#: classes/es-register.php:703
 msgid "Send emails via Cron"
 msgstr ""
 
-#: classes/es-register.php:735
+#: classes/es-register.php:705
 msgid "Send emails Immediately"
 msgstr ""
 
-#: classes/es-register.php:745
+#: classes/es-register.php:722
 msgid "How soon do you want these new features?"
 msgstr ""
 
-#: classes/es-register.php:749
+#: classes/es-register.php:726
 msgid "Beautiful Email Designs"
 msgstr ""
 
-#: classes/es-register.php:750 classes/es-register.php:755
-#: classes/es-register.php:764 classes/es-register.php:769
+#: classes/es-register.php:727 classes/es-register.php:732
+#: classes/es-register.php:741 classes/es-register.php:746
 msgid "Right now!"
 msgstr ""
 
-#: classes/es-register.php:751 classes/es-register.php:756
-#: classes/es-register.php:765 classes/es-register.php:770
+#: classes/es-register.php:728 classes/es-register.php:733
+#: classes/es-register.php:742 classes/es-register.php:747
 msgid "Soon"
 msgstr ""
 
-#: classes/es-register.php:752 classes/es-register.php:757
-#: classes/es-register.php:766 classes/es-register.php:771
+#: classes/es-register.php:729 classes/es-register.php:734
+#: classes/es-register.php:743 classes/es-register.php:748
 msgid "Later"
 msgstr ""
 
-#: classes/es-register.php:754
+#: classes/es-register.php:731
 msgid "Spam Check, Scheduling... (Better Email Delivery)"
 msgstr ""
 
-#: classes/es-register.php:763
+#: classes/es-register.php:740
 msgid "Discard Fake / Bouncing Emails"
 msgstr ""
 
-#: classes/es-register.php:768
+#: classes/es-register.php:745
 msgid "Advanced Reporting"
 msgstr ""
 
-#: classes/es-register.php:791
+#: classes/es-register.php:768
 msgid "Thank you!"
 msgstr ""
 
-#: classes/es-register.php:792
+#: classes/es-register.php:769
 msgid "No issues, have a nice day!"
 msgstr ""
 
-#: classes/es-register.php:1012
+#: classes/es-register.php:979
 msgid "Widget Title"
 msgstr ""
 
-#: classes/es-register.php:1016
+#: classes/es-register.php:983
 msgid "Short description about subscription form"
 msgstr ""
 
-#: classes/es-register.php:1020
+#: classes/es-register.php:987
 msgid "Display Name Field"
 msgstr ""
 
-#: classes/es-register.php:1022 settings/settings-edit.php:140
-#: settings/settings-edit.php:213 subscribers/view-subscriber-sync.php:107
+#: classes/es-register.php:989 settings/settings-edit.php:145
+#: settings/settings-edit.php:220 subscribers/view-subscriber-sync.php:107
 msgid "YES"
 msgstr ""
 
-#: classes/es-register.php:1023 settings/settings-edit.php:141
-#: settings/settings-edit.php:214 subscribers/view-subscriber-sync.php:106
+#: classes/es-register.php:990 settings/settings-edit.php:146
+#: settings/settings-edit.php:221 subscribers/view-subscriber-sync.php:106
 msgid "NO"
 msgstr ""
 
-#: classes/es-register.php:1027
+#: classes/es-register.php:994
 msgid "Subscriber Group"
 msgstr ""
 
@@ -499,7 +499,7 @@ msgid "Please enter template heading."
 msgstr ""
 
 #: compose/compose-add.php:43
-msgid "Template successfully created. "
+msgid "Successfully created. "
 msgstr ""
 
 #: compose/compose-add.php:74
@@ -512,7 +512,7 @@ msgstr ""
 #: notification/notification-edit.php:124
 #: notification/notification-show.php:54 sendmail/sendmail.php:94
 #: sentmail/deliverreport-show.php:61 sentmail/sentmail-preview.php:28
-#: sentmail/sentmail-show.php:97 settings/settings-edit.php:42
+#: sentmail/sentmail-show.php:97 settings/settings-edit.php:43
 #: subscribers/view-subscriber-add.php:114
 #: subscribers/view-subscriber-edit.php:113
 #: subscribers/view-subscriber-export.php:38
@@ -539,7 +539,7 @@ msgid "Enter your Email Subject"
 msgstr ""
 
 #: compose/compose-add.php:87 compose/compose-edit.php:98
-msgid "Keyword: ###POSTTITLE###"
+msgid "Available Keyword: ###POSTTITLE### (For Post Notification only)"
 msgstr ""
 
 #: compose/compose-add.php:89 compose/compose-edit.php:100
@@ -548,9 +548,9 @@ msgstr ""
 
 #: compose/compose-add.php:93 compose/compose-edit.php:104
 msgid ""
-"%s : ###NAME###, ###EMAIL###, ###DATE###, ###POSTTITLE###, ###POSTLINK###, "
+"%s: ###NAME###, ###EMAIL###, ###DATE###, ###POSTTITLE###, ###POSTLINK###, "
 "###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, "
-"###POSTDESC###, ###POSTFULL###"
+"###POSTDESC###, ###POSTFULL### (For Post Notification only)"
 msgstr ""
 
 #: compose/compose-add.php:93 compose/compose-edit.php:104
@@ -588,7 +588,7 @@ msgid "Oops, selected details does not exists."
 msgstr ""
 
 #: compose/compose-edit.php:61
-msgid "Template successfully updated. "
+msgid "Successfully updated. "
 msgstr ""
 
 #: compose/compose-edit.php:84
@@ -1128,62 +1128,62 @@ msgstr ""
 msgid "Cron"
 msgstr ""
 
-#: settings/settings-edit.php:64
+#: settings/settings-edit.php:67
 msgid "Save Settings"
 msgstr ""
 
-#: settings/settings-edit.php:76
+#: settings/settings-edit.php:81
 msgid "Sender of Notifications"
 msgstr ""
 
-#: settings/settings-edit.php:77
+#: settings/settings-edit.php:82
 msgid ""
 "Choose a FROM name and FROM email address for all the emails to be sent from "
 "this plugin."
 msgstr ""
 
-#: settings/settings-edit.php:87
+#: settings/settings-edit.php:92
 msgid "Mail Type"
 msgstr ""
 
-#: settings/settings-edit.php:88
+#: settings/settings-edit.php:93
 msgid ""
 "Option 1 & 2 is to send mails with default Wordpress method wp_mail(). "
 "Option 3 & 4 is to send mails with PHP method mail()."
 msgstr ""
 
-#: settings/settings-edit.php:92
+#: settings/settings-edit.php:97
 msgid "1. WP HTML MAIL"
 msgstr ""
 
-#: settings/settings-edit.php:93
+#: settings/settings-edit.php:98
 msgid "2. WP PLAINTEXT MAIL"
 msgstr ""
 
-#: settings/settings-edit.php:94
+#: settings/settings-edit.php:99
 msgid "3. PHP HTML MAIL"
 msgstr ""
 
-#: settings/settings-edit.php:95
+#: settings/settings-edit.php:100
 msgid "4. PHP PLAINTEXT MAIL"
 msgstr ""
 
-#: settings/settings-edit.php:102
+#: settings/settings-edit.php:107
 msgid "Opt-In Option"
 msgstr ""
 
-#: settings/settings-edit.php:103
+#: settings/settings-edit.php:108
 msgid ""
 "Double Opt In means subscribers need to confirm their email address by an "
 "activation link sent them on a activation email message.<br />Single Opt In "
 "means subscribers do not need to confirm their email address."
 msgstr ""
 
-#: settings/settings-edit.php:107
+#: settings/settings-edit.php:112
 msgid "Double Opt In"
 msgstr ""
 
-#: settings/settings-edit.php:108 subscribers/view-subscriber-add.php:151
+#: settings/settings-edit.php:113 subscribers/view-subscriber-add.php:151
 #: subscribers/view-subscriber-edit.php:150
 #: subscribers/view-subscriber-import.php:178
 #: subscribers/view-subscriber-show.php:312
@@ -1191,326 +1191,326 @@ msgstr ""
 msgid "Single Opt In"
 msgstr ""
 
-#: settings/settings-edit.php:114
+#: settings/settings-edit.php:119
 msgid "Image Size"
 msgstr ""
 
-#: settings/settings-edit.php:115
+#: settings/settings-edit.php:120
 msgid ""
 "Select image size for ###POSTIMAGE### to be shown in the Post Notification "
 "Emails."
 msgstr ""
 
-#: settings/settings-edit.php:119
+#: settings/settings-edit.php:124
 msgid "Full Size"
 msgstr ""
 
-#: settings/settings-edit.php:120
+#: settings/settings-edit.php:125
 msgid "Medium Size"
 msgstr ""
 
-#: settings/settings-edit.php:121
+#: settings/settings-edit.php:126
 msgid "Thumbnail"
 msgstr ""
 
-#: settings/settings-edit.php:127
+#: settings/settings-edit.php:132
 msgid "Admin Email Addresses"
 msgstr ""
 
-#: settings/settings-edit.php:128
+#: settings/settings-edit.php:133
 msgid ""
 "Enter the admin email addresses that should receive notifications (separated "
 "by comma)."
 msgstr ""
 
-#: settings/settings-edit.php:134
+#: settings/settings-edit.php:139
 msgid "Notify admin when a new subscriber signs up"
 msgstr ""
 
-#: settings/settings-edit.php:135
+#: settings/settings-edit.php:140
 msgid ""
 "To send admin email notifications for the new subscriber. This option must "
 "be set to YES."
 msgstr ""
 
-#: settings/settings-edit.php:147
+#: settings/settings-edit.php:152
 msgid "Admin Email Subject when a new subscriber signs up"
 msgstr ""
 
-#: settings/settings-edit.php:148
+#: settings/settings-edit.php:153
 msgid ""
 "Enter the subject for the admin email which will be sent whenever a new "
 "email is added and confirmed."
 msgstr ""
 
-#: settings/settings-edit.php:154
+#: settings/settings-edit.php:159
 msgid "Admin Email Content when a new subscriber signs up"
 msgstr ""
 
-#: settings/settings-edit.php:155
+#: settings/settings-edit.php:160
 msgid ""
 "Enter the email content for the admin email which will be sent whenever a "
 "new email is added and confirmed. (Keyword: ###NAME###, ###EMAIL###, "
 "###GROUP###)"
 msgstr ""
 
-#: settings/settings-edit.php:162
+#: settings/settings-edit.php:167
 msgid "Sent Report Subject"
 msgstr ""
 
-#: settings/settings-edit.php:163
+#: settings/settings-edit.php:168
 msgid ""
 "Enter the subject for the sent email report. It will be emailed to Admin."
 msgstr ""
 
-#: settings/settings-edit.php:169
+#: settings/settings-edit.php:174
 msgid "Sent Report Content"
 msgstr ""
 
-#: settings/settings-edit.php:170
+#: settings/settings-edit.php:175
 msgid ""
 "Enter the content for the sent email report. It will be emailed to Admin. "
 "(Keyword: ###COUNT###, ###UNIQUE###, ###STARTTIME###, ###ENDTIME###)"
 msgstr ""
 
-#: settings/settings-edit.php:179
+#: settings/settings-edit.php:186
 msgid "Double Opt In Email Subject (Confirmation Email)"
 msgstr ""
 
-#: settings/settings-edit.php:180
+#: settings/settings-edit.php:187
 msgid ""
 "Enter the subject for the confirmation email to be sent for Double Opt In "
 "whenever a user signs up."
 msgstr ""
 
-#: settings/settings-edit.php:186
+#: settings/settings-edit.php:193
 msgid "Double Opt In Email Content (Confirmation Email)"
 msgstr ""
 
-#: settings/settings-edit.php:187
+#: settings/settings-edit.php:194
 msgid ""
 "Enter the content for the confirmation email to be sent for Double Opt In "
 "whenever a user signs up. (Keyword: ###NAME###, ###LINK###)"
 msgstr ""
 
-#: settings/settings-edit.php:193
+#: settings/settings-edit.php:200
 msgid "Double Opt In Confirmation Link"
 msgstr ""
 
-#: settings/settings-edit.php:194
+#: settings/settings-edit.php:201
 msgid "It is a readonly field and you are advised not to modify it."
 msgstr ""
 
-#: settings/settings-edit.php:200
+#: settings/settings-edit.php:207
 msgid ""
 "Text to display after an email address is successfully subscribed from "
 "Double Opt In (confirmation) Email"
 msgstr ""
 
-#: settings/settings-edit.php:201
+#: settings/settings-edit.php:208
 msgid ""
 "This text will be displayed once user clicks on email confirmation link from "
 "the Double Opt In (confirmation) Email."
 msgstr ""
 
-#: settings/settings-edit.php:208
+#: settings/settings-edit.php:215
 msgid "Subscriber Welcome Email"
 msgstr ""
 
-#: settings/settings-edit.php:209
+#: settings/settings-edit.php:216
 msgid ""
 "To send welcome email to subscriber after successful signup. This option "
 "must be set to YES."
 msgstr ""
 
-#: settings/settings-edit.php:220
+#: settings/settings-edit.php:227
 msgid "Subscriber Welcome Email Subject"
 msgstr ""
 
-#: settings/settings-edit.php:221
+#: settings/settings-edit.php:228
 msgid ""
 "Enter the subject for the subscriber welcome email. This will be sent "
 "whenever a user's email is either confirmed (if Double Opt In) / subscribed "
 "(if Single Opt In) successfully."
 msgstr ""
 
-#: settings/settings-edit.php:227
+#: settings/settings-edit.php:234
 msgid "Subscriber Welcome Email Content"
 msgstr ""
 
-#: settings/settings-edit.php:228
+#: settings/settings-edit.php:235
 msgid ""
 "Enter the content for the subscriber welcome email whenever a user's email "
 "is either confirmed (if Double Opt In) / subscribed (if Single Opt In) "
 "successfully. (Keyword: ###NAME###, ###GROUP###, ###LINK###)"
 msgstr ""
 
-#: settings/settings-edit.php:236
+#: settings/settings-edit.php:243
 msgid "Unsubscribe Link"
 msgstr ""
 
-#: settings/settings-edit.php:237
+#: settings/settings-edit.php:244
 msgid ""
 "The unsubscribe link gets added automatically to all emails that are sent "
 "from this plugin. It is a readonly field and you are advised not to modify "
 "it."
 msgstr ""
 
-#: settings/settings-edit.php:243
+#: settings/settings-edit.php:250
 msgid "Unsubscribe Text in Email"
 msgstr ""
 
-#: settings/settings-edit.php:244
+#: settings/settings-edit.php:251
 msgid ""
 "Enter the text for the unsubscribe link. This text is added with unsubscribe "
 "link in the emails. (Keyword: ###LINK###)"
 msgstr ""
 
-#: settings/settings-edit.php:250
+#: settings/settings-edit.php:257
 msgid "Text to display after an email address is unsubscribed"
 msgstr ""
 
-#: settings/settings-edit.php:251
+#: settings/settings-edit.php:258
 msgid "This text will be displayed once user clicks on unsubscribe link."
 msgstr ""
 
-#: settings/settings-edit.php:258
-msgid "Error in the Confirmation Link"
-msgstr ""
-
-#: settings/settings-edit.php:259
-msgid ""
-"Default message to display if there is any issue while clicking on "
-"confirmation link from the Double Opt In (confirmation) Emails."
-msgstr ""
-
 #: settings/settings-edit.php:265
-msgid "Error in the Unsubscribe Link"
+msgid "Error in the Confirmation Link"
 msgstr ""
 
 #: settings/settings-edit.php:266
 msgid ""
 "Default message to display if there is any issue while clicking on "
+"confirmation link from the Double Opt In (confirmation) Emails."
+msgstr ""
+
+#: settings/settings-edit.php:272
+msgid "Error in the Unsubscribe Link"
+msgstr ""
+
+#: settings/settings-edit.php:273
+msgid ""
+"Default message to display if there is any issue while clicking on "
 "unsubscribe link from the Emails."
 msgstr ""
 
-#: settings/settings-edit.php:276
+#: settings/settings-edit.php:285
 msgid ""
 "Select user roles who can access following menus. Only Admin can change this."
 msgstr ""
 
-#: settings/settings-edit.php:282
+#: settings/settings-edit.php:291
 msgid "Subscribers Menu"
 msgstr ""
 
-#: settings/settings-edit.php:286 settings/settings-edit.php:298
-#: settings/settings-edit.php:310 settings/settings-edit.php:322
-#: settings/settings-edit.php:334
+#: settings/settings-edit.php:295 settings/settings-edit.php:307
+#: settings/settings-edit.php:319 settings/settings-edit.php:331
+#: settings/settings-edit.php:343
 msgid "Administrator Only"
 msgstr ""
 
-#: settings/settings-edit.php:287 settings/settings-edit.php:299
-#: settings/settings-edit.php:311 settings/settings-edit.php:323
-#: settings/settings-edit.php:335
+#: settings/settings-edit.php:296 settings/settings-edit.php:308
+#: settings/settings-edit.php:320 settings/settings-edit.php:332
+#: settings/settings-edit.php:344
 msgid "Administrator/Editor"
 msgstr ""
 
-#: settings/settings-edit.php:288 settings/settings-edit.php:300
-#: settings/settings-edit.php:312 settings/settings-edit.php:324
-#: settings/settings-edit.php:336
+#: settings/settings-edit.php:297 settings/settings-edit.php:309
+#: settings/settings-edit.php:321 settings/settings-edit.php:333
+#: settings/settings-edit.php:345
 msgid "Administrator/Editor/Author/Contributor"
 msgstr ""
 
-#: settings/settings-edit.php:294
+#: settings/settings-edit.php:303
 msgid "Compose Menu"
 msgstr ""
 
-#: settings/settings-edit.php:306
+#: settings/settings-edit.php:315
 msgid "Post Notifications Menu"
 msgstr ""
 
-#: settings/settings-edit.php:330
+#: settings/settings-edit.php:339
 msgid "Reports Menu"
 msgstr ""
 
-#: settings/settings-edit.php:345
+#: settings/settings-edit.php:356
 msgid "Cron job URL"
 msgstr ""
 
-#: settings/settings-edit.php:346
+#: settings/settings-edit.php:357
 msgid ""
 "This is your Cron Job URL. It is a readonly field and you are advised not to "
 "modify it."
 msgstr ""
 
-#: settings/settings-edit.php:355
+#: settings/settings-edit.php:366
 msgid "Email Count"
 msgstr ""
 
-#: settings/settings-edit.php:356
+#: settings/settings-edit.php:367
 msgid "Number of emails that you want to trigger per hour."
 msgstr ""
 
-#: settings/settings-edit.php:361
+#: settings/settings-edit.php:372
 msgid "(Your web host has limits. We suggest 50 emails per hour to be safe)"
 msgstr ""
 
-#: settings/settings-edit.php:366
+#: settings/settings-edit.php:377
 msgid "Admin Report"
 msgstr ""
 
-#: settings/settings-edit.php:367
+#: settings/settings-edit.php:378
 msgid ""
 "Email to admin whenever cron URL is triggered from your server. (Keywords: "
 "###DATE###, ###SUBJECT###, ###COUNT###)"
 msgstr ""
 
-#: settings/settings-edit.php:377
+#: settings/settings-edit.php:388
 msgid "What is Cron (auto emails) and how to setup Cron Job?"
 msgstr ""
 
-#: settings/settings-edit.php:378
+#: settings/settings-edit.php:389
 msgid ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">What is Cron?</a>"
 msgstr ""
 
-#: settings/settings-edit.php:379
+#: settings/settings-edit.php:390
 msgid ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
 msgstr ""
 
-#: settings/settings-edit.php:380
+#: settings/settings-edit.php:391
 msgid ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
 msgstr ""
 
-#: settings/settings-edit.php:381
+#: settings/settings-edit.php:392
 msgid ""
 "<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-"
 "do-if-hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?"
 "</a>"
 msgstr ""
 
-#: settings/settings-edit.php:495
+#: settings/settings-edit.php:506
 msgid "Please enter sender of notifications from name."
 msgstr ""
 
-#: settings/settings-edit.php:500
+#: settings/settings-edit.php:511
 msgid "Please enter sender of notifications from email."
 msgstr ""
 
-#: settings/settings-edit.php:544
+#: settings/settings-edit.php:555
 msgid "Please enter valid mail count."
 msgstr ""
 
-#: settings/settings-edit.php:557
+#: settings/settings-edit.php:568
 msgid "Settings Saved."
 msgstr ""
 
-#: settings/settings-edit.php:560
+#: settings/settings-edit.php:571
 msgid "Oops, unable to update."
 msgstr ""
 
@@ -1934,9 +1934,9 @@ msgstr ""
 msgid "Email Subscribers & Newsletters"
 msgstr ""
 
-#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.3.1)  #-#-#-#-#
+#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.3.2)  #-#-#-#-#
 #. Plugin URI of the plugin/theme
-#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.3.1)  #-#-#-#-#
+#. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.3.2)  #-#-#-#-#
 #. Author URI of the plugin/theme
 msgid "http://www.icegram.com/"
 msgstr ""

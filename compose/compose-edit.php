@@ -53,12 +53,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 		$form['es_email_type'] = isset($_POST['es_email_type']) ? $_POST['es_email_type'] : '';
 		$form['es_templ_id'] = isset($_POST['es_templ_id']) ? $_POST['es_templ_id'] : '0';
 
-		//	No errors found, we can add this Group to the table
+		//	No errors found, we can add this to the table
 		if ($es_error_found == FALSE) {	
 			$action = "";
 			$action = es_cls_compose::es_template_ins($form, $action = "update");
 			if($action == "sus") {
-				$es_success = __( 'Template successfully updated. ', ES_TDOMAIN );
+				$es_success = __( 'Successfully updated. ', ES_TDOMAIN );
 			}
 		}
 	}
@@ -95,13 +95,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 			<label for="tag-link"><?php echo __( 'Enter your Email Subject', ES_TDOMAIN ); ?></label>
 			<input name="es_templ_heading" type="text" id="es_templ_heading" value="<?php echo esc_html(stripslashes($form['es_templ_heading'])); ?>" size="80" maxlength="225" />
-			<p><?php echo __( 'Keyword: ###POSTTITLE###', ES_TDOMAIN ); ?></p>
+			<p><?php echo __( 'Available Keyword: ###POSTTITLE### (For Post Notification only)', ES_TDOMAIN ); ?></p>
 
 			<label for="tag-link"><?php echo __( 'Enter Content for your Email', ES_TDOMAIN ); ?></label>
 			<?php $settings_body = array( 'textarea_rows' => 25 ); ?>
 			<?php wp_editor(stripslashes($form['es_templ_body']), "es_templ_body", $settings_body);?>
 			<p>
-				<?php echo sprintf(__( '%s : ###NAME###, ###EMAIL###, ###DATE###, ###POSTTITLE###, ###POSTLINK###, ###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, ###POSTDESC###, ###POSTFULL###', ES_TDOMAIN ), '<a href="http://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-post-notifications/" target="_blank">' . __( 'Available Keywords', ES_TDOMAIN ) . '</a>' ); ?><br />
+				<?php echo sprintf(__( '%s: ###NAME###, ###EMAIL###, ###DATE###, ###POSTTITLE###, ###POSTLINK###, ###POSTLINK-WITHTITLE###, ###POSTLINK-ONLY###, ###POSTIMAGE###, ###POSTDESC###, ###POSTFULL### (For Post Notification only)', ES_TDOMAIN ), '<a href="http://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-post-notifications/" target="_blank">' . __( 'Available Keywords', ES_TDOMAIN ) . '</a>' ); ?><br />
 			</p>
 
 			<div class="template_status" style="display:none;">

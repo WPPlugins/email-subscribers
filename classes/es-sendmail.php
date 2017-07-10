@@ -56,6 +56,7 @@ class es_cls_sendmail {
 				} else {
 					$mailsenttype = "Immediately";
 				}
+
 				$subscribers = array();
 				$subscribers = es_cls_notification::es_notification_subscribers($notification);
 				if ( count($subscribers) > 0 ) {
