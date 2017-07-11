@@ -4,6 +4,10 @@ Author		: Icegram
 Author URI	: http://www.icegram.com/
 License		: GPLv3
 
+************************************************************Version 3.3.3************************************************************
+
+* Fix: Settings used to get reset to default values when upgraded to a version higher than version 3.3
+
 ************************************************************Version 3.3.2************************************************************
 
 * New: Improvements in default Post Notification & Newsletter templates created on first install of plugin

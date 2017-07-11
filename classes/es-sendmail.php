@@ -275,7 +275,7 @@ class es_cls_sendmail {
 				$post_thumbnail  = "";
 				$post_thumbnail_link  = "";
 				$post = get_post($post_id);
-				$excerpt_length = 50; 						// Change this value to increase the content length in newsletter.
+				$excerpt_length = 50;					//Change this value to change the ###POSTDESC### content in the Post Notification. It also considers spaces as a character.
 				$post_title = $post->post_title;
 				$subject = str_replace('###POSTTITLE###', $post_title, $subject);
 				$post_link = get_permalink($post_id);

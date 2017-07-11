@@ -5,7 +5,7 @@ Author URI: http://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
 Tested up to: 4.8
-Stable tag: 3.3.2
+Stable tag: 3.3.3
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -309,6 +309,10 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 
 == Changelog ==
 
+= 3.3.3 (11.07.2017) =
+
+* Fix: Settings used to get reset to default values when upgraded to a version higher than version 3.3
+
 = 3.3.2 (10.07.2017) =
 
 * New: Improvements in default Post Notification & Newsletter templates created on first install of plugin
@@ -583,6 +587,10 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.3.3 (11.07.2017) =
+
+* Fix: Settings used to get resetted to default values when upgraded to a version higher than version 3.3
 
 = 3.3.2 (10.07.2017) =
 
