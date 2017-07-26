@@ -1598,34 +1598,34 @@ msgstr "Czym jest Cron (automatyczne e-maile) i w jak skonfigurować procedurę 
 
 #: settings/settings-edit.php:378
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails/\">What is Cron?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails/\">Co to jest Cron?</a>"
 
 #: settings/settings-edit.php:379
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails-in-parallels-plesk/\">Konfiguracja Cron w panelu Plesk</a>"
 
 #: settings/settings-edit.php:380
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails-in-cpanel/\">Konfiguracja Cron w cPanel</a>"
 
 #: settings/settings-edit.php:381
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-if-"
 "hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-if-"
 "hosting-doesnt-support-cron-jobs/\">Hosting nie obsługuje procedur Cron?</a>"
 
 #: settings/settings-edit.php:495
@@ -1977,8 +1977,8 @@ msgstr "Email Subscribers & Newsletters"
 
 #. Plugin URI of the plugin/theme
 #. Author URI of the plugin/theme
-msgid "http://www.icegram.com/"
-msgstr "http://www.icegram.com/"
+msgid "https://www.icegram.com/"
+msgstr "https://www.icegram.com/"
 
 #. Description of the plugin/theme
 msgid ""

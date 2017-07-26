@@ -26,26 +26,26 @@ class es_cls_default {
 			$unsublink = $home_url . "?es=unsubscribe&db=###DBID###&email=###EMAIL###&guid=###GUID###";
 
 			$default = array();
-			$default['ig_es_fromname'] = "Admin";
+			$default['ig_es_fromname'] = $blogname;
 			$default['ig_es_fromemail'] = $admin_email;
 			$default['ig_es_emailtype'] = "WP HTML MAIL";
 			$default['ig_es_notifyadmin'] = "YES";
 			$default['ig_es_adminemail'] = $admin_email;
-			$default['ig_es_admin_new_sub_subject'] = $blogname . " New email subscription";
-			$default['ig_es_admin_new_sub_content'] = "Hi Admin, \r\n\r\nWe have received a request to subscribe new email address to receive emails from our website. \r\n\r\nName : ###NAME###\r\nEmail: ###EMAIL###\r\nGroup: ###GROUP### \r\n\r\nThank You\r\n".$blogname;
+			$default['ig_es_admin_new_sub_subject'] = $blogname . " - New email subscription";
+			$default['ig_es_admin_new_sub_content'] = "Hi Admin,\r\n\r\nCongratulations! You have a new subscriber.\r\n\r\nName : ###NAME###\r\nEmail: ###EMAIL###\r\nGroup: ###GROUP###\r\n\r\nHave a nice day :)\r\n".$blogname;
 			$default['ig_es_welcomeemail'] = "YES";
-			$default['ig_es_welcomesubject'] = $blogname . " Welcome to our newsletter";
-			$default['ig_es_welcomecontent'] = "Hi ###NAME###, \r\n\r\nWe have received a request to subscribe this email address to receive newsletter from our website in group ###GROUP###. \r\n\r\nThank You\r\n".$blogname." \r\n\r\n No longer interested in emails from ".$blogname."?. Please <a href='###LINK###'>click here</a> to unsubscribe";
+			$default['ig_es_welcomesubject'] = $blogname . " - Welcome!";
+			$default['ig_es_welcomecontent'] = "Hi ###NAME###,\r\n\r\nThank you for subscribing to us.\r\n\r\nYou are subscribed in group - ###GROUP###.\r\n\r\nBest,\r\n".$blogname."\r\n\r\nGot subscribed to ".$blogname." by mistake?. Click <a href='###LINK###'>here</a> to unsubscribe.";
 			$default['ig_es_optintype'] = "Double Opt In";
-			$default['ig_es_confirmsubject'] = $blogname . " confirm subscription";
-			$default['ig_es_confirmcontent'] = "Hi ###NAME###, \r\n\r\nA subscription request for this email address was received. Please confirm it by <a href='###LINK###'>clicking here</a>.\r\n\r\nIf you still cannot subscribe, please click this link : \r\n ###LINK### \r\n\r\nThank You\r\n".$blogname;
+			$default['ig_es_confirmsubject'] = $blogname . " - Please confirm your subscription";
+			$default['ig_es_confirmcontent'] = "Hi ###NAME###,\r\n\r\nWe have received a subscription request from this email address. Please confirm it by <a href='###LINK###'>clicking here</a>.\r\n\r\nIf you still cannot subscribe, please copy this link and paste it in your browser :\r\n###LINK### \r\n\r\nThank You\r\n".$blogname;
 			$default['ig_es_optinlink'] = $optinlink;
 			$default['ig_es_unsublink'] = $unsublink;
 			$default['ig_es_unsubcontent'] = "No longer interested in emails from ".$blogname."?. Please <a href='###LINK###'>click here</a> to unsubscribe";
 			$default['ig_es_unsubtext'] = "Thank You, You have been successfully unsubscribed. You will no longer hear from us.";
-			$default['ig_es_successmsg'] = "Thank You, You have been successfully subscribed.";
-			$default['ig_es_suberror'] = "Oops.. This subscription cant be completed, sorry. The email address is blocked or already subscribed. Thank you.";
-			$default['ig_es_unsuberror'] = "Oops.. We are getting some technical error. Please try again or contact admin.";
+			$default['ig_es_successmsg'] = "You have been successfully subscribed.";
+			$default['ig_es_suberror'] = "Oops.. Your request couldn't be completed. This email address seems to be already subscribed / blocked.";
+			$default['ig_es_unsuberror'] = "Oops.. There was some technical error. Please try again later or contact us.";
 
 			foreach ( $default as $option_name => $option_value ) {
 				update_option( $option_name, $option_value );

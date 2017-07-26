@@ -1553,34 +1553,34 @@ msgstr "¿Qué es Cron (correos automáticos) y cómo configurar una tarea Cron?
 
 #: settings/settings-edit.php:378
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">What is Cron?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">¿Qué es Cron?</a>"
 
 #: settings/settings-edit.php:379
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Configurar una tarea cron en Plesk</a>"
 
 #: settings/settings-edit.php:380
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Configurar una tarea cron job en cPanel</a>"
 
 #: settings/settings-edit.php:381
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-if-"
 "hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-if-"
 "hosting-doesnt-support-cron-jobs/\">¿Tu servidor no soporta tareas cron?</a>"
 
 #: settings/settings-edit.php:495
@@ -2009,8 +2009,8 @@ msgstr "Email Subscribers & Newsletters"
 
 #. Plugin URI of the plugin/theme
 #. Author URI of the plugin/theme
-msgid "http://www.icegram.com/"
-msgstr "http://www.icegram.com/"
+msgid "https://www.icegram.com/"
+msgstr "https://www.icegram.com/"
 
 #. Description of the plugin/theme
 msgid ""

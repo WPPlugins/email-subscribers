@@ -28,9 +28,6 @@ if ($sentguid == '') {
 		margin-left:2px;
 		margin-right:2px;
 	}
-	.current {
-		background: none repeat scroll 0 0 #BBBBBB;
-	}
 </style>
 
 <?php

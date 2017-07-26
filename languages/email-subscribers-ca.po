@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Email Subscribers & Newsletters 3.2.9\n"
-"Report-Msgid-Bugs-To: http://www.storeapps.org/support/contact-us/\n"
+"Report-Msgid-Bugs-To: https://www.storeapps.org/support/contact-us/\n"
 "POT-Creation-Date: 2017-03-20 04:54:56+00:00\n"
 "PO-Revision-Date: Thu Apr 06 2017 17:16:38 GMT+0530 (IST)\n"
 "Last-Translator: Jordi Jorda <jjorda@periodistes.org>\n"
@@ -675,34 +675,34 @@ msgstr "El que és Cron (correus electrònics automàtics) i com configurar Cron
 
 #: cron/cron-add.php:127
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">What is Cron?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">Què és Cron?</a>"
 
 #: cron/cron-add.php:128
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Configuració del cron en Plesk</a>"
 
 #: cron/cron-add.php:129
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Configuració del cron a cPanel</a>"
 
 #: cron/cron-add.php:130
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-"
 "if-hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-"
 "if-hosting-doesnt-support-cron-jobs/\">El teu hosting no admet els treballs "
 "de cron?</a>"
 
@@ -1980,8 +1980,8 @@ msgstr "Email Subscribers & Newsletters"
 #. Plugin URI of the plugin/theme
 #. #-#-#-#-#  email-subscribers.pot (Email Subscribers & Newsletters 3.2.4)  #-#-#-#-#
 #. Author URI of the plugin/theme
-msgid "http://www.icegram.com/"
-msgstr "http://www.icegram.com/"
+msgid "https://www.icegram.com/"
+msgstr "https://www.icegram.com/"
 
 #. Description of the plugin/theme
 msgid ""

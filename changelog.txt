@@ -1,8 +1,18 @@
 Plugin Name	: Email Subscribers & Newsletters
-Plugin URI	: http://www.icegram.com/
+Plugin URI	: https://www.icegram.com/
 Author		: Icegram
-Author URI	: http://www.icegram.com/
+Author URI	: https://www.icegram.com/
 License		: GPLv3
+
+************************************************************Version 3.3.4************************************************************
+
+* New: Keyword ###POSTAUTHOR### to display Post Author name in Post Notification emails
+* New: Improvements in default settings and the email content created on first install of plugin (New users only)
+* New: Display Blog Name in FROM name instead of Admin (New users only)
+* Update: POT file
+* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
+* Tweak: Do not highlight 'Reports' menu in Grey color
+* Tweak: Documentation links
 
 ************************************************************Version 3.3.3************************************************************
 
@@ -10,7 +20,7 @@ License		: GPLv3
 
 ************************************************************Version 3.3.2************************************************************
 
-* New: Improvements in default Post Notification & Newsletter templates created on first install of plugin
+* New: Improvements in default Post Notification & Newsletter templates created on first install of plugin (New users only)
 * Update: Mention while creating emails (under Compose) that Available Keywords are for Post Notifications only
 * Update: POT file
 * New: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)

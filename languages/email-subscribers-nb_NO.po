@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Email Subscribers & Newsletters 3.3.1\n"
-"Report-Msgid-Bugs-To: http://www.icegram.com/contact/\n"
+"Report-Msgid-Bugs-To: https://www.icegram.com/contact/\n"
 "POT-Creation-Date: 2017-06-19 12:27:32+00:00\n"
 "PO-Revision-Date: 2017-06-20 21:03+0200\n"
 "Last-Translator: Helge Rosseboe <rosseha@me.com>\n"
@@ -1585,34 +1585,34 @@ msgstr "Hva er Cron (automatisk e-post) og hvordan å konfigurere Cron jobb?"
 
 #: settings/settings-edit.php:378
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails/\">What is Cron?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails/\">Hva er Cron?</a>"
 
 #: settings/settings-edit.php:379
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails-in-parallels-plesk/\">ISetup cron jobb i Plesk</a>"
 
 #: settings/settings-edit.php:380
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-schedule-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-schedule-"
 "cron-emails-in-cpanel/\">Setup cron jobb i cPanel</a>"
 
 #: settings/settings-edit.php:381
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-if-"
 "hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-if-"
 "hosting-doesnt-support-cron-jobs/\">Host støtter ikke cron jobber?</a>"
 
 #: settings/settings-edit.php:495
@@ -1967,8 +1967,8 @@ msgstr "Email Subscribers & nyhetsbrev"
 
 #. Plugin URI of the plugin/theme
 #. Author URI of the plugin/theme
-msgid "http://www.icegram.com/"
-msgstr "http://www.icegram.com/"
+msgid "https://www.icegram.com/"
+msgstr "https://www.icegram.com/"
 
 #. Author of the plugin/theme
 msgid "Icegram"

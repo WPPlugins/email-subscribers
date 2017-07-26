@@ -853,34 +853,34 @@ msgstr "Co je to cron (automatický e-mail) a jak nastavit cron?"
 
 #: cron/cron-add.php:127
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">What is Cron?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/\">Co je to cron?</a>"
 
 #: cron/cron-add.php:128
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Setup cron job in Plesk</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/\">Nastavení cronu v Plesk</a>"
 
 #: cron/cron-add.php:129
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Setup cron job in cPanal</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-how-to-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/\">Nastavení cronu v cPanel</a>"
 
 #: cron/cron-add.php:130
 msgid ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-if-"
 "hosting-doesnt-support-cron-jobs/\">Hosting does not support cron jobs?</a>"
 msgstr ""
-"<a target=\"_blank\" href=\"http://www.icegram.com/documentation/es-what-to-do-if-"
+"<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-if-"
 "hosting-doesnt-support-cron-jobs/\">Hosting nepodporuje crony?</a>"
 
 #: export/export-email-address.php:33 export/export-email-address.php:37
@@ -1905,8 +1905,8 @@ msgstr "Email Subscribers & Newsletters"
 #. Plugin URI of the plugin/theme
 #. #-#-#-#-#  tmp-email-subscribers.pot (Email Subscribers & Newsletters 3.2.3)
 #. Author URI of the plugin/theme
-msgid "http://www.icegram.com/"
-msgstr "http://www.icegram.com/"
+msgid "https://www.icegram.com/"
+msgstr "https://www.icegram.com/"
 
 #. Description of the plugin/theme
 msgid ""

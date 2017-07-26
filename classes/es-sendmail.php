@@ -296,6 +296,7 @@ class es_cls_sendmail {
 					$the_excerpt = implode(' ', $words);
 				}
 
+				// Size of ###POSTIMAGE###
 				if ( (function_exists('has_post_thumbnail')) && (has_post_thumbnail($post_id)) ) {
 					$es_post_image_size = get_option( 'ig_es_post_image_size', 'full' );
 					switch ( $es_post_image_size ) {
@@ -324,6 +325,13 @@ class es_cls_sendmail {
 					$post_link = "<a href='".$post_link."' target='_blank'>".$post_link."</a>";
 				}
 
+				// setting up the post manually to use get_the_author() function below
+				setup_postdata($post);
+
+				// To get post author name for ###POSTAUTHOR### 
+				$author = get_the_author();
+
+				$content = str_replace('###POSTAUTHOR###', the_author(), $content);
 				$content = str_replace('###POSTTITLE###', $post_title, $content);
 				$content = str_replace('###POSTLINK###', $post_link, $content);
 				$content = str_replace('###POSTIMAGE###', $post_thumbnail_link, $content);

@@ -105,10 +105,12 @@ class es_cls_registerhook {
 
 			$guid = es_cls_common::es_generate_guid(60);
 			$home_url = home_url('/');
+			$blogname = get_option('blogname');
 			$cronurl = $home_url . "?es=cron&guid=". $guid;
+
 			add_option('ig_es_cronurl', $cronurl);
 			add_option('ig_es_cron_mailcount', "50");
-			add_option('ig_es_cron_adminmail', "Hi Admin, \r\n\r\nCron URL has been triggered successfully on ###DATE### for the email ###SUBJECT###. And it sent email to ###COUNT### recipient. \r\n\r\nThank You");
+			add_option('ig_es_cron_adminmail', "Hi Admin,\r\n\r\nCron URL has been triggered successfully on ###DATE### for the email ###SUBJECT###. And it sent email to ###COUNT### recipient(s).\r\n\r\nBest,\r\n".$blogname."");
 			update_option('email-subscribers', "2.9" );
 		}
 	}
@@ -373,24 +375,24 @@ class es_cls_registerhook {
 
 		// Compose table
 		$wpdb->query( "UPDATE {$wpdb->prefix}es_templatetable
-			           SET es_email_type =
-			           ( CASE
-			                WHEN es_email_type = 'Static Template' THEN 'Newsletter'
-			                WHEN es_email_type = 'Dynamic Template' THEN 'Post Notification'
-			                ELSE es_email_type
-			             END ) " );
+					   SET es_email_type =
+					   ( CASE
+							WHEN es_email_type = 'Static Template' THEN 'Newsletter'
+							WHEN es_email_type = 'Dynamic Template' THEN 'Post Notification'
+							ELSE es_email_type
+						 END ) " );
 
 		// Sent Details table
 		$wpdb->query( "UPDATE {$wpdb->prefix}es_sentdetails
 					   SET es_sent_type =
 					   ( CASE
-					   		WHEN es_sent_type = 'Instant Mail' THEN 'Immediately'
-					   		WHEN es_sent_type = 'Cron Mail' THEN 'Cron'
-					   		ELSE es_sent_type
-					   	 END ),
-					   	   es_sent_source =
+							WHEN es_sent_type = 'Instant Mail' THEN 'Immediately'
+							WHEN es_sent_type = 'Cron Mail' THEN 'Cron'
+							ELSE es_sent_type
+						 END ),
+						   es_sent_source =
 					   ( CASE
-					   		WHEN es_sent_source = 'manual' THEN 'Newsletter'
+							WHEN es_sent_source = 'manual' THEN 'Newsletter'
 							WHEN es_sent_source = 'notification' THEN 'Post Notification'
 							ELSE es_sent_source
 					   END ) " );
@@ -399,10 +401,10 @@ class es_cls_registerhook {
 		$wpdb->query( "UPDATE {$wpdb->prefix}es_deliverreport
 					   SET es_deliver_senttype =
 					   ( CASE
-					   		WHEN es_deliver_senttype = 'Instant Mail' THEN 'Immediately'
+							WHEN es_deliver_senttype = 'Instant Mail' THEN 'Immediately'
 							WHEN es_deliver_senttype = 'Cron Mail' THEN 'Cron'
 							ELSE es_deliver_senttype
-					     END ) " );
+						 END ) " );
 
 		update_option( 'current_sa_email_subscribers_db_version', '3.2.7' );
 	}
@@ -495,7 +497,7 @@ class es_cls_registerhook {
 	public static function es_add_admin_notices() {
 		?>
 		<style type="text/css">
-			a.es-admin-btn{
+			a.es-admin-btn {
 				margin-left: 10px;
 				padding: 4px 8px;
 				position: relative;
@@ -508,24 +510,24 @@ class es_cls_registerhook {
 				font-weight: 600;
 				font-size: 13px;
 			}
-			a.es-admin-btn-secondary{
+			a.es-admin-btn-secondary {
 				background: #fafafa;
 				margin-left: 20px;
 				font-weight: 400;
 			}
 
-			a.es-admin-btn:hover{
+			a.es-admin-btn:hover {
 				color: #FFF;
 				background-color: #363b3f;
 			}
-			.es-form-container .es-form-feild{
+			.es-form-container .es-form-field {
 				display: inline-block;
 			}
-			.es-form-container .es-form-feild:not(:first-child){
-				margin-left: 5%;
+			.es-form-container .es-form-field:not(:first-child) {
+				margin-left: 4%;
 			}
-			.es-form-container{
-				background-color: rgba(52, 0, 109, 0.89) !important;
+			.es-form-container {
+				background-color: rgb(42, 2, 86) !important;
 				border-radius: 0.618em;
 				margin-top: 1%;
 				padding: 1em 1em 0.5em 1em;
@@ -533,142 +535,182 @@ class es_cls_registerhook {
 				color: #FFF;
 				font-size: 1.1em;
 			}
-			.es-form-wrapper{
+			.es-form-wrapper {
 				margin-bottom:0.4em;
 			}
-			.es-form-headline div.es-mainheadline{
+			.es-form-headline div.es-mainheadline {
 				font-weight: bold;
 				font-size: 1.618em;
 				line-height: 1.8em;
 			}
-			.es-form-headline div.es-subheadline{
+			.es-form-headline div.es-subheadline {
 				padding-bottom: 0.4em;
 				font-family: Georgia, Palatino, serif;
 				font-size: 1.2em;
 				color: #d4a000;
 			}
-			.es-survey-ques{
+			.es-survey-ques {
 				font-size:1.1em;
 				padding-bottom: 0.3em;
 			}
-			.es-form-feild label{
+			.es-form-field label {
 				font-size:0.9em;
 				margin-left: 0.2em;
 			}
-			.es-button{
+			.es-survey-next,.es-button {
 				box-shadow: 0 1px 0 #03a025;
 				font-weight: bold;
 				height: 2em;
 				line-height: 1em;
 			}
-			.es-button.primary{
+			.es-survey-next,.es-button.primary {
 				color: #FFFFFF!important;
 				border-color: #a7c53c !important;
 				background: #a7c53c !important;
 				box-shadow: none;
 				padding: 0 3.6em;
 			}
-			.es-button.secondary{
+			.es-button.secondary {
 				color: #545454!important;
 				border-color: #d9dcda!important;
 				background: rgba(243, 243, 243, 0.83) !important;
 			}
-			.es-loader-wrapper{
+			.es-loader-wrapper {
 				position: absolute;
-			    top: 0.6em;
-			    right: 0;
 				display: none;
+				left: 50%;
+				margin-top: 0.4em;
+				margin-left: 4em;
 			}
-			.es-loader-wrapper img{
+			.es-loader-wrapper img {
 				width: 60%;
 			}
-			.es-msg-wrap{
+			.es-msg-wrap {
 				display: none;
 				text-align: center;
 			}
-			.es-msg-wrap .es-msg-text{
+			.es-msg-wrap .es-msg-text {
 				padding: 1%;
 				font-size: 2em;
 			}
-			.es-form-field.es-left{
+			.es-form-field.es-left {
 				margin-bottom: 0.6em;
 				width: 29%;
 				display: inline-block;
 				float: left;
 			}
-			.es-form-field.es-right{
+			.es-form-field.es-right {
 				margin-left: 3%;
 				width: 67%;
 				display: inline-block;
 			}
-			.es-profile-txt:before{
+			.es-profile-txt:before {
 				font-family: dashicons;
 				content: "\f345";
 				vertical-align: middle;
 			}
-			.es-profile-txt{
+			.es-profile-txt {
 				font-size: 0.9em; 
 			}
-			.es-right-info .es-right{
-				width: 48%;
+			.es-right-info .es-right {
+				width: 50%;
 				display: inline-block;
 				float: right;
+				margin-top: 2em;
 			}
-			.es-right-info .es-left{
-				width: 52%;
+			.es-right-info .es-left {
+				width: 50%;
 				display: inline-block;
 			}
-			.es-form-wrapper form{
+			.es-form-wrapper form {
 				margin-top: 0.6em;
 			}
-			.es-right-info label{
+			.es-right-info label {
 				padding: 0 0.5em 0 0;
 				font-size: 0.8em;
 				text-transform: uppercase;
 				color: rgba(239, 239, 239, 0.98);
 			}
-			.es-list-item{
+			.es-list-item {
 				margin-bottom: 0.9em;
+				display: none;
+				margin-top: 0.5em;
 			}
-			.es-rocket{
+			.es-rocket {
 				position: absolute;
-				top: 3em;
-				right: 0%;
+				top: 1.5em;
+				right: 5%;
 			}
-			.es-rocket img{ 
-				width: 85%;
-			}
-			#es-no{
+			#es-no {
 				box-shadow: none;
-			    cursor: pointer;
-			    color: #c3bfbf;
-			    text-decoration: underline;
-			    width: 100%;
-    			display: block;
+				cursor: pointer;
+				color: #c3bfbf;
+				text-decoration: underline;
+				width: 100%;
+				display: inline-block;
+				margin: 0 auto;
+				margin-left: 11em;
+				margin-top: 0.2em;
 			}
 			.es-clearfix:after {
-			    content: ".";
-			    display: block;
-			    clear: both;
-			    visibility: hidden;
-			    line-height: 0;
-			    height: 0;
+				content: ".";
+				display: block;
+				clear: both;
+				visibility: hidden;
+				line-height: 0;
+				height: 0;
+			}
+			
+			.es-survey-next {
+			   text-decoration: none;
+			   color: #fff;
 			}
 		</style>
+		<script type="text/javascript">
+			jQuery(function() {
+				jQuery('.es-list-item:nth-child(2)').show();
+				jQuery('.es-list-item:nth-child(2)').addClass('current');
+				jQuery('.es-form-container').on('click', '.es-survey-next', function(){
+					var count = jQuery('.es-count-update').text();
+					if(count < 5){
+						count = parseInt(count) + 1;
+					}
+					jQuery('.es-count-update').text(count);
+					jQuery('.es-list-item.current').hide();
+					jQuery('.es-list-item.current').next().show().addClass('current');
+					jQuery('.es-list-item.current').prev('.es-list-item').hide();
+					if(jQuery('.es-list-item.current').is(':last-child')){
+						jQuery('.es-survey-next').hide();
+
+					}
+				});
+
+			});
+		</script>
 
 		<?php
 
 		// 13th June 17
 		// updated on 5th July 17 - 0.2
-		$home_url = home_url();
-		$strlen = strlen($home_url);
-		$res = $strlen%10;
-		if($res != 1 && $res != 2)
-			return;
+		// updated on 26th July 17 - 0.2
 		$es_data = es_cls_dbquery::es_survey_res();
 		$screen = get_current_screen(); 
 		if( stripos($screen->id, 'email-subscribers' ) === false ) return;	
 		if( get_option('es_survey_done') == 1 ) return;
+
+		// Check days passed from this update (v3.3.4)
+		$timezone_format = _x('Y-m-d', 'timezone date format');
+		$es_current_date = date_i18n($timezone_format);
+		$es_update_date = get_option('ig_es_update_v_3_3_4_date');
+
+		if ( $es_update_date === false ) {
+			$es_update_date = $es_current_date;
+			add_option('ig_es_update_v_3_3_4_date',$es_update_date);
+		}
+
+		$date_diff = floor( ( strtotime($es_current_date) - strtotime($es_update_date) ) / (3600 * 24) );
+		if($date_diff < 10) return;
+
 		?>
 
 		<div class="es-form-container wrap">
@@ -701,7 +743,7 @@ class es_cls_registerhook {
 											<?php 
 												if($es_data['cron'] > $es_data['immediately']){
 													_e('Send emails via Cron', ES_TDOMAIN);
-												}else {
+												} else {
 													_e('Send emails Immediately', ES_TDOMAIN);
 												}
 											?>
@@ -722,7 +764,7 @@ class es_cls_registerhook {
 							<div style="font-size: 1.218em;padding-bottom: 0.5em;display: block;font-weight: bold;color: #ffd3a2;"><?php echo __( 'How soon do you want these new features?', ES_TDOMAIN ); ?></div>
 							<div class="es-right-info">
 								<div class="es-left">
-									<ul style="margin-top:0;">
+									<ul style="margin-top:0;"><span class="es-counter"><span class="es-count-update">1</span> of 5</span>
 										<li class="es-list-item"><?php _e('Beautiful Email Designs', ES_TDOMAIN); ?><br>
 											<label title="days"><input checked="" type="radio" name="es_data[design_tmpl]" value="0"><?php _e('Right now!', ES_TDOMAIN); ?></label>
 											<label title="days"><input type="radio" name="es_data[design_tmpl]" value="1"><?php _e('Soon', ES_TDOMAIN); ?></label>
@@ -733,10 +775,6 @@ class es_cls_registerhook {
 											<label><input checked="" type="radio" name="es_data[email_control]" value="1"><?php _e('Soon', ES_TDOMAIN); ?></label>
 											<label><input type="radio" name="es_data[email_control]" value="2"><?php _e('Later', ES_TDOMAIN); ?></label>
 										</li>
-									</ul>
-								</div>
-								<div class="es-right">
-									<ul style="margin-top:0;">
 										<li class="es-list-item"><?php _e('Discard Fake / Bouncing Emails', ES_TDOMAIN); ?><br>
 											<label><input type="radio" name="es_data[cleanup]" value="0"><?php _e('Right now!', ES_TDOMAIN); ?></label>
 											<label><input checked="" type="radio" name="es_data[cleanup]" value="1"><?php _e('Soon', ES_TDOMAIN); ?></label>
@@ -747,18 +785,23 @@ class es_cls_registerhook {
 											<label><input type="radio" name="es_data[report]" value="1"><?php _e('Soon', ES_TDOMAIN); ?></label>
 											<label><input checked="" type="radio" name="es_data[report]" value="2"><?php _e('Later', ES_TDOMAIN); ?></label>
 										</li>
+										<li class="es-list-item">
+											<div>
+												<input style="width: 70%;vertical-align: middle;display: inline-block;" placeholder="Enter your email to get early access" type="email" name="es_data[email]">
+												<div class="" style="display: inline-block;margin-left: 0.4em;width: 23%;vertical-align: middle;">
+													<input data-val="yes" type="submit" id="es-yes" value="Alright, Send It All" class="es-button button primary">
+												</div>
+												<div class="es-loader-wrapper"><img src="<?php echo ES_URL ?>images/spinner-2x.gif"></div>
+												<a id="es-no" data-val="no" class="">Nah, I don't like improvements</a>
+											</div>
+										</li>
 									</ul>
+								</div>
+								<div class="es-right">
+									<a href="#" class="es-survey-next button primary">Next</a>
 								</div>
 							</div>
 						</div>
-					</div>
-					<div style="position:relative;margin: 0 auto;padding: .5em;width: 70%;text-align: center;">
-						<input style="width: 55%;vertical-align: middle;display: inline-block;" placeholder="Enter your email to get early access" type="email" name="es_data[email]">
-						<div class="" style="display: inline-block;margin-left: 0.4em;width: 23%;vertical-align: middle;">
-							<input data-val="yes" type="submit" id="es-yes" value="Alright, Send It All" class="es-button button primary">
-						</div>
-						<div class="es-loader-wrapper"><img src="<?php echo ES_URL ?>images/spinner-2x.gif"></div>
-						<a id="es-no" data-val="no" class="">Nah, I don't like improvements</a>
 					</div>
 				</form>
 				<div class="es-rocket"><img src="<?php echo ES_URL?>images/es-growth-rocket.png"/></div>
@@ -797,7 +840,7 @@ class es_cls_registerhook {
 										jQuery(".es-form-container").hide('slow');
 								}, 5000);
 							}
-						});
+					});
 				})
 
 			});
@@ -808,7 +851,7 @@ class es_cls_registerhook {
 
 	public static function es_submit_survey() {
 
-		$url = 'http://www.icegram.com/wp-admin/admin-ajax.php';
+		$url = 'https://www.icegram.com/wp-admin/admin-ajax.php';
 
 		if( !empty($_POST['btn-val']) &&  $_POST['btn-val'] == 'no' ) {
 			update_option('es_survey_done', true);
@@ -816,10 +859,8 @@ class es_cls_registerhook {
 		}
 
 		if( !empty( $_POST ) ) {
-			// $data = $_POST['es_data']['data'];
 			$params = $_POST;
 			$params['domain'] = home_url();
-			// $params['es_data']['data'] = $data;
 		} else {
 			exit();
 		}
