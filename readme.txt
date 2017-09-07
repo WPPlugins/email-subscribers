@@ -1,11 +1,11 @@
 === Email Subscribers & Newsletters ===
-Contributors: icegram, storeapps, niravmehta, Mansi Shah, akash123dhawade, ravioza
+Contributors: icegram, storeapps, niravmehta, Mansi Shah, akash123dhawade, ravioza, sandhyam, Tarun.Parswani
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CPTHCDC382KVA
 Author URI: https://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
 Tested up to: 4.8.1
-Stable tag: 3.3.5
+Stable tag: 3.3.6
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
 
@@ -310,6 +310,24 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.3.6 (07.09.2017) =
+
+* New: Allow emails with special characters to get subscribed
+* New: Show groups in dropdown while creating subscribe form via widget
+* New: Show Preview button above the WordPress editor at the time of editing a composed Newletter / Post Notification
+* Fix: Extra line breaks (<br> tags) removed when sending HTML emails
+* Fix: Remove hardcoded ENGINE while creating default tables for new users
+* Fix: Remove hardcoded Collation while creating default tables for new users
+* Update: Only one line break while auto inserting unsubscribe link in the emails
+* Update: Improvements in logic to create default tables on first activation
+* Update: Email preview page after an email is composed or sent
+* Update: Show Preview in new column on Compose screen with a search dashicon
+* Update: Footer text
+* Update: POT file
+* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
+* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
+* Update: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)
 
 = 3.3.5 (21.08.2017) =
 
@@ -618,6 +636,24 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.3.6 (07.09.2017) =
+
+* New: Allow emails with special characters to get subscribed
+* New: Show groups in dropdown while creating subscribe form via widget
+* New: Show Preview button above the WordPress editor at the time of editing a composed Newletter / Post Notification
+* Fix: Extra line breaks (<br> tags) removed when sending HTML emails
+* Fix: Remove hardcoded ENGINE while creating default tables for new users
+* Fix: Remove hardcoded Collation while creating default tables for new users
+* Update: Only one line break while auto inserting unsubscribe link in the emails
+* Update: Improvements in logic to create default tables on first activation
+* Update: Email preview page after an email is composed or sent
+* Update: Show Preview in new column on Compose screen with a search dashicon
+* Update: Footer text
+* Update: POT file
+* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
+* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
+* Update: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)
 
 = 3.3.5 (21.08.2017) =
 
