@@ -36,14 +36,14 @@ if ($result != '1') {
 				$preview = es_cls_compose::es_template_select($did);
 				$es_templ_body = $preview["es_templ_body"];
 
-				$content = $es_templ_body;
-				$content =  convert_chars(convert_smilies( wptexturize( $content )));
+				$temp_content = $es_templ_body;
+				$temp_content =  convert_chars(convert_smilies( wptexturize( $temp_content )));
 				if(isset($GLOBALS['wp_embed'])) {
-					$content = $GLOBALS['wp_embed']->autoembed($content);
+					$temp_content = $GLOBALS['wp_embed']->autoembed($temp_content);
 				}
-				$content = wpautop( $content );
-				// $content = do_shortcode( shortcode_unautop( $content ) );
-				$es_templ_body = $content;
+				$temp_content = wpautop( $temp_content );
+				// $temp_content = do_shortcode( shortcode_unautop( $temp_content ) );
+				$es_templ_body = $temp_content;
 
 				echo stripslashes($es_templ_body);
 			?>

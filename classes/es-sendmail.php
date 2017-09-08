@@ -146,14 +146,14 @@ class es_cls_sendmail {
 
 				if ( $settings['ig_es_emailtype'] == "WP HTML MAIL" || $settings['ig_es_emailtype'] == "PHP HTML MAIL" ) {
 
-					$content = $content_send;
-					$content =  convert_chars(convert_smilies( wptexturize( $content )));
+					$temp_content = $content_send;
+					$temp_content =  convert_chars(convert_smilies( wptexturize( $temp_content )));
 					if(isset($GLOBALS['wp_embed'])) {
-						$content = $GLOBALS['wp_embed']->autoembed($content);
+						$temp_content = $GLOBALS['wp_embed']->autoembed($temp_content);
 					}
-					$content = wpautop( $content );
-					// $content = do_shortcode( shortcode_unautop( $content ) );
-					$content_send = $content;
+					$temp_content = wpautop( $temp_content );
+					// $temp_content = do_shortcode( shortcode_unautop( $temp_content ) );
+					$content_send = $temp_content;
 
 					$content_send = str_replace($replacefrom, $replaceto, $content_send);
 				} else {
@@ -186,14 +186,14 @@ class es_cls_sendmail {
 			$es_cron_adminmail = str_replace("###SUBJECT###", $subject, $es_cron_adminmail);
 
 			if($htmlmail) {
-				$content = $es_cron_adminmail;
-				$content =  convert_chars(convert_smilies( wptexturize( $content )));
+				$temp_content = $es_cron_adminmail;
+				$temp_content =  convert_chars(convert_smilies( wptexturize( $temp_content )));
 				if(isset($GLOBALS['wp_embed'])) {
-					$content = $GLOBALS['wp_embed']->autoembed($content);
+					$temp_content = $GLOBALS['wp_embed']->autoembed($temp_content);
 				}
-				$content = wpautop( $content );
-				// $content = do_shortcode( shortcode_unautop( $content ) );
-				$es_cron_adminmail = $content;
+				$temp_content = wpautop( $temp_content );
+				// $temp_content = do_shortcode( shortcode_unautop( $temp_content ) );
+				$es_cron_adminmail = $temp_content;
 			} else {
 				$es_cron_adminmail = str_replace("<br />", "\r\n", $es_cron_adminmail);
 				$es_cron_adminmail = str_replace("<br>", "\r\n", $es_cron_adminmail);
@@ -410,14 +410,14 @@ class es_cls_sendmail {
 						$adminmailcontant = str_replace("###GROUP###", $group, $adminmailcontant);
 
 						if ( $settings['ig_es_emailtype'] == "WP HTML MAIL" || $settings['ig_es_emailtype'] == "PHP HTML MAIL" ) {
-							$content = $adminmailcontant;
-							$content =  convert_chars(convert_smilies( wptexturize( $content )));
+							$temp_content = $adminmailcontant;
+							$temp_content =  convert_chars(convert_smilies( wptexturize( $temp_content )));
 							if(isset($GLOBALS['wp_embed'])) {
-								$content = $GLOBALS['wp_embed']->autoembed($content);
+								$temp_content = $GLOBALS['wp_embed']->autoembed($temp_content);
 							}
-							$content = wpautop( $content );
-							// $content = do_shortcode( shortcode_unautop( $content ) );
-							$adminmailcontant = $content;
+							$temp_content = wpautop( $temp_content );
+							// $temp_content = do_shortcode( shortcode_unautop( $temp_content ) );
+							$adminmailcontant = $temp_content;
 
 							$content_send = str_replace($replacefrom, $replaceto, $content_send);
 						} else {
@@ -448,14 +448,14 @@ class es_cls_sendmail {
 							$content_send = str_replace("###NAME###", $subscriber["es_email_name"], $content_send);
 
 							if ( $settings['ig_es_emailtype'] == "WP HTML MAIL" || $settings['ig_es_emailtype'] == "PHP HTML MAIL" ) {
-								$content = $content_send;
-								$content =  convert_chars(convert_smilies( wptexturize( $content )));
+								$temp_content = $content_send;
+								$temp_content =  convert_chars(convert_smilies( wptexturize( $temp_content )));
 								if(isset($GLOBALS['wp_embed'])) {
-									$content = $GLOBALS['wp_embed']->autoembed($content);
+									$temp_content = $GLOBALS['wp_embed']->autoembed($temp_content);
 								}
-								$content = wpautop( $content );
-								// $content = do_shortcode( shortcode_unautop( $content ) );
-								$content_send = $content;
+								$temp_content = wpautop( $temp_content );
+								// $temp_content = do_shortcode( shortcode_unautop( $temp_content ) );
+								$content_send = $temp_content;
 
 								$content_send = str_replace($replacefrom, $replaceto, $content_send);
 							} else {
@@ -490,14 +490,14 @@ class es_cls_sendmail {
 							$content_send = str_replace("###NAME###", $subscriber["es_email_name"], $content_send);
 
 							if ( $settings['ig_es_emailtype'] == "WP HTML MAIL" || $settings['ig_es_emailtype'] == "PHP HTML MAIL" ) {
-								$content = $content_send;
-								$content =  convert_chars(convert_smilies( wptexturize( $content )));
+								$temp_content = $content_send;
+								$temp_content =  convert_chars(convert_smilies( wptexturize( $temp_content )));
 								if(isset($GLOBALS['wp_embed'])) {
-									$content = $GLOBALS['wp_embed']->autoembed($content);
+									$temp_content = $GLOBALS['wp_embed']->autoembed($temp_content);
 								}
-								$content = wpautop( $content );
-								// $content = do_shortcode( shortcode_unautop( $content ) );
-								$content_send = $content;
+								$temp_content = wpautop( $temp_content );
+								// $temp_content = do_shortcode( shortcode_unautop( $temp_content ) );
+								$content_send = $temp_content;
 
 								$content_send = str_replace($replacefrom, $replaceto, $content_send);
 							} else {
@@ -567,14 +567,14 @@ class es_cls_sendmail {
 						$reportmail = es_cls_common::es_sent_report_html();
 					}
 
-					$content = $reportmail;
-					$content =  convert_chars(convert_smilies( wptexturize( $content )));
+					$temp_content = $reportmail;
+					$temp_content =  convert_chars(convert_smilies( wptexturize( $temp_content )));
 					if(isset($GLOBALS['wp_embed'])) {
-						$content = $GLOBALS['wp_embed']->autoembed($content);
+						$temp_content = $GLOBALS['wp_embed']->autoembed($temp_content);
 					}
-					$content = wpautop( $content );
-					// $content = do_shortcode( shortcode_unautop( $content ) );
-					$reportmail = $content;
+					$temp_content = wpautop( $temp_content );
+					// $temp_content = do_shortcode( shortcode_unautop( $temp_content ) );
+					$reportmail = $temp_content;
 
 				} else {
 					$reportmail = get_option('ig_es_sentreport', 'nooptionexists');
