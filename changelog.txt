@@ -4,6 +4,10 @@ Author		: Icegram
 Author URI	: https://www.icegram.com/
 License		: GPLv3
 
+************************************************************Version 3.4.1************************************************************
+
+* Fix: Fatal error: Can’t use function return value in write context
+
 ************************************************************Version 3.4.0************************************************************
 
 * New: Old keyword structure ###KEYWORD### converted to {{KEYWORD}}

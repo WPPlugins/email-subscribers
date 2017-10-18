@@ -1238,7 +1238,8 @@ class es_cls_registerhook {
 	public static function es_template_edit_columns($column) {
 		global $post;
 
-		$es_templ_thumbnail = (!empty(get_the_post_thumbnail( $post->ID ) ) ) ?  get_the_post_thumbnail($post->ID, array('200','200') ) : '<img src="'.ES_URL.'images/es-custom-template.png" />';
+		$es_post_thumbnail = get_the_post_thumbnail( $post->ID );
+		$es_templ_thumbnail = ( !empty( $es_post_thumbnail ) ) ? get_the_post_thumbnail($post->ID, array('200','200') ) : '<img src="'.ES_URL.'images/es-custom-template.png" />';
 
 		switch ($column) {
 			case 'es_templ_type':

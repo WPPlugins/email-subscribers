@@ -5,9 +5,9 @@ Author URI: https://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
 Tested up to: 4.8.2
-Stable tag: 3.4.0
+Stable tag: 3.4.1
 License: GPLv3
-License URI: http://www.gnu.org/licenses/gpl-3.0.htmlss
+License URI: http://www.gnu.org/licenses
 
 Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
 
@@ -310,6 +310,10 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.4.1 (18.10.2017) =
+
+* Fix: Fatal error: Can’t use function return value in write context
 
 = 3.4.0 (17.10.2017) =
 
@@ -654,6 +658,10 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.4.1 (18.10.2017) =
+
+* Fix: Fatal error: Can’t use function return
 
 = 3.4.0 (17.10.2017) =
 
