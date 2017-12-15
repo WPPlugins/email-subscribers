@@ -48,7 +48,7 @@ $template_type = get_post_meta( $did, 'es_template_type', true );
 			<div class="es-preview">
 
 				<?php
-					$preview = es_cls_compose::es_template_select($did);
+					$preview = es_cls_templates::es_template_select($did);
 					$es_templ_body = $preview["es_templ_body"];
 
 					if ( $template_type == 'Post Notification' ) {
