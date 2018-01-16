@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.4.5\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.4.7\n"
 "Report-Msgid-Bugs-To: https://www.storeapps.org/support/contact-us/\n"
 "POT-Creation-Date: 2017-07-26 12:00:36+00:00\n"
-"PO-Revision-Date: Fri Dec 15 2017 12:24:00 GMT+0530 (IST)\n"
+"PO-Revision-Date: Tue Jan 16 2018 12:37:30 GMT+0530 (IST)\n"
 "Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
 "Language-Team: StoreApps <support@storeapps.org>, Icegram <hello@icegram."
 "com>\n"
@@ -32,109 +32,17 @@ msgstr ""
 msgid "(Use templates menu to create new)"
 msgstr ""
 
-#: ../settings/settings-edit.php:117
-msgid ""
-"Select image size for {{POSTIMAGE}} to be shown in the Post Notification "
-"Emails."
-msgstr ""
-
-#: ../settings/settings-edit.php:157
-msgid ""
-"Content for the admin email whenever a new subscriber signs up and is "
-"confirmed.<br />Available Keywords: {{NAME}}, {{EMAIL}}, {{GROUP}}"
-msgstr ""
-
-#: ../settings/settings-edit.php:172
-msgid ""
-"Content for the email report which will be sent to admin.<br />Available "
-"Keywords: {{COUNT}}, {{UNIQUE}}, {{STARTTIME}}, {{ENDTIME}}"
-msgstr ""
-
-#: ../settings/settings-edit.php:191
-msgid ""
-"Content for the confirmation email to be sent for Double Opt-In whenever a "
-"subscriber signs up.<br />Available Keywords: {{NAME}}, {{LINK}}"
-msgstr ""
-
-#: ../settings/settings-edit.php:232
-msgid ""
-"Content for the subscriber welcome email whenever a user's email is either "
-"confirmed (if Double Opt In) / subscribed (if Single Opt In) successfully."
-"<br />Available Keywords: {{NAME}}, {{GROUP}}, {{LINK}}"
-msgstr ""
-
-#: ../settings/settings-edit.php:248
-msgid ""
-"The text for the unsubscribe link. This text is automatically added with "
-"unsubscribe link in the emails.<br />Available Keyword: {{LINK}}"
-msgstr ""
-
-#: ../settings/settings-edit.php:300
-msgid "Templates Menu"
-msgstr ""
-
-#: ../settings/settings-edit.php:375
-msgid ""
-"Email to admin whenever a cron URL is triggered from your server.<br "
-"/>Available Keywords: {{DATE}}, {{SUBJECT}}, {{COUNT}}"
+#: ../subscribers/view-subscriber-show.php:75 ../subscribers/view-subscriber-show.
+#: php:134
+msgid "Confirmation emails resent successfully."
 msgstr ""
 
 #: ../subscribers/view-subscriber-show.php:256
 msgid "Total Subscribers: "
 msgstr ""
 
-#: ../templates/template-preview.php:31
-msgid "Template Preview"
-msgstr ""
-
-#: ../templates/template-preview.php:39
-msgid "This is how your email may look."
-msgstr ""
-
-#: ../templates/template-preview.php:41
-msgid ""
-"<br><br>This Post Notification preview has replaced keywords from your last "
-"published blog post."
-msgstr ""
-
-#: ../templates/template-preview.php:43
-msgid ""
-"<br><br>Note: Different email services (like gmail, yahoo etc) display email "
-"content differently. So there could be a slight variation on how your "
-"customer will view the email content."
-msgstr ""
-
 #: ../help/help.php:267
 msgid "Use HTML editor to create newsletters and post notifications."
-msgstr ""
-
-#: ../help/help.php:308
-msgid "General Plugin Configuration"
-msgstr ""
-
-#: ../help/help.php:326
-msgid "How to check sent emails?"
-msgstr ""
-
-#: ../help/help.php:338
-msgid "Create and Send Newsletter Emails"
-msgstr ""
-
-#: ../help/help.php:341
-msgid "Keywords in the Newsletters"
-msgstr ""
-
-#: ../help/help.php:348
-msgid "Create and Send Post Notification Emails when new posts are published"
-msgstr ""
-
-#: ../help/help.php:362
-msgid "What is Cron and how to Schedule Cron Emails?"
-msgstr ""
-
-#: ../classes/es-register.php:168 ../classes/es-register.php:169 ../classes/es-
-#: register.php:805 ../classes/es-register.php:806 ../classes/es-register.php:811
-msgid "Templates"
 msgstr ""
 
 #: ../classes/es-register.php:201
@@ -149,88 +57,18 @@ msgctxt "notification-enhanced-select"
 msgid "Please select notification mail subject. Use templates menu to create new."
 msgstr ""
 
-#: ../classes/es-register.php:746
+#: ../classes/es-register.php:739
 msgid ""
-"Compose is now changed to <b>Templates</b> and Keyword structure has been "
-"simplified. All your previously created templates and keywords have been "
-"automatically updated to the new structure.<br>"
+"<b>Want readymade email templates?</b> Also want to <b>clean your "
+"subscribers list?</b> Come check our Pro plan."
 msgstr ""
 
-#: ../classes/es-register.php:747
-msgid "Check all the changes&nbsp;&nbsp;"
+#: ../classes/es-register.php:740
+msgid "Check Pro plan&nbsp;&nbsp;"
 msgstr ""
 
-#: ../classes/es-register.php:747
-msgid "No thanks, I know about it already."
-msgstr ""
-
-#: ../classes/es-register.php:796
-#, php-format
-msgid "Email Subscribers version: <strong>%s</strong>"
-msgstr ""
-
-#: ../classes/es-register.php:807 ../classes/es-register.php:808
-msgid "Add new Template"
-msgstr ""
-
-#: ../classes/es-register.php:809
-msgid "Edit Templates"
-msgstr ""
-
-#: ../classes/es-register.php:810
-msgid "New Templates"
-msgstr ""
-
-#: ../classes/es-register.php:812
-msgid "View Templates"
-msgstr ""
-
-#: ../classes/es-register.php:813
-msgid "Search Templates"
-msgstr ""
-
-#: ../classes/es-register.php:814
-msgid "No Templates found"
-msgstr ""
-
-#: ../classes/es-register.php:815
-msgid "No Templates found in Trash"
-msgstr ""
-
-#: ../classes/es-register.php:818
-msgid "Thumbnail (For Visual Representation only)"
-msgstr ""
-
-#: ../classes/es-register.php:819
-msgid "Set thumbnail"
-msgstr ""
-
-#: ../classes/es-register.php:856
-msgid "Template Type"
-msgstr ""
-
-#: ../classes/es-register.php:922
-msgid "Available Keyword for Post Notification: {{POSTTITLE}}"
-msgstr ""
-
-#: ../classes/es-register.php:925
-msgid "Select your Email Template Type"
-msgstr ""
-
-#: ../classes/es-register.php:975
-msgid "Preview Template"
-msgstr ""
-
-#: ../classes/es-register.php:989
-#, php-format
-msgid ""
-"%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
-"{{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK-"
-"WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
-msgstr ""
-
-#: ../classes/es-register.php:990
-msgid "<br/><br/>Available Keywords for Newsletter: {{NAME}}, {{EMAIL}}"
+#: ../classes/es-register.php:740
+msgid "Not interested."
 msgstr ""
 
 #: ../notification/notification-add.php:33
@@ -545,6 +383,14 @@ msgstr "Opt In sencill"
 msgid "Image Size"
 msgstr "Mida de la imatge"
 
+#: ../settings/settings-edit.php:117
+msgid ""
+"Select image size for {{POSTIMAGE}} to be shown in the Post Notification "
+"Emails."
+msgstr ""
+"Seleccioneu la mida de la imatge {{POSTIMAGE}} que es mostrarà als correus "
+"electrònics de notificació de correu"
+
 #: ../settings/settings-edit.php:121
 msgid "Full Size"
 msgstr "mida completa"
@@ -553,7 +399,7 @@ msgstr "mida completa"
 msgid "Medium Size"
 msgstr "Mida mitjana"
 
-#: ../settings/settings-edit.php:123 ../classes/es-register.php:857
+#: ../settings/settings-edit.php:123 ../classes/es-register.php:842
 msgid "Thumbnail"
 msgstr "Miniatura"
 
@@ -582,12 +428,12 @@ msgstr ""
 "subscrit. Aquesta opció ha d'estar a YES."
 
 #: ../settings/settings-edit.php:142 ../settings/settings-edit.php:217 ..
-#: subscribers/view-subscriber-sync.php:107 ../classes/es-register.php:1126
+#: subscribers/view-subscriber-sync.php:107 ../classes/es-register.php:1111
 msgid "YES"
 msgstr "Si"
 
 #: ../settings/settings-edit.php:143 ../settings/settings-edit.php:218 ..
-#: subscribers/view-subscriber-sync.php:106 ../classes/es-register.php:1127
+#: subscribers/view-subscriber-sync.php:106 ../classes/es-register.php:1112
 msgid "NO"
 msgstr "No"
 
@@ -611,6 +457,15 @@ msgstr ""
 "Contingut de correu electrònic a l'administrador quan es registra un nou "
 "subscriptor"
 
+#: ../settings/settings-edit.php:157
+msgid ""
+"Content for the admin email whenever a new subscriber signs up and is "
+"confirmed.<br />Available Keywords: {{NAME}}, {{EMAIL}}, {{GROUP}}"
+msgstr ""
+"Contingut per al correu electrònic d'administració cada vegada que un "
+"subscriptor nou es registra i es confirma.<br />Paraules clau disponibles: "
+"{{NAME}}, {{EMAIL}}, {{GROUP}}"
+
 #: ../settings/settings-edit.php:164
 msgid "Sent Report Subject"
 msgstr "Assumpte del informe enviat"
@@ -622,6 +477,15 @@ msgstr "Assumpte de l'informe de correu electrònic que s'enviarà a l'administr
 #: ../settings/settings-edit.php:171
 msgid "Sent Report Content"
 msgstr "Contingut del informe enviat"
+
+#: ../settings/settings-edit.php:172
+msgid ""
+"Content for the email report which will be sent to admin.<br />Available "
+"Keywords: {{COUNT}}, {{UNIQUE}}, {{STARTTIME}}, {{ENDTIME}}"
+msgstr ""
+"Contingut per a l'informe de correu electrònic que s'enviarà a "
+"l'administrador.<br />Paraules clau disponibles: {{COUNT}}, {{UNIQUE}}, "
+"{{STARTTIME}}, {{ENDTIME}}"
 
 #: ../settings/settings-edit.php:183
 msgid "Double Opt-In Email Subject (Confirmation Email)"
@@ -640,6 +504,15 @@ msgid "Double Opt-In Email Content (Confirmation Email)"
 msgstr ""
 "Contingut de correu electrònic pel sistema Double Opt-In  (correu de "
 "confirmació)"
+
+#: ../settings/settings-edit.php:191
+msgid ""
+"Content for the confirmation email to be sent for Double Opt-In whenever a "
+"subscriber signs up.<br />Available Keywords: {{NAME}}, {{LINK}}"
+msgstr ""
+"Contingut del correu electrònic de confirmació que s'enviarà a Double Opt-In "
+"sempre que un subscriptor s'inscrigui.<br />Paraules clau disponibles: "
+"{{NAME}}, {{LINK}}"
 
 #: ../settings/settings-edit.php:197
 msgid "Double Opt-In Confirmation Link"
@@ -697,6 +570,17 @@ msgstr ""
 msgid "Email Content for Welcome Email"
 msgstr "Contingut del correu electrònic de benvinguda"
 
+#: ../settings/settings-edit.php:232
+msgid ""
+"Content for the subscriber welcome email whenever a user's email is either "
+"confirmed (if Double Opt In) / subscribed (if Single Opt In) successfully."
+"<br />Available Keywords: {{NAME}}, {{GROUP}}, {{LINK}}"
+msgstr ""
+"Contingut per al correu electrònic de benvinguda dels subscriptors sempre "
+"que es confirmi el correu electrònic d'un usuari (si és per Double Opt in) / "
+"o es subscrigui (per Opt in sencill) amb èxit.<br />Paraules clau "
+"disponibles: {{NAME}}, {{GROUP}}, {{LINK}}"
+
 #: ../settings/settings-edit.php:240
 msgid "Unsubscribe Link"
 msgstr "Enllaç per a donar-se de baixa"
@@ -714,6 +598,15 @@ msgstr ""
 #: ../settings/settings-edit.php:247
 msgid "Unsubscribe Text in Email"
 msgstr "Text de donar-se de baixa en el correu electrònic"
+
+#: ../settings/settings-edit.php:248
+msgid ""
+"The text for the unsubscribe link. This text is automatically added with "
+"unsubscribe link in the emails.<br />Available Keyword: {{LINK}}"
+msgstr ""
+"Text del enllaç de cancel·lar la subscripció. Aquest text s'afegeix "
+"automàticament amb l'enllaç de baixa al correu electrònic.<br />Paraules "
+"clau disponibles: {{LINK}}"
 
 #: ../settings/settings-edit.php:254
 msgid "Text to display after an email address is unsubscribed"
@@ -780,6 +673,10 @@ msgstr "Administrador/editor"
 msgid "Administrator/Editor/Author/Contributor"
 msgstr "Administrador/editor/autor/contribuidor"
 
+#: ../settings/settings-edit.php:300
+msgid "Templates Menu"
+msgstr "Menú de plantilles"
+
 #: ../settings/settings-edit.php:312
 msgid "Post Notifications Menu"
 msgstr "Menú de notificacionns"
@@ -822,6 +719,15 @@ msgstr ""
 #: ../settings/settings-edit.php:374
 msgid "Cron Report"
 msgstr "Informe Cron"
+
+#: ../settings/settings-edit.php:375
+msgid ""
+"Email to admin whenever a cron URL is triggered from your server.<br "
+"/>Available Keywords: {{DATE}}, {{SUBJECT}}, {{COUNT}}"
+msgstr ""
+"Envieu un missatge de correu electrònic a l'administrador cada cop que "
+"s'activi una URL cron del vostre servidor.<br />Paraules clau disponibles: "
+"{{DATE}}, {{SUBJECT}}, {{COUNT}}"
 
 #: ../settings/settings-edit.php:385
 msgid "What is Cron (auto emails) and how to setup Cron Job?"
@@ -952,7 +858,7 @@ msgid "View Reports"
 msgstr "Veure informes"
 
 #: ../sentmail/sentmail-show.php:108 ../sentmail/sentmail-show.php:121 ..
-#: classes/es-register.php:905
+#: classes/es-register.php:890
 msgid "Preview"
 msgstr "Vista previa"
 
@@ -1158,11 +1064,6 @@ msgstr ""
 "Per enviar correu electrònic de confirmació, si us plau, canvieu l'opció de "
 "Opt-in a Double Opt In."
 
-#: ../subscribers/view-subscriber-show.php:75 ../subscribers/view-subscriber-show.
-#: php:134
-msgid "Confirmation emails Resent Successfully."
-msgstr "S'han reenviat correus electrònics de confirmació amb èxit."
-
 #: ../subscribers/view-subscriber-show.php:100 ../subscribers/view-subscriber-
 #: show.php:139 ../subscribers/view-subscriber-show.php:178 ../subscribers/view-
 #: subscriber-show.php:217
@@ -1205,7 +1106,7 @@ msgstr "Subscriptors actius: %s"
 msgid "Email Address"
 msgstr "Adreça del correu electrònic"
 
-#: ../subscribers/view-subscriber-show.php:289 ../classes/es-register.php:1068 ..
+#: ../subscribers/view-subscriber-show.php:289 ../classes/es-register.php:1053 ..
 #: classes/es-loadwidget.php:28
 msgid "Name"
 msgstr "Nom"
@@ -1450,6 +1351,33 @@ msgstr "Seleccionar grup per afegir-hi nous usuaris registrats"
 msgid "Unexpected url submit has been detected"
 msgstr "Inesperada URL s'ha detectat al enviar"
 
+#: ../templates/template-preview.php:31
+msgid "Template Preview"
+msgstr "Vista prèvia a la plantilla"
+
+#: ../templates/template-preview.php:39
+msgid "This is how your email may look."
+msgstr "Així és com pot semblar el vostre correu electrònic."
+
+#: ../templates/template-preview.php:41
+msgid ""
+"<br><br>This Post Notification preview has replaced keywords from your last "
+"published blog post."
+msgstr ""
+"<br><br>Aquesta vista prèvia de notificació de correu reemplaça les paraules "
+"clau de la vostra última publicació publicada al bloc."
+
+#: ../templates/template-preview.php:43
+msgid ""
+"<br><br>Note: Different email services (like gmail, yahoo etc) display email "
+"content differently. So there could be a slight variation on how your "
+"customer will view the email content."
+msgstr ""
+"<br><br>Nota: els diferents serveis de correu electrònic (com ara Gmail, "
+"Yahoo, etc.) mostren contingut de correu electrònic de manera diferent. Per "
+"tant, podria haver-hi una lleugera variació sobre com el vostre client veurà "
+"el contingut del correu electrònic."
+
 #: ../job/es-unsubscribe.php:54 ../job/es-unsubscribe.php:61 ../job/es-optin.php:
 #: 58 ../job/es-optin.php:68
 msgid ""
@@ -1475,7 +1403,7 @@ msgstr "Gràcies per instal·lar-lo i esperem que gaudeixi d'Email Subscribers."
 msgid "Get more help and tips..."
 msgstr "Obteniu més ajuda i consells ..."
 
-#: ../help/help.php:183 ../classes/es-register.php:1078 ../classes/es-loadwidget.
+#: ../help/help.php:183 ../classes/es-register.php:1063 ../classes/es-loadwidget.
 #: php:38
 msgid "Subscribe"
 msgstr "Subscriure"
@@ -1639,6 +1567,10 @@ msgstr ""
 msgid "How to add captcha in Subscribe form of Email Subscribers?"
 msgstr "Com afegir captcha al formulari de subscripció d'Email Subscribers?"
 
+#: ../help/help.php:308
+msgid "General Plugin Configuration"
+msgstr "Configuració general del plugin"
+
 #: ../help/help.php:311
 #, php-format
 msgid "Modify %s"
@@ -1672,6 +1604,24 @@ msgstr "Com canviar / actualitzar / traduir qualsevol text del plugin?"
 msgid "How to add Unsubscribe link in emails?"
 msgstr "Com afegir el link \"Donar-se de baixa\" en els correus electrònics?"
 
+#: ../help/help.php:326
+msgid "How to check sent emails?"
+msgstr "Com es poden consultar els correus electrònics enviats?"
+
+#: ../help/help.php:338
+msgid "Create and Send Newsletter Emails"
+msgstr "Crea i envia correus electrònics de butlletins"
+
+#: ../help/help.php:341
+msgid "Keywords in the Newsletters"
+msgstr "Paraules clau als butlletins informatius"
+
+#: ../help/help.php:348
+msgid "Create and Send Post Notification Emails when new posts are published"
+msgstr ""
+"Crear i enviar correus electrònics de notificació de publicacions quan s'hi "
+"publiquin entrades noves"
+
 #: ../help/help.php:351
 msgid "Keywords in the Post Notifications"
 msgstr "Paraules clau a les Notificacions de publicacions"
@@ -1685,6 +1635,10 @@ msgstr ""
 #: ../help/help.php:359
 msgid "Cron Job Setup"
 msgstr "Configuració del treball Cron"
+
+#: ../help/help.php:362
+msgid "What is Cron and how to Schedule Cron Emails?"
+msgstr "Què és Cron i com programar els correus electrònics de Cron?"
 
 #: ../help/help.php:365
 msgid "Schedule Cron Emails in cPanel"
@@ -1934,9 +1888,14 @@ msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr "Immediatament"
 
 #: ../classes/es-register.php:162 ../classes/es-register.php:163 ../classes/es-
-#: register.php:817
+#: register.php:802
 msgid "Email Subscribers"
 msgstr "Email Subscribers"
+
+#: ../classes/es-register.php:168 ../classes/es-register.php:169 ../classes/es-
+#: register.php:790 ../classes/es-register.php:791 ../classes/es-register.php:796
+msgid "Templates"
+msgstr "Plantilles"
 
 #: ../classes/es-register.php:183
 msgid "Help & Info"
@@ -2185,12 +2144,7 @@ msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request"
 msgstr "Hi ha un problema amb la sol·licitud"
 
-#: ../classes/es-register.php:704 ../classes/es-register.php:761
-msgctxt "timezone date format"
-msgid "Y-m-d"
-msgstr "A-m-d"
-
-#: ../classes/es-register.php:782
+#: ../classes/es-register.php:767
 msgid ""
 "If you like <strong>Email Subscribers</strong>, please consider leaving us a "
 "<a target=\"_blank\" href=\"https://wordpress.org/support/plugin/email-"
@@ -2202,34 +2156,106 @@ msgstr ""
 "subscribers/reviews/?filter=5#new-post\">&#9733;&#9733;&#9733;&#9733;&#9733;"
 "</a> qualificació. Un enorme agraiment d'Icegram per endavant!"
 
-#: ../classes/es-register.php:927
+#: ../classes/es-register.php:781
+#, php-format
+msgid "Email Subscribers version: <strong>%s</strong>"
+msgstr "Versió de subscriptors de correu electrònic: <strong>%s</strong>"
+
+#: ../classes/es-register.php:792 ../classes/es-register.php:793
+msgid "Add new Template"
+msgstr "Afegir plantilla nova"
+
+#: ../classes/es-register.php:794
+msgid "Edit Templates"
+msgstr "Editar plantilles"
+
+#: ../classes/es-register.php:795
+msgid "New Templates"
+msgstr "Plantilla nova"
+
+#: ../classes/es-register.php:797
+msgid "View Templates"
+msgstr "Veure les plantilles"
+
+#: ../classes/es-register.php:798
+msgid "Search Templates"
+msgstr "Cercar plantilles"
+
+#: ../classes/es-register.php:799
+msgid "No Templates found"
+msgstr "No s'han trobat plantilles"
+
+#: ../classes/es-register.php:800
+msgid "No Templates found in Trash"
+msgstr "No s'ha trobat cap plantilla a la paperera"
+
+#: ../classes/es-register.php:803
+msgid "Thumbnail (For Visual Representation only)"
+msgstr "Miniatura (només per a la representació visual)"
+
+#: ../classes/es-register.php:804
+msgid "Set thumbnail"
+msgstr "Estableix miniatura"
+
+#: ../classes/es-register.php:841
+msgid "Template Type"
+msgstr "Tipus de plantilla"
+
+#: ../classes/es-register.php:907
+msgid "Available Keyword for Post Notification: {{POSTTITLE}}"
+msgstr "Paraula clau disponible per a la notificació de publicacions: {{POSTTITLE}}"
+
+#: ../classes/es-register.php:910
+msgid "Select your Email Template Type"
+msgstr "Seleccioneu el vostre tipus de plantilla de correu electrònic"
+
+#: ../classes/es-register.php:912
 msgid "Newsletter"
 msgstr "Butlletí de notícies"
 
-#: ../classes/es-register.php:928
+#: ../classes/es-register.php:913
 msgid "Post Notification"
 msgstr "Notificació de l'entrada"
 
-#: ../classes/es-register.php:989
+#: ../classes/es-register.php:960
+msgid "Preview Template"
+msgstr "Vista prèvia de la plantilla"
+
+#: ../classes/es-register.php:974
+#, php-format
+msgid ""
+"%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
+"{{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK-"
+"WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
+msgstr ""
+"%s per a la notificació de correus:{{NAME}}, {{EMAIL}}, {{DATE}}, "
+"{{POSTTITLE}}, {{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, "
+"{{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
+
+#: ../classes/es-register.php:974
 msgid "Available Keywords"
 msgstr "Paraules clau disponibles"
 
-#: ../classes/es-register.php:1073 ../classes/es-loadwidget.php:33
+#: ../classes/es-register.php:975
+msgid "<br/><br/>Available Keywords for Newsletter: {{NAME}}, {{EMAIL}}"
+msgstr "<br/><br/>Paraules clau disponibles per butlletins:{{NAME}}, {{EMAIL}}"
+
+#: ../classes/es-register.php:1058 ../classes/es-loadwidget.php:33
 msgid "Email *"
 msgstr "Email*"
 
-#: ../classes/es-register.php:1116
+#: ../classes/es-register.php:1101
 msgid "Widget Title"
 msgstr "Títol del widget"
 
-#: ../classes/es-register.php:1120
+#: ../classes/es-register.php:1105
 msgid "Short description about subscription form"
 msgstr "Breu descripció sobre el formulari de subscripció"
 
-#: ../classes/es-register.php:1124
+#: ../classes/es-register.php:1109
 msgid "Display Name Field"
 msgstr "Mostra nom del camp"
 
-#: ../classes/es-register.php:1131
+#: ../classes/es-register.php:1116
 msgid "Subscriber Group"
 msgstr "Grup de subscriptor"
