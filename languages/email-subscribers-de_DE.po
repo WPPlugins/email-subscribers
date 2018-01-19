@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Email Subscribers & Newsletters 3.4.7\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-07-26 12:00:36+00:00\n"
-"PO-Revision-Date: Tue Jan 16 2018 12:38:20 GMT+0530 (IST)\n"
+"PO-Revision-Date: Fri Jan 19 2018 13:22:42 GMT+0530 (IST)\n"
 "Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
 "Language-Team: StoreApps <support@storeapps.org>, Icegram <hello@icegram."
 "com>\n"
@@ -23,23 +23,23 @@ msgstr ""
 "X-Loco-Target-Locale: de_DE\n"
 "X-Poedit-SearchPath-0: .."
 
-#: ../subscribers/view-subscriber-show.php:75 ../subscribers/view-subscriber-show.
-#: php:134
-msgid "Confirmation emails resent successfully."
-msgstr ""
-
-#: ../classes/es-register.php:739
+#: ../subscribers/view-subscriber-export.php:12
 msgid ""
-"<b>Want readymade email templates?</b> Also want to <b>clean your "
-"subscribers list?</b> Come check our Pro plan."
+"Oops! Looks like you are not the site administrator.<br><br>Only the site "
+"administrator can export subscriber list."
 msgstr ""
 
-#: ../classes/es-register.php:740
-msgid "Check Pro plan&nbsp;&nbsp;"
+#: ../subscribers/view-subscriber-export.php:14
+msgid "Go back to Subscribers dashboard"
 msgstr ""
 
-#: ../classes/es-register.php:740
-msgid "Not interested."
+#: ../export/export-email-address.php:50 ../export/export-email-address.php:54
+msgid "Unexpected url submit has been detected!"
+msgstr ""
+
+#: ../classes/es-register.php:975
+#, php-format
+msgid "<br/><br/>%s for Newsletter: {{NAME}}, {{EMAIL}}"
 msgstr ""
 
 #: ../notification/notification-add.php:33
@@ -73,7 +73,7 @@ msgstr "Benachrichtigung hinzufügen"
 #: ./sentmail/sentmail-preview.php:28 ../sentmail/sentmail-show.php:94 ..
 #: sentmail/deliverreport-show.php:58 ../subscribers/view-subscriber-import.php:
 #: 146 ../subscribers/view-subscriber-show.php:247 ../subscribers/view-subscriber-
-#: export.php:38 ../subscribers/view-subscriber-add.php:114 ../subscribers/view-
+#: export.php:51 ../subscribers/view-subscriber-add.php:114 ../subscribers/view-
 #: subscriber-edit.php:113 ../subscribers/view-subscriber-sync.php:92 ..
 #: templates/template-preview.php:32 ../sendmail/sendmail.php:94
 msgid "Help"
@@ -857,7 +857,7 @@ msgstr "Gesamt"
 
 #: ../sentmail/sentmail-show.php:115 ../sentmail/sentmail-show.php:128 ..
 #: subscribers/view-subscriber-show.php:293 ../subscribers/view-subscriber-
-#: export.php:48 ../subscribers/view-subscriber-export.php:56
+#: export.php:61 ../subscribers/view-subscriber-export.php:69
 msgid "Action"
 msgstr "Aktion"
 
@@ -882,8 +882,8 @@ msgid "Delivery Report"
 msgstr "Sendebericht"
 
 #: ../sentmail/deliverreport-show.php:68 ../sentmail/deliverreport-show.php:79 ..
-#: subscribers/view-subscriber-export.php:45 ../subscribers/view-subscriber-
-#: export.php:53
+#: subscribers/view-subscriber-export.php:58 ../subscribers/view-subscriber-
+#: export.php:66
 msgid "Sno"
 msgstr "Alle"
 
@@ -942,7 +942,7 @@ msgid "Import Email Addresses"
 msgstr "Emailadressen importieren"
 
 #: ../subscribers/view-subscriber-import.php:143 ../subscribers/view-subscriber-
-#: show.php:243 ../subscribers/view-subscriber-export.php:35 ../subscribers/view-
+#: show.php:243 ../subscribers/view-subscriber-export.php:48 ../subscribers/view-
 #: subscriber-add.php:110 ../subscribers/view-subscriber-edit.php:109 ..
 #: subscribers/view-subscriber-sync.php:89
 msgid "Add New Subscriber"
@@ -955,7 +955,7 @@ msgid "Export"
 msgstr "Export"
 
 #: ../subscribers/view-subscriber-import.php:145 ../subscribers/view-subscriber-
-#: show.php:246 ../subscribers/view-subscriber-export.php:37 ../subscribers/view-
+#: show.php:246 ../subscribers/view-subscriber-export.php:50 ../subscribers/view-
 #: subscriber-add.php:113 ../subscribers/view-subscriber-edit.php:112 ..
 #: subscribers/view-subscriber-sync.php:143
 msgid "Sync"
@@ -1005,7 +1005,7 @@ msgid "(or)"
 msgstr "(oder)"
 
 #: ../subscribers/view-subscriber-import.php:210 ../subscribers/view-subscriber-
-#: show.php:244 ../subscribers/view-subscriber-export.php:36 ../subscribers/view-
+#: show.php:244 ../subscribers/view-subscriber-export.php:49 ../subscribers/view-
 #: subscriber-add.php:111 ../subscribers/view-subscriber-edit.php:110 ..
 #: subscribers/view-subscriber-sync.php:90
 msgid "Import"
@@ -1029,6 +1029,11 @@ msgid "To send confirmation email, please change the Opt-in option to Double Opt
 msgstr ""
 "Um eine Bestätigungsmail zu verschicken muss Opt In in Double Opt In "
 "geändert werden."
+
+#: ../subscribers/view-subscriber-show.php:75 ../subscribers/view-subscriber-show.
+#: php:134
+msgid "Confirmation emails resent successfully."
+msgstr "Die Bestätigungsmails wurden erfolgreich erneut verschickt."
 
 #: ../subscribers/view-subscriber-show.php:100 ../subscribers/view-subscriber-
 #: show.php:139 ../subscribers/view-subscriber-show.php:178 ../subscribers/view-
@@ -1154,63 +1159,63 @@ msgstr "6001 bis 10000"
 msgid "Display All"
 msgstr "Alle anzeigen"
 
-#: ../subscribers/view-subscriber-export.php:34
+#: ../subscribers/view-subscriber-export.php:47
 msgid "Export Email Addresses"
 msgstr "Emailadressen exportieren"
 
-#: ../subscribers/view-subscriber-export.php:46 ../subscribers/view-subscriber-
-#: export.php:54
+#: ../subscribers/view-subscriber-export.php:59 ../subscribers/view-subscriber-
+#: export.php:67
 msgid "Type of List to Export"
 msgstr "Listentyp für den Export"
 
-#: ../subscribers/view-subscriber-export.php:47 ../subscribers/view-subscriber-
-#: export.php:55
+#: ../subscribers/view-subscriber-export.php:60 ../subscribers/view-subscriber-
+#: export.php:68
 msgid "Total Emails Count"
 msgstr "Gesamte Anzahl Emails"
 
-#: ../subscribers/view-subscriber-export.php:61
+#: ../subscribers/view-subscriber-export.php:74
 msgid "1"
 msgstr "1"
 
-#: ../subscribers/view-subscriber-export.php:62
+#: ../subscribers/view-subscriber-export.php:75
 msgid "All Subscribers"
 msgstr "Alle Abonnenten"
 
-#: ../subscribers/view-subscriber-export.php:64 ../subscribers/view-subscriber-
-#: export.php:70 ../subscribers/view-subscriber-export.php:76 ../subscribers/view-
-#: subscriber-export.php:82 ../subscribers/view-subscriber-export.php:88
+#: ../subscribers/view-subscriber-export.php:77 ../subscribers/view-subscriber-
+#: export.php:83 ../subscribers/view-subscriber-export.php:89 ../subscribers/view-
+#: subscriber-export.php:95 ../subscribers/view-subscriber-export.php:101
 msgid "Click to Export in CSV"
 msgstr "Klicken um nach CSV zu exportieren"
 
-#: ../subscribers/view-subscriber-export.php:67
+#: ../subscribers/view-subscriber-export.php:80
 msgid "2"
 msgstr "2"
 
-#: ../subscribers/view-subscriber-export.php:68
+#: ../subscribers/view-subscriber-export.php:81
 msgid "Active Subscribers (Status: Confirmed & Single Opt In)"
 msgstr "Aktive Abonnenten (Status Bestätigt & Einfaches Opt In)"
 
-#: ../subscribers/view-subscriber-export.php:73
+#: ../subscribers/view-subscriber-export.php:86
 msgid "3"
 msgstr "3"
 
-#: ../subscribers/view-subscriber-export.php:74
+#: ../subscribers/view-subscriber-export.php:87
 msgid "Inactive Subscribers (Status: Unconfirmed & Unsubscribed)"
 msgstr "Inaktive Abonnenten (Status: Unbestätigt & Abgemeldet)"
 
-#: ../subscribers/view-subscriber-export.php:79
+#: ../subscribers/view-subscriber-export.php:92
 msgid "4"
 msgstr "4"
 
-#: ../subscribers/view-subscriber-export.php:80
+#: ../subscribers/view-subscriber-export.php:93
 msgid "WordPress Registered Users"
 msgstr "Registrierte WordPress Benutzer"
 
-#: ../subscribers/view-subscriber-export.php:85
+#: ../subscribers/view-subscriber-export.php:98
 msgid "5"
 msgstr "5"
 
-#: ../subscribers/view-subscriber-export.php:86
+#: ../subscribers/view-subscriber-export.php:99
 msgid "Commented Authors"
 msgstr "Kommentierte Autoren"
 
@@ -1314,10 +1319,6 @@ msgstr "Synchronisiere neu registrierte Benutzer zur Liste der Abonnenten"
 #: ../subscribers/view-subscriber-sync.php:114
 msgid "Select group to add newly registered users to"
 msgstr "Wähle die Gruppe zu der neu registrierte Benutzer hinzugefügt werden"
-
-#: ../export/export-email-address.php:45 ../export/export-email-address.php:49
-msgid "Unexpected url submit has been detected"
-msgstr "Eine unerwartete URL wurde übertragen"
 
 #: ../templates/template-preview.php:31
 msgid "Template Preview"
@@ -2121,6 +2122,22 @@ msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request"
 msgstr "Es gab ein Problem mit der Anforderung"
 
+#: ../classes/es-register.php:739
+msgid ""
+"<b>Want readymade email templates?</b> Also want to <b>clean your "
+"subscribers list?</b> Come check our Pro plan."
+msgstr ""
+"<b>Du möchtest vorgefertigte Emailvorlagen?</b> Und Du möchtest <b>die "
+"Abonnentenliste bereinigen?</b> Teste unseren Pro plan."
+
+#: ../classes/es-register.php:740
+msgid "Check Pro plan&nbsp;&nbsp;"
+msgstr "Teste den Pro Plan&nbsp;&nbsp;"
+
+#: ../classes/es-register.php:740
+msgid "Not interested."
+msgstr "Nicht interessiert."
+
 #: ../classes/es-register.php:767
 msgid ""
 "If you like <strong>Email Subscribers</strong>, please consider leaving us a "
@@ -2210,13 +2227,9 @@ msgstr ""
 "{{POSTTITLE}}, {{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, "
 "{{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
 
-#: ../classes/es-register.php:974
+#: ../classes/es-register.php:974 ../classes/es-register.php:975
 msgid "Available Keywords"
 msgstr "Verfügbare Schlüsselworte"
-
-#: ../classes/es-register.php:975
-msgid "<br/><br/>Available Keywords for Newsletter: {{NAME}}, {{EMAIL}}"
-msgstr "<br/><br/>Verfügbare Schlüsselworte für den Newsletter: {{NAME}}, {{EMAIL}}"
 
 #: ../classes/es-register.php:1058 ../classes/es-loadwidget.php:33
 msgid "Email *"
