@@ -19,7 +19,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 		'es_email_name' => '',
 		'es_email_status' => '',
 		'es_email_group' => '',
-		'es_email_mail' => ''
+		'es_email_mail' => '',
+		'es_nonce' => ''
 	);
 
 	// Form submitted, check the data
@@ -38,24 +39,28 @@ if ( ! defined( 'ABSPATH' ) ) {
 		}
 
 		$es_email_group = isset($_POST['es_email_group']) ? $_POST['es_email_group'] : '';
-		if ($es_email_group == '') {
+		if ( $es_email_group == '' ) {
 			$es_email_group = isset($_POST['es_email_group_txt']) ? $_POST['es_email_group_txt'] : '';
 			$form['es_email_group'] = $es_email_group;
 		} else {
 			$form['es_email_group'] = $es_email_group;
 		}
 
-		if ($form['es_email_group'] == '') {
+		if ( $form['es_email_group'] == '' ) {
 			$es_errors[] = __( 'Please select or create your group for this email.', ES_TDOMAIN );
 			$es_error_found = TRUE;
 		}
 
-		if($form['es_email_group'] != "") {
+		if( $form['es_email_group'] != '' ) {
 			$special_letters = es_cls_common::es_special_letters();
 			if (preg_match($special_letters, $form['es_email_group'])) {
 				$es_errors[] = __( 'Error: Special characters ([\'^$%&*()}{@#~?><>,|=_+\"]) are not allowed in the group name.', ES_TDOMAIN );
 				$es_error_found = TRUE;
 			}
+		}
+
+		if ( $form['es_nonce'] == '' ) {
+			$form['es_nonce'] = wp_create_nonce( 'es-subscribe' );
 		}
 
 		//	No errors found, we can add this Group to the table
@@ -77,7 +82,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 				'es_email_name' => '',
 				'es_email_status' => '',
 				'es_email_group' => '',
-				'es_email_mail' => ''
+				'es_email_mail' => '',
+				'es_nonce' => ''
 			);
 		}
 	}

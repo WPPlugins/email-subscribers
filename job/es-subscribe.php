@@ -24,14 +24,19 @@ if( (isset($_GET['es'])) && ($_GET['es'] == "subscribe") ) {
 		'es_email_name' => '',
 		'es_email_status' => '',
 		'es_email_group' => '',
-		'es_email_mail' => ''
+		'es_email_mail' => '',
+		'es_nonce' => ''
 	);
 
-	if($es_group == "") {
+	if( $es_group == "" ) {
 		$es_group = "Public";
 	}
 
-	if($es_email != "")	{
+	if ( $form['es_nonce'] == '' ) {
+		$form['es_nonce'] = wp_create_nonce( 'es-subscribe' );
+	}
+
+	if( $es_email != "" )	{
 		if (!filter_var($es_email, FILTER_VALIDATE_EMAIL)) {
 			echo "invalid-email";
 		} else {

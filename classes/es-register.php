@@ -128,7 +128,7 @@ class es_cls_registerhook {
 
 			add_option( "ig_es_cronurl", $cronurl );
 			add_option( "ig_es_cron_mailcount", "50" );
-			add_option( "ig_es_cron_adminmail", "Hi Admin,\r\n\r\nCron URL has been triggered successfully on {{DATE}} for the email {{SUBJECT}}. And it sent email to {{COUNT}} recipient(s).\r\n\r\nBest,\r\n".$blogname."" );
+			add_option( "ig_es_cron_adminmail", "Hi Admin,\r\n\r\nCron URL has been triggered successfully on {{DATE}} for the email '{{SUBJECT}}'. And it sent email to {{COUNT}} recipient(s).\r\n\r\nBest,\r\n".$blogname."" );
 
 			update_option( "email-subscribers", "2.9" );
 		}
@@ -701,13 +701,19 @@ class es_cls_registerhook {
 		$screen = get_current_screen();
 		if ( !in_array( $screen->id, array( 'toplevel_page_es-view-subscribers', 'edit-es_template', 'email-subscribers_page_es-notification', 'email-subscribers_page_es-notification', 'email-subscribers_page_es-sendemail', 'email-subscribers_page_es-settings', 'email-subscribers_page_es-sentmail', 'email-subscribers_page_es-general-information' ), true ) ) return;
 
-		$total_subscribers = es_cls_dbquery::es_view_subscriber_count(0);
+		$active_plugins = (array) get_option('active_plugins', array());
+		if (is_multisite()) {
+			$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
+		}
 
-		// To show notice for Paid plans
-		if( $total_subscribers >= 10 ) {
+		// Show ES Pro notice only if ES Pro plugin is not there
+		if ( !( in_array('email-subscribers-premium/email-subscribers-premium.php', $active_plugins) || array_key_exists('email-subscribers-premium/email-subscribers-premium.php', $active_plugins) ) ) {
+
+			$total_subscribers = es_cls_dbquery::es_view_subscriber_count(0);
 			$es_pro_plan_upsell_notice_email_subscribers = get_option( 'es_pro_plan_upsell_notice_email_subscribers' );
-			if ( $es_pro_plan_upsell_notice_email_subscribers != 'no' ) {
 
+			// Show notice if number of subscribers is more than 10 & notice is not dismissed
+			if( $total_subscribers >= 10 && $es_pro_plan_upsell_notice_email_subscribers != 'no' ) {
 				?>
 				<style type="text/css">
 					a.es-admin-btn {
@@ -739,7 +745,6 @@ class es_cls_registerhook {
 					$admin_notice_text_for_pro_plan_upsell = __( '<b>Want readymade email templates?</b> Also want to <b>clean your subscribers list?</b> Come check our Pro plan.', ES_TDOMAIN );
 					echo '<div class="notice notice-warning" style="background-color: cornsilk;"><p style="letter-spacing: 0.6px;">'.$admin_notice_text_for_pro_plan_upsell.'<a target="_blank" style="display:inline-block" class="es-admin-btn" href="'.$url.'">'.__( 'Check Pro plan&nbsp;&nbsp;', ES_TDOMAIN ).'</a><a style="display:inline-block" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_pro_plan_upsell_notice">'.__( 'Not interested.', ES_TDOMAIN ).'</a></p></div>';
 			}
-			
 		}
 
 	}
@@ -1004,6 +1009,7 @@ function es_sync_registereduser( $user_id ) {
 			$form['es_email_mail'] = $user_mail;
 			$form['es_email_group'] = $es_sync_unserialized_data['es_registered_group'];
 			$form['es_email_status'] = "Confirmed";
+			$form['es_nonce'] = wp_create_nonce( 'es-subscribe' );
 			$action = es_cls_dbquery::es_view_subscriber_ins($form, "insert");
 
 			if($action == "sus") {

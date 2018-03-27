@@ -4,8 +4,8 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Author URI: https://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.4
-Tested up to: 4.9.2
-Stable tag: 3.4.8
+Tested up to: 4.9.4
+Stable tag: 3.4.9
 License: GPLv3
 License URI: http://www.gnu.org/licenses
 
@@ -160,6 +160,7 @@ Translations on [translate.wordpress.org](https://translate.wordpress.org/) :
 * Czech - Martin & Tomas ([cs_CZ](https://translate.wordpress.org/locale/cs/default/wp-plugins/email-subscribers))
 * Italian - [daepa](https://profiles.wordpress.org/daepa/) ([it_IT](https://translate.wordpress.org/locale/it/default/wp-plugins/email-subscribers))
 * Lithuanian - [kubandrius](https://profiles.wordpress.org/kubandrius/) ([lt_LT](https://translate.wordpress.org/locale/lt/default/wp-plugins/email-subscribers))
+* Russian - [ru_RU](https://translate.wordpress.org/locale/ru/default/wp-plugins/email-subscribers)
 
 You too can contribute to translations and make it 100% complete. Contribute from here - [Translate Email Subscribers into your language](https://translate.wordpress.org/projects/wp-plugins/email-subscribers)
 
@@ -315,6 +316,20 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.4.9 (27.03.2018) =
+
+* New: Show Viewed email count from total sent emails in Delivery Reports
+* New: Use `get_the_title($post)` for getting post title to make it extendable
+* New: Inform users that default post notifications are enabled by default
+* Fix: Prevent spam signups
+* Fix: Double header MIME Type and X-Mailer in wp_mail() causing email to bounce in some cases
+* Update: Text improvements in unsubscribe link (New users only)
+* Update: Show upgrade notice for Pro plugin only if Pro plugin is not activated
+* Update: POT file
+* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Markus Buschmann)
+* Localization: Made all other translation files up-to-date with latest POT file
 
 = 3.4.8 (19.01.2018) =
 
@@ -721,6 +736,20 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.4.9 (27.03.2018) =
+
+* New: Show Viewed email count from total sent emails in Delivery Reports
+* New: Use `get_the_title($post)` for getting post title to make it extendable
+* New: Inform users that default post notifications are enabled by default
+* Fix: Prevent spam signups
+* Fix: Double header MIME Type and X-Mailer in wp_mail() causing email to bounce in some cases
+* Update: Text improvements in unsubscribe link (New users only)
+* Update: Show upgrade notice for Pro plugin only if Pro plugin is not activated
+* Update: POT file
+* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Markus Buschmann)
+* Localization: Made all other translation files up-to-date with latest POT file
 
 = 3.4.8 (19.01.2018) =
 

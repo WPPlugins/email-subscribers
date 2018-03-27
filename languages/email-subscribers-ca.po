@@ -1,12 +1,11 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.4.7\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.4.9\n"
 "Report-Msgid-Bugs-To: https://www.storeapps.org/support/contact-us/\n"
 "POT-Creation-Date: 2017-07-26 12:00:36+00:00\n"
-"PO-Revision-Date: Fri Jan 19 2018 13:21:55 GMT+0530 (IST)\n"
+"PO-Revision-Date: Tue Mar 27 2018 14:43:57 GMT+0530 (IST)\n"
 "Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
-"Language-Team: StoreApps <support@storeapps.org>, Icegram <hello@icegram."
-"com>\n"
+"Language-Team: Icegram <hello@icegram.com>Language:\n"
 "Language: Catalan\n"
 "Plural-Forms: nplurals=2; plural=n != 1\n"
 "MIME-Version: 1.0\n"
@@ -55,8 +54,45 @@ msgstr ""
 msgid "Unexpected url submit has been detected!"
 msgstr ""
 
-#: ../help/help.php:267
+#: ../help/help.php:185
+msgid "Thanks for installing and we hope you will enjoy using this plugin."
+msgstr ""
+
+#: ../help/help.php:186
+msgid ""
+"By default, subscribers subscribed via Email Subscribers, will receive email "
+"updates when you post a new blog. You can turn these updates off like this:"
+msgstr ""
+
+#: ../help/help.php:187
+msgid ""
+"Email Subscribers -> Post Notification -> Edit -> Select Notification Status "
+"when a new post is published -> Disable -> Save."
+msgstr ""
+
+#: ../help/help.php:214
+#, php-format
+msgid ""
+"<b>Like Email Subscribers?</b> If yes, then consider %s to support further "
+"developments."
+msgstr ""
+
+#: ../help/help.php:280
 msgid "Use HTML editor to create newsletters and post notifications."
+msgstr ""
+
+#: ../help/help.php:409
+msgid "Using our <b>free</b> "
+msgstr ""
+
+#: ../help/help.php:429
+msgid ""
+"Using Email Subscribers you can achieve this easily with our <b>free</b> "
+"plugin "
+msgstr ""
+
+#: ../help/help.php:446
+msgid "Email subscribers easily integrates with another <b>free</b> plugin "
 msgstr ""
 
 #: ../classes/es-register.php:201
@@ -71,21 +107,21 @@ msgctxt "notification-enhanced-select"
 msgid "Please select notification mail subject. Use templates menu to create new."
 msgstr ""
 
-#: ../classes/es-register.php:739
+#: ../classes/es-register.php:745
 msgid ""
 "<b>Want readymade email templates?</b> Also want to <b>clean your "
 "subscribers list?</b> Come check our Pro plan."
 msgstr ""
 
-#: ../classes/es-register.php:740
+#: ../classes/es-register.php:746
 msgid "Check Pro plan&nbsp;&nbsp;"
 msgstr ""
 
-#: ../classes/es-register.php:740
+#: ../classes/es-register.php:746
 msgid "Not interested."
 msgstr ""
 
-#: ../classes/es-register.php:975
+#: ../classes/es-register.php:980
 #, php-format
 msgid "<br/><br/>%s for Newsletter: {{NAME}}, {{EMAIL}}"
 msgstr ""
@@ -113,10 +149,10 @@ msgstr "Afegir notificació"
 #: ../notification/notification-add.php:113 ../notification/notification-show.php:
 #: 54 ../notification/notification-edit.php:124 ../settings/settings-edit.php:43 .
 #: ./sentmail/sentmail-preview.php:28 ../sentmail/sentmail-show.php:94 ..
-#: sentmail/deliverreport-show.php:58 ../subscribers/view-subscriber-import.php:
-#: 146 ../subscribers/view-subscriber-show.php:247 ../subscribers/view-subscriber-
-#: export.php:51 ../subscribers/view-subscriber-add.php:114 ../subscribers/view-
-#: subscriber-edit.php:113 ../subscribers/view-subscriber-sync.php:92 ..
+#: sentmail/deliverreport-show.php:61 ../subscribers/view-subscriber-import.php:
+#: 149 ../subscribers/view-subscriber-show.php:247 ../subscribers/view-subscriber-
+#: export.php:51 ../subscribers/view-subscriber-add.php:120 ../subscribers/view-
+#: subscriber-edit.php:114 ../subscribers/view-subscriber-sync.php:92 ..
 #: templates/template-preview.php:32 ../sendmail/sendmail.php:94
 msgid "Help"
 msgstr "Ajuda"
@@ -127,8 +163,8 @@ msgstr "Seleccioneu Grup Subscriptors"
 
 #: ../notification/notification-add.php:125 ../notification/notification-add.php:
 #: 149 ../notification/notification-edit.php:136 ../notification/notification-
-#: edit.php:169 ../subscribers/view-subscriber-import.php:190 ../subscribers/view-
-#: subscriber-add.php:162 ../subscribers/view-subscriber-edit.php:162 ..
+#: edit.php:169 ../subscribers/view-subscriber-import.php:193 ../subscribers/view-
+#: subscriber-add.php:168 ../subscribers/view-subscriber-edit.php:163 ..
 #: subscribers/view-subscriber-sync.php:119 ../sendmail/sendmail.php:111 ..
 #: sendmail/sendmail.php:138 ../sendmail/sendmail.php:152
 msgid "Select"
@@ -190,7 +226,7 @@ msgid "Disable email notification"
 msgstr "Desactivar la notificació de correu electrònic"
 
 #: ../notification/notification-add.php:254 ../notification/notification-edit.php:
-#: 291 ../subscribers/view-subscriber-edit.php:191
+#: 291 ../subscribers/view-subscriber-edit.php:192
 msgid "Save"
 msgstr "Desar"
 
@@ -204,7 +240,7 @@ msgstr "Vaja, les dades seleccionades no existeixen."
 msgid "Selected record deleted."
 msgstr "Eliminat el registre seleccionat ."
 
-#: ../notification/notification-show.php:52 ../help/help.php:345 ../classes/es-
+#: ../notification/notification-show.php:52 ../help/help.php:358 ../classes/es-
 #: register.php:171 ../classes/es-register.php:172
 msgid "Post Notifications"
 msgstr "Notificacions de les entrades"
@@ -253,7 +289,7 @@ msgid "Delete"
 msgstr "Esborrar"
 
 #: ../notification/notification-show.php:143 ../sentmail/sentmail-show.php:180 ..
-#: sentmail/deliverreport-show.php:124 ../subscribers/view-subscriber-show.php:456
+#: sentmail/deliverreport-show.php:128 ../subscribers/view-subscriber-show.php:456
 msgid "No records available."
 msgstr "No hi ha registres disponibles."
 
@@ -392,9 +428,9 @@ msgid "Double Opt In"
 msgstr "Doble Opt In"
 
 #: ../settings/settings-edit.php:110 ../subscribers/view-subscriber-import.php:
-#: 178 ../subscribers/view-subscriber-show.php:326 ../subscribers/view-subscriber-
-#: show.php:356 ../subscribers/view-subscriber-add.php:151 ../subscribers/view-
-#: subscriber-edit.php:150
+#: 181 ../subscribers/view-subscriber-show.php:326 ../subscribers/view-subscriber-
+#: show.php:356 ../subscribers/view-subscriber-add.php:157 ../subscribers/view-
+#: subscriber-edit.php:151
 msgid "Single Opt In"
 msgstr "Opt In sencill"
 
@@ -418,7 +454,7 @@ msgstr "mida completa"
 msgid "Medium Size"
 msgstr "Mida mitjana"
 
-#: ../settings/settings-edit.php:123 ../classes/es-register.php:842
+#: ../settings/settings-edit.php:123 ../classes/es-register.php:847
 msgid "Thumbnail"
 msgstr "Miniatura"
 
@@ -447,12 +483,12 @@ msgstr ""
 "subscrit. Aquesta opció ha d'estar a YES."
 
 #: ../settings/settings-edit.php:142 ../settings/settings-edit.php:217 ..
-#: subscribers/view-subscriber-sync.php:107 ../classes/es-register.php:1111
+#: subscribers/view-subscriber-sync.php:107 ../classes/es-register.php:1117
 msgid "YES"
 msgstr "Si"
 
 #: ../settings/settings-edit.php:143 ../settings/settings-edit.php:218 ..
-#: subscribers/view-subscriber-sync.php:106 ../classes/es-register.php:1112
+#: subscribers/view-subscriber-sync.php:106 ../classes/es-register.php:1118
 msgid "NO"
 msgstr "No"
 
@@ -700,7 +736,7 @@ msgstr "Menú de plantilles"
 msgid "Post Notifications Menu"
 msgstr "Menú de notificacionns"
 
-#: ../settings/settings-edit.php:324 ../help/help.php:335 ../sendmail/sendmail.
+#: ../settings/settings-edit.php:324 ../help/help.php:348 ../sendmail/sendmail.
 #: php:93 ../classes/es-register.php:174 ../classes/es-register.php:175
 msgid "Newsletters"
 msgstr "Butlletins"
@@ -877,7 +913,7 @@ msgid "View Reports"
 msgstr "Veure informes"
 
 #: ../sentmail/sentmail-show.php:108 ../sentmail/sentmail-show.php:121 ..
-#: classes/es-register.php:890
+#: classes/es-register.php:895
 msgid "Preview"
 msgstr "Vista previa"
 
@@ -886,13 +922,13 @@ msgid "Type"
 msgstr "Tipus"
 
 #: ../sentmail/sentmail-show.php:110 ../sentmail/sentmail-show.php:123 ..
-#: sentmail/deliverreport-show.php:70 ../sentmail/deliverreport-show.php:81 ..
+#: sentmail/deliverreport-show.php:74 ../sentmail/deliverreport-show.php:85 ..
 #: subscribers/view-subscriber-show.php:290
 msgid "Status"
 msgstr "Estat"
 
 #: ../sentmail/sentmail-show.php:111 ../sentmail/sentmail-show.php:124 ..
-#: sentmail/deliverreport-show.php:71 ../sentmail/deliverreport-show.php:82
+#: sentmail/deliverreport-show.php:75 ../sentmail/deliverreport-show.php:86
 msgid "Sent"
 msgstr "Enviat"
 
@@ -930,33 +966,33 @@ msgstr ""
 msgid "Oops.. Unexpected error occurred. Please try again."
 msgstr "Vaja... S'ha produït un error inesperat. Si us plau torna-ho a provar."
 
-#: ../sentmail/deliverreport-show.php:57
+#: ../sentmail/deliverreport-show.php:60
 msgid "Delivery Report"
 msgstr "Informe de lliurament"
 
-#: ../sentmail/deliverreport-show.php:68 ../sentmail/deliverreport-show.php:79 ..
+#: ../sentmail/deliverreport-show.php:72 ../sentmail/deliverreport-show.php:83 ..
 #: subscribers/view-subscriber-export.php:58 ../subscribers/view-subscriber-
 #: export.php:66
 msgid "Sno"
 msgstr "Sno"
 
-#: ../sentmail/deliverreport-show.php:69 ../sentmail/deliverreport-show.php:80
+#: ../sentmail/deliverreport-show.php:73 ../sentmail/deliverreport-show.php:84
 msgid "Email"
 msgstr "Email"
 
-#: ../sentmail/deliverreport-show.php:72 ../sentmail/deliverreport-show.php:83
+#: ../sentmail/deliverreport-show.php:76 ../sentmail/deliverreport-show.php:87
 msgid "Sent Date"
 msgstr "data d'enviament"
 
-#: ../sentmail/deliverreport-show.php:73 ../sentmail/deliverreport-show.php:84
+#: ../sentmail/deliverreport-show.php:77 ../sentmail/deliverreport-show.php:88
 msgid "Viewed Status"
 msgstr "Veure status"
 
-#: ../sentmail/deliverreport-show.php:74 ../sentmail/deliverreport-show.php:85
+#: ../sentmail/deliverreport-show.php:78 ../sentmail/deliverreport-show.php:89
 msgid "Viewed Date"
 msgstr "Veure data"
 
-#: ../subscribers/view-subscriber-import.php:44
+#: ../subscribers/view-subscriber-import.php:45
 msgid ""
 "Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in "
 "the Group name."
@@ -964,102 +1000,102 @@ msgstr ""
 "Error: els caràcters especials (['^$%&*()}{@#~?><>,|=_+\\\"]) no es permeten "
 "en el nom del grup"
 
-#: ../subscribers/view-subscriber-import.php:92
+#: ../subscribers/view-subscriber-import.php:95
 msgid "email imported."
 msgstr "email importat"
 
-#: ../subscribers/view-subscriber-import.php:93
+#: ../subscribers/view-subscriber-import.php:96
 msgid "email already exists."
 msgstr "Aquest email ja existeix"
 
-#: ../subscribers/view-subscriber-import.php:94
+#: ../subscribers/view-subscriber-import.php:97
 msgid "email are invalid."
 msgstr "aquest email no és vàlid"
 
-#: ../subscribers/view-subscriber-import.php:97 ../subscribers/view-subscriber-
-#: import.php:126
+#: ../subscribers/view-subscriber-import.php:100 ../subscribers/view-subscriber-
+#: import.php:129
 msgid "Click here"
 msgstr "Clica aquí"
 
-#: ../subscribers/view-subscriber-import.php:97 ../subscribers/view-subscriber-
-#: import.php:126
+#: ../subscribers/view-subscriber-import.php:100 ../subscribers/view-subscriber-
+#: import.php:129
 msgid " to view details."
 msgstr "per veure els detalls."
 
-#: ../subscribers/view-subscriber-import.php:105
+#: ../subscribers/view-subscriber-import.php:108
 msgid "File Upload Failed."
 msgstr "Ha fallat la pujada del fitxer"
 
-#: ../subscribers/view-subscriber-import.php:142
+#: ../subscribers/view-subscriber-import.php:145
 msgid "Import Email Addresses"
 msgstr "Importar adreces d'email"
 
-#: ../subscribers/view-subscriber-import.php:143 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:146 ../subscribers/view-subscriber-
 #: show.php:243 ../subscribers/view-subscriber-export.php:48 ../subscribers/view-
-#: subscriber-add.php:110 ../subscribers/view-subscriber-edit.php:109 ..
+#: subscriber-add.php:116 ../subscribers/view-subscriber-edit.php:110 ..
 #: subscribers/view-subscriber-sync.php:89
 msgid "Add New Subscriber"
 msgstr "Afegir nou subscriptor"
 
-#: ../subscribers/view-subscriber-import.php:144 ../subscribers/view-subscriber-
-#: show.php:245 ../subscribers/view-subscriber-add.php:112 ../subscribers/view-
-#: subscriber-edit.php:111 ../subscribers/view-subscriber-sync.php:91
+#: ../subscribers/view-subscriber-import.php:147 ../subscribers/view-subscriber-
+#: show.php:245 ../subscribers/view-subscriber-add.php:118 ../subscribers/view-
+#: subscriber-edit.php:112 ../subscribers/view-subscriber-sync.php:91
 msgid "Export"
 msgstr "Exportar"
 
-#: ../subscribers/view-subscriber-import.php:145 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:148 ../subscribers/view-subscriber-
 #: show.php:246 ../subscribers/view-subscriber-export.php:50 ../subscribers/view-
-#: subscriber-add.php:113 ../subscribers/view-subscriber-edit.php:112 ..
+#: subscriber-add.php:119 ../subscribers/view-subscriber-edit.php:113 ..
 #: subscribers/view-subscriber-sync.php:143
 msgid "Sync"
 msgstr "Sincronitzar"
 
-#: ../subscribers/view-subscriber-import.php:155
+#: ../subscribers/view-subscriber-import.php:158
 msgid "Select CSV file"
 msgstr "Seleccionar fitxer CSV"
 
-#: ../subscribers/view-subscriber-import.php:157
+#: ../subscribers/view-subscriber-import.php:160
 msgid "Check CSV structure "
 msgstr "Comprovi estructura CSV"
 
-#: ../subscribers/view-subscriber-import.php:158
+#: ../subscribers/view-subscriber-import.php:161
 msgid "from here"
 msgstr "Des d'aquí"
 
-#: ../subscribers/view-subscriber-import.php:169
+#: ../subscribers/view-subscriber-import.php:172
 msgid "Select Subscribers Email Status"
 msgstr "Seleccioni l'estat dels emails dels subscriptors"
 
-#: ../subscribers/view-subscriber-import.php:175 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:178 ../subscribers/view-subscriber-
 #: show.php:323 ../subscribers/view-subscriber-show.php:353 ../subscribers/view-
-#: subscriber-add.php:148 ../subscribers/view-subscriber-edit.php:147
+#: subscriber-add.php:154 ../subscribers/view-subscriber-edit.php:148
 msgid "Confirmed"
 msgstr "Confirmat"
 
-#: ../subscribers/view-subscriber-import.php:176 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:179 ../subscribers/view-subscriber-
 #: show.php:324 ../subscribers/view-subscriber-show.php:354 ../subscribers/view-
-#: subscriber-add.php:149 ../subscribers/view-subscriber-edit.php:148
+#: subscriber-add.php:155 ../subscribers/view-subscriber-edit.php:149
 msgid "Unconfirmed"
 msgstr "Per confirmar"
 
-#: ../subscribers/view-subscriber-import.php:177 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:180 ../subscribers/view-subscriber-
 #: show.php:325 ../subscribers/view-subscriber-show.php:355 ../subscribers/view-
-#: subscriber-add.php:150 ../subscribers/view-subscriber-edit.php:149
+#: subscriber-add.php:156 ../subscribers/view-subscriber-edit.php:150
 msgid "Unsubscribed"
 msgstr "No subscrit"
 
-#: ../subscribers/view-subscriber-import.php:185
+#: ../subscribers/view-subscriber-import.php:188
 msgid "Select (or) Create Group for Subscribers"
 msgstr "Selecciona o crea grup pels subscriptors"
 
-#: ../subscribers/view-subscriber-import.php:202 ../subscribers/view-subscriber-
-#: add.php:174
+#: ../subscribers/view-subscriber-import.php:205 ../subscribers/view-subscriber-
+#: add.php:180
 msgid "(or)"
 msgstr "(o)"
 
-#: ../subscribers/view-subscriber-import.php:210 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:213 ../subscribers/view-subscriber-
 #: show.php:244 ../subscribers/view-subscriber-export.php:49 ../subscribers/view-
-#: subscriber-add.php:111 ../subscribers/view-subscriber-edit.php:110 ..
+#: subscriber-add.php:117 ../subscribers/view-subscriber-edit.php:111 ..
 #: subscribers/view-subscriber-sync.php:90
 msgid "Import"
 msgstr "Importar"
@@ -1125,7 +1161,7 @@ msgstr "Subscriptors actius: %s"
 msgid "Email Address"
 msgstr "Adreça del correu electrònic"
 
-#: ../subscribers/view-subscriber-show.php:289 ../classes/es-register.php:1053 ..
+#: ../subscribers/view-subscriber-show.php:289 ../classes/es-register.php:1059 ..
 #: classes/es-loadwidget.php:28
 msgid "Name"
 msgstr "Nom"
@@ -1263,16 +1299,16 @@ msgstr "5"
 msgid "Commented Authors"
 msgstr "Autors dels comentaris"
 
-#: ../subscribers/view-subscriber-add.php:36 ../subscribers/view-subscriber-edit.
-#: php:54
+#: ../subscribers/view-subscriber-add.php:37 ../subscribers/view-subscriber-edit.
+#: php:55
 msgid "Please enter subscriber email address."
 msgstr "Si us plau, introdueixi l'adreça de correu electrònic del subscriptor."
 
-#: ../subscribers/view-subscriber-add.php:49
+#: ../subscribers/view-subscriber-add.php:50
 msgid "Please select or create your group for this email."
 msgstr "Si us plau seleccioni o creu el seu grup per a aquest correu electrònic."
 
-#: ../subscribers/view-subscriber-add.php:56
+#: ../subscribers/view-subscriber-add.php:57
 msgid ""
 "Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in "
 "the group name."
@@ -1280,67 +1316,67 @@ msgstr ""
 "Error: Els caràcters especials (['^$%&*()}{@#~?><>,|=_+\\\"]) no estan "
 "permesos en el nom del grup."
 
-#: ../subscribers/view-subscriber-add.php:66
+#: ../subscribers/view-subscriber-add.php:71
 msgid "Subscriber has been saved."
 msgstr "El subscriptor s'ha guardat"
 
-#: ../subscribers/view-subscriber-add.php:68
+#: ../subscribers/view-subscriber-add.php:73
 msgid "Subscriber already exists."
 msgstr "Aquest subscriptor ja existeix"
 
-#: ../subscribers/view-subscriber-add.php:71
+#: ../subscribers/view-subscriber-add.php:76
 msgid "Invalid Email."
 msgstr "Email no vàlid"
 
-#: ../subscribers/view-subscriber-add.php:123
+#: ../subscribers/view-subscriber-add.php:129
 msgid "Enter Subscriber's Full name"
 msgstr "Entra el nom complet del subscriptor"
 
-#: ../subscribers/view-subscriber-add.php:133
+#: ../subscribers/view-subscriber-add.php:139
 msgid "Enter Subscriber's Email Address"
 msgstr "Entra l'adreça email del subscriptor"
 
-#: ../subscribers/view-subscriber-add.php:143
+#: ../subscribers/view-subscriber-add.php:149
 msgid "Select Subscriber's Status"
 msgstr "Selecciona l'estat del subscriptor"
 
-#: ../subscribers/view-subscriber-add.php:158
+#: ../subscribers/view-subscriber-add.php:164
 msgid "Select (or) Create Group for Subscriber"
 msgstr "Seleccionar (o) Crear grup de subscriptors"
 
-#: ../subscribers/view-subscriber-add.php:183
+#: ../subscribers/view-subscriber-add.php:189
 msgid "Add Subscriber"
 msgstr "Afegit subscriptor"
 
-#: ../subscribers/view-subscriber-edit.php:64
+#: ../subscribers/view-subscriber-edit.php:65
 msgid "Error: Special characters are not allowed in the group name."
 msgstr "Error: Caràcters especials no estan permesos en el nom del grup."
 
-#: ../subscribers/view-subscriber-edit.php:74
+#: ../subscribers/view-subscriber-edit.php:75
 msgid "Subscriber details updated."
 msgstr "Dades del subscriptor guardades"
 
-#: ../subscribers/view-subscriber-edit.php:76
+#: ../subscribers/view-subscriber-edit.php:77
 msgid "Subscriber already exists for this group."
 msgstr "Aquest subscriptor ja existeix en aquest grup"
 
-#: ../subscribers/view-subscriber-edit.php:108
+#: ../subscribers/view-subscriber-edit.php:109
 msgid "Edit Subscriber"
 msgstr "Edita subscriptor"
 
-#: ../subscribers/view-subscriber-edit.php:122
+#: ../subscribers/view-subscriber-edit.php:123
 msgid "Subscriber's Full Name"
 msgstr "Nom complet del subscriptor"
 
-#: ../subscribers/view-subscriber-edit.php:132
+#: ../subscribers/view-subscriber-edit.php:133
 msgid "Subscriber's Email Address"
 msgstr "Adreça email del subscriptor"
 
-#: ../subscribers/view-subscriber-edit.php:142
+#: ../subscribers/view-subscriber-edit.php:143
 msgid "Update Subscriber's Status"
 msgstr "Actualitza l'estat del subscriptor"
 
-#: ../subscribers/view-subscriber-edit.php:157
+#: ../subscribers/view-subscriber-edit.php:158
 msgid "Update Subscriber's Group"
 msgstr "Actualitza el grup del subscriptor "
 
@@ -1406,54 +1442,41 @@ msgstr ""
 msgid "This email address has already been confirmed."
 msgstr "Aquesta adreça de correu electrònic ja ha estat confirmada."
 
-#: ../help/help.php:173
+#: ../help/help.php:184
 msgid "Welcome to Email Subscribers!"
 msgstr "Benvingut a Email Subscribers!"
 
-#: ../help/help.php:174
-msgid "Thanks for installing and we hope you will enjoy using Email Subscribers."
-msgstr "Gràcies per instal·lar-lo i esperem que gaudeixi d'Email Subscribers."
-
-#: ../help/help.php:178
+#: ../help/help.php:191
 msgid "Get more help and tips..."
 msgstr "Obteniu més ajuda i consells ..."
 
-#: ../help/help.php:183 ../classes/es-register.php:1063 ../classes/es-loadwidget.
+#: ../help/help.php:196 ../classes/es-register.php:1069 ../classes/es-loadwidget.
 #: php:38
 msgid "Subscribe"
 msgstr "Subscriure"
 
-#: ../help/help.php:192
+#: ../help/help.php:205
 #, php-format
 msgid "Version: %s"
 msgstr "Versió: %s"
 
-#: ../help/help.php:195
+#: ../help/help.php:208
 msgid "Questions? Need Help?"
 msgstr "Preguntes? Necessites ajuda?"
 
-#: ../help/help.php:196
+#: ../help/help.php:209
 msgid "Contact Us"
 msgstr "Contacti amb nosaltres"
 
-#: ../help/help.php:201
-#, php-format
-msgid ""
-"Like Email Subscribers? If yes, then consider %s to support further "
-"developments."
-msgstr ""
-"T'agrada Email Subscribers? Si és així, considereu %s per donar suport a "
-"nous desenvolupaments."
-
-#: ../help/help.php:201
+#: ../help/help.php:214
 msgid "donating to us"
 msgstr "Aporteu-nos "
 
-#: ../help/help.php:236
+#: ../help/help.php:249
 msgid "Description"
 msgstr "Descripció"
 
-#: ../help/help.php:238
+#: ../help/help.php:251
 msgid ""
 "Email Subscribers is a complete newsletter plugin which lets you collect "
 "leads, send automated new blog post notification emails, create & send "
@@ -1464,11 +1487,11 @@ msgstr ""
 "automatitzats de notificacions de correus, crear i enviar butlletins i "
 "gestionar-ho tot en un sol lloc."
 
-#: ../help/help.php:240
+#: ../help/help.php:253
 msgid "Feature Overview"
 msgstr "Informació sobre funcions"
 
-#: ../help/help.php:243
+#: ../help/help.php:256
 msgid ""
 "Collect customer emails by adding a subscription box (Widget/Shortcode/PHP "
 "Code)."
@@ -1476,15 +1499,15 @@ msgstr ""
 "Recopileu els correus electrònics del client afegint un quadre de "
 "subscripció (Widget / Codi abreujat / Codi PHP)."
 
-#: ../help/help.php:246
+#: ../help/help.php:259
 msgid "Configure double Opt-In and Single Opt-In facility for subscribers."
 msgstr "Configureu double Opt-in i Single Opt-in pels subscriptors"
 
-#: ../help/help.php:249
+#: ../help/help.php:262
 msgid "Send automatic welcome email to subscribers."
 msgstr "Envia correus automàtics de benvinguda als subscriptors."
 
-#: ../help/help.php:252
+#: ../help/help.php:265
 msgid ""
 "Send new post notification emails to subscribers when new posts are "
 "published on your website."
@@ -1492,63 +1515,63 @@ msgstr ""
 "Envia emails de notificació als subscriptors quan hi ha noves entrades "
 "publicades al lloc web"
 
-#: ../help/help.php:255
+#: ../help/help.php:268
 msgid "Schedule email (Cron job) or send them manually."
 msgstr "Programeu el correu electrònic (treball Cron) o envieu-los manualment."
 
-#: ../help/help.php:258
+#: ../help/help.php:271
 msgid "Send email notification to admin when a new user signs up."
 msgstr ""
 "Enviar una notificació per correu electrònic a l'administrador quan un nou "
 "usuari s'inscrigui."
 
-#: ../help/help.php:261
+#: ../help/help.php:274
 msgid "Automatically add Unsubscribe link in the email."
 msgstr ""
 "Afegiu automàticament l'enllaç per cancel·lar la subscripció al correu "
 "electrònic."
 
-#: ../help/help.php:264
+#: ../help/help.php:277
 msgid "Easily migrate subscribers from another app using Import & Export."
 msgstr ""
 "Permet migrar fàcilment els subscriptors d'una altra aplicació mitjançant "
 "Importar i exportar."
 
-#: ../help/help.php:270
+#: ../help/help.php:283
 msgid "Send newsletters to different groups."
 msgstr "Enviar butlletins a diferents grups."
 
-#: ../help/help.php:273
+#: ../help/help.php:286
 msgid "Get detailed sent email reports."
 msgstr "Obteniu informes de correu electrònic detallats."
 
-#: ../help/help.php:276
+#: ../help/help.php:289
 msgid "Control user access (User Roles and Capabilities)."
 msgstr "Controlar l'accés dels usuaris (funcions i funcions dels usuaris)."
 
-#: ../help/help.php:279
+#: ../help/help.php:292
 msgid "Supports localization and internationalization."
 msgstr "Suporta la localització i la internacionalització."
 
-#: ../help/help.php:286
+#: ../help/help.php:299
 msgid "Add Subscribe form"
 msgstr "Afegeix formulari de subscripció"
 
-#: ../help/help.php:288 ../help/help.php:299 ../help/help.php:302 ../help/help.
-#: php:314 ../help/help.php:317 ../help/help.php:320 ../help/help.php:323 ..
-#: help/help.php:326 ../help/help.php:338 ../help/help.php:341 ../help/help.php:
-#: 348 ../help/help.php:351 ../help/help.php:354 ../help/help.php:362 ..
-#: help/help.php:365 ../help/help.php:368 ../help/help.php:371 ../help/help.php:
-#: 377 ../help/help.php:380 ../help/help.php:382
+#: ../help/help.php:301 ../help/help.php:312 ../help/help.php:315 ../help/help.
+#: php:327 ../help/help.php:330 ../help/help.php:333 ../help/help.php:336 ..
+#: help/help.php:339 ../help/help.php:351 ../help/help.php:354 ../help/help.php:
+#: 361 ../help/help.php:364 ../help/help.php:367 ../help/help.php:375 ..
+#: help/help.php:378 ../help/help.php:381 ../help/help.php:384 ../help/help.php:
+#: 390 ../help/help.php:393 ../help/help.php:395
 #, php-format
 msgid "%s"
 msgstr "%s"
 
-#: ../help/help.php:288
+#: ../help/help.php:301
 msgid "How to Add Subscription box to website?"
 msgstr "Com afegir el quadre de subscripció a la pàgina web?"
 
-#: ../help/help.php:291
+#: ../help/help.php:304
 #, php-format
 msgid ""
 "Use any of the following 3 methods :<br>\n"
@@ -1568,34 +1591,34 @@ msgstr ""
 "								c) Copieu i enganxeu aquest codi php a la vostra ubicació de "
 "plantilla desitjada : <strong>%s</strong>"
 
-#: ../help/help.php:296
+#: ../help/help.php:309
 msgid "Additional form settings"
 msgstr "Configuració addicional del formulari"
 
-#: ../help/help.php:299
+#: ../help/help.php:312
 msgid "How to Redirect Subscribers to a new page/url after successful sign up?"
 msgstr ""
 "Com redireccionar els subscriptors a una nova pàgina/url després de "
 "registrar-se amb èxit?"
 
-#: ../help/help.php:302
+#: ../help/help.php:315
 msgid "How to add captcha in Subscribe form of Email Subscribers?"
 msgstr "Com afegir captcha al formulari de subscripció d'Email Subscribers?"
 
-#: ../help/help.php:308
+#: ../help/help.php:321
 msgid "General Plugin Configuration"
 msgstr "Configuració general del plugin"
 
-#: ../help/help.php:311
+#: ../help/help.php:324
 #, php-format
 msgid "Modify %s"
 msgstr "Modificar %s"
 
-#: ../help/help.php:311
+#: ../help/help.php:324
 msgid "default text, email contents"
 msgstr "text per defecte del contingut del correu electrònic"
 
-#: ../help/help.php:311
+#: ../help/help.php:324
 msgid ""
 " (like Confirmation, Welcome, Admin emails), Cron Settings and Assign User "
 "Roles"
@@ -1603,103 +1626,99 @@ msgstr ""
 "(com a confirmació, correus electrònics de benvinguda, administració), "
 "configuració de Cron i assignació de funcions d'usuari"
 
-#: ../help/help.php:314
+#: ../help/help.php:327
 msgid "How to Import or Export Email Addresses?"
 msgstr "Com importar o exportar adreces d'email?"
 
-#: ../help/help.php:317
+#: ../help/help.php:330
 msgid "How to Add/Update Existing Subscribers Group & Status?"
 msgstr "Com afegir i actualitzar el grup i l'estat dels subscriptors existents?"
 
-#: ../help/help.php:320
+#: ../help/help.php:333
 msgid "How to change/update/translate any texts from the plugin?"
 msgstr "Com canviar / actualitzar / traduir qualsevol text del plugin?"
 
-#: ../help/help.php:323
+#: ../help/help.php:336
 msgid "How to add Unsubscribe link in emails?"
 msgstr "Com afegir el link \"Donar-se de baixa\" en els correus electrònics?"
 
-#: ../help/help.php:326
+#: ../help/help.php:339
 msgid "How to check sent emails?"
 msgstr "Com es poden consultar els correus electrònics enviats?"
 
-#: ../help/help.php:338
+#: ../help/help.php:351
 msgid "Create and Send Newsletter Emails"
 msgstr "Crea i envia correus electrònics de butlletins"
 
-#: ../help/help.php:341
+#: ../help/help.php:354
 msgid "Keywords in the Newsletters"
 msgstr "Paraules clau als butlletins informatius"
 
-#: ../help/help.php:348
+#: ../help/help.php:361
 msgid "Create and Send Post Notification Emails when new posts are published"
 msgstr ""
 "Crear i enviar correus electrònics de notificació de publicacions quan s'hi "
 "publiquin entrades noves"
 
-#: ../help/help.php:351
+#: ../help/help.php:364
 msgid "Keywords in the Post Notifications"
 msgstr "Paraules clau a les Notificacions de publicacions"
 
-#: ../help/help.php:354
+#: ../help/help.php:367
 msgid "Send a test post notification email to myself/testgroup"
 msgstr ""
 "Envia un missatge de correu electrònic de notificació de prova a mi mateix / "
 "grup de prova"
 
-#: ../help/help.php:359
+#: ../help/help.php:372
 msgid "Cron Job Setup"
 msgstr "Configuració del treball Cron"
 
-#: ../help/help.php:362
+#: ../help/help.php:375
 msgid "What is Cron and how to Schedule Cron Emails?"
 msgstr "Què és Cron i com programar els correus electrònics de Cron?"
 
-#: ../help/help.php:365
+#: ../help/help.php:378
 msgid "Schedule Cron Emails in cPanel"
 msgstr "Programeu els correus electrònics de Cron a cPanel"
 
-#: ../help/help.php:368
+#: ../help/help.php:381
 msgid "Schedule Cron Emails in Parallels Plesk"
 msgstr "Programar Cron Emails a Parallels Plesk"
 
-#: ../help/help.php:371
+#: ../help/help.php:384
 msgid "Hosting doesn’t support Cron Jobs?"
 msgstr "El hosting no és compatible amb Cron Jobs?"
 
-#: ../help/help.php:374
+#: ../help/help.php:387
 msgid "Troubleshooting Steps"
 msgstr "Passos de resolució de problemes"
 
-#: ../help/help.php:377
+#: ../help/help.php:390
 msgid "Subscribers are not receiving Emails?"
 msgstr "Els subscriptors no estan rebent missatges de correu electrònic?"
 
-#: ../help/help.php:380
+#: ../help/help.php:393
 msgid "CSS Help"
 msgstr "Ajuda CSS"
 
-#: ../help/help.php:382
+#: ../help/help.php:395
 msgid "FAQ's"
 msgstr "FAQ's"
 
-#: ../help/help.php:388
+#: ../help/help.php:401
 msgid "Want to do more? Here's how.."
 msgstr "Voleu fer més? A continuació s'explica com ..."
 
-#: ../help/help.php:391
+#: ../help/help.php:404
 msgid "Allow Subscribers to get subscribed to any group"
 msgstr "Permetre que els subscriptors es subscriguin a qualsevol grup"
 
-#: ../help/help.php:396
-msgid "Using our free "
-msgstr "Ús gratuït"
-
-#: ../help/help.php:397
+#: ../help/help.php:410
 msgid "Group Selector"
 msgstr "Selector de grup"
 
-#: ../help/help.php:398
+#: ../help/help.php:411
 msgid ""
 "plugin, you can extend Email Subscribers Form functionality by providing an "
 "grouping option right next to the form."
@@ -1707,19 +1726,19 @@ msgstr ""
 "plugin, podeu estendre la funcionalitat del formulari d'Email Subscribers "
 "oferint una opció d'agrupació al costat del formulari."
 
-#: ../help/help.php:401
+#: ../help/help.php:414
 msgid "The user can then subscribe to whichever group most appeals to them."
 msgstr "L'usuari pot subscriure's a qualsevol grup que els interessi."
 
-#: ../help/help.php:404
+#: ../help/help.php:417
 msgid "For example: Subscribe either to Updates or to Offers."
 msgstr "Per exemple: subscriviu-vos a actualitzacions o a ofertes."
 
-#: ../help/help.php:408
+#: ../help/help.php:421
 msgid "Show your subscribe form inside attractive popups"
 msgstr "Mostra el vostre formulari de subscripció a les finestres emergents"
 
-#: ../help/help.php:413
+#: ../help/help.php:426
 msgid ""
 "Don't limit your subscriber form to a widget. Embed it within popups, hello "
 "bars, slide-ins, sidebars, full screen popups etc."
@@ -1728,13 +1747,7 @@ msgstr ""
 "emergents, les barres d'hola, les diapositives, les barres laterals, les "
 "finestres emergents a pantalla completa, etc."
 
-#: ../help/help.php:416
-msgid "Using Email Subscribers you can achieve this easily with our free plugin "
-msgstr ""
-"Usant Email Subscribers, podeu aconseguir-ho fàcilment amb el nostre "
-"complement gratuït"
-
-#: ../help/help.php:420
+#: ../help/help.php:433
 msgid ""
 "Icegram's beautiful designs instantly capture user attention and help "
 "increase sign-ups to your WordPress website."
@@ -1742,30 +1755,24 @@ msgstr ""
 "Els bonics dissenys d'Icegram capturen instantàniament l'atenció dels "
 "usuaris i ajuden a augmentar els registres al vostre lloc web de WordPress."
 
-#: ../help/help.php:423 ../help/help.php:443
+#: ../help/help.php:436 ../help/help.php:456
 #, php-format
 msgid "How to %s"
 msgstr "Com %s"
 
-#: ../help/help.php:423
+#: ../help/help.php:436
 msgid "show subscribe form inside a popup"
 msgstr "mostra el formulari de subscripció dins d'una finestra emergent"
 
-#: ../help/help.php:427
+#: ../help/help.php:440
 msgid "Get beautiful and elegant form styles"
 msgstr "Obteniu bonics i elegants estils de formularis"
 
-#: ../help/help.php:433
-msgid "Email subscribers easily integrates with another free plugin "
-msgstr ""
-"Els subscriptors de correu electrònic s'integren fàcilment amb un altre "
-"plugin gratuït"
-
-#: ../help/help.php:434
+#: ../help/help.php:447
 msgid "Rainmaker"
 msgstr "Rainmaker"
 
-#: ../help/help.php:437
+#: ../help/help.php:450
 msgid ""
 "Rainmaker extends the core features of Email Subscribers and provides "
 "elegant form styles."
@@ -1773,7 +1780,7 @@ msgstr ""
 "Rainmaker amplia les característiques bàsiques dels subscriptors de correu "
 "electrònic i proporciona elegants estils de formularis ."
 
-#: ../help/help.php:440
+#: ../help/help.php:453
 msgid ""
 "These styles are well designed and beautify your subscription form making it "
 "more appealing."
@@ -1781,7 +1788,7 @@ msgstr ""
 "Aquests estils estan ben dissenyats i embelleigen el vostre formulari de "
 "subscripció fent-lo més atractiu."
 
-#: ../help/help.php:443
+#: ../help/help.php:456
 msgid "add Rainmaker’s form in Email Subscribers"
 msgstr "afegiu el formulari Rainmaker al Email Subscribers"
 
@@ -1850,11 +1857,11 @@ msgstr ""
 "recomanable que canviï mes Tipus de correu a Cron i enviar-lo via Cron Job. "
 "</ strong> <br> Feu clic a Ajuda per obtenir més informació ."
 
-#: ../sendmail/sendmail.php:195 ../sendmail/sendmail.php:197
+#: ../sendmail/sendmail.php:196 ../sendmail/sendmail.php:198
 msgid "Send Email"
 msgstr "Enviar el correu electrònic"
 
-#: ../sendmail/sendmail.php:200
+#: ../sendmail/sendmail.php:201
 msgid "Reset"
 msgstr "restablir"
 
@@ -1903,12 +1910,12 @@ msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr "Immediatament"
 
 #: ../classes/es-register.php:162 ../classes/es-register.php:163 ../classes/es-
-#: register.php:802
+#: register.php:807
 msgid "Email Subscribers"
 msgstr "Email Subscribers"
 
 #: ../classes/es-register.php:168 ../classes/es-register.php:169 ../classes/es-
-#: register.php:790 ../classes/es-register.php:791 ../classes/es-register.php:796
+#: register.php:795 ../classes/es-register.php:796 ../classes/es-register.php:801
 msgid "Templates"
 msgstr "Plantilles"
 
@@ -2159,7 +2166,7 @@ msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request"
 msgstr "Hi ha un problema amb la sol·licitud"
 
-#: ../classes/es-register.php:767
+#: ../classes/es-register.php:772
 msgid ""
 "If you like <strong>Email Subscribers</strong>, please consider leaving us a "
 "<a target=\"_blank\" href=\"https://wordpress.org/support/plugin/email-"
@@ -2171,72 +2178,72 @@ msgstr ""
 "subscribers/reviews/?filter=5#new-post\">&#9733;&#9733;&#9733;&#9733;&#9733;"
 "</a> qualificació. Un enorme agraiment d'Icegram per endavant!"
 
-#: ../classes/es-register.php:781
+#: ../classes/es-register.php:786
 #, php-format
 msgid "Email Subscribers version: <strong>%s</strong>"
 msgstr "Versió de subscriptors de correu electrònic: <strong>%s</strong>"
 
-#: ../classes/es-register.php:792 ../classes/es-register.php:793
+#: ../classes/es-register.php:797 ../classes/es-register.php:798
 msgid "Add new Template"
 msgstr "Afegir plantilla nova"
 
-#: ../classes/es-register.php:794
+#: ../classes/es-register.php:799
 msgid "Edit Templates"
 msgstr "Editar plantilles"
 
-#: ../classes/es-register.php:795
+#: ../classes/es-register.php:800
 msgid "New Templates"
 msgstr "Plantilla nova"
 
-#: ../classes/es-register.php:797
+#: ../classes/es-register.php:802
 msgid "View Templates"
 msgstr "Veure les plantilles"
 
-#: ../classes/es-register.php:798
+#: ../classes/es-register.php:803
 msgid "Search Templates"
 msgstr "Cercar plantilles"
 
-#: ../classes/es-register.php:799
+#: ../classes/es-register.php:804
 msgid "No Templates found"
 msgstr "No s'han trobat plantilles"
 
-#: ../classes/es-register.php:800
+#: ../classes/es-register.php:805
 msgid "No Templates found in Trash"
 msgstr "No s'ha trobat cap plantilla a la paperera"
 
-#: ../classes/es-register.php:803
+#: ../classes/es-register.php:808
 msgid "Thumbnail (For Visual Representation only)"
 msgstr "Miniatura (només per a la representació visual)"
 
-#: ../classes/es-register.php:804
+#: ../classes/es-register.php:809
 msgid "Set thumbnail"
 msgstr "Estableix miniatura"
 
-#: ../classes/es-register.php:841
+#: ../classes/es-register.php:846
 msgid "Template Type"
 msgstr "Tipus de plantilla"
 
-#: ../classes/es-register.php:907
+#: ../classes/es-register.php:912
 msgid "Available Keyword for Post Notification: {{POSTTITLE}}"
 msgstr "Paraula clau disponible per a la notificació de publicacions: {{POSTTITLE}}"
 
-#: ../classes/es-register.php:910
+#: ../classes/es-register.php:915
 msgid "Select your Email Template Type"
 msgstr "Seleccioneu el vostre tipus de plantilla de correu electrònic"
 
-#: ../classes/es-register.php:912
+#: ../classes/es-register.php:917
 msgid "Newsletter"
 msgstr "Butlletí de notícies"
 
-#: ../classes/es-register.php:913
+#: ../classes/es-register.php:918
 msgid "Post Notification"
 msgstr "Notificació de l'entrada"
 
-#: ../classes/es-register.php:960
+#: ../classes/es-register.php:965
 msgid "Preview Template"
 msgstr "Vista prèvia de la plantilla"
 
-#: ../classes/es-register.php:974
+#: ../classes/es-register.php:979
 #, php-format
 msgid ""
 "%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
@@ -2247,26 +2254,26 @@ msgstr ""
 "{{POSTTITLE}}, {{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, "
 "{{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
 
-#: ../classes/es-register.php:974 ../classes/es-register.php:975
+#: ../classes/es-register.php:979 ../classes/es-register.php:980
 msgid "Available Keywords"
 msgstr "Paraules clau disponibles"
 
-#: ../classes/es-register.php:1058 ../classes/es-loadwidget.php:33
+#: ../classes/es-register.php:1064 ../classes/es-loadwidget.php:33
 msgid "Email *"
 msgstr "Email*"
 
-#: ../classes/es-register.php:1101
+#: ../classes/es-register.php:1107
 msgid "Widget Title"
 msgstr "Títol del widget"
 
-#: ../classes/es-register.php:1105
+#: ../classes/es-register.php:1111
 msgid "Short description about subscription form"
 msgstr "Breu descripció sobre el formulari de subscripció"
 
-#: ../classes/es-register.php:1109
+#: ../classes/es-register.php:1115
 msgid "Display Name Field"
 msgstr "Mostra nom del camp"
 
-#: ../classes/es-register.php:1116
+#: ../classes/es-register.php:1122
 msgid "Subscriber Group"
 msgstr "Grup de subscriptor"

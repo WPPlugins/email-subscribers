@@ -1,12 +1,11 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.4.7\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.4.9\n"
 "Report-Msgid-Bugs-To: https://www.icegram.com/contact/\n"
 "POT-Creation-Date: 2017-07-26 12:00:36+00:00\n"
-"PO-Revision-Date: Fri Jan 19 2018 13:21:59 GMT+0530 (IST)\n"
+"PO-Revision-Date: Tue Mar 27 2018 14:44:04 GMT+0530 (IST)\n"
 "Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
-"Language-Team: StoreApps <support@storeapps.org>, Icegram <hello@icegram."
-"com>\n"
+"Language-Team: Icegram <hello@icegram.com>Language:\n"
 "Language: Italian\n"
 "Plural-Forms: nplurals=2; plural=n != 1\n"
 "MIME-Version: 1.0\n"
@@ -31,8 +30,8 @@ msgstr ""
 msgid " &gt;&gt; "
 msgstr ""
 
-#: ../subscribers/view-subscriber-import.php:97 ../subscribers/view-subscriber-
-#: import.php:126
+#: ../subscribers/view-subscriber-import.php:100 ../subscribers/view-subscriber-
+#: import.php:129
 msgid " to view details."
 msgstr ""
 
@@ -55,27 +54,64 @@ msgstr ""
 msgid "Unexpected url submit has been detected!"
 msgstr ""
 
-#: ../help/help.php:311
+#: ../help/help.php:185
+msgid "Thanks for installing and we hope you will enjoy using this plugin."
+msgstr ""
+
+#: ../help/help.php:186
+msgid ""
+"By default, subscribers subscribed via Email Subscribers, will receive email "
+"updates when you post a new blog. You can turn these updates off like this:"
+msgstr ""
+
+#: ../help/help.php:187
+msgid ""
+"Email Subscribers -> Post Notification -> Edit -> Select Notification Status "
+"when a new post is published -> Disable -> Save."
+msgstr ""
+
+#: ../help/help.php:214
+#, php-format
+msgid ""
+"<b>Like Email Subscribers?</b> If yes, then consider %s to support further "
+"developments."
+msgstr ""
+
+#: ../help/help.php:324
 msgid ""
 " (like Confirmation, Welcome, Admin emails), Cron Settings and Assign User "
 "Roles"
 msgstr ""
 
-#: ../classes/es-register.php:739
+#: ../help/help.php:409
+msgid "Using our <b>free</b> "
+msgstr ""
+
+#: ../help/help.php:429
+msgid ""
+"Using Email Subscribers you can achieve this easily with our <b>free</b> "
+"plugin "
+msgstr ""
+
+#: ../help/help.php:446
+msgid "Email subscribers easily integrates with another <b>free</b> plugin "
+msgstr ""
+
+#: ../classes/es-register.php:745
 msgid ""
 "<b>Want readymade email templates?</b> Also want to <b>clean your "
 "subscribers list?</b> Come check our Pro plan."
 msgstr ""
 
-#: ../classes/es-register.php:740
+#: ../classes/es-register.php:746
 msgid "Check Pro plan&nbsp;&nbsp;"
 msgstr ""
 
-#: ../classes/es-register.php:740
+#: ../classes/es-register.php:746
 msgid "Not interested."
 msgstr ""
 
-#: ../classes/es-register.php:975
+#: ../classes/es-register.php:980
 #, php-format
 msgid "<br/><br/>%s for Newsletter: {{NAME}}, {{EMAIL}}"
 msgstr ""
@@ -109,10 +145,10 @@ msgstr "Aggiungi notifica"
 #: ../notification/notification-add.php:113 ../notification/notification-show.php:
 #: 54 ../notification/notification-edit.php:124 ../settings/settings-edit.php:43 .
 #: ./sentmail/sentmail-preview.php:28 ../sentmail/sentmail-show.php:94 ..
-#: sentmail/deliverreport-show.php:58 ../subscribers/view-subscriber-import.php:
-#: 146 ../subscribers/view-subscriber-show.php:247 ../subscribers/view-subscriber-
-#: export.php:51 ../subscribers/view-subscriber-add.php:114 ../subscribers/view-
-#: subscriber-edit.php:113 ../subscribers/view-subscriber-sync.php:92 ..
+#: sentmail/deliverreport-show.php:61 ../subscribers/view-subscriber-import.php:
+#: 149 ../subscribers/view-subscriber-show.php:247 ../subscribers/view-subscriber-
+#: export.php:51 ../subscribers/view-subscriber-add.php:120 ../subscribers/view-
+#: subscriber-edit.php:114 ../subscribers/view-subscriber-sync.php:92 ..
 #: templates/template-preview.php:32 ../sendmail/sendmail.php:94
 msgid "Help"
 msgstr "Aiuto"
@@ -123,8 +159,8 @@ msgstr "Seleziona Gruppo Iscritti"
 
 #: ../notification/notification-add.php:125 ../notification/notification-add.php:
 #: 149 ../notification/notification-edit.php:136 ../notification/notification-
-#: edit.php:169 ../subscribers/view-subscriber-import.php:190 ../subscribers/view-
-#: subscriber-add.php:162 ../subscribers/view-subscriber-edit.php:162 ..
+#: edit.php:169 ../subscribers/view-subscriber-import.php:193 ../subscribers/view-
+#: subscriber-add.php:168 ../subscribers/view-subscriber-edit.php:163 ..
 #: subscribers/view-subscriber-sync.php:119 ../sendmail/sendmail.php:111 ..
 #: sendmail/sendmail.php:138 ../sendmail/sendmail.php:152
 msgid "Select"
@@ -191,7 +227,7 @@ msgid "Disable email notification"
 msgstr "Disattiva notifica email"
 
 #: ../notification/notification-add.php:254 ../notification/notification-edit.php:
-#: 291 ../subscribers/view-subscriber-edit.php:191
+#: 291 ../subscribers/view-subscriber-edit.php:192
 msgid "Save"
 msgstr "Salva"
 
@@ -205,7 +241,7 @@ msgstr "Ooops, i dettagli selezionati non esistono."
 msgid "Selected record deleted."
 msgstr "Record selezionati cancellati."
 
-#: ../notification/notification-show.php:52 ../help/help.php:345 ../classes/es-
+#: ../notification/notification-show.php:52 ../help/help.php:358 ../classes/es-
 #: register.php:171 ../classes/es-register.php:172
 msgid "Post Notifications"
 msgstr "Notifiche Post"
@@ -254,7 +290,7 @@ msgid "Delete"
 msgstr "Cancella"
 
 #: ../notification/notification-show.php:143 ../sentmail/sentmail-show.php:180 ..
-#: sentmail/deliverreport-show.php:124 ../subscribers/view-subscriber-show.php:456
+#: sentmail/deliverreport-show.php:128 ../subscribers/view-subscriber-show.php:456
 msgid "No records available."
 msgstr "Nessun record disponibile."
 
@@ -392,9 +428,9 @@ msgid "Double Opt In"
 msgstr "Doppio Opt In"
 
 #: ../settings/settings-edit.php:110 ../subscribers/view-subscriber-import.php:
-#: 178 ../subscribers/view-subscriber-show.php:326 ../subscribers/view-subscriber-
-#: show.php:356 ../subscribers/view-subscriber-add.php:151 ../subscribers/view-
-#: subscriber-edit.php:150
+#: 181 ../subscribers/view-subscriber-show.php:326 ../subscribers/view-subscriber-
+#: show.php:356 ../subscribers/view-subscriber-add.php:157 ../subscribers/view-
+#: subscriber-edit.php:151
 msgid "Single Opt In"
 msgstr "Singolo Opt In"
 
@@ -418,7 +454,7 @@ msgstr "Dimensione intera"
 msgid "Medium Size"
 msgstr "Dimensione media"
 
-#: ../settings/settings-edit.php:123 ../classes/es-register.php:842
+#: ../settings/settings-edit.php:123 ../classes/es-register.php:847
 msgid "Thumbnail"
 msgstr "Miniatura"
 
@@ -447,12 +483,12 @@ msgstr ""
 "essere su SI."
 
 #: ../settings/settings-edit.php:142 ../settings/settings-edit.php:217 ..
-#: subscribers/view-subscriber-sync.php:107 ../classes/es-register.php:1111
+#: subscribers/view-subscriber-sync.php:107 ../classes/es-register.php:1117
 msgid "YES"
 msgstr "SI"
 
 #: ../settings/settings-edit.php:143 ../settings/settings-edit.php:218 ..
-#: subscribers/view-subscriber-sync.php:106 ../classes/es-register.php:1112
+#: subscribers/view-subscriber-sync.php:106 ../classes/es-register.php:1118
 msgid "NO"
 msgstr "NO"
 
@@ -687,7 +723,7 @@ msgstr "Menu Modelli"
 msgid "Post Notifications Menu"
 msgstr "Menu Notifiche Post"
 
-#: ../settings/settings-edit.php:324 ../help/help.php:335 ../sendmail/sendmail.
+#: ../settings/settings-edit.php:324 ../help/help.php:348 ../sendmail/sendmail.
 #: php:93 ../classes/es-register.php:174 ../classes/es-register.php:175
 msgid "Newsletters"
 msgstr "Newsletter"
@@ -853,7 +889,7 @@ msgid "View Reports"
 msgstr "Visualizza Rapporti"
 
 #: ../sentmail/sentmail-show.php:108 ../sentmail/sentmail-show.php:121 ..
-#: classes/es-register.php:890
+#: classes/es-register.php:895
 msgid "Preview"
 msgstr "Anteprima"
 
@@ -862,13 +898,13 @@ msgid "Type"
 msgstr "Tipo"
 
 #: ../sentmail/sentmail-show.php:110 ../sentmail/sentmail-show.php:123 ..
-#: sentmail/deliverreport-show.php:70 ../sentmail/deliverreport-show.php:81 ..
+#: sentmail/deliverreport-show.php:74 ../sentmail/deliverreport-show.php:85 ..
 #: subscribers/view-subscriber-show.php:290
 msgid "Status"
 msgstr "Stato"
 
 #: ../sentmail/sentmail-show.php:111 ../sentmail/sentmail-show.php:124 ..
-#: sentmail/deliverreport-show.php:71 ../sentmail/deliverreport-show.php:82
+#: sentmail/deliverreport-show.php:75 ../sentmail/deliverreport-show.php:86
 msgid "Sent"
 msgstr "Inviato"
 
@@ -906,33 +942,33 @@ msgstr ""
 msgid "Oops.. Unexpected error occurred. Please try again."
 msgstr "Ooops....si è verificato un errore inatteso. Riprova."
 
-#: ../sentmail/deliverreport-show.php:57
+#: ../sentmail/deliverreport-show.php:60
 msgid "Delivery Report"
 msgstr "Rapporto di spedizione"
 
-#: ../sentmail/deliverreport-show.php:68 ../sentmail/deliverreport-show.php:79 ..
+#: ../sentmail/deliverreport-show.php:72 ../sentmail/deliverreport-show.php:83 ..
 #: subscribers/view-subscriber-export.php:58 ../subscribers/view-subscriber-
 #: export.php:66
 msgid "Sno"
 msgstr "Sno"
 
-#: ../sentmail/deliverreport-show.php:69 ../sentmail/deliverreport-show.php:80
+#: ../sentmail/deliverreport-show.php:73 ../sentmail/deliverreport-show.php:84
 msgid "Email"
 msgstr "Email"
 
-#: ../sentmail/deliverreport-show.php:72 ../sentmail/deliverreport-show.php:83
+#: ../sentmail/deliverreport-show.php:76 ../sentmail/deliverreport-show.php:87
 msgid "Sent Date"
 msgstr "Data Invio"
 
-#: ../sentmail/deliverreport-show.php:73 ../sentmail/deliverreport-show.php:84
+#: ../sentmail/deliverreport-show.php:77 ../sentmail/deliverreport-show.php:88
 msgid "Viewed Status"
 msgstr "Status Vista"
 
-#: ../sentmail/deliverreport-show.php:74 ../sentmail/deliverreport-show.php:85
+#: ../sentmail/deliverreport-show.php:78 ../sentmail/deliverreport-show.php:89
 msgid "Viewed Date"
 msgstr "Data Vista"
 
-#: ../subscribers/view-subscriber-import.php:44
+#: ../subscribers/view-subscriber-import.php:45
 msgid ""
 "Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in "
 "the Group name."
@@ -940,97 +976,97 @@ msgstr ""
 "Errore: i caratteri speciali  (['^$%&*()}{@#~?><>,|=_+\\\"]) non sono "
 "utilizzabili nel nome del Gruppo."
 
-#: ../subscribers/view-subscriber-import.php:92
+#: ../subscribers/view-subscriber-import.php:95
 msgid "email imported."
 msgstr "email importate."
 
-#: ../subscribers/view-subscriber-import.php:93
+#: ../subscribers/view-subscriber-import.php:96
 msgid "email already exists."
 msgstr "email già presenti."
 
-#: ../subscribers/view-subscriber-import.php:94
+#: ../subscribers/view-subscriber-import.php:97
 msgid "email are invalid."
 msgstr "email non valida."
 
-#: ../subscribers/view-subscriber-import.php:97 ../subscribers/view-subscriber-
-#: import.php:126
+#: ../subscribers/view-subscriber-import.php:100 ../subscribers/view-subscriber-
+#: import.php:129
 msgid "Click here"
 msgstr "Clicca qui"
 
-#: ../subscribers/view-subscriber-import.php:105
+#: ../subscribers/view-subscriber-import.php:108
 msgid "File Upload Failed."
 msgstr "Invio file non riuscito."
 
-#: ../subscribers/view-subscriber-import.php:142
+#: ../subscribers/view-subscriber-import.php:145
 msgid "Import Email Addresses"
 msgstr "Importa indirizzi email"
 
-#: ../subscribers/view-subscriber-import.php:143 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:146 ../subscribers/view-subscriber-
 #: show.php:243 ../subscribers/view-subscriber-export.php:48 ../subscribers/view-
-#: subscriber-add.php:110 ../subscribers/view-subscriber-edit.php:109 ..
+#: subscriber-add.php:116 ../subscribers/view-subscriber-edit.php:110 ..
 #: subscribers/view-subscriber-sync.php:89
 msgid "Add New Subscriber"
 msgstr "Aggiungi nuovo iscritto"
 
-#: ../subscribers/view-subscriber-import.php:144 ../subscribers/view-subscriber-
-#: show.php:245 ../subscribers/view-subscriber-add.php:112 ../subscribers/view-
-#: subscriber-edit.php:111 ../subscribers/view-subscriber-sync.php:91
+#: ../subscribers/view-subscriber-import.php:147 ../subscribers/view-subscriber-
+#: show.php:245 ../subscribers/view-subscriber-add.php:118 ../subscribers/view-
+#: subscriber-edit.php:112 ../subscribers/view-subscriber-sync.php:91
 msgid "Export"
 msgstr "Esporta"
 
-#: ../subscribers/view-subscriber-import.php:145 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:148 ../subscribers/view-subscriber-
 #: show.php:246 ../subscribers/view-subscriber-export.php:50 ../subscribers/view-
-#: subscriber-add.php:113 ../subscribers/view-subscriber-edit.php:112 ..
+#: subscriber-add.php:119 ../subscribers/view-subscriber-edit.php:113 ..
 #: subscribers/view-subscriber-sync.php:143
 msgid "Sync"
 msgstr "Sincronizza"
 
-#: ../subscribers/view-subscriber-import.php:155
+#: ../subscribers/view-subscriber-import.php:158
 msgid "Select CSV file"
 msgstr "Seleziona il file CSV"
 
-#: ../subscribers/view-subscriber-import.php:157
+#: ../subscribers/view-subscriber-import.php:160
 msgid "Check CSV structure "
 msgstr "Controllo struttura CSV"
 
-#: ../subscribers/view-subscriber-import.php:158
+#: ../subscribers/view-subscriber-import.php:161
 msgid "from here"
 msgstr "da qui"
 
-#: ../subscribers/view-subscriber-import.php:169
+#: ../subscribers/view-subscriber-import.php:172
 msgid "Select Subscribers Email Status"
 msgstr "Seleziona lo status degli iscritti"
 
-#: ../subscribers/view-subscriber-import.php:175 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:178 ../subscribers/view-subscriber-
 #: show.php:323 ../subscribers/view-subscriber-show.php:353 ../subscribers/view-
-#: subscriber-add.php:148 ../subscribers/view-subscriber-edit.php:147
+#: subscriber-add.php:154 ../subscribers/view-subscriber-edit.php:148
 msgid "Confirmed"
 msgstr "Confermato"
 
-#: ../subscribers/view-subscriber-import.php:176 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:179 ../subscribers/view-subscriber-
 #: show.php:324 ../subscribers/view-subscriber-show.php:354 ../subscribers/view-
-#: subscriber-add.php:149 ../subscribers/view-subscriber-edit.php:148
+#: subscriber-add.php:155 ../subscribers/view-subscriber-edit.php:149
 msgid "Unconfirmed"
 msgstr "Non Confermato"
 
-#: ../subscribers/view-subscriber-import.php:177 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:180 ../subscribers/view-subscriber-
 #: show.php:325 ../subscribers/view-subscriber-show.php:355 ../subscribers/view-
-#: subscriber-add.php:150 ../subscribers/view-subscriber-edit.php:149
+#: subscriber-add.php:156 ../subscribers/view-subscriber-edit.php:150
 msgid "Unsubscribed"
 msgstr "Disiscritto"
 
-#: ../subscribers/view-subscriber-import.php:185
+#: ../subscribers/view-subscriber-import.php:188
 msgid "Select (or) Create Group for Subscribers"
 msgstr "Seleziona o Crea un gruppo di Iscritti"
 
-#: ../subscribers/view-subscriber-import.php:202 ../subscribers/view-subscriber-
-#: add.php:174
+#: ../subscribers/view-subscriber-import.php:205 ../subscribers/view-subscriber-
+#: add.php:180
 msgid "(or)"
 msgstr "(o)"
 
-#: ../subscribers/view-subscriber-import.php:210 ../subscribers/view-subscriber-
+#: ../subscribers/view-subscriber-import.php:213 ../subscribers/view-subscriber-
 #: show.php:244 ../subscribers/view-subscriber-export.php:49 ../subscribers/view-
-#: subscriber-add.php:111 ../subscribers/view-subscriber-edit.php:110 ..
+#: subscriber-add.php:117 ../subscribers/view-subscriber-edit.php:111 ..
 #: subscribers/view-subscriber-sync.php:90
 msgid "Import"
 msgstr "Importa"
@@ -1096,7 +1132,7 @@ msgstr "Iscritti attivi: %s"
 msgid "Email Address"
 msgstr "Indirizzo email"
 
-#: ../subscribers/view-subscriber-show.php:289 ../classes/es-register.php:1053 ..
+#: ../subscribers/view-subscriber-show.php:289 ../classes/es-register.php:1059 ..
 #: classes/es-loadwidget.php:28
 msgid "Name"
 msgstr "Nome"
@@ -1234,16 +1270,16 @@ msgstr "5"
 msgid "Commented Authors"
 msgstr "Autori commentati"
 
-#: ../subscribers/view-subscriber-add.php:36 ../subscribers/view-subscriber-edit.
-#: php:54
+#: ../subscribers/view-subscriber-add.php:37 ../subscribers/view-subscriber-edit.
+#: php:55
 msgid "Please enter subscriber email address."
 msgstr "Inserisci l'indirizzo email dell'iscritto."
 
-#: ../subscribers/view-subscriber-add.php:49
+#: ../subscribers/view-subscriber-add.php:50
 msgid "Please select or create your group for this email."
 msgstr "Scegli o crea un gruppo per questa email."
 
-#: ../subscribers/view-subscriber-add.php:56
+#: ../subscribers/view-subscriber-add.php:57
 msgid ""
 "Error: Special characters (['^$%&*()}{@#~?><>,|=_+\\\"]) are not allowed in "
 "the group name."
@@ -1251,67 +1287,67 @@ msgstr ""
 "Errore: i caratteri speciali (['^$%&*()}{@#~?><>,|=_+\\\"]) non sono "
 "utilizzabili nel nome del gruppo."
 
-#: ../subscribers/view-subscriber-add.php:66
+#: ../subscribers/view-subscriber-add.php:71
 msgid "Subscriber has been saved."
 msgstr "L'iscritto è stato registrato."
 
-#: ../subscribers/view-subscriber-add.php:68
+#: ../subscribers/view-subscriber-add.php:73
 msgid "Subscriber already exists."
 msgstr "L'iscritto esiste già."
 
-#: ../subscribers/view-subscriber-add.php:71
+#: ../subscribers/view-subscriber-add.php:76
 msgid "Invalid Email."
 msgstr "Email non valida."
 
-#: ../subscribers/view-subscriber-add.php:123
+#: ../subscribers/view-subscriber-add.php:129
 msgid "Enter Subscriber's Full name"
 msgstr "Inserisci il nome dell'iscritto."
 
-#: ../subscribers/view-subscriber-add.php:133
+#: ../subscribers/view-subscriber-add.php:139
 msgid "Enter Subscriber's Email Address"
 msgstr "Insrisci l'indirizzo mail dell'iscritto"
 
-#: ../subscribers/view-subscriber-add.php:143
+#: ../subscribers/view-subscriber-add.php:149
 msgid "Select Subscriber's Status"
 msgstr "Seleziona lo stato degli Iscritti"
 
-#: ../subscribers/view-subscriber-add.php:158
+#: ../subscribers/view-subscriber-add.php:164
 msgid "Select (or) Create Group for Subscriber"
 msgstr "Seleziona o Crea un Gruppo per l'iscritto"
 
-#: ../subscribers/view-subscriber-add.php:183
+#: ../subscribers/view-subscriber-add.php:189
 msgid "Add Subscriber"
 msgstr "Aggiungi Iscritto"
 
-#: ../subscribers/view-subscriber-edit.php:64
+#: ../subscribers/view-subscriber-edit.php:65
 msgid "Error: Special characters are not allowed in the group name."
 msgstr "Errore: I caratteri speciali non sono ammessi nel nome del gruppo."
 
-#: ../subscribers/view-subscriber-edit.php:74
+#: ../subscribers/view-subscriber-edit.php:75
 msgid "Subscriber details updated."
 msgstr "Dettagli Iscritto aggiornati."
 
-#: ../subscribers/view-subscriber-edit.php:76
+#: ../subscribers/view-subscriber-edit.php:77
 msgid "Subscriber already exists for this group."
 msgstr "L'iscritto esiste già in questo gruppo."
 
-#: ../subscribers/view-subscriber-edit.php:108
+#: ../subscribers/view-subscriber-edit.php:109
 msgid "Edit Subscriber"
 msgstr "Modifica Iscritto"
 
-#: ../subscribers/view-subscriber-edit.php:122
+#: ../subscribers/view-subscriber-edit.php:123
 msgid "Subscriber's Full Name"
 msgstr "Nome Completo Iscritto"
 
-#: ../subscribers/view-subscriber-edit.php:132
+#: ../subscribers/view-subscriber-edit.php:133
 msgid "Subscriber's Email Address"
 msgstr "Indirizzo Email Iscritto"
 
-#: ../subscribers/view-subscriber-edit.php:142
+#: ../subscribers/view-subscriber-edit.php:143
 msgid "Update Subscriber's Status"
 msgstr "Aggiorna lo Status dell'Iscritto"
 
-#: ../subscribers/view-subscriber-edit.php:157
+#: ../subscribers/view-subscriber-edit.php:158
 msgid "Update Subscriber's Group"
 msgstr "Aggiorna il Gruppo dell'Iscritto"
 
@@ -1372,56 +1408,41 @@ msgstr ""
 msgid "This email address has already been confirmed."
 msgstr "Questo indirizzo email è già stato confermato."
 
-#: ../help/help.php:173
+#: ../help/help.php:184
 msgid "Welcome to Email Subscribers!"
 msgstr "Benvenuto su Email Subscribers !"
 
-#: ../help/help.php:174
-msgid "Thanks for installing and we hope you will enjoy using Email Subscribers."
-msgstr ""
-"Grazie per l'installazione e ci auguiamo che ti piacerà utilizzare Email "
-"Subscribers."
-
-#: ../help/help.php:178
+#: ../help/help.php:191
 msgid "Get more help and tips..."
 msgstr "Ricevi ulteriore aiuto e suggerimenti..."
 
-#: ../help/help.php:183 ../classes/es-register.php:1063 ../classes/es-loadwidget.
+#: ../help/help.php:196 ../classes/es-register.php:1069 ../classes/es-loadwidget.
 #: php:38
 msgid "Subscribe"
 msgstr "Iscriviti"
 
-#: ../help/help.php:192
+#: ../help/help.php:205
 #, php-format
 msgid "Version: %s"
 msgstr "Versione: %s"
 
-#: ../help/help.php:195
+#: ../help/help.php:208
 msgid "Questions? Need Help?"
 msgstr "Domande ? Hai bisogno di aiuto ?"
 
-#: ../help/help.php:196
+#: ../help/help.php:209
 msgid "Contact Us"
 msgstr "Contattaci"
 
-#: ../help/help.php:201
-#, php-format
-msgid ""
-"Like Email Subscribers? If yes, then consider %s to support further "
-"developments."
-msgstr ""
-"Ti piace Email Subscribers ? Se sì, considera %s di supportarci per futuri "
-"sviluppi."
-
-#: ../help/help.php:201
+#: ../help/help.php:214
 msgid "donating to us"
 msgstr "fai una donazione"
 
-#: ../help/help.php:236
+#: ../help/help.php:249
 msgid "Description"
 msgstr "Descrizione"
 
-#: ../help/help.php:238
+#: ../help/help.php:251
 msgid ""
 "Email Subscribers is a complete newsletter plugin which lets you collect "
 "leads, send automated new blog post notification emails, create & send "
@@ -1431,11 +1452,11 @@ msgstr ""
 "lead, inviare automaticamente notifiche per i nuovi post pubblicati, creare "
 "e inviare newsletter e tutto in un solo posto."
 
-#: ../help/help.php:240
+#: ../help/help.php:253
 msgid "Feature Overview"
 msgstr "Panoramica delle funzionalità"
 
-#: ../help/help.php:243
+#: ../help/help.php:256
 msgid ""
 "Collect customer emails by adding a subscription box (Widget/Shortcode/PHP "
 "Code)."
@@ -1443,15 +1464,15 @@ msgstr ""
 "Raccogli le email dei clienti aggiungendo un box di iscrizione "
 "(Widget/Shortcode/Codice PHP)."
 
-#: ../help/help.php:246
+#: ../help/help.php:259
 msgid "Configure double Opt-In and Single Opt-In facility for subscribers."
 msgstr "Configura iscrizione tramite Doppio Opt-In o singolo Opt-In."
 
-#: ../help/help.php:249
+#: ../help/help.php:262
 msgid "Send automatic welcome email to subscribers."
 msgstr "Invia automaticamente una email di benventuo agli iscritti."
 
-#: ../help/help.php:252
+#: ../help/help.php:265
 msgid ""
 "Send new post notification emails to subscribers when new posts are "
 "published on your website."
@@ -1459,67 +1480,67 @@ msgstr ""
 "Invia email di notifica quando viene pubblicato un nuovo articolo sul tuo "
 "sito web."
 
-#: ../help/help.php:255
+#: ../help/help.php:268
 msgid "Schedule email (Cron job) or send them manually."
 msgstr "Programma le email (Cron job) o inviale manualmente."
 
-#: ../help/help.php:258
+#: ../help/help.php:271
 msgid "Send email notification to admin when a new user signs up."
 msgstr ""
 "Invia una email di notifica all'Amministrazione quando si iscrive un nuovo "
 "utente."
 
-#: ../help/help.php:261
+#: ../help/help.php:274
 msgid "Automatically add Unsubscribe link in the email."
 msgstr "Aggiungi automaticamente alle email il link di cancellazione."
 
-#: ../help/help.php:264
+#: ../help/help.php:277
 msgid "Easily migrate subscribers from another app using Import & Export."
 msgstr ""
 "Sposta facilmente gli iscritti da un'altra applicazione utilizzando Importa "
 "e Esporta."
 
-#: ../help/help.php:267
+#: ../help/help.php:280
 msgid "Use HTML editor to create newsletters and post notifications."
 msgstr ""
 "Utilizza un editor HTML per creare newsletter e email di notifica "
 "pubblicazione."
 
-#: ../help/help.php:270
+#: ../help/help.php:283
 msgid "Send newsletters to different groups."
 msgstr "Invia newsletter a gruppi diversi."
 
-#: ../help/help.php:273
+#: ../help/help.php:286
 msgid "Get detailed sent email reports."
 msgstr "Ricevi report dettagliati sulle email spedite."
 
-#: ../help/help.php:276
+#: ../help/help.php:289
 msgid "Control user access (User Roles and Capabilities)."
 msgstr "Controllo accesso utenti (Ruoli e Funzionalità degli Utenti)"
 
-#: ../help/help.php:279
+#: ../help/help.php:292
 msgid "Supports localization and internationalization."
 msgstr "Supporta localizzazione e internazionalizzazione."
 
-#: ../help/help.php:286
+#: ../help/help.php:299
 msgid "Add Subscribe form"
 msgstr "Aggiungi modulo di iscrizione"
 
-#: ../help/help.php:288 ../help/help.php:299 ../help/help.php:302 ../help/help.
-#: php:314 ../help/help.php:317 ../help/help.php:320 ../help/help.php:323 ..
-#: help/help.php:326 ../help/help.php:338 ../help/help.php:341 ../help/help.php:
-#: 348 ../help/help.php:351 ../help/help.php:354 ../help/help.php:362 ..
-#: help/help.php:365 ../help/help.php:368 ../help/help.php:371 ../help/help.php:
-#: 377 ../help/help.php:380 ../help/help.php:382
+#: ../help/help.php:301 ../help/help.php:312 ../help/help.php:315 ../help/help.
+#: php:327 ../help/help.php:330 ../help/help.php:333 ../help/help.php:336 ..
+#: help/help.php:339 ../help/help.php:351 ../help/help.php:354 ../help/help.php:
+#: 361 ../help/help.php:364 ../help/help.php:367 ../help/help.php:375 ..
+#: help/help.php:378 ../help/help.php:381 ../help/help.php:384 ../help/help.php:
+#: 390 ../help/help.php:393 ../help/help.php:395
 #, php-format
 msgid "%s"
 msgstr "%s"
 
-#: ../help/help.php:288
+#: ../help/help.php:301
 msgid "How to Add Subscription box to website?"
 msgstr "Come aggiungere un box di iscrizione al sito web ?"
 
-#: ../help/help.php:291
+#: ../help/help.php:304
 #, php-format
 msgid ""
 "Use any of the following 3 methods :<br>\n"
@@ -1539,128 +1560,124 @@ msgstr ""
 "								c) Copia e incolla il codice php nel tuo template: "
 "<strong>%s</strong>"
 
-#: ../help/help.php:296
+#: ../help/help.php:309
 msgid "Additional form settings"
 msgstr "Configurazioni addizionali del modulo"
 
-#: ../help/help.php:299
+#: ../help/help.php:312
 msgid "How to Redirect Subscribers to a new page/url after successful sign up?"
 msgstr ""
 "Come redirezionare gli iscritti a una nuova pagina/url dopo la registrazione "
 "?"
 
-#: ../help/help.php:302
+#: ../help/help.php:315
 msgid "How to add captcha in Subscribe form of Email Subscribers?"
 msgstr "Come aggiungere un captcha nel modulo di Iscrizione di Email Subscribers ?"
 
-#: ../help/help.php:308
+#: ../help/help.php:321
 msgid "General Plugin Configuration"
 msgstr "Configurazione generale del Plugin"
 
-#: ../help/help.php:311
+#: ../help/help.php:324
 #, php-format
 msgid "Modify %s"
 msgstr "Modifica %s"
 
-#: ../help/help.php:311
+#: ../help/help.php:324
 msgid "default text, email contents"
 msgstr "testo standard, contenuto email"
 
-#: ../help/help.php:314
+#: ../help/help.php:327
 msgid "How to Import or Export Email Addresses?"
 msgstr "Come Importare o Esportare indirizzi Email ?"
 
-#: ../help/help.php:317
+#: ../help/help.php:330
 msgid "How to Add/Update Existing Subscribers Group & Status?"
 msgstr "Come Aggiungere/Modificare Gruppi esistenti di Iscritti e il loro Status ?"
 
-#: ../help/help.php:320
+#: ../help/help.php:333
 msgid "How to change/update/translate any texts from the plugin?"
 msgstr "Come modificare/tradurre una frase del plugin ?"
 
-#: ../help/help.php:323
+#: ../help/help.php:336
 msgid "How to add Unsubscribe link in emails?"
 msgstr "Come aggiungere il link di cancellazione nelle email ?"
 
-#: ../help/help.php:326
+#: ../help/help.php:339
 msgid "How to check sent emails?"
 msgstr "Come controllare le email spedite ?"
 
-#: ../help/help.php:338
+#: ../help/help.php:351
 msgid "Create and Send Newsletter Emails"
 msgstr "Creare e inviare una Newsletter"
 
-#: ../help/help.php:341
+#: ../help/help.php:354
 msgid "Keywords in the Newsletters"
 msgstr "Parole chiave nella Newsletter"
 
-#: ../help/help.php:348
+#: ../help/help.php:361
 msgid "Create and Send Post Notification Emails when new posts are published"
 msgstr ""
 "Creare e inviare una notifica di post quando viene pubblicato un nuovo "
 "articolo"
 
-#: ../help/help.php:351
+#: ../help/help.php:364
 msgid "Keywords in the Post Notifications"
 msgstr "Parole chiave nella notifica post"
 
-#: ../help/help.php:354
+#: ../help/help.php:367
 msgid "Send a test post notification email to myself/testgroup"
 msgstr "Inviare una notifica post di test a me/gurppo di test"
 
-#: ../help/help.php:359
+#: ../help/help.php:372
 msgid "Cron Job Setup"
 msgstr "Configurazione Cron Job"
 
-#: ../help/help.php:362
+#: ../help/help.php:375
 msgid "What is Cron and how to Schedule Cron Emails?"
 msgstr "Che cos'è Cron e come programmare un Cron per le email ?"
 
-#: ../help/help.php:365
+#: ../help/help.php:378
 msgid "Schedule Cron Emails in cPanel"
 msgstr "Configurare un Cron per le email in cPanel"
 
-#: ../help/help.php:368
+#: ../help/help.php:381
 msgid "Schedule Cron Emails in Parallels Plesk"
 msgstr "Configurare un Cron per le email in Parallels Plesk"
 
-#: ../help/help.php:371
+#: ../help/help.php:384
 msgid "Hosting doesn’t support Cron Jobs?"
 msgstr "Il tuo Hosting non supporta i Cron Jobs ?"
 
-#: ../help/help.php:374
+#: ../help/help.php:387
 msgid "Troubleshooting Steps"
 msgstr "Risoluzione dei problemi"
 
-#: ../help/help.php:377
+#: ../help/help.php:390
 msgid "Subscribers are not receiving Emails?"
 msgstr "Gli iscritti non ricevono le email ?"
 
-#: ../help/help.php:380
+#: ../help/help.php:393
 msgid "CSS Help"
 msgstr "Aiuto per i CSS"
 
-#: ../help/help.php:382
+#: ../help/help.php:395
 msgid "FAQ's"
 msgstr "FAQ"
 
-#: ../help/help.php:388
+#: ../help/help.php:401
 msgid "Want to do more? Here's how.."
 msgstr "Desideri di più? Ecco come..."
 
-#: ../help/help.php:391
+#: ../help/help.php:404
 msgid "Allow Subscribers to get subscribed to any group"
 msgstr "Permetti agli iscritti di iscriversi a qualsiasi gruppo"
 
-#: ../help/help.php:396
-msgid "Using our free "
-msgstr "Utilizza il nostro gratuito "
-
-#: ../help/help.php:397
+#: ../help/help.php:410
 msgid "Group Selector"
 msgstr "Selettore di Gruppo"
 
-#: ../help/help.php:398
+#: ../help/help.php:411
 msgid ""
 "plugin, you can extend Email Subscribers Form functionality by providing an "
 "grouping option right next to the form."
@@ -1668,19 +1685,19 @@ msgstr ""
 "plugin, puoi estendere le funzionalità del modulo di iscrizione fornedno "
 "delle opzioni aggiuntive nel modulo."
 
-#: ../help/help.php:401
+#: ../help/help.php:414
 msgid "The user can then subscribe to whichever group most appeals to them."
 msgstr "L'utente può così iscriversi a qualsiasi gruppo sia interessato."
 
-#: ../help/help.php:404
+#: ../help/help.php:417
 msgid "For example: Subscribe either to Updates or to Offers."
 msgstr "Per esempio: iscriversi a Aggiornamenti e a Offerte."
 
-#: ../help/help.php:408
+#: ../help/help.php:421
 msgid "Show your subscribe form inside attractive popups"
 msgstr "Visualizza il tuo modulo di iscrizione tramite popup attrattivi"
 
-#: ../help/help.php:413
+#: ../help/help.php:426
 msgid ""
 "Don't limit your subscriber form to a widget. Embed it within popups, hello "
 "bars, slide-ins, sidebars, full screen popups etc."
@@ -1688,13 +1705,7 @@ msgstr ""
 "Non limitare l'iscrizione a un modulo. Includilo in popup, barre di "
 "benventuo, popup a schermo intero, eccetera."
 
-#: ../help/help.php:416
-msgid "Using Email Subscribers you can achieve this easily with our free plugin "
-msgstr ""
-"Utilizzando Email Subscribers puoi fare tutto questo facilmente con questo "
-"plugin"
-
-#: ../help/help.php:420
+#: ../help/help.php:433
 msgid ""
 "Icegram's beautiful designs instantly capture user attention and help "
 "increase sign-ups to your WordPress website."
@@ -1702,28 +1713,24 @@ msgstr ""
 "L'ottimo design cattura immediatamente l'attenzione e aiuta a incrementare "
 "il tasso di iscrizione al tuo sito WordPress."
 
-#: ../help/help.php:423 ../help/help.php:443
+#: ../help/help.php:436 ../help/help.php:456
 #, php-format
 msgid "How to %s"
 msgstr "Come fare per %s"
 
-#: ../help/help.php:423
+#: ../help/help.php:436
 msgid "show subscribe form inside a popup"
 msgstr "visualizzare il modulo di iscrizione in un pop up"
 
-#: ../help/help.php:427
+#: ../help/help.php:440
 msgid "Get beautiful and elegant form styles"
 msgstr "usare belli ed eleganti stili nel modulo"
 
-#: ../help/help.php:433
-msgid "Email subscribers easily integrates with another free plugin "
-msgstr "Email subscribers si integra facilmente con altri plugin"
-
-#: ../help/help.php:434
+#: ../help/help.php:447
 msgid "Rainmaker"
 msgstr "Rainmaker"
 
-#: ../help/help.php:437
+#: ../help/help.php:450
 msgid ""
 "Rainmaker extends the core features of Email Subscribers and provides "
 "elegant form styles."
@@ -1731,7 +1738,7 @@ msgstr ""
 "Rainmaker estende le funzionalità di base di Email Subscribers e fornisce "
 "eleganti stili per i moduli."
 
-#: ../help/help.php:440
+#: ../help/help.php:453
 msgid ""
 "These styles are well designed and beautify your subscription form making it "
 "more appealing."
@@ -1739,7 +1746,7 @@ msgstr ""
 "Questi stili sono ben disegnati e permettono di dare ulteriore appeal ai "
 "moduli di iscrizione."
 
-#: ../help/help.php:443
+#: ../help/help.php:456
 msgid "add Rainmaker’s form in Email Subscribers"
 msgstr "aggiungi modulo Rainmaker a Email Subscribers"
 
@@ -1806,11 +1813,11 @@ msgstr ""
 "vivamente di modificare il tipo di email a Cron e Invia mail via Cron Job."
 "</strong><br>Clicca su Aiuto per maggiori informazioni."
 
-#: ../sendmail/sendmail.php:195 ../sendmail/sendmail.php:197
+#: ../sendmail/sendmail.php:196 ../sendmail/sendmail.php:198
 msgid "Send Email"
 msgstr "Invia email"
 
-#: ../sendmail/sendmail.php:200
+#: ../sendmail/sendmail.php:201
 msgid "Reset"
 msgstr "Resetta"
 
@@ -1859,12 +1866,12 @@ msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr "<span style=\"color:#993399;\">Immediatamente</span>"
 
 #: ../classes/es-register.php:162 ../classes/es-register.php:163 ../classes/es-
-#: register.php:802
+#: register.php:807
 msgid "Email Subscribers"
 msgstr "Email Iscritti"
 
 #: ../classes/es-register.php:168 ../classes/es-register.php:169 ../classes/es-
-#: register.php:790 ../classes/es-register.php:791 ../classes/es-register.php:796
+#: register.php:795 ../classes/es-register.php:796 ../classes/es-register.php:801
 msgid "Templates"
 msgstr "Modelli"
 
@@ -2125,7 +2132,7 @@ msgctxt "widget-page-enhanced-select"
 msgid "There was a problem with the request"
 msgstr "C'è un problema con questa richiesta"
 
-#: ../classes/es-register.php:767
+#: ../classes/es-register.php:772
 msgid ""
 "If you like <strong>Email Subscribers</strong>, please consider leaving us a "
 "<a target=\"_blank\" href=\"https://wordpress.org/support/plugin/email-"
@@ -2137,72 +2144,72 @@ msgstr ""
 "org/support/plugin/email-subscribers/reviews/?filter=5#new-post\">&#9733;"
 "&#9733;&#9733;&#9733;&#9733;</a>. Molte grazie in anticipo da Icegram !"
 
-#: ../classes/es-register.php:781
+#: ../classes/es-register.php:786
 #, php-format
 msgid "Email Subscribers version: <strong>%s</strong>"
 msgstr "Email Subscribers versione: <strong>%s</strong>"
 
-#: ../classes/es-register.php:792 ../classes/es-register.php:793
+#: ../classes/es-register.php:797 ../classes/es-register.php:798
 msgid "Add new Template"
 msgstr "Aggiungi nuovo Modello"
 
-#: ../classes/es-register.php:794
+#: ../classes/es-register.php:799
 msgid "Edit Templates"
 msgstr "Modifica Modello"
 
-#: ../classes/es-register.php:795
+#: ../classes/es-register.php:800
 msgid "New Templates"
 msgstr "Nuovo Modello"
 
-#: ../classes/es-register.php:797
+#: ../classes/es-register.php:802
 msgid "View Templates"
 msgstr "Visualizza Modelli"
 
-#: ../classes/es-register.php:798
+#: ../classes/es-register.php:803
 msgid "Search Templates"
 msgstr "Ricerca Modelli"
 
-#: ../classes/es-register.php:799
+#: ../classes/es-register.php:804
 msgid "No Templates found"
 msgstr "Nessun Modello trovato"
 
-#: ../classes/es-register.php:800
+#: ../classes/es-register.php:805
 msgid "No Templates found in Trash"
 msgstr "Nessun Modello trovato nel Cestino"
 
-#: ../classes/es-register.php:803
+#: ../classes/es-register.php:808
 msgid "Thumbnail (For Visual Representation only)"
 msgstr "Miniature (solo per rappresentazione visuale)"
 
-#: ../classes/es-register.php:804
+#: ../classes/es-register.php:809
 msgid "Set thumbnail"
 msgstr "Configura minuature"
 
-#: ../classes/es-register.php:841
+#: ../classes/es-register.php:846
 msgid "Template Type"
 msgstr "Tipo Modello"
 
-#: ../classes/es-register.php:907
+#: ../classes/es-register.php:912
 msgid "Available Keyword for Post Notification: {{POSTTITLE}}"
 msgstr "Parole Chiave disponibili per la Notifica dei Post:  {{POSTTITLE}}"
 
-#: ../classes/es-register.php:910
+#: ../classes/es-register.php:915
 msgid "Select your Email Template Type"
 msgstr "Seleziona il tipo di Modello Email"
 
-#: ../classes/es-register.php:912
+#: ../classes/es-register.php:917
 msgid "Newsletter"
 msgstr "Newsletter"
 
-#: ../classes/es-register.php:913
+#: ../classes/es-register.php:918
 msgid "Post Notification"
 msgstr "Notifica Post"
 
-#: ../classes/es-register.php:960
+#: ../classes/es-register.php:965
 msgid "Preview Template"
 msgstr "Anteprima Modello"
 
-#: ../classes/es-register.php:974
+#: ../classes/es-register.php:979
 #, php-format
 msgid ""
 "%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
@@ -2213,26 +2220,26 @@ msgstr ""
 "{{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK-"
 "WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
 
-#: ../classes/es-register.php:974 ../classes/es-register.php:975
+#: ../classes/es-register.php:979 ../classes/es-register.php:980
 msgid "Available Keywords"
 msgstr "Parole Chiave disponibili"
 
-#: ../classes/es-register.php:1058 ../classes/es-loadwidget.php:33
+#: ../classes/es-register.php:1064 ../classes/es-loadwidget.php:33
 msgid "Email *"
 msgstr "Email *"
 
-#: ../classes/es-register.php:1101
+#: ../classes/es-register.php:1107
 msgid "Widget Title"
 msgstr "Titolo del Widget"
 
-#: ../classes/es-register.php:1105
+#: ../classes/es-register.php:1111
 msgid "Short description about subscription form"
 msgstr "Breve descrizione per il modulo di iscrizione"
 
-#: ../classes/es-register.php:1109
+#: ../classes/es-register.php:1115
 msgid "Display Name Field"
 msgstr "Campo Visualizza Nome"
 
-#: ../classes/es-register.php:1116
+#: ../classes/es-register.php:1122
 msgid "Subscriber Group"
 msgstr "Gruppo Iscritti"

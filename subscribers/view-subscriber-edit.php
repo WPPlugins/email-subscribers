@@ -36,7 +36,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 			'es_email_mail' => $data[0]['es_email_mail'],
 			'es_email_status' => $data[0]['es_email_status'],
 			'es_email_group' => $data[0]['es_email_group'],
-			'es_email_id' => $data[0]['es_email_id']
+			'es_email_id' => $data[0]['es_email_id'],
+			'es_nonce' => wp_create_nonce( 'es-subscribe' )
 		);
 	}
 
@@ -50,7 +51,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		$form['es_email_name'] = isset($_POST['es_email_name']) ? $_POST['es_email_name'] : '';
 		$form['es_email_mail'] = isset($_POST['es_email_mail']) ? $_POST['es_email_mail'] : '';
 
-		if ($form['es_email_mail'] == '') {
+		if ( $form['es_email_mail'] == '' ) {
 			$es_errors[] = __( 'Please enter subscriber email address.', ES_TDOMAIN );
 			$es_error_found = TRUE;
 		}
@@ -58,7 +59,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		$form['es_email_group'] = isset($_POST['es_email_group']) ? $_POST['es_email_group'] : '';
 		$form['es_email_id'] = isset($_POST['es_email_id']) ? $_POST['es_email_id'] : '0';
 
-		if($form['es_email_group'] != "") {
+		if( $form['es_email_group'] != "" ) {
 			$special_letters = es_cls_common::es_special_letters();
 			if (preg_match($special_letters, $form['es_email_group'])) {
 				$es_errors[] = __( 'Error: Special characters are not allowed in the group name.', ES_TDOMAIN );
