@@ -2,10 +2,10 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.4.10\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.4.11\n"
 "Report-Msgid-Bugs-To: https://www.icegram.com/contact/\n"
 "POT-Creation-Date: 2017-07-26 12:00:36+00:00\n"
-"POT-Revision-Date: Tue Apr 03 2018 09:52:30 GMT+0530 (IST)\n"
+"POT-Revision-Date: Thu Apr 05 2018 12:09:36 GMT+0530 (IST)\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: \n"
 "Language-Team: Icegram <hello@icegram.com>Language:\n"
