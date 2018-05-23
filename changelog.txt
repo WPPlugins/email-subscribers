@@ -5,6 +5,14 @@ Author URI	: https://www.icegram.com/
 License		: GPLv3
 
 
+***********************************************************Version 3.5.1************************************************************
+
+* Update: Privacy Policy page link on Help & Info page
+* Update: POT file
+* Localization: Made all translation files up-to-date with latest POT file
+* Localization: Translation for Lithuanian (lt_LT) language removed
+* Tweak: Notice for admin on Reports page if Cron job is 'In Queue'
+
 ***********************************************************Version 3.5.0************************************************************
 
 * New: [GDPR] Provision for consent checkbox in the subscription form [Steps to enable it](https://www.icegram.com/documentation/es-gdpr-how-to-enable-consent-checkbox-in-the-subscription-form/)

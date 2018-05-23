@@ -193,12 +193,27 @@ if (isset($_POST['frm_es_display']) && $_POST['frm_es_display'] == 'yes') {
 			</div>
 			<input type="hidden" name="frm_es_bulkaction" value=""/>
 		</form>
-		<?php if ( $fulltotal > 30 ) { ?>
-			<div class="error fade">
-				<p>
-					<?php echo __( 'Note: Please click on <strong>Optimize Table & Delete Records</strong> button to delete all reports except latest 10.', ES_TDOMAIN ); ?>
-				</p>
-			</div>
-		<?php } ?>
+		<?php
+			if ( $fulltotal > 30 ) {
+				?>
+				<div class="error fade">
+					<p>
+						<?php echo __( 'Note: Please click on <strong>Optimize Table & Delete Records</strong> button to delete all reports except latest 10.', ES_TDOMAIN ); ?>
+					</p>
+				</div>
+				<?php
+			}
+
+			foreach ( $myData as $my_data ) {
+				if ( $my_data['es_sent_status'] == 'In Queue' ) {
+					?>
+					<br>
+					<p>
+						<?php echo __( '<strong>Note:</strong> If you delete record for the emails with Status = <span style="color:#FF0000;">In Queue</span>, then cron job in queue will be deleted too and email will not be sent.', ES_TDOMAIN ); ?>
+					</p>
+					<?php
+				}				
+			}
+		?>
 	</div>
 </div>

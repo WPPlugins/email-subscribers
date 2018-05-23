@@ -202,7 +202,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 							<input type="submit" name="submit" id="submit" class="button button-hero" value="<?php echo __( 'Subscribe', ES_TDOMAIN ); ?>">
 							<br><br>
 							<input type="checkbox" name="es-gdpr-agree" id ="es-gdpr-agree" value="1" required="required">
-							<label for="es-gdpr-agree"><?php echo sprintf(__( 'I have read and agreed to your %s.', ES_TDOMAIN ), '<a href="" target="_blank">' . __( 'Privacy Policy', ES_TDOMAIN ) . '</a>' ); ?></label>
+							<label for="es-gdpr-agree"><?php echo sprintf(__( 'I have read and agreed to your %s.', ES_TDOMAIN ), '<a href="https://www.icegram.com/privacy-policy/" target="_blank">' . __( 'Privacy Policy', ES_TDOMAIN ) . '</a>' ); ?></label>
 							<br>
 							<div id="klawoo_response"></div>
 						</form>

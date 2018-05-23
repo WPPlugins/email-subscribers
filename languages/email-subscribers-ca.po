@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.5.0\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.5.1\n"
 "Report-Msgid-Bugs-To: https://www.storeapps.org/support/contact-us/\n"
 "POT-Creation-Date: 2017-07-26 12:00:36+00:00\n"
-"PO-Revision-Date: Wed May 16 2018 16:04:35 GMT+0530 (IST)\n"
+"PO-Revision-Date: Wed May 23 2018 11:03:21 GMT+0530 (IST)\n"
 "Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
 "Language-Team: Icegram <hello@icegram.com>Language:\n"
 "Language: Catalan\n"
@@ -50,35 +50,35 @@ msgid ""
 "spam/junk folder."
 msgstr ""
 
-#: ../classes/es-register.php:738
+#: ../classes/es-register.php:739
 msgid ""
 "<b>Want readymade email templates?</b> Also want to <b>clean your "
 "subscribers list?</b> Come check our Pro plan."
 msgstr ""
 
-#: ../classes/es-register.php:739
+#: ../classes/es-register.php:740
 msgid "Check Pro plan"
 msgstr ""
 
-#: ../classes/es-register.php:739
+#: ../classes/es-register.php:740
 msgid "Not interested."
 msgstr ""
 
-#: ../classes/es-register.php:777
+#: ../classes/es-register.php:778
 msgid ""
 "<b style=\"letter-spacing:0.4px;\">To honour GDPR, kindly enable the 'Consent "
 "Checkbox' in the subscription form.</b>"
 msgstr ""
 
-#: ../classes/es-register.php:778
+#: ../classes/es-register.php:779
 msgid "Steps to enable"
 msgstr ""
 
-#: ../classes/es-register.php:778
+#: ../classes/es-register.php:779
 msgid "Ok, got it"
 msgstr ""
 
-#: ../classes/es-register.php:1011
+#: ../classes/es-register.php:1012
 #, php-format
 msgid "<br/><br/>%s for Newsletter: {{NAME}}, {{EMAIL}}"
 msgstr ""
@@ -176,6 +176,13 @@ msgstr ""
 msgid "(Use templates menu to create new)"
 msgstr ""
 
+#: ../sentmail/sentmail-show.php:212
+msgid ""
+"<strong>Note:</strong> If you delete record for the emails with Status = "
+"<span style=\"color:#FF0000;\">In Queue</span>, then cron job in queue will be "
+"deleted too and email will not be sent."
+msgstr ""
+
 #: ../subscribers/view-subscriber-export.php:12
 msgid ""
 "Oops! Looks like you are not the site administrator.<br><br>Only the site "
@@ -239,22 +246,22 @@ msgstr "<span style=\"color:#20b2aa;font-weight:bold;\">via Cron</span>"
 msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr "Immediatament"
 
-#: ../classes/es-loadwidget.php:34 ../classes/es-register.php:1095 ..
+#: ../classes/es-loadwidget.php:34 ../classes/es-register.php:1096 ..
 #: subscribers/view-subscriber-show.php:289
 msgid "Name"
 msgstr "Nom"
 
-#: ../classes/es-loadwidget.php:39 ../classes/es-register.php:1100
+#: ../classes/es-loadwidget.php:39 ../classes/es-register.php:1101
 msgid "Email *"
 msgstr "Email*"
 
-#: ../classes/es-loadwidget.php:47 ../classes/es-register.php:1108 ../help/help.
+#: ../classes/es-loadwidget.php:47 ../classes/es-register.php:1109 ../help/help.
 #: php:202
 msgid "Subscribe"
 msgstr "Subscriure"
 
 #: ../classes/es-register.php:162 ../classes/es-register.php:163 ../classes/es-
-#: register.php:838
+#: register.php:839
 msgid "Email Subscribers"
 msgstr "Email Subscribers"
 
@@ -264,7 +271,7 @@ msgid "Subscribers"
 msgstr "Subscriptors"
 
 #: ../classes/es-register.php:168 ../classes/es-register.php:169 ../classes/es-
-#: register.php:826 ../classes/es-register.php:827 ../classes/es-register.php:832
+#: register.php:827 ../classes/es-register.php:828 ../classes/es-register.php:833
 msgid "Templates"
 msgstr "Plantilles"
 
@@ -471,7 +478,7 @@ msgctxt "widget-page-enhanced-select"
 msgid "Please try after some time"
 msgstr "Torna-ho a provar d'aquí a una estona"
 
-#: ../classes/es-register.php:803
+#: ../classes/es-register.php:804
 msgid ""
 "If you like <strong>Email Subscribers</strong>, please consider leaving us a "
 "<a target=\"_blank\" href=\"https://wordpress.org/support/plugin/email-"
@@ -483,81 +490,81 @@ msgstr ""
 "subscribers/reviews/?filter=5#new-post\">&#9733;&#9733;&#9733;&#9733;&#9733;"
 "</a> qualificació. Un enorme agraiment d'Icegram per endavant!"
 
-#: ../classes/es-register.php:817
+#: ../classes/es-register.php:818
 #, php-format
 msgid "Email Subscribers version: <strong>%s</strong>"
 msgstr "Versió de subscriptors de correu electrònic: <strong>%s</strong>"
 
-#: ../classes/es-register.php:828 ../classes/es-register.php:829
+#: ../classes/es-register.php:829 ../classes/es-register.php:830
 msgid "Add new Template"
 msgstr "Afegir plantilla nova"
 
-#: ../classes/es-register.php:830
+#: ../classes/es-register.php:831
 msgid "Edit Templates"
 msgstr "Editar plantilles"
 
-#: ../classes/es-register.php:831
+#: ../classes/es-register.php:832
 msgid "New Templates"
 msgstr "Plantilla nova"
 
-#: ../classes/es-register.php:833
+#: ../classes/es-register.php:834
 msgid "View Templates"
 msgstr "Veure les plantilles"
 
-#: ../classes/es-register.php:834
+#: ../classes/es-register.php:835
 msgid "Search Templates"
 msgstr "Cercar plantilles"
 
-#: ../classes/es-register.php:835
+#: ../classes/es-register.php:836
 msgid "No Templates found"
 msgstr "No s'han trobat plantilles"
 
-#: ../classes/es-register.php:836
+#: ../classes/es-register.php:837
 msgid "No Templates found in Trash"
 msgstr "No s'ha trobat cap plantilla a la paperera"
 
-#: ../classes/es-register.php:839
+#: ../classes/es-register.php:840
 msgid "Thumbnail (For Visual Representation only)"
 msgstr "Miniatura (només per a la representació visual)"
 
-#: ../classes/es-register.php:840
+#: ../classes/es-register.php:841
 msgid "Set thumbnail"
 msgstr "Estableix miniatura"
 
-#: ../classes/es-register.php:877
+#: ../classes/es-register.php:878
 msgid "Template Type"
 msgstr "Tipus de plantilla"
 
-#: ../classes/es-register.php:878 ../settings/settings-edit.php:123
+#: ../classes/es-register.php:879 ../settings/settings-edit.php:123
 msgid "Thumbnail"
 msgstr "Miniatura"
 
-#: ../classes/es-register.php:926 ../sentmail/sentmail-show.php:108 ..
+#: ../classes/es-register.php:927 ../sentmail/sentmail-show.php:108 ..
 #: sentmail/sentmail-show.php:121
 msgid "Preview"
 msgstr "Vista previa"
 
-#: ../classes/es-register.php:943
+#: ../classes/es-register.php:944
 msgid "Available Keyword for Post Notification: {{POSTTITLE}}"
 msgstr "Paraula clau disponible per a la notificació de publicacions: {{POSTTITLE}}"
 
-#: ../classes/es-register.php:946
+#: ../classes/es-register.php:947
 msgid "Select your Email Template Type"
 msgstr "Seleccioneu el vostre tipus de plantilla de correu electrònic"
 
-#: ../classes/es-register.php:948
+#: ../classes/es-register.php:949
 msgid "Newsletter"
 msgstr "Butlletí de notícies"
 
-#: ../classes/es-register.php:949
+#: ../classes/es-register.php:950
 msgid "Post Notification"
 msgstr "Notificació de l'entrada"
 
-#: ../classes/es-register.php:996
+#: ../classes/es-register.php:997
 msgid "Preview Template"
 msgstr "Vista prèvia de la plantilla"
 
-#: ../classes/es-register.php:1010
+#: ../classes/es-register.php:1011
 #, php-format
 msgid ""
 "%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
@@ -568,33 +575,33 @@ msgstr ""
 "{{POSTTITLE}}, {{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, "
 "{{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
 
-#: ../classes/es-register.php:1010 ../classes/es-register.php:1011
+#: ../classes/es-register.php:1011 ../classes/es-register.php:1012
 msgid "Available Keywords"
 msgstr "Paraules clau disponibles"
 
-#: ../classes/es-register.php:1148
+#: ../classes/es-register.php:1149
 msgid "Widget Title"
 msgstr "Títol del widget"
 
-#: ../classes/es-register.php:1152
+#: ../classes/es-register.php:1153
 msgid "Short description about subscription form"
 msgstr "Breu descripció sobre el formulari de subscripció"
 
-#: ../classes/es-register.php:1156
+#: ../classes/es-register.php:1157
 msgid "Display Name Field"
 msgstr "Mostra nom del camp"
 
-#: ../classes/es-register.php:1158 ../settings/settings-edit.php:142 ..
+#: ../classes/es-register.php:1159 ../settings/settings-edit.php:142 ..
 #: settings/settings-edit.php:217 ../subscribers/view-subscriber-sync.php:107
 msgid "YES"
 msgstr "Si"
 
-#: ../classes/es-register.php:1159 ../settings/settings-edit.php:143 ..
+#: ../classes/es-register.php:1160 ../settings/settings-edit.php:143 ..
 #: settings/settings-edit.php:218 ../subscribers/view-subscriber-sync.php:106
 msgid "NO"
 msgstr "No"
 
-#: ../classes/es-register.php:1163
+#: ../classes/es-register.php:1164
 msgid "Subscriber Group"
 msgstr "Grup de subscriptor"
 
@@ -1326,7 +1333,7 @@ msgstr "Acció"
 msgid "Optimize Table & Delete Records"
 msgstr "Optimitzar la taula i eliminar registres"
 
-#: ../sentmail/sentmail-show.php:199
+#: ../sentmail/sentmail-show.php:201
 msgid ""
 "Note: Please click on <strong>Optimize Table & Delete Records</strong> "
 "button to delete all reports except latest 10."

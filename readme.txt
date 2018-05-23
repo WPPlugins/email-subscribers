@@ -4,8 +4,8 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Author URI: https://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.9
-Tested up to: 4.9.5
-Stable tag: 3.5.0
+Tested up to: 4.9.6
+Stable tag: 3.5.1
 License: GPLv3
 License URI: http://www.gnu.org/licenses
 
@@ -320,6 +320,14 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.5.1 (23.05.2018) =
+
+* Update: Privacy Policy page link on Help & Info page
+* Update: POT file
+* Localization: Made all translation files up-to-date with latest POT file
+* Localization: Translation for Lithuanian (lt_LT) language removed
+* Tweak: Notice for admin on Reports page if Cron job is 'In Queue'
 
 = 3.5.0 (17.05.2018) =
 
@@ -778,6 +786,14 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.5.1 (23.05.2018) =
+
+* Update: Privacy Policy page link on Help & Info page
+* Update: POT file
+* Localization: Made all translation files up-to-date with latest POT file
+* Localization: Translation for Lithuanian (lt_LT) language removed
+* Tweak: Notice for admin on Reports page if Cron job is 'In Queue'
 
 = 3.5.0 (17.05.2018) =
 
