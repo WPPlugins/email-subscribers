@@ -78,13 +78,13 @@ class es_cls_registerhook {
 		}
 
 		if($es_missing_tables) {
-			$errors[] = __( 'These tables could not be created on installation ' . implode(', ',$es_missing_tables), 'email-subscribers' );
+			$errors[] = __( 'These tables could not be created on installation ' . implode(', ',$es_missing_tables), ES_TDOMAIN );
 			$es_has_errors = true;
 		}
 
 		// if error call wp_die()
 		if($es_has_errors) {
-			wp_die( __( $errors[0] , 'email-subscribers' ) );
+			wp_die( __( $errors[0] , ES_TDOMAIN ) );
 			return false;
 		} else {
 			// Inserting dummy data on first activation
@@ -159,8 +159,8 @@ class es_cls_registerhook {
 			$es_roles_sentmail = $es_c_rolesandcapabilities['es_roles_sentmail'];
 		}
 
-		add_menu_page( __( 'Email Subscribers', 'email-subscribers' ),
-			__( 'Email Subscribers', 'email-subscribers' ), 'edit_posts', 'es-view-subscribers', array( 'es_cls_intermediate', 'es_subscribers' ), 'dashicons-email', 51 );
+		add_menu_page( __( 'Email Subscribers', ES_TDOMAIN ),
+			__( 'Email Subscribers', ES_TDOMAIN ), 'edit_posts', 'es-view-subscribers', array( 'es_cls_intermediate', 'es_subscribers' ), 'dashicons-email', 51 );
 
 		add_submenu_page('es-view-subscribers', __( 'Subscribers', ES_TDOMAIN ),
 			__( 'Subscribers', ES_TDOMAIN ), $es_roles_subscriber, 'es-view-subscribers', array( 'es_cls_intermediate', 'es_subscribers' ));
@@ -252,20 +252,6 @@ class es_cls_registerhook {
 
 	public static function es_load_widget_scripts_styles() {
 
-		wp_register_script( 'es-widget', ES_URL . 'widget/es-widget.js', array ('jquery'), '', true );
-		wp_enqueue_script( 'es-widget' );
-		$es_select_params = array(
-			'es_email_notice'       => _x( 'Please enter email address', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_success_message'    => _x( 'Successfully Subscribed.', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_success_notice'     => _x( 'Your subscription was successful! Kindly check your mailbox and confirm your subscription. If you don\'t see the email within a few minutes, check the spam/junk folder.', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_email_exists'       => _x( 'Email Address already exists!', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_error'              => _x( 'Oops.. Unexpected error occurred.', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_invalid_email'      => _x( 'Invalid email address', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_try_later'          => _x( 'Please try after some time', 'widget-enhanced-select', ES_TDOMAIN ),
-			'es_ajax_url'           => admin_url( 'admin-ajax.php' ),
-		);
-		wp_localize_script( 'es-widget', 'es_widget_notices', $es_select_params );
-
 		wp_register_script( 'es-widget-page', ES_URL . 'widget/es-widget-page.js', array ('jquery'), '', true );
 		wp_enqueue_script( 'es-widget-page' );
 		$es_select_params = array(
@@ -282,6 +268,7 @@ class es_cls_registerhook {
 
 		wp_register_style( 'es-widget-css', ES_URL . 'widget/es-widget.css' );
 		wp_enqueue_style( 'es-widget-css' );
+
 	}
 
 	public static function es_widget_loading() {
@@ -796,7 +783,7 @@ class es_cls_registerhook {
 
 	}
 
-	public static function es_footer_text($es_rating_text) {
+	public static function es_footer_text( $es_rating_text ) {
 
 		global $post;
 
@@ -807,7 +794,7 @@ class es_cls_registerhook {
 		return $es_rating_text;
 	}
 
-	public static function es_update_footer_text($es_text) {
+	public static function es_update_footer_text( $es_text ) {
 
 		global $post;
 
@@ -933,16 +920,25 @@ class es_cls_registerhook {
 
 		global $post, $pagenow;
 
-		if ($post->post_type != 'es_template') return;
+		if ( $post->post_type != 'es_template' ) {
+			return;
+		}
 
 		$es_templ_type = '';
 		if ( $pagenow != 'post-new.php' ) {
 			$es_templ_type = get_post_meta($post->ID, 'es_template_type', true);
 		}
+
+		if ( $es_templ_type == 'Post Notification' || $pagenow == 'post-new.php' ) {
+			?>
+			<p style="margin-top: 0em; !important;">
+				<?php
+					echo sprintf(__( '%s for Post Notification: {{POSTTITLE}}', ES_TDOMAIN ), '<a href="https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-post-notifications/?utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page" target="_blank">' . __( 'Available Keyword', ES_TDOMAIN ) . '</a>' );
+				?>
+			</p>
+			<?php
+		}
 		?>
-		<p style="margin-top: 0em; !important;">
-			<?php echo __( 'Available Keyword for Post Notification: {{POSTTITLE}}', ES_TDOMAIN ); ?>
-		</p>
 		<p>
 			<label for="tag-link"><?php echo __( 'Select your Email Template Type', ES_TDOMAIN ); ?></label><br/>
 			<select name="es_template_type" id="es_template_type">
@@ -982,7 +978,9 @@ class es_cls_registerhook {
 	public static function add_preview_button() {
 
 		global $post;
-		if ($post->post_type != 'es_template') return;
+		if ($post->post_type != 'es_template') {
+			return;
+		}
 
 		$es_templ_type = get_post_meta($post->ID, 'es_template_type', true);
 		$page = ($es_templ_type == 'Newsletter') ? 'es-sendemail' : 'es-notification';
@@ -1003,16 +1001,109 @@ class es_cls_registerhook {
 
 	public static function es_add_keyword() {
 
-		global $post;
-		if ($post->post_type != 'es_template') return;
-		?>
-		<p>
-			<?php
-				echo sprintf(__( '%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, {{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}', ES_TDOMAIN ), '<a href="https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-post-notifications/?utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page" target="_blank">' . __( 'Available Keywords', ES_TDOMAIN ) . '</a>' );
-				echo sprintf(__( '<br/><br/>%s for Newsletter: {{NAME}}, {{EMAIL}}', ES_TDOMAIN ), '<a href="https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-newsletters/?utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page" target="_blank">' . __( 'Available Keywords', ES_TDOMAIN ) . '</a>' );
+		global $post, $pagenow;
+
+		if ( $post->post_type != 'es_template' ) {
+			return;
+		}
+
+		if ( $pagenow == 'post-new.php' ) {
 			?>
-		</p>
+			<p>
+				<?php
+					echo sprintf(__( '%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, {{POSTIMAGE}}, {{POSTEXCERPT}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK}}, {{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}', ES_TDOMAIN ), '<a href="https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-post-notifications/?utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page" target="_blank">' . __( 'Available Keywords', ES_TDOMAIN ) . '</a>' );
+					echo sprintf(__( '<br/><br/>%s for Newsletter: {{NAME}}, {{EMAIL}}', ES_TDOMAIN ), '<a href="https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-newsletters/?utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page" target="_blank">' . __( 'Available Keywords', ES_TDOMAIN ) . '</a>' );
+				?>
+			</p>
+			<?php
+		}
+
+		$es_templ_type = '';
+		if ( $pagenow != 'post-new.php' ) {
+			$es_templ_type = get_post_meta($post->ID, 'es_template_type', true);
+		}
+
+		if ( $es_templ_type == 'Post Notification' ) {
+			?>
+			<p>
+				<?php
+					echo sprintf(__( '%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, {{POSTIMAGE}}, {{POSTEXCERPT}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK}}, {{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}', ES_TDOMAIN ), '<a href="https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-post-notifications/?utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page" target="_blank">' . __( 'Available Keywords', ES_TDOMAIN ) . '</a>' );
+				?>
+			</p>
+			<?php
+		} elseif ( $es_templ_type == 'Newsletter' ) {
+			?>
+			<p>
+				<?php
+					echo sprintf(__( '%s for Newsletter: {{NAME}}, {{EMAIL}}', ES_TDOMAIN ), '<a href="https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-newsletters/?utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page" target="_blank">' . __( 'Available Keywords', ES_TDOMAIN ) . '</a>' );
+				?>
+			</p>
+			<?php
+		}
+	}
+
+	public static function es_get_form( $instance ) {
+
+		global $es_includes;
+
+		// Compatibility for GDPR
+		$active_plugins =  get_option( 'active_plugins', array() );
+		if (is_multisite()) {
+			$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
+		}
+
+		if ( !isset($es_includes) || $es_includes !== true ) {
+			$es_includes = true;
+		}
+		$es_desc    = $instance['es_desc'];
+		$es_name    = $instance['es_name'];
+		$es_group   = $instance['es_group'];
+		$es_pre     = $instance['es_pre'];
+
+		ob_start();
+		?>
+
+		<div class="es_form_container">
+			<form class="es_<?php echo $es_pre ?>_form" data-es_form_id="es_<?php echo $es_pre ?>_form">
+				<?php if( $es_desc != "" ) { ?>
+					<div class="es_caption"><?php echo $es_desc; ?></div>
+				<?php } ?>
+				<?php if( $es_name == "YES" ) { ?>
+					<div class="es_lablebox">
+						<label class="es_<?php echo $es_pre ?>_form_name"><?php echo __( 'Name', ES_TDOMAIN ); ?></label>
+					</div>
+					<div class="es_textbox">
+						<input type="text" id="es_txt_name" class="es_textbox_class" name="es_txt_name" value="" maxlength="60">
+					</div>
+				<?php } ?>
+				<div class="es_lablebox">
+					<label class="es_<?php echo $es_pre ?>_form_email"><?php echo __( 'Email *', ES_TDOMAIN ); ?></label>
+				</div>
+				<div class="es_textbox">
+					<input type="email" id="es_txt_email" class="es_textbox_class" name="es_txt_email"  value="" maxlength="60" required>
+				</div>
+				<?php if (( in_array('gdpr/gdpr.php', $active_plugins) || array_key_exists('gdpr/gdpr.php', $active_plugins) )) {
+					echo GDPR::consent_checkboxes();
+				} ?>
+				<div class="es_button">
+					<input type="submit" id="es_txt_button" class="es_textbox_button es_submit_button" name="es_txt_button" value="<?php echo __( 'Subscribe', ES_TDOMAIN ); ?>">
+				</div>
+				<div class="es_msg" id="es_<?php echo $es_pre ?>_msg">
+					<span id="es_msg"></span>
+				</div>
+				<?php if( $es_name != "YES" ) { ?>
+					<input type="hidden" id="es_txt_name" name="es_txt_name" value="">
+				<?php } ?>
+				<input type="hidden" id="es_txt_group" name="es_txt_group" value="<?php echo $es_group; ?>">
+				<?php $nonce = wp_create_nonce( 'es-subscribe' ); ?>
+				<input type="hidden" name="es-subscribe" id="es-subscribe" value="<?php echo $nonce; ?>"/>
+			</form>
+			<?php do_action('es_after_form')?>
+		</div>
+
 		<?php
+		return $es_form = ob_get_clean();
+
 	}
 
 }
@@ -1039,7 +1130,7 @@ function es_sync_registereduser( $user_id ) {
 
 			$form['es_email_name'] = $user_firstname;
 			$form['es_email_mail'] = $user_mail;
-			$form['es_email_group'] = $es_sync_unserialized_data['es_registered_group'];
+			$form['es_email_group'] = $es_registered_group;
 			$form['es_email_status'] = "Confirmed";
 			$form['es_nonce'] = wp_create_nonce( 'es-subscribe' );
 			$action = es_cls_dbquery::es_view_subscriber_ins($form, "insert");
@@ -1063,66 +1154,19 @@ class es_widget_register extends WP_Widget {
 	function widget( $args, $instance ) {
 		extract( $args, EXTR_SKIP );
 
-		$es_title   = apply_filters( 'widget_title', empty( $instance['es_title'] ) ? '' : $instance['es_title'], $instance, $this->id_base );
-		$es_desc    = $instance['es_desc'];
-		$es_name    = $instance['es_name'];
-		$es_group   = $instance['es_group'];
-
+		$es_title = apply_filters( 'widget_title', empty( $instance['es_title'] ) ? '' : $instance['es_title'], $instance, $this->id_base );
+		
 		echo $args['before_widget'];
 		if ( ! empty( $es_title ) ) {
 			echo $args['before_title'] . $es_title . $args['after_title'];
 		}
 
 		// display widget method
-		$url = home_url();
-
-		global $es_includes;
-		if (!isset($es_includes) || $es_includes !== true) {
-			$es_includes = true;
-		}
-		// Compatibility for GDPR
-		$active_plugins = (array) get_option('active_plugins', array());
-		if (is_multisite()) {
-			$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
-		}
-		?>
-
-		<div>
-			<form class="es_widget_form" data-es_form_id="es_widget_form">
-				<?php if( $es_desc != "" ) { ?>
-					<div class="es_caption"><?php echo $es_desc; ?></div>
-				<?php } ?>
-				<?php if( $es_name == "YES" ) { ?>
-					<div class="es_lablebox"><label class="es_widget_form_name"><?php echo __( 'Name', ES_TDOMAIN ); ?></label></div>
-					<div class="es_textbox">
-						<input type="text" id="es_txt_name" class="es_textbox_class" name="es_txt_name" value="" maxlength="40">
-					</div>
-				<?php } ?>
-				<div class="es_lablebox"><label class="es_widget_form_email"><?php echo __( 'Email *', ES_TDOMAIN ); ?></label></div>
-				<div class="es_textbox">
-					<input type="email" id="es_txt_email" class="es_textbox_class" name="es_txt_email"  value="" maxlength="40" required>
-				</div>
-				<?php if (( in_array('gdpr/gdpr.php', $active_plugins) || array_key_exists('gdpr/gdpr.php', $active_plugins) )) {
-					echo GDPR::consent_checkboxes();
-				} ?>
-				<div class="es_button">
-					<input type="submit" id="es_txt_button" class="es_textbox_button es_submit_button" name="es_txt_button" value="<?php echo __( 'Subscribe', ES_TDOMAIN ); ?>">
-				</div>
-				<div class="es_msg" id="es_widget_msg">
-					<span id="es_msg"></span>
-				</div>
-				<?php if( $es_name != "YES" ) { ?>
-					<input type="hidden" id="es_txt_name" name="es_txt_name" value="">
-				<?php } ?>
-				<input type="hidden" id="es_txt_group" name="es_txt_group" value="<?php echo $es_group; ?>">
-				<?php $nonce = wp_create_nonce( 'es-subscribe' ); ?>
-				<input type="hidden" name="es-subscribe" id="es-subscribe" value="<?php echo $nonce; ?>"/>
-			</form>
-		</div>
-		<?php
+		$instance['es_pre'] = 'widget';
+		echo es_cls_registerhook::es_get_form($instance);		
 		echo $args['after_widget'];
 	}
-
+	
 	function update( $new_instance, $old_instance ) {
 		$instance               = $old_instance;
 		$instance['es_title']   = ( ! empty( $new_instance['es_title'] ) ) ? strip_tags( $new_instance['es_title'] ) : '';

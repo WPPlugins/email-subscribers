@@ -5,7 +5,7 @@ Author URI: https://www.icegram.com/
 Tags: email marketing, email newsletter form, email signup, email widget, newsletter, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.9
 Tested up to: 4.9.6
-Stable tag: 3.5.1
+Stable tag: 3.5.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses
 
@@ -320,6 +320,17 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.5.2 (18.06.2018) =
+
+* Update: Show list of available keywords based on template type while editing a template
+* Update: Increased 'maxlength' for name and email field in the subscription form
+* Update: Single subscription form for widget, shortcode and php code
+* Update: Added text domain for missing texts
+* Update: POT file
+* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Zero & Markus Buschmann)
+* Localization: Made all translation files up-to-date with latest POT file
 
 = 3.5.1 (23.05.2018) =
 
@@ -786,6 +797,17 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.5.2 (18.06.2018) =
+
+* Update: Show list of available keywords based on template type while editing a template
+* Update: Increased 'maxlength' for name and email field in the subscription form
+* Update: Single subscription form for widget, shortcode and php code
+* Update: Added text domain for missing texts
+* Update: POT file
+* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
+* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Zero & Markus Buschmann)
+* Localization: Made all translation files up-to-date with latest POT file
 
 = 3.5.1 (23.05.2018) =
 

@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.5.1\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.5.2\n"
 "Report-Msgid-Bugs-To: https://www.icegram.com/contact/\n"
 "POT-Creation-Date: 2017-07-26 12:00:36+00:00\n"
-"PO-Revision-Date: Wed May 23 2018 11:03:50 GMT+0530 (IST)\n"
+"PO-Revision-Date: Mon Jun 18 2018 16:42:48 GMT+0530 (IST)\n"
 "Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
 "Language-Team: Icegram <hello@icegram.com>Language:\n"
 "Language: Italian\n"
@@ -22,22 +22,44 @@ msgstr ""
 "X-Generator: Loco - https://localise.biz/\n"
 "X-Loco-Target-Locale: it_IT"
 
-#: ../classes/es-register.php:740
+#: ../classes/es-register.php:727
 msgid "Check Pro plan"
 msgstr ""
 
-#: ../classes/es-register.php:778
+#: ../classes/es-register.php:765
 msgid ""
 "<b style=\"letter-spacing:0.4px;\">To honour GDPR, kindly enable the 'Consent "
 "Checkbox' in the subscription form.</b>"
 msgstr ""
 
-#: ../classes/es-register.php:779
+#: ../classes/es-register.php:766
 msgid "Steps to enable"
 msgstr ""
 
-#: ../classes/es-register.php:779
+#: ../classes/es-register.php:766
 msgid "Ok, got it"
+msgstr ""
+
+#: ../classes/es-register.php:936
+#, php-format
+msgid "%s for Post Notification: {{POSTTITLE}}"
+msgstr ""
+
+#: ../classes/es-register.php:936
+msgid "Available Keyword"
+msgstr ""
+
+#: ../classes/es-register.php:1014 ../classes/es-register.php:1030
+#, php-format
+msgid ""
+"%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
+"{{POSTIMAGE}}, {{POSTEXCERPT}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK}}, "
+"{{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
+msgstr ""
+
+#: ../classes/es-register.php:1038
+#, php-format
+msgid "%s for Newsletter: {{NAME}}, {{EMAIL}}"
 msgstr ""
 
 #: ../help/help.php:197
@@ -96,6 +118,10 @@ msgid ""
 "deleted too and email will not be sent."
 msgstr ""
 
+#: ../settings/settings-edit.php:554
+msgid "Please enter valid email count."
+msgstr ""
+
 #: ../subscribers/view-subscriber-import.php:100 ../subscribers/view-subscriber-
 #: import.php:129
 msgid " to view details."
@@ -145,22 +171,8 @@ msgstr "<span style=\"color:#20b2aa;font-weight:bold;\">via Cron</span>"
 msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr "<span style=\"color:#993399;\">Immediatamente</span>"
 
-#: ../classes/es-loadwidget.php:34 ../classes/es-register.php:1096 ..
-#: subscribers/view-subscriber-show.php:289
-msgid "Name"
-msgstr "Nome"
-
-#: ../classes/es-loadwidget.php:39 ../classes/es-register.php:1101
-msgid "Email *"
-msgstr "Email *"
-
-#: ../classes/es-loadwidget.php:47 ../classes/es-register.php:1109 ../help/help.
-#: php:202
-msgid "Subscribe"
-msgstr "Iscriviti"
-
 #: ../classes/es-register.php:162 ../classes/es-register.php:163 ../classes/es-
-#: register.php:839
+#: register.php:826
 msgid "Email Subscribers"
 msgstr "Email Iscritti"
 
@@ -170,7 +182,7 @@ msgid "Subscribers"
 msgstr "Iscritti"
 
 #: ../classes/es-register.php:168 ../classes/es-register.php:169 ../classes/es-
-#: register.php:827 ../classes/es-register.php:828 ../classes/es-register.php:833
+#: register.php:814 ../classes/es-register.php:815 ../classes/es-register.php:820
 msgid "Templates"
 msgstr "Modelli"
 
@@ -180,7 +192,7 @@ msgid "Post Notifications"
 msgstr "Notifiche Post"
 
 #: ../classes/es-register.php:174 ../classes/es-register.php:175 ../help/help.php:
-#: 360 ../sendmail/sendmail.php:93 ../settings/settings-edit.php:324
+#: 360 ../sendmail/sendmail.php:93 ../settings/settings-edit.php:325
 msgid "Newsletters"
 msgstr "Newsletter"
 
@@ -330,17 +342,17 @@ msgid "Please enter the mail count, only number."
 msgstr "Inserisci il numero di email, solo numeri."
 
 #: ../classes/es-register.php:258
-msgctxt "widget-enhanced-select"
+msgctxt "widget-page-enhanced-select"
 msgid "Please enter email address"
 msgstr "Inserisci l'indirizzo email"
 
 #: ../classes/es-register.php:259
-msgctxt "widget-enhanced-select"
+msgctxt "widget-page-enhanced-select"
 msgid "Successfully Subscribed."
-msgstr "Iscritto con successo"
+msgstr "Iscritto con successo."
 
 #: ../classes/es-register.php:260
-msgctxt "widget-enhanced-select"
+msgctxt "widget-page-enhanced-select"
 msgid ""
 "Your subscription was successful! Kindly check your mailbox and confirm your "
 "subscription. If you don't see the email within a few minutes, check the "
@@ -351,67 +363,26 @@ msgstr ""
 "controlla la cartella spam / junk."
 
 #: ../classes/es-register.php:261
-msgctxt "widget-enhanced-select"
+msgctxt "widget-page-enhanced-select"
 msgid "Email Address already exists!"
 msgstr "Questo indirizzo email è già presente !"
 
 #: ../classes/es-register.php:262
-msgctxt "widget-enhanced-select"
+msgctxt "widget-page-enhanced-select"
 msgid "Oops.. Unexpected error occurred."
 msgstr "Oops... Si è verificato un errore inatteso."
 
 #: ../classes/es-register.php:263
-msgctxt "widget-enhanced-select"
+msgctxt "widget-page-enhanced-select"
 msgid "Invalid email address"
 msgstr "Indirizzo email non valido"
 
 #: ../classes/es-register.php:264
-msgctxt "widget-enhanced-select"
-msgid "Please try after some time"
-msgstr "Per favore riprova tra qualche minuto"
-
-#: ../classes/es-register.php:272
-msgctxt "widget-page-enhanced-select"
-msgid "Please enter email address"
-msgstr "Inserisci l'indirizzo email"
-
-#: ../classes/es-register.php:273
-msgctxt "widget-page-enhanced-select"
-msgid "Successfully Subscribed."
-msgstr "Iscritto con successo."
-
-#: ../classes/es-register.php:274
-msgctxt "widget-page-enhanced-select"
-msgid ""
-"Your subscription was successful! Kindly check your mailbox and confirm your "
-"subscription. If you don't see the email within a few minutes, check the "
-"spam/junk folder."
-msgstr ""
-"La tua iscrizione ha avuto successo! Si prega di controllare la tua casella "
-"di posta e confermare l'abbonamento. Se non vedi l'email entro pochi minuti, "
-"controlla la cartella spam / junk."
-
-#: ../classes/es-register.php:275
-msgctxt "widget-page-enhanced-select"
-msgid "Email Address already exists!"
-msgstr "Questo indirizzo email è già presente !"
-
-#: ../classes/es-register.php:276
-msgctxt "widget-page-enhanced-select"
-msgid "Oops.. Unexpected error occurred."
-msgstr "Oops... Si è verificato un errore inatteso."
-
-#: ../classes/es-register.php:277
-msgctxt "widget-page-enhanced-select"
-msgid "Invalid email address"
-msgstr "Indirizzo email non valido"
-
-#: ../classes/es-register.php:278
 msgctxt "widget-page-enhanced-select"
 msgid "Please try after some time"
 msgstr "Per favore riprova tra qualche minuto"
 
-#: ../classes/es-register.php:739
+#: ../classes/es-register.php:726
 msgid ""
 "<b>Want readymade email templates?</b> Also want to <b>clean your "
 "subscribers list?</b> Come check our Pro plan."
@@ -420,11 +391,11 @@ msgstr ""
 "<b>mantenere pulita la tua lista degli iscritti ?</b> Guarda i nostri piani "
 "Pro."
 
-#: ../classes/es-register.php:740
+#: ../classes/es-register.php:727
 msgid "Not interested."
 msgstr "Non sono interessato."
 
-#: ../classes/es-register.php:804
+#: ../classes/es-register.php:791
 msgid ""
 "If you like <strong>Email Subscribers</strong>, please consider leaving us a "
 "<a target=\"_blank\" href=\"https://wordpress.org/support/plugin/email-"
@@ -436,123 +407,121 @@ msgstr ""
 "org/support/plugin/email-subscribers/reviews/?filter=5#new-post\">&#9733;"
 "&#9733;&#9733;&#9733;&#9733;</a>. Molte grazie in anticipo da Icegram !"
 
-#: ../classes/es-register.php:818
+#: ../classes/es-register.php:805
 #, php-format
 msgid "Email Subscribers version: <strong>%s</strong>"
 msgstr "Email Subscribers versione: <strong>%s</strong>"
 
-#: ../classes/es-register.php:829 ../classes/es-register.php:830
+#: ../classes/es-register.php:816 ../classes/es-register.php:817
 msgid "Add new Template"
 msgstr "Aggiungi nuovo Modello"
 
-#: ../classes/es-register.php:831
+#: ../classes/es-register.php:818
 msgid "Edit Templates"
 msgstr "Modifica Modello"
 
-#: ../classes/es-register.php:832
+#: ../classes/es-register.php:819
 msgid "New Templates"
 msgstr "Nuovo Modello"
 
-#: ../classes/es-register.php:834
+#: ../classes/es-register.php:821
 msgid "View Templates"
 msgstr "Visualizza Modelli"
 
-#: ../classes/es-register.php:835
+#: ../classes/es-register.php:822
 msgid "Search Templates"
 msgstr "Ricerca Modelli"
 
-#: ../classes/es-register.php:836
+#: ../classes/es-register.php:823
 msgid "No Templates found"
 msgstr "Nessun Modello trovato"
 
-#: ../classes/es-register.php:837
+#: ../classes/es-register.php:824
 msgid "No Templates found in Trash"
 msgstr "Nessun Modello trovato nel Cestino"
 
-#: ../classes/es-register.php:840
+#: ../classes/es-register.php:827
 msgid "Thumbnail (For Visual Representation only)"
 msgstr "Miniature (solo per rappresentazione visuale)"
 
-#: ../classes/es-register.php:841
+#: ../classes/es-register.php:828
 msgid "Set thumbnail"
 msgstr "Configura minuature"
 
-#: ../classes/es-register.php:878
+#: ../classes/es-register.php:865
 msgid "Template Type"
 msgstr "Tipo Modello"
 
-#: ../classes/es-register.php:879 ../settings/settings-edit.php:123
+#: ../classes/es-register.php:866 ../settings/settings-edit.php:124
 msgid "Thumbnail"
 msgstr "Miniatura"
 
-#: ../classes/es-register.php:927 ../sentmail/sentmail-show.php:108 ..
+#: ../classes/es-register.php:914 ../sentmail/sentmail-show.php:108 ..
 #: sentmail/sentmail-show.php:121
 msgid "Preview"
 msgstr "Anteprima"
 
-#: ../classes/es-register.php:944
-msgid "Available Keyword for Post Notification: {{POSTTITLE}}"
-msgstr "Parole Chiave disponibili per la Notifica dei Post:  {{POSTTITLE}}"
-
-#: ../classes/es-register.php:947
+#: ../classes/es-register.php:943
 msgid "Select your Email Template Type"
 msgstr "Seleziona il tipo di Modello Email"
 
-#: ../classes/es-register.php:949
+#: ../classes/es-register.php:945
 msgid "Newsletter"
 msgstr "Newsletter"
 
-#: ../classes/es-register.php:950
+#: ../classes/es-register.php:946
 msgid "Post Notification"
 msgstr "Notifica Post"
 
-#: ../classes/es-register.php:997
+#: ../classes/es-register.php:995
 msgid "Preview Template"
 msgstr "Anteprima Modello"
 
-#: ../classes/es-register.php:1011
-#, php-format
-msgid ""
-"%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
-"{{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK-"
-"WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
-msgstr ""
-"%s per Notifiche Post: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
-"{{POSTLINK}}, {{POSTIMAGE}}, {{POSTDESC}}, {{POSTAUTHOR}}, {{POSTLINK-"
-"WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
-
-#: ../classes/es-register.php:1011 ../classes/es-register.php:1012
+#: ../classes/es-register.php:1014 ../classes/es-register.php:1015 ../classes/es-
+#: register.php:1030 ../classes/es-register.php:1038
 msgid "Available Keywords"
 msgstr "Parole Chiave disponibili"
 
-#: ../classes/es-register.php:1012
+#: ../classes/es-register.php:1015
 #, php-format
 msgid "<br/><br/>%s for Newsletter: {{NAME}}, {{EMAIL}}"
 msgstr "<br/><br/>%s per la Newsletter: {{NAME}}, {{EMAIL}}"
 
-#: ../classes/es-register.php:1149
+#: ../classes/es-register.php:1073 ../subscribers/view-subscriber-show.php:289
+msgid "Name"
+msgstr "Nome"
+
+#: ../classes/es-register.php:1080
+msgid "Email *"
+msgstr "Email *"
+
+#: ../classes/es-register.php:1089 ../help/help.php:202
+msgid "Subscribe"
+msgstr "Iscriviti"
+
+#: ../classes/es-register.php:1193
 msgid "Widget Title"
 msgstr "Titolo del Widget"
 
-#: ../classes/es-register.php:1153
+#: ../classes/es-register.php:1197
 msgid "Short description about subscription form"
 msgstr "Breve descrizione per il modulo di iscrizione"
 
-#: ../classes/es-register.php:1157
+#: ../classes/es-register.php:1201
 msgid "Display Name Field"
 msgstr "Campo Visualizza Nome"
 
-#: ../classes/es-register.php:1159 ../settings/settings-edit.php:142 ..
-#: settings/settings-edit.php:217 ../subscribers/view-subscriber-sync.php:107
+#: ../classes/es-register.php:1203 ../settings/settings-edit.php:143 ..
+#: settings/settings-edit.php:218 ../subscribers/view-subscriber-sync.php:107
 msgid "YES"
 msgstr "SI"
 
-#: ../classes/es-register.php:1160 ../settings/settings-edit.php:143 ..
-#: settings/settings-edit.php:218 ../subscribers/view-subscriber-sync.php:106
+#: ../classes/es-register.php:1204 ../settings/settings-edit.php:144 ..
+#: settings/settings-edit.php:219 ../subscribers/view-subscriber-sync.php:106
 msgid "NO"
 msgstr "NO"
 
-#: ../classes/es-register.php:1164
+#: ../classes/es-register.php:1208
 msgid "Subscriber Group"
 msgstr "Gruppo Iscritti"
 
@@ -1443,11 +1412,11 @@ msgstr "Doppio Opt In"
 msgid "Single Opt In"
 msgstr "Singolo Opt In"
 
-#: ../settings/settings-edit.php:116
+#: ../settings/settings-edit.php:117
 msgid "Image Size"
 msgstr "Dimesioni immagine"
 
-#: ../settings/settings-edit.php:117
+#: ../settings/settings-edit.php:118
 msgid ""
 "Select image size for {{POSTIMAGE}} to be shown in the Post Notification "
 "Emails."
@@ -1455,19 +1424,19 @@ msgstr ""
 "Seleziona la dimensione dell'immagine per {{POSTIMAGE}} che deve essere "
 "visualizzatanelle email di notifica di pubblicazione articoli."
 
-#: ../settings/settings-edit.php:121
+#: ../settings/settings-edit.php:122
 msgid "Full Size"
 msgstr "Dimensione intera"
 
-#: ../settings/settings-edit.php:122
+#: ../settings/settings-edit.php:123
 msgid "Medium Size"
 msgstr "Dimensione media"
 
-#: ../settings/settings-edit.php:129
+#: ../settings/settings-edit.php:130
 msgid "Admin Email Addresses"
 msgstr "Indirizzo email amministratore"
 
-#: ../settings/settings-edit.php:130
+#: ../settings/settings-edit.php:131
 msgid ""
 "Enter the admin email addresses that should receive notifications (separated "
 "by comma)."
@@ -1475,11 +1444,11 @@ msgstr ""
 "Inserisci gli indirizzi email dell'amministratore che devono ricevere le "
 "notifiche (separati da virgola)"
 
-#: ../settings/settings-edit.php:136
+#: ../settings/settings-edit.php:137
 msgid "Notify Admin when a new subscriber signs up"
 msgstr "Informa l'Amministratore quando si iscrive un nuovo utente"
 
-#: ../settings/settings-edit.php:137
+#: ../settings/settings-edit.php:138
 msgid ""
 "To send admin email notifications for the new subscriber. This option must "
 "be set to YES."
@@ -1487,11 +1456,11 @@ msgstr ""
 "Per inviare all'admin la notifica di un nuovo iscritto. Questa opzione deve "
 "essere su SI."
 
-#: ../settings/settings-edit.php:149
+#: ../settings/settings-edit.php:150
 msgid "Admin Email Subject on new subscriber sign up"
 msgstr "Oggetto dell'email all'Amministratore quando c'è una nuova iscrizione"
 
-#: ../settings/settings-edit.php:150
+#: ../settings/settings-edit.php:151
 msgid ""
 "Subject for the admin email whenever a new subscriber signs up and is "
 "confirmed."
@@ -1499,11 +1468,11 @@ msgstr ""
 "Oggetto dell'email all'Amministrazione quanso un utente si iscrive e "
 "conferma."
 
-#: ../settings/settings-edit.php:156
+#: ../settings/settings-edit.php:157
 msgid "Admin Email Content on new subscriber signs up"
 msgstr "Contenuto della mail all'Amministratore quando si iscrive un utente."
 
-#: ../settings/settings-edit.php:157
+#: ../settings/settings-edit.php:158
 msgid ""
 "Content for the admin email whenever a new subscriber signs up and is "
 "confirmed.<br />Available Keywords: {{NAME}}, {{EMAIL}}, {{GROUP}}"
@@ -1511,19 +1480,19 @@ msgstr ""
 "Contenuto della mail all'Amministratore quando un utente si iscrive e "
 "conferma. <br />Parole chiave disponibili: {{NAME}}, {{EMAIL}}, {{GROUP}}"
 
-#: ../settings/settings-edit.php:164
+#: ../settings/settings-edit.php:165
 msgid "Sent Report Subject"
 msgstr "Oggetto del report inviato"
 
-#: ../settings/settings-edit.php:165
+#: ../settings/settings-edit.php:166
 msgid "Subject for the email report which will be sent to admin."
 msgstr "Oggetto dell'email di report che viene inviata all'Amministratore."
 
-#: ../settings/settings-edit.php:171
+#: ../settings/settings-edit.php:172
 msgid "Sent Report Content"
 msgstr "Contenuto del Report"
 
-#: ../settings/settings-edit.php:172
+#: ../settings/settings-edit.php:173
 msgid ""
 "Content for the email report which will be sent to admin.<br />Available "
 "Keywords: {{COUNT}}, {{UNIQUE}}, {{STARTTIME}}, {{ENDTIME}}"
@@ -1532,11 +1501,11 @@ msgstr ""
 "/>Parole chiave disponibili: {{COUNT}}, {{UNIQUE}}, {{STARTTIME}}, "
 "{{ENDTIME}}"
 
-#: ../settings/settings-edit.php:183
+#: ../settings/settings-edit.php:184
 msgid "Double Opt-In Email Subject (Confirmation Email)"
 msgstr "Oggetto email per il Doppio Opt-In (email di conferma)"
 
-#: ../settings/settings-edit.php:184
+#: ../settings/settings-edit.php:185
 msgid ""
 "Subject for the confirmation email to be sent for Double Opt-In whenever a "
 "subscriber signs up."
@@ -1544,11 +1513,11 @@ msgstr ""
 "Oggetto dell'email di conferma che viene inviata all'iscritto in caso di "
 "Doppio Opt-In."
 
-#: ../settings/settings-edit.php:190
+#: ../settings/settings-edit.php:191
 msgid "Double Opt-In Email Content (Confirmation Email)"
 msgstr "Contenuto dell'email Doppio Opt-In (email di conferma)"
 
-#: ../settings/settings-edit.php:191
+#: ../settings/settings-edit.php:192
 msgid ""
 "Content for the confirmation email to be sent for Double Opt-In whenever a "
 "subscriber signs up.<br />Available Keywords: {{NAME}}, {{LINK}}"
@@ -1556,15 +1525,15 @@ msgstr ""
 "Contenuto dell'email di conferma che viene inviato all'iscritto in caso di "
 "Doppio Opt-In.<br />Parole chiave disponibili: {{NAME}}, {{LINK}}"
 
-#: ../settings/settings-edit.php:197
+#: ../settings/settings-edit.php:198
 msgid "Double Opt-In Confirmation Link"
 msgstr "Link di conferma per Doppio Opt-In"
 
-#: ../settings/settings-edit.php:198
+#: ../settings/settings-edit.php:199
 msgid "It is a readonly field and you are advised not to modify it."
 msgstr "E' un campo a sola lettura e non lo puoi modificare."
 
-#: ../settings/settings-edit.php:204
+#: ../settings/settings-edit.php:205
 msgid ""
 "Text to display after an email address is successfully subscribed from "
 "Double Opt-In (Confirmation) Email"
@@ -1572,7 +1541,7 @@ msgstr ""
 "Testo da visualizzare dopo che un indirizzo email iscritto con Doppio Opt-In "
 "(Conferma) è stato confermato"
 
-#: ../settings/settings-edit.php:205
+#: ../settings/settings-edit.php:206
 msgid ""
 "This text will be displayed once user clicks on email confirmation link from "
 "the Double Opt In (confirmation) Email."
@@ -1580,11 +1549,11 @@ msgstr ""
 "Questo testo viene visualizzato dopo che l'utente ha clicca sul link della "
 "email ricevuta per il Doppio Opt-In."
 
-#: ../settings/settings-edit.php:212
+#: ../settings/settings-edit.php:213
 msgid "Send Welcome Email to New Subscribers after Sign Up?"
 msgstr "Invia messaggio di benvenuto dopo che l'utente si è iscritto ?"
 
-#: ../settings/settings-edit.php:213
+#: ../settings/settings-edit.php:214
 msgid ""
 "To send welcome email to subscriber after successful signup. This option "
 "must be set to YES."
@@ -1592,11 +1561,11 @@ msgstr ""
 "Per inviare una mail di benventuo dopo che l'utente si è iscritto. Questa "
 "opzione deve essere su SI."
 
-#: ../settings/settings-edit.php:224
+#: ../settings/settings-edit.php:225
 msgid "Subject for Welcome Email"
 msgstr "Oggetto per l'email di benvenuto"
 
-#: ../settings/settings-edit.php:225
+#: ../settings/settings-edit.php:226
 msgid ""
 "Subject for the subscriber welcome email. This will be sent whenever a "
 "user's email is either confirmed (if Double Opt-In) / subscribed (if Single "
@@ -1606,11 +1575,11 @@ msgstr ""
 "l'utente ha confermato l'iscrizione (se Doppio Opt-In) oppure si è iscritto "
 "(Singolo Opt-In)."
 
-#: ../settings/settings-edit.php:231
+#: ../settings/settings-edit.php:232
 msgid "Email Content for Welcome Email"
 msgstr "Contenuto dell'email di benvenuto"
 
-#: ../settings/settings-edit.php:232
+#: ../settings/settings-edit.php:233
 msgid ""
 "Content for the subscriber welcome email whenever a user's email is either "
 "confirmed (if Double Opt In) / subscribed (if Single Opt In) successfully."
@@ -1620,11 +1589,11 @@ msgstr ""
 "confermato l'iscrizione (se Doppio Opt-In) oppure si è iscritto (se Singolo "
 "Opt-In)."
 
-#: ../settings/settings-edit.php:240
+#: ../settings/settings-edit.php:241
 msgid "Unsubscribe Link"
 msgstr "Link di cancellazione"
 
-#: ../settings/settings-edit.php:241
+#: ../settings/settings-edit.php:242
 msgid ""
 "This unsubscribe link is automatically added to all the emails that are sent "
 "from this plugin. It is a readonly field and you are advised not to modify "
@@ -1634,11 +1603,11 @@ msgstr ""
 "inviate con questo plugin. E' un campo a sola lettura e non può essere "
 "modificato."
 
-#: ../settings/settings-edit.php:247
+#: ../settings/settings-edit.php:248
 msgid "Unsubscribe Text in Email"
 msgstr "Testo Cancellazione nella mail"
 
-#: ../settings/settings-edit.php:248
+#: ../settings/settings-edit.php:249
 msgid ""
 "The text for the unsubscribe link. This text is automatically added with "
 "unsubscribe link in the emails.<br />Available Keyword: {{LINK}}"
@@ -1646,11 +1615,11 @@ msgstr ""
 "Il testo per il link di cancellazione. Questo testo viene aggiunto "
 "automaticamente alle email.<br />Parole Chiave disponibili: {{LINK}}"
 
-#: ../settings/settings-edit.php:254
+#: ../settings/settings-edit.php:255
 msgid "Text to display after an email address is unsubscribed"
 msgstr "Testo da visualizzare dopo che l'indirizzo email è stato disiscritto"
 
-#: ../settings/settings-edit.php:255
+#: ../settings/settings-edit.php:256
 msgid ""
 "This text will be displayed once user clicks on unsubscribe link from the "
 "email."
@@ -1658,11 +1627,11 @@ msgstr ""
 "Questo testo viene visualizzato quando l'utente clicca sul link di "
 "cancellazione."
 
-#: ../settings/settings-edit.php:262
+#: ../settings/settings-edit.php:263
 msgid "Error in the Subscribe / Confirmation Link"
 msgstr "Errore nel link di Cancellazione/Conferma"
 
-#: ../settings/settings-edit.php:263
+#: ../settings/settings-edit.php:264
 msgid ""
 "Default message to display if there is any issue while clicking on subscribe "
 "/ confirmation link from the Double Opt-In (Confirmation) emails."
@@ -1670,11 +1639,11 @@ msgstr ""
 "Messaggio standard da visualizzare se si verifica un problema nel link di "
 "Conferma / Cancellazione presente nella email in caso di Doppio Opt-In."
 
-#: ../settings/settings-edit.php:269
+#: ../settings/settings-edit.php:270
 msgid "Error in the Unsubscribe Link"
 msgstr "Errore nel link di Cancellazione"
 
-#: ../settings/settings-edit.php:270
+#: ../settings/settings-edit.php:271
 msgid ""
 "Default message to display if there is any issue while clicking on "
 "unsubscribe link from the emails."
@@ -1682,51 +1651,51 @@ msgstr ""
 "Messaggio standard da visualizzare se si verifica un problema nel link di "
 "cancellazione presente nelle email. "
 
-#: ../settings/settings-edit.php:282
+#: ../settings/settings-edit.php:283
 msgid "Select user roles who can access following menus. Only Admin can change this."
 msgstr ""
 "Seleziona il ruolo degli utenti che hanno accesso ai menu. Solo "
 "l'Amministratore può modificare questo."
 
-#: ../settings/settings-edit.php:288
+#: ../settings/settings-edit.php:289
 msgid "Subscribers Menu"
 msgstr "Menu Iscritti"
-
-#: ../settings/settings-edit.php:292 ../settings/settings-edit.php:304 ..
-#: settings/settings-edit.php:316 ../settings/settings-edit.php:328 ..
-#: settings/settings-edit.php:340
-msgid "Administrator Only"
-msgstr "Solo Amministratore"
 
 #: ../settings/settings-edit.php:293 ../settings/settings-edit.php:305 ..
 #: settings/settings-edit.php:317 ../settings/settings-edit.php:329 ..
 #: settings/settings-edit.php:341
-msgid "Administrator/Editor"
-msgstr "Amministratore/Editor"
+msgid "Administrator Only"
+msgstr "Solo Amministratore"
 
 #: ../settings/settings-edit.php:294 ../settings/settings-edit.php:306 ..
 #: settings/settings-edit.php:318 ../settings/settings-edit.php:330 ..
 #: settings/settings-edit.php:342
+msgid "Administrator/Editor"
+msgstr "Amministratore/Editor"
+
+#: ../settings/settings-edit.php:295 ../settings/settings-edit.php:307 ..
+#: settings/settings-edit.php:319 ../settings/settings-edit.php:331 ..
+#: settings/settings-edit.php:343
 msgid "Administrator/Editor/Author/Contributor"
 msgstr "Amministratore/Editor/Autore/Contributore"
 
-#: ../settings/settings-edit.php:300
+#: ../settings/settings-edit.php:301
 msgid "Templates Menu"
 msgstr "Menu Modelli"
 
-#: ../settings/settings-edit.php:312
+#: ../settings/settings-edit.php:313
 msgid "Post Notifications Menu"
 msgstr "Menu Notifiche Post"
 
-#: ../settings/settings-edit.php:336
+#: ../settings/settings-edit.php:337
 msgid "Reports Menu"
 msgstr "Menu Rapporti"
 
-#: ../settings/settings-edit.php:353
+#: ../settings/settings-edit.php:354
 msgid "Cron job URL"
 msgstr "URL del Cron Job"
 
-#: ../settings/settings-edit.php:354
+#: ../settings/settings-edit.php:355
 msgid ""
 "This is your Cron Job URL. It is a readonly field and you are advised not to "
 "modify it."
@@ -1734,23 +1703,23 @@ msgstr ""
 "Questo è il tuo URL per il Cron Job. E' un campo a sola lettura e non può "
 "essere modificato."
 
-#: ../settings/settings-edit.php:363
+#: ../settings/settings-edit.php:364
 msgid "Email Count"
 msgstr "Numero di Email"
 
-#: ../settings/settings-edit.php:364
+#: ../settings/settings-edit.php:365
 msgid "Number of emails that you want to trigger per hour."
 msgstr "Nuomero di email che vuoi spedire all'ora."
 
-#: ../settings/settings-edit.php:369
+#: ../settings/settings-edit.php:370
 msgid "(Your web host has limits. We suggest 50 emails per hour to be safe.)"
 msgstr "(Il tuo sito web ha dei limiti. Ti suggerisco 50 email all'ora per sicurezza)"
 
-#: ../settings/settings-edit.php:374
+#: ../settings/settings-edit.php:375
 msgid "Cron Report"
 msgstr "Rapporto del Cron"
 
-#: ../settings/settings-edit.php:375
+#: ../settings/settings-edit.php:376
 msgid ""
 "Email to admin whenever a cron URL is triggered from your server.<br "
 "/>Available Keywords: {{DATE}}, {{SUBJECT}}, {{COUNT}}"
@@ -1758,11 +1727,11 @@ msgstr ""
 "Invia email all'Amministratore quando un cron viene gestito dal server<br />."
 " Parole chiave disponibili: {{DATE}}, {{SUBJECT}}, {{COUNT}}"
 
-#: ../settings/settings-edit.php:385
+#: ../settings/settings-edit.php:386
 msgid "What is Cron (auto emails) and how to setup Cron Job?"
 msgstr "Che cos'è un Cron (invio email automatico) e come configurare un Cron Job ?"
 
-#: ../settings/settings-edit.php:386
+#: ../settings/settings-edit.php:387
 msgid ""
 "<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/?"
@@ -1774,7 +1743,7 @@ msgstr ""
 "utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page\">Che cos'è "
 "Cron?</a>"
 
-#: ../settings/settings-edit.php:387
+#: ../settings/settings-edit.php:388
 msgid ""
 "<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/?"
@@ -1786,7 +1755,7 @@ msgstr ""
 "utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page\">Configura "
 "un cron job in cPanel</a>"
 
-#: ../settings/settings-edit.php:388
+#: ../settings/settings-edit.php:389
 msgid ""
 "<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/?"
@@ -1798,7 +1767,7 @@ msgstr ""
 "utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page\">Configura "
 "un cron job in Plesk</a>"
 
-#: ../settings/settings-edit.php:389
+#: ../settings/settings-edit.php:390
 msgid ""
 "<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-"
 "if-hosting-doesnt-support-cron-jobs/?"
@@ -1810,23 +1779,19 @@ msgstr ""
 "utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page\">Il tuo "
 "Hosting non supporta i cron job ?</a>"
 
-#: ../settings/settings-edit.php:504
+#: ../settings/settings-edit.php:505
 msgid "Please enter sender of notifications from name."
 msgstr "Inserisci il nome del mittente delle notifiche."
 
-#: ../settings/settings-edit.php:509
+#: ../settings/settings-edit.php:510
 msgid "Please enter sender of notifications from email."
 msgstr "Inserisci l'email del mittente delle notifiche."
 
-#: ../settings/settings-edit.php:553
-msgid "Please enter valid mail count."
-msgstr "Inserisci un numero valido di email."
-
-#: ../settings/settings-edit.php:566
+#: ../settings/settings-edit.php:568
 msgid "Settings Saved."
 msgstr "Configurazione salvata."
 
-#: ../settings/settings-edit.php:569
+#: ../settings/settings-edit.php:571
 msgid "Oops, unable to update."
 msgstr "Oops, impossibile aggiornare."
 

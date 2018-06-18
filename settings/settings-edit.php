@@ -111,6 +111,7 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 					</select>
 				</td>
 			</tr>
+			<?php do_action('es_after_optin_settings', $this->form); ?>
 			<tr class="es-admin active-settings">
 				<th scope="row">
 					<label for="elp"><?php echo __( 'Image Size', ES_TDOMAIN ); ?>
@@ -550,7 +551,7 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 				// Fetch submitted Cron Data
 				$es_cron_mailcount = isset($_POST['es_cron_mailcount']) ? $_POST['es_cron_mailcount'] : '';
 				if( $es_cron_mailcount == "0" && strlen ($es_cron_mailcount) > 0  ) {
-					$es_errors[] = __('Please enter valid mail count.', 'email-subscribers');
+					$es_errors[] = __('Please enter valid email count.', ES_TDOMAIN);
 					$es_error_found = TRUE;
 				} else {
 					$form['ig_es_cron_mailcount'] = $es_cron_mailcount;
@@ -558,10 +559,11 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 
 				$form['ig_es_cron_adminmail'] = isset($_POST['es_cron_adminmail']) ? $_POST['es_cron_adminmail'] : '';
 
-				//	No errors found, we can add the settings to tehe options
+				// No errors found, we can add the settings to the options
 				if ($es_error_found == FALSE) {
 					$action = "";
 					$action = $this->es_settings_update( $form, $roles );
+					do_action('es_before_settings_update', $form);
 					if($action == "sus") {
 						$es_success = __( 'Settings Saved.', ES_TDOMAIN );
 					} else {
