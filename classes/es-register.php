@@ -510,8 +510,8 @@ class es_cls_registerhook {
 			if ( $template_num_rows != '1' ) {
 				// Template table
 				$wpdb->query( "ALTER TABLE {$wpdb->prefix}es_templatetable
-								ADD COLUMN `es_templ_slug` VARCHAR(255) NULL
-								AFTER `es_email_type` " );
+								ADD COLUMN es_templ_slug VARCHAR(255) NULL
+								AFTER es_email_type" );
 			}
 		}
 
@@ -536,10 +536,10 @@ class es_cls_registerhook {
 
 			$sSql = "SELECT es_tt.*,
 							 IFNULL(es_not.es_note_id, '') as es_note_id
-					FROM ".$wpdb->prefix."es_templatetable AS es_tt
-					LEFT JOIN ".$wpdb->prefix."es_notification AS es_not
+					FROM {$wpdb->prefix}es_templatetable AS es_tt
+					LEFT JOIN {$wpdb->prefix}es_notification AS es_not
 						ON(es_not.es_note_templ = es_tt.es_templ_id)";
-			$arrRes = $wpdb->get_results($sSql, ARRAY_A);
+			$arrRes = $wpdb->get_results( $sSql, ARRAY_A );
 
 			if( !empty( $arrRes ) ){
 
@@ -565,7 +565,7 @@ class es_cls_registerhook {
 
 				if ( !empty( $es_note_ids ) ) {
 					// To update the 'es_note_templ' ids
-					$sSql = "UPDATE ".$wpdb->prefix."es_notification SET `es_note_templ` = (CASE ". implode(" ", $es_note_ids)." END)";
+					$sSql = "UPDATE {$wpdb->prefix}es_notification SET es_note_templ = (CASE ". implode(" ", $es_note_ids)." END)";
 					$wpdb->query( $sSql );
 				}
 
@@ -607,7 +607,7 @@ class es_cls_registerhook {
 											);
 
 		// Updating keywords in post_title column where `post_type` = 'es_template'
-		$es_post_title_query = "UPDATE {$wpdb->prefix}posts SET `post_title` = REPLACE(post_title,'###POSTTITLE###','{{POSTTITLE}}') WHERE `post_type` = 'es_template'";
+		$es_post_title_query = "UPDATE {$wpdb->prefix}posts SET post_title = REPLACE(post_title,'###POSTTITLE###','{{POSTTITLE}}') WHERE post_type = 'es_template'";
 		$wpdb->query( $es_post_title_query );
 
 		// Updating keywords in post_content column where `post_type` = 'es_template'
@@ -616,8 +616,7 @@ class es_cls_registerhook {
 			$compose_keywords[] = "post_content = REPLACE(post_content,'".$key."','".$value."')";
 		}
 
-		$es_post_content_query = "UPDATE {$wpdb->prefix}posts SET ".implode(", ",$compose_keywords).
-								" WHERE post_type = 'es_template'";
+		$es_post_content_query = "UPDATE {$wpdb->prefix}posts SET ".implode(", ",$compose_keywords)." WHERE post_type = 'es_template'";
 		$wpdb->query( $es_post_content_query );
 
 		// Updating keywords in options
@@ -682,88 +681,51 @@ class es_cls_registerhook {
 		$screen = get_current_screen();
 		if ( !in_array( $screen->id, array( 'toplevel_page_es-view-subscribers', 'es_template', 'edit-es_template', 'email-subscribers_page_es-notification', 'email-subscribers_page_es-notification', 'email-subscribers_page_es-sendemail', 'email-subscribers_page_es-settings', 'email-subscribers_page_es-sentmail', 'email-subscribers_page_es-general-information' ), true ) ) return;
 
-		$active_plugins = (array) get_option('active_plugins', array());
-		if (is_multisite()) {
-			$active_plugins = array_merge($active_plugins, get_site_option('active_sitewide_plugins', array()));
-		}
+		// Show Captcha blog recommendation
+		$total_subscribers = es_cls_dbquery::es_view_subscriber_count(0);
+		$es_captcha_blog_recommendation = get_option( 'es_captcha_blog_recommendation_email_subscribers' );
 
-		// Show ES Pro notice only if ES Pro plugin is not there
-		if ( !( in_array('email-subscribers-premium/email-subscribers-premium.php', $active_plugins) || array_key_exists('email-subscribers-premium/email-subscribers-premium.php', $active_plugins) ) ) {
-
-			$total_subscribers = es_cls_dbquery::es_view_subscriber_count(0);
-			$es_pro_plan_upsell_notice_email_subscribers = get_option( 'es_pro_plan_upsell_notice_email_subscribers' );
-
-			// Show notice if number of subscribers is more than 50 & notice is not dismissed
-			if( $total_subscribers >= 50 && $es_pro_plan_upsell_notice_email_subscribers != 'no' ) {
-				?>
-				<style type="text/css">
-					a.es-admin-btn {
-						margin-left: 10px;
-						padding: 4px 8px;
-						position: relative;
-						text-decoration: none;
-						border: none;
-						-webkit-border-radius: 2px;
-						border-radius: 2px;
-						background: #e0e0e0;
-						text-shadow: none;
-						font-weight: 600;
-						font-size: 13px;
-					}
-					a.es-admin-btn:hover {
-						color: #FFF;
-						background-color: #363b3f;
-					}
-					a.es-admin-btn-secondary {
-						margin-left: 1em;
-						font-weight: 400;
-						background-color: cornsilk;
-					}
-				</style>
-				<?php
-
-					$url = 'https://www.icegram.com/email-subscribers-pricing/?utm_source=es&utm_medium=in_app_banner&utm_campaign=view_banner';
-					$admin_notice_text_for_pro_plan_upsell = __( '<b>Want readymade email templates?</b> Also want to <b>clean your subscribers list?</b> Come check our Pro plan.', ES_TDOMAIN );
-					echo '<div class="notice notice-warning" style="background-color: cornsilk;"><p style="letter-spacing: 0.6px;">'.$admin_notice_text_for_pro_plan_upsell.'<a target="_blank" style="display:inline-block" class="es-admin-btn" href="'.$url.'">'.__( 'Check Pro plan', ES_TDOMAIN ).'</a><a style="display:inline-block" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_pro_plan_upsell_notice">'.__( 'Not interested.', ES_TDOMAIN ).'</a></p></div>';
-			}
-		}
-
-		// Notice to inform about GDPR
-		$es_gdpr_consent_notify = get_option( 'es_gdpr_consent_notify_email_subscribers' );
-		if( $es_gdpr_consent_notify != 'no' ) {
+		// Show notice if number of subscribers is more than 10 & notice is not dismissed
+		if( $total_subscribers >= 10 && $es_captcha_blog_recommendation != 'no' ) {
 			?>
 			<style type="text/css">
-				a.es-gdpr-admin-btn {
-				margin-left: 10px;
-				padding: 4px 8px;
-				position: relative;
-				text-decoration: none;
-				border: none;
-				-webkit-border-radius: 2px;
-				border-radius: 2px;
-				background: #e0e0e0;
-				text-shadow: none;
-				font-weight: 600;
-				font-size: 13px;
-				background-color: green;
-				color: white;
-			}
-			a.es-gdpr-admin-btn:hover {
-				color: #FFF;
-				background-color: #363b3f;
-			}
-			a.es-gdpr-admin-btn-secondary {
-				margin-left: 1em;
-				font-weight: 400;
-				background-color: #FFFFFF;
-				color: #000000;
-			}
+				.notice-warning {
+					border-left-color: #e0c5b1;
+    				border: 0.2em solid;
+				}
+				a.es-admin-btn {
+					margin-left: 10px;
+					padding: 4px 8px;
+					position: relative;
+					text-decoration: none;
+					border: none;
+					-webkit-border-radius: 2px;
+					border-radius: 2px;
+					background: #e0e0e0;
+					text-shadow: none;
+					font-weight: 600;
+					font-size: 13px;
+					color: white;
+					background-color: green;
+					display: inline-block;
+				}
+				a.es-admin-btn:hover {
+					color: #FFF;
+					background-color: #363b3f;
+				}
+				a.es-admin-btn-secondary {
+					margin-left: 1em;
+					font-weight: 400;
+					background-color: #e0c5b1;
+					color: #000000;
+					float: right;
+				}
 			</style>
 			<?php
 
-				$url = 'https://www.icegram.com/documentation/es-gdpr-how-to-enable-consent-checkbox-in-the-subscription-form/?utm_source=es&utm_medium=in_app_gdpr_banner&utm_campaign=view_banner';
-				$admin_notice_text_for_gdpr_consent = __( '<b style="letter-spacing:0.4px;">To honour GDPR, kindly enable the \'Consent Checkbox\' in the subscription form.</b>', ES_TDOMAIN );
-				echo '<div class="notice notice-warning"><p style="letter-spacing: 0.6px;">'.$admin_notice_text_for_gdpr_consent.'<a target="_blank" style="display:inline-block" class="es-gdpr-admin-btn" href="'.$url.'">'.__( 'Steps to enable', ES_TDOMAIN ).'</a><a style="display:inline-block" class="es-gdpr-admin-btn es-gdpr-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_gdpr_consent_notify">'.__( 'Ok, got it', ES_TDOMAIN ).'</a></p></div>';
+				$url = 'https://www.icegram.com/protect-your-email-list-using-email-subscribers-pro-captcha/?utm_source=es&utm_medium=in_app_banner&utm_campaign=view_banner_captcha_blog';
+				$admin_notice_text_for_pro_plan_upsell = __( '<b style="text-color: #000000">Want to protect your email list using captcha?</b>', ES_TDOMAIN );
+				echo '<div class="notice notice-warning" style="background-color: #e0c5b1;"><p style="letter-spacing: 0.6px;">'.$admin_notice_text_for_pro_plan_upsell.'<a target="_blank" class="es-admin-btn" href="'.$url.'">'.__( 'Here\'s how', ES_TDOMAIN ).'</a><a style="" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_captcha_blog_recommendation">'.__( 'Not interested. Dismiss this.', ES_TDOMAIN ).'</a></p></div>';
 		}
 
 	}
@@ -893,7 +855,9 @@ class es_cls_registerhook {
 
 		global $current_screen;
 
-		if($current_screen->post_type != 'es_template') return;
+		if( $current_screen->post_type != 'es_template' ) {
+			return;
+		}
 
 		?>
 		<style type="text/css">
@@ -1116,14 +1080,14 @@ function es_sync_registereduser( $user_id ) {
 		// No action is required
 	} else {
 		$es_sync_unserialized_data = maybe_unserialize($es_c_emailsubscribers);
-		if(($es_sync_unserialized_data['es_registered'] == "YES") && ($user_id != "")) {
+		if( ( $es_sync_unserialized_data['es_registered'] == "YES" ) && ( $user_id != "" ) ) {
 			$es_registered = $es_sync_unserialized_data['es_registered'];
 			$es_registered_group = $es_sync_unserialized_data['es_registered_group'];
 
 			$user_info = get_userdata($user_id);
 			$user_firstname = $user_info->user_firstname;
 
-			if($user_firstname == "") {
+			if( $user_firstname == "" ) {
 				$user_firstname = $user_info->user_login;
 			}
 			$user_mail = $user_info->user_email;
@@ -1183,11 +1147,11 @@ class es_widget_register extends WP_Widget {
 			'es_name'   => '',
 			'es_group'  => ''
 		);
-		$instance       = wp_parse_args( (array) $instance, $defaults);
-		$es_title       = $instance['es_title'];
-		$es_desc        = $instance['es_desc'];
-		$es_name        = $instance['es_name'];
-		$es_group       = $instance['es_group'];
+		$instance = wp_parse_args( (array) $instance, $defaults);
+		$es_title = $instance['es_title'];
+		$es_desc  = $instance['es_desc'];
+		$es_name  = $instance['es_name'];
+		$es_group = $instance['es_group'];
 		?>
 		<p>
 			<label for="<?php echo $this->get_field_id('es_title'); ?>"><?php echo __( 'Widget Title', ES_TDOMAIN ); ?></label>

@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Subscribers & Newsletters 3.5.2\n"
+"Project-Id-Version: Email Subscribers & Newsletters 3.5.3\n"
 "Report-Msgid-Bugs-To: https://www.icegram.com/contact/\n"
 "POT-Creation-Date: 2017-07-26 12:00:36+00:00\n"
-"PO-Revision-Date: Mon Jun 18 2018 16:42:48 GMT+0530 (IST)\n"
-"Last-Translator: admin <mansi.shah@appsmagnet.com>\n"
+"PO-Revision-Date: Mon Jul 02 2018 10:53:42 GMT+0530 (IST)\n"
+"Last-Translator: \n"
 "Language-Team: Icegram <hello@icegram.com>Language:\n"
 "Language: Italian\n"
 "Plural-Forms: nplurals=2; plural=n != 1\n"
@@ -23,33 +23,29 @@ msgstr ""
 "X-Loco-Target-Locale: it_IT"
 
 #: ../classes/es-register.php:727
-msgid "Check Pro plan"
-msgstr ""
-
-#: ../classes/es-register.php:765
 msgid ""
-"<b style=\"letter-spacing:0.4px;\">To honour GDPR, kindly enable the 'Consent "
-"Checkbox' in the subscription form.</b>"
+"<b style=\"text-color: #000000\">Want to protect your email list using captcha?"
+"</b>"
 msgstr ""
 
-#: ../classes/es-register.php:766
-msgid "Steps to enable"
+#: ../classes/es-register.php:728
+msgid "Here's how"
 msgstr ""
 
-#: ../classes/es-register.php:766
-msgid "Ok, got it"
+#: ../classes/es-register.php:728
+msgid "Not interested. Dismiss this."
 msgstr ""
 
-#: ../classes/es-register.php:936
+#: ../classes/es-register.php:900
 #, php-format
 msgid "%s for Post Notification: {{POSTTITLE}}"
 msgstr ""
 
-#: ../classes/es-register.php:936
+#: ../classes/es-register.php:900
 msgid "Available Keyword"
 msgstr ""
 
-#: ../classes/es-register.php:1014 ../classes/es-register.php:1030
+#: ../classes/es-register.php:978 ../classes/es-register.php:994
 #, php-format
 msgid ""
 "%s for Post Notification: {{NAME}}, {{EMAIL}}, {{DATE}}, {{POSTTITLE}}, "
@@ -57,7 +53,7 @@ msgid ""
 "{{POSTLINK-WITHTITLE}}, {{POSTLINK-ONLY}}, {{POSTFULL}}"
 msgstr ""
 
-#: ../classes/es-register.php:1038
+#: ../classes/es-register.php:1002
 #, php-format
 msgid "%s for Newsletter: {{NAME}}, {{EMAIL}}"
 msgstr ""
@@ -103,6 +99,11 @@ msgstr ""
 msgid "What data Email Subscribers - Group Selector stores on your end?"
 msgstr ""
 
+#: ../notification/notification-add.php:121 ../notification/notification-edit.php:
+#: 132
+msgid "Subscribers Group to send post notification to"
+msgstr ""
+
 #: ../sentmail/deliverreport-show.php:47 ../sentmail/sentmail-show.php:83
 msgid " &lt;&lt; "
 msgstr ""
@@ -118,7 +119,7 @@ msgid ""
 "deleted too and email will not be sent."
 msgstr ""
 
-#: ../settings/settings-edit.php:554
+#: ../settings/settings-edit.php:566
 msgid "Please enter valid email count."
 msgstr ""
 
@@ -172,7 +173,7 @@ msgid "<span style=\"color:#993399;\">Immediately</span>"
 msgstr "<span style=\"color:#993399;\">Immediatamente</span>"
 
 #: ../classes/es-register.php:162 ../classes/es-register.php:163 ../classes/es-
-#: register.php:826
+#: register.php:788
 msgid "Email Subscribers"
 msgstr "Email Iscritti"
 
@@ -182,7 +183,7 @@ msgid "Subscribers"
 msgstr "Iscritti"
 
 #: ../classes/es-register.php:168 ../classes/es-register.php:169 ../classes/es-
-#: register.php:814 ../classes/es-register.php:815 ../classes/es-register.php:820
+#: register.php:776 ../classes/es-register.php:777 ../classes/es-register.php:782
 msgid "Templates"
 msgstr "Modelli"
 
@@ -192,7 +193,7 @@ msgid "Post Notifications"
 msgstr "Notifiche Post"
 
 #: ../classes/es-register.php:174 ../classes/es-register.php:175 ../help/help.php:
-#: 360 ../sendmail/sendmail.php:93 ../settings/settings-edit.php:325
+#: 360 ../sendmail/sendmail.php:93 ../settings/settings-edit.php:337
 msgid "Newsletters"
 msgstr "Newsletter"
 
@@ -382,20 +383,7 @@ msgctxt "widget-page-enhanced-select"
 msgid "Please try after some time"
 msgstr "Per favore riprova tra qualche minuto"
 
-#: ../classes/es-register.php:726
-msgid ""
-"<b>Want readymade email templates?</b> Also want to <b>clean your "
-"subscribers list?</b> Come check our Pro plan."
-msgstr ""
-"<b>Desideri dei modelli email pronti all'uso?</b> E vuoi inoltre "
-"<b>mantenere pulita la tua lista degli iscritti ?</b> Guarda i nostri piani "
-"Pro."
-
-#: ../classes/es-register.php:727
-msgid "Not interested."
-msgstr "Non sono interessato."
-
-#: ../classes/es-register.php:791
+#: ../classes/es-register.php:753
 msgid ""
 "If you like <strong>Email Subscribers</strong>, please consider leaving us a "
 "<a target=\"_blank\" href=\"https://wordpress.org/support/plugin/email-"
@@ -407,125 +395,125 @@ msgstr ""
 "org/support/plugin/email-subscribers/reviews/?filter=5#new-post\">&#9733;"
 "&#9733;&#9733;&#9733;&#9733;</a>. Molte grazie in anticipo da Icegram !"
 
-#: ../classes/es-register.php:805
+#: ../classes/es-register.php:767
 #, php-format
 msgid "Email Subscribers version: <strong>%s</strong>"
 msgstr "Email Subscribers versione: <strong>%s</strong>"
 
-#: ../classes/es-register.php:816 ../classes/es-register.php:817
+#: ../classes/es-register.php:778 ../classes/es-register.php:779
 msgid "Add new Template"
 msgstr "Aggiungi nuovo Modello"
 
-#: ../classes/es-register.php:818
+#: ../classes/es-register.php:780
 msgid "Edit Templates"
 msgstr "Modifica Modello"
 
-#: ../classes/es-register.php:819
+#: ../classes/es-register.php:781
 msgid "New Templates"
 msgstr "Nuovo Modello"
 
-#: ../classes/es-register.php:821
+#: ../classes/es-register.php:783
 msgid "View Templates"
 msgstr "Visualizza Modelli"
 
-#: ../classes/es-register.php:822
+#: ../classes/es-register.php:784
 msgid "Search Templates"
 msgstr "Ricerca Modelli"
 
-#: ../classes/es-register.php:823
+#: ../classes/es-register.php:785
 msgid "No Templates found"
 msgstr "Nessun Modello trovato"
 
-#: ../classes/es-register.php:824
+#: ../classes/es-register.php:786
 msgid "No Templates found in Trash"
 msgstr "Nessun Modello trovato nel Cestino"
 
-#: ../classes/es-register.php:827
+#: ../classes/es-register.php:789
 msgid "Thumbnail (For Visual Representation only)"
 msgstr "Miniature (solo per rappresentazione visuale)"
 
-#: ../classes/es-register.php:828
+#: ../classes/es-register.php:790
 msgid "Set thumbnail"
 msgstr "Configura minuature"
 
-#: ../classes/es-register.php:865
+#: ../classes/es-register.php:827
 msgid "Template Type"
 msgstr "Tipo Modello"
 
-#: ../classes/es-register.php:866 ../settings/settings-edit.php:124
+#: ../classes/es-register.php:828 ../settings/settings-edit.php:124
 msgid "Thumbnail"
 msgstr "Miniatura"
 
-#: ../classes/es-register.php:914 ../sentmail/sentmail-show.php:108 ..
+#: ../classes/es-register.php:878 ../sentmail/sentmail-show.php:108 ..
 #: sentmail/sentmail-show.php:121
 msgid "Preview"
 msgstr "Anteprima"
 
-#: ../classes/es-register.php:943
+#: ../classes/es-register.php:907
 msgid "Select your Email Template Type"
 msgstr "Seleziona il tipo di Modello Email"
 
-#: ../classes/es-register.php:945
+#: ../classes/es-register.php:909
 msgid "Newsletter"
 msgstr "Newsletter"
 
-#: ../classes/es-register.php:946
+#: ../classes/es-register.php:910
 msgid "Post Notification"
 msgstr "Notifica Post"
 
-#: ../classes/es-register.php:995
+#: ../classes/es-register.php:959
 msgid "Preview Template"
 msgstr "Anteprima Modello"
 
-#: ../classes/es-register.php:1014 ../classes/es-register.php:1015 ../classes/es-
-#: register.php:1030 ../classes/es-register.php:1038
+#: ../classes/es-register.php:978 ../classes/es-register.php:979 ../classes/es-
+#: register.php:994 ../classes/es-register.php:1002
 msgid "Available Keywords"
 msgstr "Parole Chiave disponibili"
 
-#: ../classes/es-register.php:1015
+#: ../classes/es-register.php:979
 #, php-format
 msgid "<br/><br/>%s for Newsletter: {{NAME}}, {{EMAIL}}"
 msgstr "<br/><br/>%s per la Newsletter: {{NAME}}, {{EMAIL}}"
 
-#: ../classes/es-register.php:1073 ../subscribers/view-subscriber-show.php:289
+#: ../classes/es-register.php:1037 ../subscribers/view-subscriber-show.php:289
 msgid "Name"
 msgstr "Nome"
 
-#: ../classes/es-register.php:1080
+#: ../classes/es-register.php:1044
 msgid "Email *"
 msgstr "Email *"
 
-#: ../classes/es-register.php:1089 ../help/help.php:202
+#: ../classes/es-register.php:1053 ../help/help.php:202
 msgid "Subscribe"
 msgstr "Iscriviti"
 
-#: ../classes/es-register.php:1193
+#: ../classes/es-register.php:1157
 msgid "Widget Title"
 msgstr "Titolo del Widget"
 
-#: ../classes/es-register.php:1197
+#: ../classes/es-register.php:1161
 msgid "Short description about subscription form"
 msgstr "Breve descrizione per il modulo di iscrizione"
 
-#: ../classes/es-register.php:1201
+#: ../classes/es-register.php:1165
 msgid "Display Name Field"
 msgstr "Campo Visualizza Nome"
 
-#: ../classes/es-register.php:1203 ../settings/settings-edit.php:143 ..
-#: settings/settings-edit.php:218 ../subscribers/view-subscriber-sync.php:107
+#: ../classes/es-register.php:1167 ../settings/settings-edit.php:143 ..
+#: settings/settings-edit.php:224 ../subscribers/view-subscriber-sync.php:107
 msgid "YES"
 msgstr "SI"
 
-#: ../classes/es-register.php:1204 ../settings/settings-edit.php:144 ..
-#: settings/settings-edit.php:219 ../subscribers/view-subscriber-sync.php:106
+#: ../classes/es-register.php:1168 ../settings/settings-edit.php:144 ..
+#: settings/settings-edit.php:225 ../subscribers/view-subscriber-sync.php:106
 msgid "NO"
 msgstr "NO"
 
-#: ../classes/es-register.php:1208
+#: ../classes/es-register.php:1172
 msgid "Subscriber Group"
 msgstr "Gruppo Iscritti"
 
-#: ../export/export-email-address.php:50 ../export/export-email-address.php:54
+#: ../export/export-email-address.php:67 ../export/export-email-address.php:71
 msgid "Unexpected url submit has been detected!"
 msgstr "E' stato rilevato l'invio di un url non consentito !"
 
@@ -922,8 +910,8 @@ msgstr ""
 msgid "add Rainmaker’s form in Email Subscribers"
 msgstr "aggiungi modulo Rainmaker a Email Subscribers"
 
-#: ../job/es-optin.php:58 ../job/es-optin.php:68 ../job/es-unsubscribe.php:54 ..
-#: job/es-unsubscribe.php:61
+#: ../job/es-optin.php:59 ../job/es-optin.php:69 ../job/es-unsubscribe.php:55 ..
+#: job/es-unsubscribe.php:62
 msgid ""
 "Oops.. We are getting some technical error. Please try again or contact "
 "admin."
@@ -931,7 +919,7 @@ msgstr ""
 "Oops.. Si è verificato un problema tecnico. Riprova di nuovo o contatta "
 "l'Amministratore."
 
-#: ../job/es-optin.php:61
+#: ../job/es-optin.php:62
 msgid "This email address has already been confirmed."
 msgstr "Questo indirizzo email è già stato confermato."
 
@@ -966,15 +954,11 @@ msgstr "Aggiungi notifica"
 #: sentmail/deliverreport-show.php:61 ../sentmail/sentmail-preview.php:28 ..
 #: sentmail/sentmail-show.php:94 ../settings/settings-edit.php:43 ..
 #: subscribers/view-subscriber-add.php:118 ../subscribers/view-subscriber-edit.
-#: php:113 ../subscribers/view-subscriber-export.php:51 ../subscribers/view-
+#: php:113 ../subscribers/view-subscriber-export.php:54 ../subscribers/view-
 #: subscriber-import.php:149 ../subscribers/view-subscriber-show.php:247 ..
 #: subscribers/view-subscriber-sync.php:92 ../templates/template-preview.php:33
 msgid "Help"
 msgstr "Aiuto"
-
-#: ../notification/notification-add.php:121
-msgid "Select Subscribers Group"
-msgstr "Seleziona Gruppo Iscritti"
 
 #: ../notification/notification-add.php:125 ../notification/notification-add.php:
 #: 149 ../notification/notification-edit.php:136 ../notification/notification-
@@ -1076,11 +1060,6 @@ msgstr "Modifica notifica"
 #: php:53
 msgid "Add New"
 msgstr "Aggiungi nuovo"
-
-#: ../notification/notification-edit.php:132 ../subscribers/view-subscriber-show.
-#: php:303
-msgid "Update Subscribers Group"
-msgstr "Aggiorna gruppo iscritti"
 
 #: ../notification/notification-show.php:35 ../sentmail/sentmail-show.php:36
 msgid "Selected record deleted."
@@ -1214,8 +1193,8 @@ msgid "Delivery Report"
 msgstr "Rapporto di spedizione"
 
 #: ../sentmail/deliverreport-show.php:72 ../sentmail/deliverreport-show.php:83 ..
-#: subscribers/view-subscriber-export.php:58 ../subscribers/view-subscriber-
-#: export.php:66
+#: subscribers/view-subscriber-export.php:61 ../subscribers/view-subscriber-
+#: export.php:69
 msgid "Sno"
 msgstr "Sno"
 
@@ -1294,8 +1273,8 @@ msgid "Total"
 msgstr "Totale"
 
 #: ../sentmail/sentmail-show.php:115 ../sentmail/sentmail-show.php:128 ..
-#: subscribers/view-subscriber-export.php:61 ../subscribers/view-subscriber-
-#: export.php:69 ../subscribers/view-subscriber-show.php:293
+#: subscribers/view-subscriber-export.php:64 ../subscribers/view-subscriber-
+#: export.php:72 ../subscribers/view-subscriber-show.php:293
 msgid "Action"
 msgstr "Azione"
 
@@ -1533,7 +1512,7 @@ msgstr "Link di conferma per Doppio Opt-In"
 msgid "It is a readonly field and you are advised not to modify it."
 msgstr "E' un campo a sola lettura e non lo puoi modificare."
 
-#: ../settings/settings-edit.php:205
+#: ../settings/settings-edit.php:206
 msgid ""
 "Text to display after an email address is successfully subscribed from "
 "Double Opt-In (Confirmation) Email"
@@ -1541,7 +1520,7 @@ msgstr ""
 "Testo da visualizzare dopo che un indirizzo email iscritto con Doppio Opt-In "
 "(Conferma) è stato confermato"
 
-#: ../settings/settings-edit.php:206
+#: ../settings/settings-edit.php:207
 msgid ""
 "This text will be displayed once user clicks on email confirmation link from "
 "the Double Opt In (confirmation) Email."
@@ -1549,11 +1528,11 @@ msgstr ""
 "Questo testo viene visualizzato dopo che l'utente ha clicca sul link della "
 "email ricevuta per il Doppio Opt-In."
 
-#: ../settings/settings-edit.php:213
+#: ../settings/settings-edit.php:219
 msgid "Send Welcome Email to New Subscribers after Sign Up?"
 msgstr "Invia messaggio di benvenuto dopo che l'utente si è iscritto ?"
 
-#: ../settings/settings-edit.php:214
+#: ../settings/settings-edit.php:220
 msgid ""
 "To send welcome email to subscriber after successful signup. This option "
 "must be set to YES."
@@ -1561,11 +1540,11 @@ msgstr ""
 "Per inviare una mail di benventuo dopo che l'utente si è iscritto. Questa "
 "opzione deve essere su SI."
 
-#: ../settings/settings-edit.php:225
+#: ../settings/settings-edit.php:231
 msgid "Subject for Welcome Email"
 msgstr "Oggetto per l'email di benvenuto"
 
-#: ../settings/settings-edit.php:226
+#: ../settings/settings-edit.php:232
 msgid ""
 "Subject for the subscriber welcome email. This will be sent whenever a "
 "user's email is either confirmed (if Double Opt-In) / subscribed (if Single "
@@ -1575,11 +1554,11 @@ msgstr ""
 "l'utente ha confermato l'iscrizione (se Doppio Opt-In) oppure si è iscritto "
 "(Singolo Opt-In)."
 
-#: ../settings/settings-edit.php:232
+#: ../settings/settings-edit.php:238
 msgid "Email Content for Welcome Email"
 msgstr "Contenuto dell'email di benvenuto"
 
-#: ../settings/settings-edit.php:233
+#: ../settings/settings-edit.php:239
 msgid ""
 "Content for the subscriber welcome email whenever a user's email is either "
 "confirmed (if Double Opt In) / subscribed (if Single Opt In) successfully."
@@ -1589,11 +1568,11 @@ msgstr ""
 "confermato l'iscrizione (se Doppio Opt-In) oppure si è iscritto (se Singolo "
 "Opt-In)."
 
-#: ../settings/settings-edit.php:241
+#: ../settings/settings-edit.php:247
 msgid "Unsubscribe Link"
 msgstr "Link di cancellazione"
 
-#: ../settings/settings-edit.php:242
+#: ../settings/settings-edit.php:248
 msgid ""
 "This unsubscribe link is automatically added to all the emails that are sent "
 "from this plugin. It is a readonly field and you are advised not to modify "
@@ -1603,11 +1582,11 @@ msgstr ""
 "inviate con questo plugin. E' un campo a sola lettura e non può essere "
 "modificato."
 
-#: ../settings/settings-edit.php:248
+#: ../settings/settings-edit.php:254
 msgid "Unsubscribe Text in Email"
 msgstr "Testo Cancellazione nella mail"
 
-#: ../settings/settings-edit.php:249
+#: ../settings/settings-edit.php:255
 msgid ""
 "The text for the unsubscribe link. This text is automatically added with "
 "unsubscribe link in the emails.<br />Available Keyword: {{LINK}}"
@@ -1615,11 +1594,11 @@ msgstr ""
 "Il testo per il link di cancellazione. Questo testo viene aggiunto "
 "automaticamente alle email.<br />Parole Chiave disponibili: {{LINK}}"
 
-#: ../settings/settings-edit.php:255
+#: ../settings/settings-edit.php:262
 msgid "Text to display after an email address is unsubscribed"
 msgstr "Testo da visualizzare dopo che l'indirizzo email è stato disiscritto"
 
-#: ../settings/settings-edit.php:256
+#: ../settings/settings-edit.php:263
 msgid ""
 "This text will be displayed once user clicks on unsubscribe link from the "
 "email."
@@ -1627,11 +1606,11 @@ msgstr ""
 "Questo testo viene visualizzato quando l'utente clicca sul link di "
 "cancellazione."
 
-#: ../settings/settings-edit.php:263
+#: ../settings/settings-edit.php:275
 msgid "Error in the Subscribe / Confirmation Link"
 msgstr "Errore nel link di Cancellazione/Conferma"
 
-#: ../settings/settings-edit.php:264
+#: ../settings/settings-edit.php:276
 msgid ""
 "Default message to display if there is any issue while clicking on subscribe "
 "/ confirmation link from the Double Opt-In (Confirmation) emails."
@@ -1639,11 +1618,11 @@ msgstr ""
 "Messaggio standard da visualizzare se si verifica un problema nel link di "
 "Conferma / Cancellazione presente nella email in caso di Doppio Opt-In."
 
-#: ../settings/settings-edit.php:270
+#: ../settings/settings-edit.php:282
 msgid "Error in the Unsubscribe Link"
 msgstr "Errore nel link di Cancellazione"
 
-#: ../settings/settings-edit.php:271
+#: ../settings/settings-edit.php:283
 msgid ""
 "Default message to display if there is any issue while clicking on "
 "unsubscribe link from the emails."
@@ -1651,51 +1630,51 @@ msgstr ""
 "Messaggio standard da visualizzare se si verifica un problema nel link di "
 "cancellazione presente nelle email. "
 
-#: ../settings/settings-edit.php:283
+#: ../settings/settings-edit.php:295
 msgid "Select user roles who can access following menus. Only Admin can change this."
 msgstr ""
 "Seleziona il ruolo degli utenti che hanno accesso ai menu. Solo "
 "l'Amministratore può modificare questo."
 
-#: ../settings/settings-edit.php:289
+#: ../settings/settings-edit.php:301
 msgid "Subscribers Menu"
 msgstr "Menu Iscritti"
 
-#: ../settings/settings-edit.php:293 ../settings/settings-edit.php:305 ..
-#: settings/settings-edit.php:317 ../settings/settings-edit.php:329 ..
-#: settings/settings-edit.php:341
+#: ../settings/settings-edit.php:305 ../settings/settings-edit.php:317 ..
+#: settings/settings-edit.php:329 ../settings/settings-edit.php:341 ..
+#: settings/settings-edit.php:353
 msgid "Administrator Only"
 msgstr "Solo Amministratore"
 
-#: ../settings/settings-edit.php:294 ../settings/settings-edit.php:306 ..
-#: settings/settings-edit.php:318 ../settings/settings-edit.php:330 ..
-#: settings/settings-edit.php:342
+#: ../settings/settings-edit.php:306 ../settings/settings-edit.php:318 ..
+#: settings/settings-edit.php:330 ../settings/settings-edit.php:342 ..
+#: settings/settings-edit.php:354
 msgid "Administrator/Editor"
 msgstr "Amministratore/Editor"
 
-#: ../settings/settings-edit.php:295 ../settings/settings-edit.php:307 ..
-#: settings/settings-edit.php:319 ../settings/settings-edit.php:331 ..
-#: settings/settings-edit.php:343
+#: ../settings/settings-edit.php:307 ../settings/settings-edit.php:319 ..
+#: settings/settings-edit.php:331 ../settings/settings-edit.php:343 ..
+#: settings/settings-edit.php:355
 msgid "Administrator/Editor/Author/Contributor"
 msgstr "Amministratore/Editor/Autore/Contributore"
 
-#: ../settings/settings-edit.php:301
+#: ../settings/settings-edit.php:313
 msgid "Templates Menu"
 msgstr "Menu Modelli"
 
-#: ../settings/settings-edit.php:313
+#: ../settings/settings-edit.php:325
 msgid "Post Notifications Menu"
 msgstr "Menu Notifiche Post"
 
-#: ../settings/settings-edit.php:337
+#: ../settings/settings-edit.php:349
 msgid "Reports Menu"
 msgstr "Menu Rapporti"
 
-#: ../settings/settings-edit.php:354
+#: ../settings/settings-edit.php:366
 msgid "Cron job URL"
 msgstr "URL del Cron Job"
 
-#: ../settings/settings-edit.php:355
+#: ../settings/settings-edit.php:367
 msgid ""
 "This is your Cron Job URL. It is a readonly field and you are advised not to "
 "modify it."
@@ -1703,23 +1682,23 @@ msgstr ""
 "Questo è il tuo URL per il Cron Job. E' un campo a sola lettura e non può "
 "essere modificato."
 
-#: ../settings/settings-edit.php:364
+#: ../settings/settings-edit.php:376
 msgid "Email Count"
 msgstr "Numero di Email"
 
-#: ../settings/settings-edit.php:365
+#: ../settings/settings-edit.php:377
 msgid "Number of emails that you want to trigger per hour."
 msgstr "Nuomero di email che vuoi spedire all'ora."
 
-#: ../settings/settings-edit.php:370
+#: ../settings/settings-edit.php:382
 msgid "(Your web host has limits. We suggest 50 emails per hour to be safe.)"
 msgstr "(Il tuo sito web ha dei limiti. Ti suggerisco 50 email all'ora per sicurezza)"
 
-#: ../settings/settings-edit.php:375
+#: ../settings/settings-edit.php:387
 msgid "Cron Report"
 msgstr "Rapporto del Cron"
 
-#: ../settings/settings-edit.php:376
+#: ../settings/settings-edit.php:388
 msgid ""
 "Email to admin whenever a cron URL is triggered from your server.<br "
 "/>Available Keywords: {{DATE}}, {{SUBJECT}}, {{COUNT}}"
@@ -1727,11 +1706,11 @@ msgstr ""
 "Invia email all'Amministratore quando un cron viene gestito dal server<br />."
 " Parole chiave disponibili: {{DATE}}, {{SUBJECT}}, {{COUNT}}"
 
-#: ../settings/settings-edit.php:386
+#: ../settings/settings-edit.php:398
 msgid "What is Cron (auto emails) and how to setup Cron Job?"
 msgstr "Che cos'è un Cron (invio email automatico) e come configurare un Cron Job ?"
 
-#: ../settings/settings-edit.php:387
+#: ../settings/settings-edit.php:399
 msgid ""
 "<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails/?"
@@ -1743,7 +1722,7 @@ msgstr ""
 "utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page\">Che cos'è "
 "Cron?</a>"
 
-#: ../settings/settings-edit.php:388
+#: ../settings/settings-edit.php:400
 msgid ""
 "<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-cpanel/?"
@@ -1755,7 +1734,7 @@ msgstr ""
 "utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page\">Configura "
 "un cron job in cPanel</a>"
 
-#: ../settings/settings-edit.php:389
+#: ../settings/settings-edit.php:401
 msgid ""
 "<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-how-to-"
 "schedule-cron-emails-in-parallels-plesk/?"
@@ -1767,7 +1746,7 @@ msgstr ""
 "utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page\">Configura "
 "un cron job in Plesk</a>"
 
-#: ../settings/settings-edit.php:390
+#: ../settings/settings-edit.php:402
 msgid ""
 "<a target=\"_blank\" href=\"https://www.icegram.com/documentation/es-what-to-do-"
 "if-hosting-doesnt-support-cron-jobs/?"
@@ -1779,19 +1758,19 @@ msgstr ""
 "utm_source=es&utm_medium=in_app&utm_campaign=view_docs_help_page\">Il tuo "
 "Hosting non supporta i cron job ?</a>"
 
-#: ../settings/settings-edit.php:505
+#: ../settings/settings-edit.php:517
 msgid "Please enter sender of notifications from name."
 msgstr "Inserisci il nome del mittente delle notifiche."
 
-#: ../settings/settings-edit.php:510
+#: ../settings/settings-edit.php:522
 msgid "Please enter sender of notifications from email."
 msgstr "Inserisci l'email del mittente delle notifiche."
 
-#: ../settings/settings-edit.php:568
+#: ../settings/settings-edit.php:580
 msgid "Settings Saved."
 msgstr "Configurazione salvata."
 
-#: ../settings/settings-edit.php:571
+#: ../settings/settings-edit.php:583
 msgid "Oops, unable to update."
 msgstr "Oops, impossibile aggiornare."
 
@@ -1825,14 +1804,14 @@ msgid "Invalid Email."
 msgstr "Email non valida."
 
 #: ../subscribers/view-subscriber-add.php:114 ../subscribers/view-subscriber-edit.
-#: php:109 ../subscribers/view-subscriber-export.php:48 ../subscribers/view-
+#: php:109 ../subscribers/view-subscriber-export.php:51 ../subscribers/view-
 #: subscriber-import.php:146 ../subscribers/view-subscriber-show.php:243 ..
 #: subscribers/view-subscriber-sync.php:89
 msgid "Add New Subscriber"
 msgstr "Aggiungi nuovo iscritto"
 
 #: ../subscribers/view-subscriber-add.php:115 ../subscribers/view-subscriber-edit.
-#: php:110 ../subscribers/view-subscriber-export.php:49 ../subscribers/view-
+#: php:110 ../subscribers/view-subscriber-export.php:52 ../subscribers/view-
 #: subscriber-import.php:213 ../subscribers/view-subscriber-show.php:244 ..
 #: subscribers/view-subscriber-sync.php:90
 msgid "Import"
@@ -1845,7 +1824,7 @@ msgid "Export"
 msgstr "Esporta"
 
 #: ../subscribers/view-subscriber-add.php:117 ../subscribers/view-subscriber-edit.
-#: php:112 ../subscribers/view-subscriber-export.php:50 ../subscribers/view-
+#: php:112 ../subscribers/view-subscriber-export.php:53 ../subscribers/view-
 #: subscriber-import.php:148 ../subscribers/view-subscriber-show.php:246 ..
 #: subscribers/view-subscriber-sync.php:143
 msgid "Sync"
@@ -1938,63 +1917,63 @@ msgstr ""
 msgid "Go back to Subscribers dashboard"
 msgstr "Torna alla Bacheca degli Iscritti"
 
-#: ../subscribers/view-subscriber-export.php:47
+#: ../subscribers/view-subscriber-export.php:50
 msgid "Export Email Addresses"
 msgstr "Esporta indirizzi email"
 
-#: ../subscribers/view-subscriber-export.php:59 ../subscribers/view-subscriber-
-#: export.php:67
+#: ../subscribers/view-subscriber-export.php:62 ../subscribers/view-subscriber-
+#: export.php:70
 msgid "Type of List to Export"
 msgstr "Tipo di lista per esportazione"
 
-#: ../subscribers/view-subscriber-export.php:60 ../subscribers/view-subscriber-
-#: export.php:68
+#: ../subscribers/view-subscriber-export.php:63 ../subscribers/view-subscriber-
+#: export.php:71
 msgid "Total Emails Count"
 msgstr "Totale email"
 
-#: ../subscribers/view-subscriber-export.php:74
+#: ../subscribers/view-subscriber-export.php:77
 msgid "1"
 msgstr "1"
 
-#: ../subscribers/view-subscriber-export.php:75
+#: ../subscribers/view-subscriber-export.php:78
 msgid "All Subscribers"
 msgstr "Tutti gli iscritti"
 
-#: ../subscribers/view-subscriber-export.php:77 ../subscribers/view-subscriber-
-#: export.php:83 ../subscribers/view-subscriber-export.php:89 ../subscribers/view-
-#: subscriber-export.php:95 ../subscribers/view-subscriber-export.php:101
+#: ../subscribers/view-subscriber-export.php:80 ../subscribers/view-subscriber-
+#: export.php:86 ../subscribers/view-subscriber-export.php:92 ../subscribers/view-
+#: subscriber-export.php:98 ../subscribers/view-subscriber-export.php:104
 msgid "Click to Export in CSV"
 msgstr "Clicca per esportare in CSV"
 
-#: ../subscribers/view-subscriber-export.php:80
+#: ../subscribers/view-subscriber-export.php:83
 msgid "2"
 msgstr "2"
 
-#: ../subscribers/view-subscriber-export.php:81
+#: ../subscribers/view-subscriber-export.php:84
 msgid "Active Subscribers (Status: Confirmed & Single Opt In)"
 msgstr "Iscritti attivi (Stato: Confermato e singolo Opt In)"
 
-#: ../subscribers/view-subscriber-export.php:86
+#: ../subscribers/view-subscriber-export.php:89
 msgid "3"
 msgstr "3"
 
-#: ../subscribers/view-subscriber-export.php:87
+#: ../subscribers/view-subscriber-export.php:90
 msgid "Inactive Subscribers (Status: Unconfirmed & Unsubscribed)"
 msgstr "Utenti inattivi (Stato: Non confermato e Disiscritto)"
 
-#: ../subscribers/view-subscriber-export.php:92
+#: ../subscribers/view-subscriber-export.php:95
 msgid "4"
 msgstr "4"
 
-#: ../subscribers/view-subscriber-export.php:93
+#: ../subscribers/view-subscriber-export.php:96
 msgid "WordPress Registered Users"
 msgstr "Utenti registrati WordPress"
 
-#: ../subscribers/view-subscriber-export.php:98
+#: ../subscribers/view-subscriber-export.php:101
 msgid "5"
 msgstr "5"
 
-#: ../subscribers/view-subscriber-export.php:99
+#: ../subscribers/view-subscriber-export.php:102
 msgid "Commented Authors"
 msgstr "Autori commentati"
 
@@ -2124,6 +2103,10 @@ msgstr "Azioni massive"
 #: show.php:413
 msgid "Resend Confirmation"
 msgstr "Reinvia conferma"
+
+#: ../subscribers/view-subscriber-show.php:303
+msgid "Update Subscribers Group"
+msgstr "Aggiorna gruppo iscritti"
 
 #: ../subscribers/view-subscriber-show.php:304
 msgid "Update Subscribers Status"

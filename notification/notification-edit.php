@@ -113,7 +113,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 	<style>
 		.form-table th {
-			width: 250px;
+			width: 400px;
 		}
 	</style>
 
@@ -129,7 +129,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<tbody>
 						<tr>
 							<th scope="row">
-								<label for="tag-link"><?php echo __( 'Update Subscribers Group', ES_TDOMAIN ); ?></label>
+								<label for="tag-link"><?php echo __( 'Subscribers Group to send post notification to', ES_TDOMAIN ); ?></label>
 							</th>
 							<td>
 								<select name="es_note_group" id="es_note_group">

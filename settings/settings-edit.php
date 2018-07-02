@@ -200,6 +200,7 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 				</th>
 				<td><input name="es_c_optinlink" type="text" id="es_c_optinlink" value="<?php echo esc_html(stripslashes($this->form['ig_es_optinlink'])); ?>" size="60" maxlength="225" readonly /></td>
 			</tr>
+			<?php ob_start(); ?>
 			<tr class="es-signup-confirmation hidden">
 				<th scope="row">
 					<label for="elp"><?php echo __( 'Text to display after an email address is successfully subscribed from Double Opt-In (Confirmation) Email', ES_TDOMAIN ); ?>
@@ -207,6 +208,11 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 				</th>
 				<td><textarea size="100" id="es_c_subhtml" rows="4" cols="58" name="es_c_subhtml"><?php echo esc_html(stripslashes($this->form['ig_es_successmsg'])); ?></textarea></td>
 			</tr>
+			<?php $es_optin_settings = ob_get_clean(); 
+				  $es_type = 'es_optin';
+				  $es_optin_settings = apply_filters('es_optin_settings', $es_optin_settings, $es_type);
+				  echo $es_optin_settings;
+			?>
 			<!-------------------------------------------------------------------------------->
 			<tr class="es-signup-confirmation hidden">
 				<th scope="row">
@@ -250,6 +256,7 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 				</th>
 				<td><textarea size="100" id="es_c_unsubtext" rows="4" cols="58" name="es_c_unsubtext"><?php echo esc_html(stripslashes($this->form['ig_es_unsubcontent'])); ?></textarea></td>
 			</tr>
+			<?php ob_start(); ?>
 			<tr class="es-signup-confirmation hidden">
 				<th scope="row">
 					<label for="elp"><?php echo __( 'Text to display after an email address is unsubscribed', ES_TDOMAIN ); ?>
@@ -257,6 +264,11 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 				</th>
 				<td><textarea size="100" id="es_c_unsubhtml" rows="4" cols="58" name="es_c_unsubhtml"><?php echo esc_html(stripslashes($this->form['ig_es_unsubtext'])); ?></textarea></td>
 			</tr>
+			<?php $es_optin_settings = ob_get_clean(); 
+			      $es_type = 'es_unsubscribe';
+				  $es_optin_settings = apply_filters('es_optin_settings', $es_optin_settings, $es_type);
+				  echo $es_optin_settings;
+			?>
 			<!-------------------------------------------------------------------------------->
 			<tr class="es-signup-confirmation hidden">
 				<th scope="row">

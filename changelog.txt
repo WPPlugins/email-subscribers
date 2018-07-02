@@ -4,6 +4,14 @@ Author		: Icegram
 Author URI	: https://www.icegram.com/
 License		: GPLv3
 
+***********************************************************Version 3.5.3************************************************************
+
+* Fix: Notices on Subscribers -> Sync page (Illegal string offset ‘es_registered’ & ‘es_registered_group’)
+* Update: Use of $wpdb->prepare for direct queries to the database
+* Update: Text improvements while creating/editing post notification
+* Update: POT file
+* Localization: Translation for Swedish (sv_SE) language updated (Thanks to Rune Svennelid)
+* Localization: Made all translation files up-to-date with latest POT file
 
 ***********************************************************Version 3.5.2************************************************************
 
