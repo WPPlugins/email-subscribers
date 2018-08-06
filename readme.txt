@@ -4,8 +4,8 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Author URI: https://www.icegram.com/
 Tags: subscription, newsletter, email marketing, post notification, email newsletter form, email signup, email widget, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.9
-Tested up to: 4.9.7
-Stable tag: 3.5.4
+Tested up to: 4.9.8
+Stable tag: 3.5.5
 License: GPLv3
 License URI: http://www.gnu.org/licenses
 
@@ -36,7 +36,7 @@ I am very satisfied with this easy and complete plugin/widget. In 5 minutes or l
 
 * Send **notification emails** to subscribers when new posts are published.
 * Option to **schedule email (Cron job option)** or **send them manually**.
-* **Collect customer emails by adding a subscription box (Widget/Shortcode/PHP Code)**.
+* **Collect customer emails by adding a subscription box (Widget/Shortcode/PHP Cod)**.
 * **Double Opt-in and Single Opt-in** facility for subscribers.
 * **Email notification** to admin when user **signs up** (Optional).
 * **Automatic welcome email** to subscribers (Optional).
@@ -60,17 +60,18 @@ Email subscribers lets you collect leads from anyplace on your website. You can 
 
 *   **Shortcode for any posts or pages**
 
-`[email-subscribers namefield="YES" desc="" group="Public"]`
+    ` [email-subscribers namefield="YES" desc="" group="Public"] `
 
 *   **Widget option**
 
-Go to Appearance -> Widgets. Drag and drop the Email Subscribers widget to your desired location.
+    Go to Appearance -> Widgets. Drag and drop the Email Subscribers widget to your desired location.
 
 *   **Add directly in the theme**
 
-Add following line of PHP code directly in your theme :
-`es_subbox( $namefield = "YES", $desc = "", $group = "" );`
+    Add following line of PHP code directly in your theme :
 
+    ` es_subbox( $namefield =  "YES", $desc = "", $group = "" ); `
+    
 > **Great Plugin** -
 > Works as expected. Great way to build an email list on your own site. It allows my clients to manage their own lists via login. I love the automatic notifications to subscribers when new posts are created. Looking forward to a “premium” paid version that includes email templates.
 > - [jj9617](https://wordpress.org/support/topic/great-plugin-10646/)
@@ -340,6 +341,12 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.5.5 (06.08.2018) =
+
+* Enhancement : Improved onboarding 
+* Fix: "Notice: get_currentuserinfo is deprecated"
+* Fix: Import CSV not working if list contains only one record
 
 = 3.5.4 (23.07.2018) =
 
@@ -835,6 +842,12 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
 
 == Upgrade Notice ==
+
+= 3.5.5 (06.08.2018) =
+
+* Enhancment : Improved onboarding 
+* Fix: "Notice: get_currentuserinfo is deprecated"
+* Fix: Import CSV not working if list contains only one record
 
 = 3.5.4 (23.07.2018) =
 

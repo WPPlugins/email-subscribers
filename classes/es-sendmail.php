@@ -45,7 +45,6 @@ class es_cls_sendmail {
 			}
 
 			$notification = es_cls_notification::es_notification_prepare($post_id);
-
 			if ( count($notification) > 0 ) {
 
 				$template_id = $notification[0]["es_note_templ"];
@@ -94,9 +93,9 @@ class es_cls_sendmail {
 
 		$settings = es_cls_settings::es_get_all_settings();
 		if( trim($settings['ig_es_fromname']) == "" || trim($settings['ig_es_fromemail']) == '' ) {
-			get_currentuserinfo();
-			$sender_name = $user_login;
-			$sender_email = $user_email;
+			$current_user = ( function_exists('wp_get_current_user') ) ? wp_get_current_user() : get_currentuserinfo();
+			$sender_name = $current_user->user_login;
+			$sender_email = $current_user->user_email;
 		} else {
 			$sender_name = stripslashes($settings['ig_es_fromname']);
 			$sender_email = $settings['ig_es_fromemail'];
@@ -224,9 +223,9 @@ class es_cls_sendmail {
 		$es_c_usermailoption = $settings['ig_es_welcomeemail'];
 
 		if( trim($settings['ig_es_fromname']) == "" || trim($settings['ig_es_fromemail']) == '' ) {
-			get_currentuserinfo();
-			$sender_name = $user_login;
-			$sender_email = $user_email;
+			$current_user = ( function_exists('wp_get_current_user') ) ? wp_get_current_user() : get_currentuserinfo();
+			$sender_name = $current_user->user_login;
+			$sender_email = $current_user->user_email;
 		} else {
 			$sender_name = stripslashes($settings['ig_es_fromname']);
 			$sender_email = $settings['ig_es_fromemail'];

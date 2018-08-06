@@ -160,11 +160,11 @@ ul.checkmark li:after {
 		<div class="es_featured_column_container">
 			<div class="column_one_half">
 				<div class="es_monthly_price"><b>$12/</b><?php _e('month', ES_TDOMAIN); ?></div>
-				<a href="https://www.icegram.com/?buy-now=39043&amp;qty=1&amp;coupon=&amp;with-cart=1&amp;page=5" target="_blank" rel="noopener" class="es_button"><?php _e('Sign up for monthly', ES_TDOMAIN); ?></a>
+				<a href="https://www.icegram.com/?buy-now=39043&amp;qty=1&amp;coupon=&amp;with-cart=1&amp;page=5&utm_source=es&utm_medium=in_app_pricing&utm_campaign=es_monthly" target="_blank" rel="noopener" class="es_button"><?php _e('Sign up for monthly', ES_TDOMAIN); ?></a>
 			</div>
 			<div class="column_one_half last es_save_price">
 				<div class="es_yearly_price"><b>$120/</b><?php _e('year', ES_TDOMAIN); ?></div>
-				<a href="https://www.icegram.com/?buy-now=39944&amp;qty=1&amp;coupon=&amp;with-cart=1&amp;page=5" target="_blank" rel="noopener" class="es_button"><?php _e('Sign up for yearly', ES_TDOMAIN); ?></a>
+				<a href="https://www.icegram.com/?buy-now=39944&amp;qty=1&amp;coupon=&amp;with-cart=1&amp;page=5utm_source=es&utm_medium=in_app_pricing&utm_campaign=es_yearly" target="_blank" rel="noopener" class="es_button"><?php _e('Sign up for yearly', ES_TDOMAIN); ?></a>
 			</div>
 		</div>
 	</div>

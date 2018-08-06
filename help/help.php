@@ -184,13 +184,19 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<?php
 		$es_plugin_data = get_plugin_data( WP_PLUGIN_DIR.'/email-subscribers/email-subscribers.php' );
 		$es_current_version = $es_plugin_data['Version'];
+		$admin_email = get_option('admin_email');
 	?>
 
 	<div class="about-header">
-		<h1><?php echo __( 'Welcome to Email Subscribers!', ES_TDOMAIN ); ?></h1>
-		<div class="es-about-text"><?php echo __( 'Thanks for installing and we hope you will enjoy using this plugin.', ES_TDOMAIN ); ?></div>
-		<div class="es-notify-about-new-post-1"><?php echo __( 'By default, subscribers subscribed via Email Subscribers, will receive email updates when you post a new blog. You can turn these updates off like this:', ES_TDOMAIN ); ?></div>
-		<div class="es-notify-about-new-post-2"><?php echo __( 'Email Subscribers -> Post Notification -> Edit -> Select Notification Status when a new post is published -> Disable -> Save.', ES_TDOMAIN ); ?></div>
+		<h1><?php echo __( 'Welcome to the Email Subscribers Community!', ES_TDOMAIN ); ?></h1>
+		<div class="es-about-text"><?php echo __( 'We hope our plugin adds to your success 🏆', ES_TDOMAIN ); ?></div>
+		<div class="es-notify-about-new-post-1"><?php echo __( 'To get started, we did some initial setup to save your time 😊', ES_TDOMAIN ); ?></div>
+		<ul>
+			<li class="es-notify-about-new-post-2"><?php echo __( '1. Created a lead collecting form and added it the default widget area in your WP admin', ES_TDOMAIN ); ?></li>
+			<li class="es-notify-about-new-post-2"><?php echo __( '2. Created a "Test" subscriber group and added "', ES_TDOMAIN ) .$admin_email . __('" to it.', ES_TDOMAIN ); ?></li>
+			<li class="es-notify-about-new-post-2"><?php echo __( '3. Sent a test post notification, test newsletter to the test subscriber group.', ES_TDOMAIN ); ?></li>
+		</ul>
+		
 		<div class="wrap klawoo-form">
 			<table class="form-table">
 				<tr>

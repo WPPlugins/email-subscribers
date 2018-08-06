@@ -57,6 +57,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		if( $extension === 'csv' ) {
 			$csv = es_cls_common::es_readcsv($tmpname);
+			array_shift($csv);
 		}
 
 		//	No errors found, we can add this Group to the table
@@ -65,9 +66,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 				$inserted = 0;
 				$duplicate = 0;
 				$invalid = 0;
-				for ($i = 1; $i < count($csv) - 1; $i++) {
-					$form["es_email_mail"] = trim($csv[$i][0]);
-					$form["es_email_name"] = trim($csv[$i][1]);
+				foreach ($csv as  $value) {
+					$form["es_email_mail"] = trim($value[0]);
+					$form["es_email_name"] = trim($value[1]);
 					$form["es_email_group"] = $es_email_group;
 					$form["es_email_status"] = $es_email_status;
 					$form['es_nonce'] = wp_create_nonce( 'es-subscribe' );

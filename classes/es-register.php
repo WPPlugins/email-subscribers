@@ -90,8 +90,10 @@ class es_cls_registerhook {
 		} else {
 			// Inserting dummy data on first activation
 			es_cls_default::es_pluginconfig_default();
-			es_cls_default::es_template_default();
 			es_cls_default::es_subscriber_default();
+			es_cls_default::es_template_default();
+			update_option( 'ig_es_sample_data_imported', 'yes' );
+			
 			//current version and date on activation
 			$es_plugin_meta_data = get_plugin_data( WP_PLUGIN_DIR . '/email-subscribers/email-subscribers.php' );
 			$es_current_version  = $es_plugin_meta_data['Version'];

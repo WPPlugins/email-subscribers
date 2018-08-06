@@ -56,81 +56,136 @@ class es_cls_default {
 		return true;
 	}
 
-	public static function es_template_default() {
-
-		// Temp workaround - in future use option=ig_es_sample_data_imported to check against
-		$result = es_cls_dbquery::es_view_subscriber_count(0);
-		if ($result == 0) {
-
-			//Adding a sample Post Notification Template
-			$es_b = "Hello {{NAME}},\r\n\r\n";
-			$es_b .= "We have published a new blog article on our website : {{POSTTITLE}}\r\n";
-			$es_b .= "{{POSTIMAGE}}\r\n\r\n";
-			$es_b .= "You can view it from this link : ";
-			$es_b .= "{{POSTLINK}}\r\n\r\n";
-			$es_b .= "Thanks & Regards,\r\n";
-			$es_b .= "Admin\r\n\r\n";
-			$es_b .= "You received this email because in the past you have provided us your email address : {{EMAIL}} to receive notifications when new updates are posted.";
-
-			// Create Post Notification object
-			$es_post = array(
-			  'post_title'    => 'New Post Published - {{POSTTITLE}}',
-			  'post_content'  => $es_b,
-			  'post_status'   => 'publish',
-			  'post_type'     => 'es_template',
-			  'meta_input'    => array( 'es_template_type' => 'Post Notification'
-										)
-			);
-			// Insert the post into the database
-			$last_inserted_id = wp_insert_post( $es_post );
-			
-			// Adding a Post Notification for above created template
-			$form["es_note_group"] = "Public";
-			$form["es_note_status"] = "Enable";
-			$form["es_note_templ"] = $last_inserted_id;
-
-			$listcategory = "";
-			$args = array( 'hide_empty' => 0, 'orderby' => 'name', 'order' => 'ASC' );
-			$categories = get_categories($args);
-			$total = count($categories);
-			$i = 1;
-			foreach($categories as $category) {
-				$listcategory = $listcategory . " ##" . $category->cat_name . "## ";
-				if($i < $total) {
-					$listcategory = $listcategory .  "--";
-				}
-				$i = $i + 1;
-			}
-			$form["es_note_cat"] = $listcategory;
-			es_cls_notification::es_notification_ins($form, "insert");
-
-			// Adding a sample Newsletter Template
-			$Sample = '<strong style="color: #990000">What can you achieve using Email Subscribers?</strong><p>Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it is published.';
-			$Sample .= ' You can also Import or Export subscribers from any list to Email Subscribers.</p>';
-			$Sample .= ' <strong style="color: #990000">Plugin Features</strong><ol>';
-			$Sample .= ' <li>Send notification emails to subscribers when new blog posts are published.</li>';
-			$Sample .= ' <li>Subscribe form available with 3 options to setup.</li>';
-			$Sample .= ' <li>Double Opt-In and Single Opt-In support.</li>';
-			$Sample .= ' <li>Email notification to admin when a new user signs up (Optional).</li>';
-			$Sample .= ' <li>Automatic welcome email to subscriber.</li>';
-			$Sample .= ' <li>Auto add unsubscribe link in the email.</li>';
-			$Sample .= ' <li>Import/Export subscriber emails to migrate to any lists.</li>';
-			$Sample .= ' <li>Default WordPress editor to create emails.</li>';
-			$Sample .= ' </ol>';
-			$Sample .= ' <strong>Thanks & Regards,</strong><br>Admin';
-			$es_post = array(
-			  'post_title'    => 'Welcome To Email Subscribers',
-			  'post_content'  => $Sample,
-			  'post_status'   => 'publish',
-			  'post_type'     => 'es_template',
-			  'meta_input'    => array( 'es_template_type' => 'Newsletter'
-										)
-			);
-			// Insert the post into the database
-			$last_inserted_id = wp_insert_post( $es_post );
-
-			update_option( 'ig_es_sample_data_imported', 'yes' );
+	public static function es_default_widget( $sidebars_widgets ){
+		$set_widget = get_option( 'ig_es_set_widget', 'no' );
+		$ig_es_sample_data_imported = get_option( 'ig_es_sample_data_imported', 'no' );
+		if ( 'yes' === $set_widget  || 'yes' === $ig_es_sample_data_imported ) return;
+		$sidebars_widgets = get_option( 'sidebars_widgets' );
+		$widget_email_subscribers_1 = get_option( 'widget_email-subscribers' );
+		if ( empty( $widget_email_subscribers_1 ) || ! is_array( $widget_email_subscribers_1 ) ) {
+			$widget_email_subscribers_1 = array(
+														'_multiwidget' => 1
+													);
 		}
+
+		$instance = array();
+		$instance['es_pre'] = 'widget';
+		$instance['es_group'] = 'Public';
+		$instance['es_desc'] = '';
+		$instance['es_name'] = 'YES';
+		if ( count( $widget_email_subscribers_1 ) < 2 ) {
+			$widget_email_subscribers_1[] = $instance;
+		}
+
+		end( $widget_email_subscribers_1 );
+		$last_id = key( $widget_email_subscribers_1 );
+
+		update_option( 'widget_email-subscribers', $widget_email_subscribers_1 );
+
+		if ( ! empty( $sidebars_widgets ) ) {
+			foreach ( $sidebars_widgets as $key => $sidebars_widget ) {
+				if ( strpos( $key, 'sidebar' ) !== false && ! in_array( 'email-subscribers-' . $last_id, $sidebars_widgets[ $key ] ) ) {
+					if ( empty( $sidebars_widgets[ $key ] ) || ! is_array( $sidebars_widgets[ $key ] ) ) {
+						$sidebars_widgets[ $key ] = array();
+					}
+					if ( count( $sidebars_widgets[ $key ] ) > 1 ) {
+						array_splice( $sidebars_widgets[ $key ], 1, 0, 'email-subscribers-' . $last_id );
+					} else {
+						$sidebars_widgets[ $key ][] = 'email-subscribers-' . $last_id;
+					}
+					break;
+				}
+			}
+		} else {
+			$sidebars_widgets = array(
+									'sidebar-0' => array( 'email-subscribers-' . $last_id )
+								);
+		}
+
+		update_option( 'sidebars_widgets', $sidebars_widgets );
+
+		update_option( 'ig_es_set_widget', 'yes' );
+
+	}
+
+	public static function es_template_default() {
+		// Temp workaround - in future use option=ig_es_sample_data_imported to check against
+		// $result = es_cls_dbquery::es_view_subscriber_count(0);
+		// if ($result == 0) {
+		$ig_es_sample_data_imported = get_option( 'ig_es_sample_data_imported', 'no' );
+		if ( 'yes' === $ig_es_sample_data_imported ) return;
+		//Adding a sample Post Notification Template
+		$es_b = "Hello {{NAME}},\r\n\r\n";
+		$es_b .= "We have published a new blog article on our website : {{POSTTITLE}}\r\n";
+		$es_b .= "{{POSTIMAGE}}\r\n\r\n";
+		$es_b .= "You can view it from this link : ";
+		$es_b .= "{{POSTLINK}}\r\n\r\n";
+		$es_b .= "Thanks & Regards,\r\n";
+		$es_b .= "Admin\r\n\r\n";
+		$es_b .= "You received this email because in the past you have provided us your email address : {{EMAIL}} to receive notifications when new updates are posted.";
+
+		// Create Post Notification object
+		$es_post = array(
+		  'post_title'    => 'New Post Published - {{POSTTITLE}}',
+		  'post_content'  => $es_b,
+		  'post_status'   => 'publish',
+		  'post_type'     => 'es_template',
+		  'meta_input'    => array( 'es_template_type' => 'Post Notification'
+									)
+		);
+		// Insert the post into the database
+		$last_inserted_id = wp_insert_post( $es_post );
+		
+		// Adding a Post Notification for above created template
+		$form["es_note_group"] = "Test";
+		$form["es_note_status"] = "Enable";
+		$form["es_note_templ"] = $last_inserted_id;
+
+		$listcategory = "";
+		$args = array( 'hide_empty' => 0, 'orderby' => 'name', 'order' => 'ASC' );
+		$categories = get_categories($args);
+		$total = count($categories);
+		$i = 1;
+		foreach($categories as $category) {
+			$listcategory = $listcategory . " ##" . $category->cat_name . "## ";
+			if($i < $total) {
+				$listcategory = $listcategory .  "--";
+			}
+			$i = $i + 1;
+		}
+		$form["es_note_cat"] = $listcategory;
+		es_cls_notification::es_notification_ins($form, "insert");
+		$latest_post = get_posts("post_type=post&numberposts=1");
+		if($latest_post[0]->ID > 0 ){ // check if exists
+			es_cls_sendmail::es_prepare_notification( 'publish', 'draft', $latest_post[0]->ID );
+		}
+		// Adding a sample Newsletter Template
+		$Sample = '<strong style="color: #990000">What can you achieve using Email Subscribers?</strong><p>Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it is published.';
+		$Sample .= ' You can also Import or Export subscribers from any list to Email Subscribers.</p>';
+		$Sample .= ' <strong style="color: #990000">Plugin Features</strong><ol>';
+		$Sample .= ' <li>Send notification emails to subscribers when new blog posts are published.</li>';
+		$Sample .= ' <li>Subscribe form available with 3 options to setup.</li>';
+		$Sample .= ' <li>Double Opt-In and Single Opt-In support.</li>';
+		$Sample .= ' <li>Email notification to admin when a new user signs up (Optional).</li>';
+		$Sample .= ' <li>Automatic welcome email to subscriber.</li>';
+		$Sample .= ' <li>Auto add unsubscribe link in the email.</li>';
+		$Sample .= ' <li>Import/Export subscriber emails to migrate to any lists.</li>';
+		$Sample .= ' <li>Default WordPress editor to create emails.</li>';
+		$Sample .= ' </ol>';
+		$Sample .= ' <strong>Thanks & Regards,</strong><br>Admin';
+		$es_post = array(
+		  'post_title'    => 'Welcome To Email Subscribers',
+		  'post_content'  => $Sample,
+		  'post_status'   => 'publish',
+		  'post_type'     => 'es_template',
+		  'meta_input'    => array( 'es_template_type' => 'Newsletter'
+									)
+		);
+		// Insert the post into the database
+		$last_inserted_id = wp_insert_post( $es_post );
+		//sending first newsletter to test group
+		es_cls_sendmail::es_prepare_newsletter_manual( $last_inserted_id, "Immediately", "Test" );
+			
 
 		return true;
 	}
@@ -140,16 +195,9 @@ class es_cls_default {
 		$result = es_cls_dbquery::es_view_subscriber_count(0);
 		if ($result == 0) {
 			$form['es_nonce'] = wp_create_nonce( 'es-subscribe' );
-
 			$form["es_email_mail"] = get_option('admin_email');
 			$form["es_email_name"] = "Admin";
-			$form["es_email_group"] = "Public";
-			$form["es_email_status"] = "Confirmed";
-			es_cls_dbquery::es_view_subscriber_ins($form, "insert");
-
-			$form["es_email_mail"] = "a.example@example.com";
-			$form["es_email_name"] = "Example";
-			$form["es_email_group"] = "Public";
+			$form["es_email_group"] = "Test";
 			$form["es_email_status"] = "Confirmed";
 			es_cls_dbquery::es_view_subscriber_ins($form, "insert");
 		}
