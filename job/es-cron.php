@@ -7,10 +7,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 if( (isset($_GET['es'])) && ($_GET['es'] == "cron") ) {
 
+	$es_process_request = true;
+	$es_process_request = apply_filters( 'es_process_request' , $es_process_request );
+	if( false === $es_process_request ) return;
+
 	$es_c_cronguid = isset($_GET['guid']) ? $_GET['guid'] : '';
 	$es_c_cronguid = trim($es_c_cronguid);
 
 	if($es_c_cronguid != "") {
+		
 		$security1 = strlen($es_c_cronguid);
 		$es_c_cronguid_noslash = str_replace("-", "", $es_c_cronguid);
 		$security2 = strlen($es_c_cronguid_noslash);
