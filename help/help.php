@@ -50,6 +50,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		.es-ltr {
 			width: 20em;
 			height: 2em;
+            margin-bottom: 10px;
 		}
 		.es-about-text {
 			margin-bottom: 2em;
@@ -176,9 +177,37 @@ if ( ! defined( 'ABSPATH' ) ) {
 			margin-bottom: 1em;
 			font-weight: 700;
 		}
-		#klawoo_response {
-			margin-left: -14em;
-		}
+
+        .form-table td.es-optin-headline {
+            color: red;
+            text-align: center;
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        .form-table td.es-emm-image {
+            padding: 15px 10px;
+            width: 25%;
+        }
+
+        .form-table td.es-emm-text{
+            padding: 15px 10px;
+            width: 50%;
+        }
+
+        .form-table td.es-emm-optin{
+            padding: 15px 10px;
+            width: 25%;
+        }
+
+        .form-table td.es-emm-optin form[name="klawoo_subscribe"] {
+            margin-right: 1px;
+        }
+
+        #klawoo_response {
+            background-color: yellow;
+        }
+
 	</style>
 
 	<?php
@@ -199,19 +228,29 @@ if ( ! defined( 'ABSPATH' ) ) {
 		
 		<div class="wrap klawoo-form">
 			<table class="form-table">
+                <tr><td colspan="3" class="es-optin-headline"><?php echo __( 'Build your list and succeed with email marketing in 5 short weeks', ES_TDOMAIN ); ?></td></tr>
 				<tr>
-					<th scope="row es-subscribe-text"><?php echo __( 'Stay in touch with us. We send out plugin help, tips, periodic updates and even the occasional discounts.', ES_TDOMAIN ); ?></th>
-					<td>
+                    <td class="es-emm-image"><img alt="Email Marketing Mastery" src="<?php echo ES_URL; ?>images/email-marketing-mastery.png" /></td>
+					<td class="es-emm-text">
+                        <?php echo __( 'Do you want to build your list, keep off spam, write emails that people open and click through? Do you want to build your brand and nurture an amazing tribe?', ES_TDOMAIN ); ?> <br /><br />
+						<b><?php echo __( 'Enter your name and email on the form on right to get it all.', ES_TDOMAIN ); ?></b> <br /><br />
+						<?php echo __( 'First part is about the greatest mistake lot of people make (and you may as well be making). There are 5 steps to succeeding with email marketing and we\'ll cover it all.', ES_TDOMAIN ); ?> <br /><br />
+						<?php echo __( 'It\'s time to get to full speed - and you get this training for free. Sign up now.', ES_TDOMAIN ); ?>
+                    </td>
+					<td class="es-emm-optin">
+
 						<form name="klawoo_subscribe" action="#" method="POST" accept-charset="utf-8">
-							<input class="es-ltr" type="text" name="email" id="email" placeholder="Your Email" />
+							<input class="es-ltr" type="text" name="name" id="name" placeholder="Your Name" />
+							<input class="es-ltr" type="text" name="email" id="email" placeholder="Your Email" /> <br />
 							<input type="hidden" name="list" value="hN8OkYzujUlKgDgfCTEcIA"/>
+                            <input type="checkbox" name="es-gdpr-agree" id ="es-gdpr-agree" value="1" required="required">
+                            <label for="es-gdpr-agree"><?php echo sprintf(__( 'I have read and agreed to your %s.', ES_TDOMAIN ), '<a href="https://www.icegram.com/privacy-policy/" target="_blank">' . __( 'Privacy Policy', ES_TDOMAIN ) . '</a>' ); ?></label>
+                            <br /><br />
 							<input type="submit" name="submit" id="submit" class="button button-hero" value="<?php echo __( 'Subscribe', ES_TDOMAIN ); ?>">
 							<br><br>
-							<input type="checkbox" name="es-gdpr-agree" id ="es-gdpr-agree" value="1" required="required">
-							<label for="es-gdpr-agree"><?php echo sprintf(__( 'I have read and agreed to your %s.', ES_TDOMAIN ), '<a href="https://www.icegram.com/privacy-policy/" target="_blank">' . __( 'Privacy Policy', ES_TDOMAIN ) . '</a>' ); ?></label>
-							<br>
-							<div id="klawoo_response"></div>
+                            <p id="klawoo_response"></p>
 						</form>
+
 					</td>
 				</tr>
 			</table>
@@ -232,12 +271,15 @@ if ( ! defined( 'ABSPATH' ) ) {
     <script type="text/javascript">
         jQuery(function () {
             jQuery("form[name=klawoo_subscribe]").submit(function (e) {
+
                 e.preventDefault();
-                
+
                 jQuery('#klawoo_response').html('');
+                jQuery('#klawoo_response').show();
+
                 params = jQuery("form[name=klawoo_subscribe]").serializeArray();
                 params.push( {name: 'action', value: 'es_klawoo_subscribe' });
-                
+
                 jQuery.ajax({
                     method: 'POST',
                     type: 'text',
@@ -247,12 +289,24 @@ if ( ! defined( 'ABSPATH' ) ) {
                     success: function(response) {
 
                         if (response != '') {
-                            jQuery('#klawoo_response').html(response);
+                            var parser = new DOMParser()
+                            var el = parser.parseFromString(response, "text/xml");
+
+                            jQuery('#klawoo_response').html(el.childNodes[0].firstChild.nextElementSibling.innerHTML);
+
+                            jQuery('.es-emm-optin #name').val('');
+                            jQuery('.es-emm-optin #email').val('');
+                            jQuery('.es-emm-optin #es-gdpr-agree').attr('checked', false);
+                            setTimeout(function() {
+                                jQuery('#klawoo_response').hide('slow');
+                            }, 2000);
+
                         } else {
                             jQuery('#klawoo_response').html('error!');
                         }
                     }
                 });
+
             });
         });
     </script>

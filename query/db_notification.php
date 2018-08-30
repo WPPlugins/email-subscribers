@@ -141,7 +141,7 @@ class es_cls_notification {
 				}
 			}
 			$sSql .= " and (es_email_status = 'Confirmed' or es_email_status = 'Single Opt In')";
-			$sSql .= " ORDER BY es_email_mail ASC";
+			$sSql .= " GROUP BY es_email_mail ORDER BY es_email_mail ASC";
 			$subscribers = $wpdb->get_results( $sSql, ARRAY_A );
 		}
 
