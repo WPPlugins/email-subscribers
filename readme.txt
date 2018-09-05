@@ -5,7 +5,7 @@ Author URI: https://www.icegram.com/
 Tags: subscription, newsletter, email marketing, post notification, email newsletter form, email signup, email widget, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
 Requires at least: 3.9
 Tested up to: 4.9.8
-Stable tag: 3.5.7
+Stable tag: 3.5.8
 License: GPLv3
 License URI: http://www.gnu.org/licenses
 
@@ -341,6 +341,10 @@ Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/p
 11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
 
 == Changelog ==
+
+= 3.5.8 (05.09.2018) =
+
+* Update: Added "Test Email" functionality to confirm email deliverability.
 
 = 3.5.7 (30.08.2018) =
 

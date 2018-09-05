@@ -92,4 +92,8 @@ class es_cls_intermediate {
 	public static function es_pricing() {
 		require_once(ES_DIR.'pricing'.DIRECTORY_SEPARATOR.'pricing.php');
 	}
+
+	public static function es_tools() {
+		require_once(ES_DIR.'tools'.DIRECTORY_SEPARATOR.'tools.php');
+	}
 }

@@ -348,6 +348,7 @@ class es_cls_sendmail {
 				$content = str_replace('{{POSTEXCERPT}}', $post_excerpt, $content);
 				$content = str_replace('{{POSTFULL}}', $post_full, $content);
 				$content = str_replace('{{DATE}}', $post_date, $content);
+
 				break;
 		}
 

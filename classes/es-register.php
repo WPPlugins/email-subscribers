@@ -201,6 +201,9 @@ class es_cls_registerhook {
 		add_submenu_page( 'es-view-subscribers', __( 'Settings', ES_TDOMAIN ),
 			__( 'Settings', ES_TDOMAIN ), 'manage_options', 'es-settings', array( 'es_cls_intermediate', 'es_settings' ) );
 
+        add_submenu_page( 'es-view-subscribers', __( 'Tools', ES_TDOMAIN ),
+			__( 'Tools', ES_TDOMAIN ), 'manage_options', 'es-tools', array( 'es_cls_intermediate', 'es_tools' ) );
+
 		add_submenu_page( 'es-view-subscribers', __( 'Reports', ES_TDOMAIN ),
 			__( 'Reports', ES_TDOMAIN ), $es_roles_sentmail, 'es-sentmail', array( 'es_cls_intermediate', 'es_sentmail' ) );
 
