@@ -458,7 +458,9 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 			$form['ig_es_confirmsubject'] = get_option( 'ig_es_confirmsubject' );
 			$form['ig_es_confirmcontent'] = get_option( 'ig_es_confirmcontent' );
 			$form['ig_es_optinlink'] = get_option( 'ig_es_optinlink' );
+			$form['ig_es_optinlink'] = es_cls_registerhook::es_add_home_url($form['ig_es_optinlink'], "?es=optin&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}" );
 			$form['ig_es_unsublink'] = get_option( 'ig_es_unsublink' );
+			$form['ig_es_unsublink'] = es_cls_registerhook::es_add_home_url($form['ig_es_unsublink'], "?es=unsubscribe&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}" );
 			$form['ig_es_unsubcontent'] = get_option( 'ig_es_unsubcontent' );
 			$form['ig_es_unsubtext'] = get_option( 'ig_es_unsubtext' );
 			$form['ig_es_successmsg'] = get_option( 'ig_es_successmsg' );
@@ -542,13 +544,13 @@ if ( ! class_exists( 'ES_Settings' ) ) {
 				$form['ig_es_confirmsubject'] = isset($_POST['es_c_optinsubject']) ? $_POST['es_c_optinsubject'] : '';
 				$form['ig_es_confirmcontent'] = isset($_POST['es_c_optincontent']) ? $_POST['es_c_optincontent'] : '';
 
-				$home_url = home_url('/');
+				$optin_link = isset($_POST['es_c_optinlink']) ? $_POST['es_c_optinlink'] : '';
+				$es_optinlink = es_cls_registerhook::es_add_home_url($optin_link, "?es=optin&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}" );
+				$form['ig_es_optinlink'] = $es_optinlink;
 
-				$optinlink = $home_url . "?es=optin&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}";
-				$form['ig_es_optinlink'] = $optinlink;
-
-				$unsublink = $home_url . "?es=unsubscribe&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}";
-				$form['ig_es_unsublink'] = $unsublink;
+                $unsubscribe_link = isset($_POST['es_c_unsublink']) ? $_POST['es_c_unsublink'] : '';
+				$es_unsubscribe_link =  es_cls_registerhook::es_add_home_url($unsubscribe_link, "?es=unsubscribe&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}" );
+				$form['ig_es_unsublink'] = $es_unsubscribe_link;
 
 				$form['ig_es_unsubcontent'] = isset($_POST['es_c_unsubtext']) ? $_POST['es_c_unsubtext'] : '';
 				$form['ig_es_unsubtext'] = isset($_POST['es_c_unsubhtml']) ? $_POST['es_c_unsubhtml'] : '';

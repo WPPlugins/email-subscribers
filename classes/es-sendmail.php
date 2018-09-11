@@ -92,6 +92,7 @@ class es_cls_sendmail {
 		$count = 1;
 
 		$settings = es_cls_settings::es_get_all_settings();
+		$unsublink = es_cls_registerhook::es_add_home_url($settings['ig_es_unsublink'], "?es=unsubscribe&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}" );
 		if( trim($settings['ig_es_fromname']) == "" || trim($settings['ig_es_fromemail']) == '' ) {
 			$current_user = ( function_exists('wp_get_current_user') ) ? wp_get_current_user() : get_currentuserinfo();
 			$sender_name = $current_user->user_login;
@@ -130,7 +131,6 @@ class es_cls_sendmail {
 			$es_deliver_id = $crondelivery['es_deliver_id'];
 			$subscriber = es_cls_dbquery::es_view_subscriber_search("", $es_email_id);
 			if(count($subscriber) > 0) {
-				$unsublink = $settings['ig_es_unsublink'];
 				$unsublink = str_replace("{{DBID}}", $subscriber[0]["es_email_id"], $unsublink);
 				$unsublink = str_replace("{{EMAIL}}", $subscriber[0]["es_email_mail"], $unsublink);
 				$unsublink = str_replace("{{GUID}}", $subscriber[0]["es_email_guid"], $unsublink);
@@ -218,6 +218,8 @@ class es_cls_sendmail {
 		$replaceto = array("<ul>", "</ul>", "<li>" ,"</li>", "<ol>", "</ol>", "</h2>", "</h1>");
 
 		$settings = es_cls_settings::es_get_all_settings();
+		$unsublink = es_cls_registerhook::es_add_home_url($settings['ig_es_unsublink'], "?es=unsubscribe&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}" );
+
 		$adminmail = $settings['ig_es_adminemail'];
 		$es_c_adminmailoption = $settings['ig_es_notifyadmin'];
 		$es_c_usermailoption = $settings['ig_es_welcomeemail'];
@@ -379,8 +381,7 @@ class es_cls_sendmail {
 					case 'optin':
 						$content_send = str_replace("{{NAME}}", $name, $content);
 						$content_send = str_replace("{{EMAIL}}", $to, $content_send);
-
-						$optinlink = $settings['ig_es_optinlink'];
+						$optinlink = es_cls_registerhook::es_add_home_url($settings['ig_es_optinlink'], "?es=optin&db={{DBID}}&email={{EMAIL}}&guid={{GUID}}" );
 						$optinlink = str_replace("{{DBID}}", $subscriber["es_email_id"], $optinlink);
 						$optinlink = str_replace("{{EMAIL}}", $subscriber["es_email_mail"], $optinlink);
 						$optinlink = str_replace("{{GUID}}", $subscriber["es_email_guid"], $optinlink);
@@ -395,7 +396,6 @@ class es_cls_sendmail {
 						$content_send = str_replace("{{GROUP}}", $group, $content_send);
 
 						// Making an unsubscribe link
-						$unsublink = $settings['ig_es_unsublink'];
 						$unsublink = str_replace("{{DBID}}", $subscriber["es_email_id"], $unsublink);
 						$unsublink = str_replace("{{EMAIL}}", $subscriber["es_email_mail"], $unsublink);
 						$unsublink = str_replace("{{GUID}}", $subscriber["es_email_guid"], $unsublink);
@@ -419,7 +419,6 @@ class es_cls_sendmail {
 
 					case 'newsletter':
 						if( $mailsenttype != "Cron" ) { 					// Cron mail not sending by this method
-							$unsublink = $settings['ig_es_unsublink'];
 							$unsublink = str_replace("{{DBID}}", $subscriber["es_email_id"], $unsublink);
 							$unsublink = str_replace("{{EMAIL}}", $subscriber["es_email_mail"], $unsublink);
 							$unsublink = str_replace("{{GUID}}", $subscriber["es_email_guid"], $unsublink);
@@ -454,7 +453,6 @@ class es_cls_sendmail {
 					case 'notification':  // notification mail to subscribers
 						if( $mailsenttype != "Cron" ) { 					// Cron mail not sending by this method
 
-							$unsublink = $settings['ig_es_unsublink'];
 							$unsublink = str_replace("{{DBID}}", $subscriber["es_email_id"], $unsublink);
 							$unsublink = str_replace("{{EMAIL}}", $subscriber["es_email_mail"], $unsublink);
 							$unsublink = str_replace("{{GUID}}", $subscriber["es_email_guid"], $unsublink);

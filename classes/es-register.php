@@ -722,8 +722,13 @@ class es_cls_registerhook {
 		$total_subscribers = es_cls_dbquery::es_view_subscriber_count( 0 );
 		$total_email_sent  = es_cls_sentmail::es_sentmail_count( $id = 0 );
 		$es_star_review    = get_option( 'es_star_review_email_subscribers' );
+		$es_rating_text = array();
+		$es_rating_text['star_review'] = __( 'If you like <strong>Email Subscribers</strong>, please consider leaving us a <a target="_blank" href="https://wordpress.org/support/plugin/email-subscribers/reviews/?filter=5#new-post">&#9733;&#9733;&#9733;&#9733;&#9733;</a> rating. A huge thank you from the team in advance!', ES_TDOMAIN );
+		$es_rating_text['help_review'] = __( 'If you like <strong>Email Subscribers</strong>, tell us more about your experience and leave us <a target="_blank" href="https://wordpress.org/support/plugin/email-subscribers/reviews/?filter=5#new-post">&#9733;&#9733;&#9733;&#9733;&#9733;</a> rating. A huge thank you from the team in advance!', ES_TDOMAIN );
+		
 		if ( ( $total_subscribers >= 10 || $total_email_sent > 2 ) && $es_star_review != 'no' ) {
-			$es_rating_text = __( 'If you like <strong>Email Subscribers</strong>, please consider leaving us a <a target="_blank" href="https://wordpress.org/support/plugin/email-subscribers/reviews/?filter=5#new-post">&#9733;&#9733;&#9733;&#9733;&#9733;</a> rating. A huge thank you from Icegram in advance!', ES_TDOMAIN );
+			$key = array_rand($es_rating_text);
+			$es_rating_text = $es_rating_text[$key]; 
 			echo '<div class="notice notice-warning" style="background-color: #FFF;"><p style="letter-spacing: 0.6px;">' . $es_rating_text . ' <a style="float:right" class="es-admin-btn es-admin-btn-secondary" href="?dismiss_admin_notice=1&option_name=es_star_review">' . __( 'No, I don\'t like it', ES_TDOMAIN ) . '</a></p></div>';
 		}
 
@@ -1448,6 +1453,13 @@ class es_cls_registerhook {
 		<?php
 		return $es_form = ob_get_clean();
 
+	}
+
+	public static function es_add_home_url($es_url, $qs){
+		$qs = !empty($es_url) ? "?".parse_url($es_url, PHP_URL_QUERY) :  $qs ;
+		$home_url = home_url('/');
+		$es_url = $home_url . $qs;
+		return $es_url;
 	}
 
 }
