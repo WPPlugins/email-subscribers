@@ -284,7 +284,6 @@ class es_cls_dbquery {
 	}
 
 	public static function es_view_subscriber_widget( $data = array() ) {
-
 		global $wpdb;
 
 		$es_result = array();
@@ -311,7 +310,6 @@ class es_cls_dbquery {
 				} elseif ( array_key_exists( 'es_af_nonce', $data ) ) {
 					$form['es_af_nonce'] = $data['es_af_nonce'];
 				}
-
 				$action = es_cls_dbquery::es_view_subscriber_ins($form, $action = "update");
 				return $action;
 			}

@@ -33,6 +33,7 @@ ES.prototype = {
 			formData['action'] = 'es_add_subscriber';
 			var action_url = es_widget_page_notices.es_ajax_url;
 			jQuery(form).trigger( 'addSubscriber.es', [formData] );
+			jQuery(form).removeClass('es_form_success');
 			jQuery.ajax({
 				type: 'POST',
 				url: action_url,
@@ -53,9 +54,11 @@ ES.prototype = {
 					} else if( response.success && response.success === 'subscribed-pending-doubleoptin' ) {
 						es_msg_text = es_widget_page_notices.es_success_notice;
 						jQuery(form)[0].reset();
+						jQuery(form).addClass('es_form_success');
 					} else if( response && response.success === 'subscribed-successfully' ) {
 						es_msg_text = es_widget_page_notices.es_success_message;
 						jQuery(form)[0].reset();
+						jQuery(form).addClass('es_form_success');
 					}
 					var esSuccessEvent = { 
 											detail: { 

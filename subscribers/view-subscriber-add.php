@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		'es_email_mail' => '',
 		'es_nonce' => ''
 	);
-
+   
 	// Form submitted, check the data
 	if ( isset($_POST['es_form_submit']) && $_POST['es_form_submit'] == 'yes' && !empty( $_POST['es-subscribe'] ) ) {
 
