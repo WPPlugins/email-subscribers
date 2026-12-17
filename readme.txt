@@ -1,1371 +1,362 @@
-=== Email Subscribers & Newsletters ===
-Contributors: icegram, niravmehta, Mansi Shah, sandhyam, storeapps, akash123dhawade, Tarun.Parswani, malayladu
-Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CPTHCDC382KVA
-Author URI: https://www.icegram.com/
-Tags: subscription, newsletter, email marketing, post notification, email newsletter form, email signup, email widget, newsletter signup, subscribe, subscription form, bulk emails, signup form, list builder, lead generation
+=== Email Subscribers & Newsletters by Icegram Express – Email Marketing, Post Notifications & WooCommerce Marketing Automation for WordPress ===
+Contributors: icegram, niravmehta, sandhyam, storeapps, kishanranawat, shubhanshukandani, sachinpunde, jaysoni, mdivyesh3851
+Tags: email marketing, newsletter, post notification, email automation, woocommerce emails
 Requires at least: 3.9
-Tested up to: 4.9.8
-Stable tag: 3.5.10
-License: GPLv3
-License URI: http://www.gnu.org/licenses
+Tested up to: 7.1
+Requires PHP: 7.0
+Stable tag: 5.9.47
+License: GPLv3 or later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Add subscription forms on website, send HTML newsletters & automatically notify subscribers about new blog posts once it gets published.
+Free WordPress newsletter & email marketing plugin: send post notifications & WooCommerce emails. Unlimited subscribers, forms & campaigns.
 
 == Description ==
 
-Email Subscribers is a complete newsletter plugin which lets you **collect leads, send automated new blog post notification emails, create & send newsletters and also manage them all in one single place**.
+**Grow your email list, automate blog post notifications, and run high-converting newsletters & WooCommerce email campaigns — 100% inside WordPress with zero monthly subscriber taxes.**
 
-> This works very well indeed... It **does all the necessary things for a newsletter/email list(s)**... **It is simple, clean, easy to engage, and looks good**... I was also easily able to do some styling on the input forms by adding its widget css into my child's style.css file and add and/or change some properties and values... Thanks much for making this available and staying on top of it... :-)
-> - [crzyhrse](https://wordpress.org/support/topic/very-well-indeed)
+[**Email Subscribers & Newsletters by Icegram Express**](https://www.icegram.com/express/?utm_source=ig_express_wp_readme&utm_medium=description) makes email marketing simple, reliable, and fully WordPress-native. Whether you are a blogger sending automatic new post alerts, a small business broadcasting weekly newsletters, or a WooCommerce store recovering abandoned carts, Icegram Express gives you complete control over your audience and deliverability without writing a single line of code.
 
-**Perfect Plugin for All your Newsletter Needs**
+Trusted by **50,000+ businesses and creators** (with **1,025+ five-star reviews** on WordPress.org), Icegram Express replaces expensive, capped SaaS platforms like Mailchimp and restrictive plugins with an all-in-one, self-hosted email marketing suite inside your WordPress dashboard.
 
-Email Subscribers is a fully featured subscription plugin specially created keeping in mind all the needs and requirements of a **regular blogger, website owner, marketer and developers**. It helps you achieve all the things you need to build a list and keep them engaged within a single plugin.
+* **Explore Features:** [Icegram Express Official Page](https://www.icegram.com/express/?utm_source=ig_express_wp_readme&utm_medium=explore-features)
+* **Compare Plans:** [Icegram Express Pricing (Free & Max)](https://www.icegram.com/express/pricing/?utm_source=ig_express_wp_readme&utm_medium=readme-features)
+* **Read the Guides:** [Icegram Express Knowledge Base & Documentation](https://www.icegram.com/docs/express/?utm_source=ig_express_wp_readme&utm_medium=readme-features)
 
-**Easily Collect Leads On Your Website** : Insert a neat looking subscription anywhere on your website. This subscription box is beautifully designed and grabs audiences attention instantly.
+= Why Switch to Email Subscribers & Newsletters by Icegram Express? =
 
-**Send Automated Updates when a Post is published** : Save on time by automating the process of sending emails each time a blog post is published.
+Most WordPress newsletter plugins either cap your free list at 500–1,000 subscribers, add mandatory branding, or lock basic automated blog post notifications behind paid add-ons. Icegram Express gives you the essentials **Free, with no subscriber limits**:
 
-**Quickly Create, Schedule and Send Newsletters** : Create beautiful newsletters using the HTML editor and send them to your subscribers either manually or via cron.
+* **Unlimited Subscribers & Lists:** Collect unlimited contacts and organize unlimited lists in the free version (compared to 500–1,000 subscriber caps on typical SaaS and freemium plugins).
+* **Unlimited Email Sends & Broadcasts:** Send unlimited newsletters and campaigns with no monthly send quota restrictions from our plugin.
+* **100% Free Automated Post Notifications:** Automatically email subscribers when new blog posts go live, filtered by category or custom post type (often locked behind paid add-ons in competing plugins).
+* **3 Visual Email Builders Included:** Design campaigns using the Drag & Drop Composer, the Gutenberg Block Email Editor, or the Classic/HTML Editor.
+* **100% Self-Hosted Data Ownership (GDPR Ready):** All subscriber and campaign data lives in your WordPress database rather than external third-party SaaS clouds.
+* **Total SMTP & Delivery Freedom:** Send via any WordPress SMTP plugin, [Icegram Mailer](https://wordpress.org/plugins/icegram-mailer/), Amazon SES, SendGrid, Mailgun, Postmark, Brevo, or your host.
 
-> **Complete Plugin. Configured within 5 minutes. Works 100%** -
-I am very satisfied with this easy and complete plugin/widget. In 5 minutes or less I configured it and is working 100%. I had to delete what I was using from jetpack because it just stop working and I could not figured out why. So this one seems to be the right for me. Thanks
-> - [Vsoraya](https://wordpress.org/support/topic/perfect-and-easy-9/)
+Curious how we stack up head-to-head? Read our in-depth comparisons with [The Newsletter Plugin](https://www.icegram.com/alternatives/newsletter-plugin/?utm_source=ig_express_wp_readme&utm_medium=readme), [FluentCRM](https://www.icegram.com/fluentcrm-review/?utm_source=ig_express_wp_readme&utm_medium=readme), [Kit (ConvertKit)](https://www.icegram.com/icegram-express-vs-kit/?utm_source=ig_express_wp_readme&utm_medium=readme), and [MailPoet & Budget Email Tools](https://www.icegram.com/blog/budget-friendly-email-marketing-solution/?utm_source=ig_express_wp_readme&utm_medium=readme).
 
-**Complete Feature List of Email Subscribers**
+= What's New in Recent Releases (v5.8 – v5.9.44) =
 
-* Send **notification emails** to subscribers when new posts are published.
-* Option to **schedule email (Cron job option)** or **send them manually**.
-* **Collect customer emails by adding a subscription box (Widget/Shortcode/PHP Cod)**.
-* **Double Opt-in and Single Opt-in** facility for subscribers.
-* **Email notification** to admin when user **signs up** (Optional).
-* **Automatic welcome email** to subscribers (Optional).
-* Automatically add **Unsubscribe link** in the email.
-* **Import/Export subscribers emails**.
-* **HTML editor** to create newsletters and post notifications.
-* Send newsletters.
-* Sent **email status** and when it was viewed.
-* Support **localization or internationalization**.
-* **Include/exclude categories** while sending a newsletter or post notification.
-* **Ability to control user access** (Roles and Capabilities).
-* Easy **Integration with free plugins [Icegram](https://wordpress.org/plugins/icegram/) and [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/)**
+* **Revamped Dashboard with AI Suggestions & Growth Charts:** Navigate campaigns, subscriber growth trends, unsubscribe metrics, and actionable AI insights from a unified, high-speed interface.
+* **Gutenberg Block Email Editor + Drag & Drop Composer:** Build campaigns using the native WordPress Block Editor, our visual Drag & Drop builder, or raw HTML with saved template galleries.
+* **Pause, Resume & Resend Failed Campaigns:** Control live dispatches directly from the Reports screen and retry failed deliveries in one click.
+* **Microsoft Outlook API & Postmark Message Streams (Max):** Connect modern enterprise senders alongside Amazon SES, SendGrid, Mailgun, Brevo, and SparkPost.
+* **Campaign Archives Gutenberg Block (Max):** Display past newsletter issues on any public WordPress page or post to boost SEO and social proof.
+* **One-Click Unsubscribe Compliance:** Fully compliant out of the box with Gmail, Yahoo, and [GDPR bulk-sender requirements](https://www.icegram.com/docs/express/gdpr-commitment/?utm_source=ig_express_wp_readme&utm_medium=whatsnew) via native `List-Unsubscribe` headers.
 
-> **Best Email Subscriber Plugin!!** -
-> I have tried quite a few subscribe by email type plugins and this by far blows them all out of the water. Beautiful emails and and great backend design for the admin. This works so nice and works well with SMTP solutions
-> - [Mike Price](https://wordpress.org/support/topic/best-email-subscriber-plugin/)
+= Everything You Get 100% Free — Forever (No Trial, No Credit Card) =
 
-**Start Collecting Leads Anywhere on Your Website**
+Everything in this section is included in the core plugin with no artificial contact limits or expiring trials:
 
-Email subscribers lets you collect leads from anyplace on your website. You can either directly insert the subscription form as a shortcode, show it as a widget or simple add it to your site’s theme using php.
+**1. High-Converting Lead Generation & Opt-In Forms**
+- **Flexible Form Placements:** Embed subscription forms via the **Icegram Express Form** Gutenberg block, shortcodes, sidebar/footer widgets, inline post forms, or exit-intent/timed popups.
+- **Ready-Made Form Designs:** Launch quickly with pre-built form templates, custom titles for popup forms, and one-click form duplication.
+- **GDPR & Privacy Ready:** Built-in single or double opt-in workflows, customizable privacy consent checkboxes, and custom post-signup redirect URLs (for thank-you pages or lead magnets).
+ - **Frictionless List Building:** Unlimited subscriber lists, bulk CSV import/export with custom column mapping, and direct Mailchimp subscriber import.
 
-*   **Shortcode for any posts or pages**
+**2. Automated Post Notifications & Broadcast Newsletters**
+- **Automatic New Post Notifications:** Send instant email alerts to subscribers the moment a new blog post goes live — filtered by post categories or custom post types.
+- **Unlimited Newsletter Broadcasts:** Design and send or schedule one-off announcements, seasonal promotions, and editorial updates to any list.
+- **Automated Welcome & Confirmation Emails:** Greet new subscribers immediately with personalized onboarding emails and notify admins on every signup.
+- **Dynamic Merge Tags & Personalization:** Personalize subjects and body copy with `{{FIRSTNAME}}`, `{{LASTNAME}}`, `{{EMAIL}}`, `{{POSTTITLE}}`, `{{POSTLINK}}`, `{{POSTIMAGE-URL}}`, `{{POSTEXCERPT}}`, `{{POSTCATS}}`, and `{{POSTAUTHOR}}`.
 
-    ` [email-subscribers namefield="YES" desc="" group="Public"] `
+**3. Intuitive Email Design & Template Gallery**
+- **3 Ways to Build:** Choose between the visual Drag & Drop editor, the Gutenberg Block email editor, or the Classic/HTML editor.
+- **Responsive Pre-Built Templates:** Start from mobile-ready [Icegram Express email templates](https://www.icegram.com/docs/express/email-templates/) for blog digests, product launches, and announcements, plus save your own reusable templates.
+- **Pre-Send Verification:** Preview campaigns across desktop and mobile or send instant test emails before scheduling.
 
-*   **Widget option**
+**4. Complete Delivery Control & Throttling**
+- **Bring Your Own Sender:** Connect any WordPress SMTP plugin, host mailer, or [Icegram Mailer](https://wordpress.org/plugins/icegram-mailer/) (includes a free sending tier).
+- **Smart Queue & Batch Throttling:** Configure hourly sending limits and cron batch sizes to match your web host's capacity and protect sender reputation.
+- **Real-Time Campaign Analytics:** Track sent counts, opens, link clicks, unsubscribes, and subscriber engagement scores per campaign.
 
-    Go to Appearance -> Widgets. Drag and drop the Email Subscribers widget to your desired location.
+= Icegram Express Max — Advanced Automation, Targeting & Revenue =
 
-*   **Add directly in the theme**
+When your store or publication is ready to scale, [Icegram Express Max](https://www.icegram.com/express/pricing/?utm_source=ig_express_wp_readme&utm_medium=max-features) unlocks multi-step automation workflows, deeper WooCommerce revenue recovery, and enterprise deliverability tools:
 
-    Add following line of PHP code directly in your theme :
+* **Visual Automation Workflows & Autoresponder Drip Sequences:** Trigger multi-step welcome series, educational drip courses, birthday offers, and event-driven follow-ups based on user actions.
+* **Automated Post Digests & Smart Scheduling:** Batch your blog content into daily, weekly, or monthly digests, and schedule campaigns by subscriber timezone or send-time optimization.
+* **WooCommerce Abandoned Cart Recovery & Dynamic Coupons:** Automatically follow up on abandoned carts, send next-order discount coupons, trigger order-status workflows, and run win-back campaigns for inactive buyers.
+* **Spam Score Checker & Automated List Cleanup:** Test campaign spam scores before hitting send, block bot signups with Google reCAPTCHA, handle hard/soft bounces automatically, and auto-prune unengaged contacts.
+* **Custom Fields & Advanced Audience Segmentation:** Collect custom subscriber attributes and filter broadcasts or sequences by list membership (`is in List` / `is not in List`), engagement score, country, or purchase history.
+* **Campaign Attachments, Archive Blocks & Bulk Reporting:** Add file attachments to campaigns, embed past newsletter archives via Gutenberg block, export detailed campaign analytics to CSV, and track device/email client breakdowns.
+* **Team Role Access & Developer REST API:** Assign granular plugin permissions by WordPress user role and connect external apps via REST API and webhooks.
 
-    ` es_subbox( $namefield =  "YES", $desc = "", $group = "" ); `
-    
-> **Great Plugin** -
-> Works as expected. Great way to build an email list on your own site. It allows my clients to manage their own lists via login. I love the automatic notifications to subscribers when new posts are created. Looking forward to a “premium” paid version that includes email templates.
-> - [jj9617](https://wordpress.org/support/topic/great-plugin-10646/)
+= Built for WooCommerce Email Marketing =
 
-**Send Automated Emails as soon as a New Blog Post is Published**
+Running an online store? Icegram Express turns one-time shoppers into repeat buyers directly from WordPress:
 
-As soon as you publish a new blogpost, email subscribers will automatically send the people on your list a notification, informing them about the new blogpost.
+* **Capture Buyers at Checkout (Free & Max):** Automatically add WooCommerce customers to targeted lists and segment buyers for product promotions.
+* **Recover Lost Revenue Automatically (Max):** Trigger multi-email abandoned cart recovery sequences with personalized cart contents and dynamic coupon codes.
+* **Behavioral Purchase Triggers (Max):** Launch automated cross-sells, upsells, and review requests when orders are created, placed on hold, processing, or completed — plus native wishlist triggers for YITH WooCommerce Wishlist.
 
-> **Great product and support** -
-> I highly recommend this product. It does everything it says it will do, is easily adaptable to your website, and Mansi’s level of support is fantastic. Unlike some of the other similar plugins, this one gives you total control over who requests to subscribe to your newsletter or blog.
-> - [ForPm](https://wordpress.org/support/topic/great-product-and-support-11/)
+= Seamless WordPress Ecosystem Integrations =
 
-**It’s a One-time Setup**
+Icegram Express connects natively with the plugins and email delivery services you already run on your WordPress site:
 
-Once you setup a ‘New blogpost’ notification mail, you won’t have to look at it ever again. Email Subscribers will detect everytime a new blog article is published on your website and then send an notification email to your list informing them about the article.
+* **eCommerce & Digital Stores:** WooCommerce, Easy Digital Downloads (EDD), YITH WooCommerce Wishlist.
+* **Form Builders & Lead Capture:** [Icegram Collect](https://wordpress.org/plugins/icegram-rainmaker/), [Icegram Engage](https://wordpress.org/plugins/icegram/), Contact Form 7 (CF7), WPForms, Gravity Forms, Elementor Pro Forms, Ninja Forms, Forminator, Toolset Forms.
+* **LMS, Memberships & Events:** LearnDash, MemberPress, Paid Memberships Pro, Ultimate Member, WP Event Manager.
+* **Email Delivery & Transactional Mailers (SMTP / API):** [Icegram Mailer](https://wordpress.org/plugins/icegram-mailer/), Amazon SES, SendGrid, Mailgun, Postmark (with Message Streams), Brevo (Sendinblue), SparkPost, Pepipost, Microsoft Outlook API, Post SMTP, WP Mail SMTP, and any standard SMTP relay.
+* **Page Builders & Editors:** Gutenberg Block Editor, Classic Editor, Elementor, Page Builder by SiteOrigin, Divi.
+* **Automation & Developer Tools:** WordPress REST API, Webhooks, Zapier, Make (Integromat).
 
-> **Easy to use but super powerfull** -
-> **Easy to configure, tweak and manage**. And works like a charm
-> - [Aleksander](https://wordpress.org/support/topic/easy-to-use-but-super-powerfull/)
+= Native Gutenberg Blocks =
 
-**Create Beautiful Newsletters Within Minutes**
+* **Icegram Express Form:** Embed any subscription form directly inside pages, posts, or block themes.
+* **Campaign Archives (Max):** Display an archive of past sent newsletters on any frontend page.
 
-Email subscribers has a HTML editor which lets you create elegant newsletter, emails and send them to your subscribers. You can add images, infographics, links, content etc and make your newsletters engaging for your subscribers.
+= Why Site Owners Love Icegram Express =
 
-> **Impressive and simple** -
-> Found this plugin, most impressed, simple to set up, easy to use and the support is overwhelming
-> - [Closeburn](https://wordpress.org/support/topic/impressive-and-simple/)
+> "Better than Mailchimp – and way cheaper!" – **brianharper**
 
-**Send/Schedule Emails either Automatically or Manually**
+> "Grew my subscriber list by 20% in just a month!" – **fedephyto**
 
-Using Email subscribers you can either choose to send the newsletters/ emails manually or schedule them using a cron job.
+> "I've been using Icegram Express for a long time and it has made email marketing inside WordPress really simple. Creating subscriber lists, sending newsletters, and setting up post notification emails is easy and beginner-friendly... Emails are sent reliably and everything works smoothly inside WordPress without needing extra tools." – **shikhargoel1990**
 
-**Detailed Documentation**
+> "Worked where other plugins failed: easy setup and instant results (unlike those big shots!)" – **laurendevine**
 
-Email subscribers has a vast, well documented series of article that can help you understand each feature in detail. Please go ahead and read it incase of any questions : [Email Subscribers Documentation](https://www.icegram.com/knowledgebase_category/email-subscribers).
+> "Best plugin for post notifications and Newsletter broadcasting!" – **Roopesh Jain**
 
-> **Hitman of email subscribing** -
-> the best plugin for getting subscribers.Combine it with any popup and you don’t need anything else.the help (FAQ) section is really detailed.
-> - [DrowsyReader](https://wordpress.org/support/topic/hitman-of-email-subscribing/)
+> "Best customer support I've ever experienced – both on free and paid plans." – **chaffeeb**
 
-**Friendly Approachable Support**
+= Available in 11+ Languages =
 
-Don’t believe it? Have a look at the review section. The support guys are friendly and ever willing to assist you with whatever be your query. Feel free to contact them with both pre-sales, after-sales questions.
+Icegram Express is localization-ready and translated into Czech, Dutch, English (UK), English (US), German, Hungarian, Polish, Russian, Spanish (Mexico), Spanish (Spain), and Spanish (Venezuela). You can also customize or translate any text string using Loco Translate or the WordPress.org translation project.
 
-> **Lightning support** -
-> Had 3 questions about the plugin, got extensive support with each one. Continue doing what you’re doing! Thanks a lot! 5/5
-> - [DomLaurin](https://wordpress.org/support/topic/lightning-support/)
+= Other Popular Plugins from the Icegram Team =
 
-**More Advanced Features**
-
-Check out [Email Subscribers Pro](https://www.icegram.com/email-subscribers-pricing/) to get these features :
-
-* **Protect your list from bot attacks** - Use captcha to protect your email list from bots. The simple maths captcha helps identifying bots from humans and eliminates spam signups.
-
-* **Newsletter email templates** - Elegant newsletter templates to keep your leads engaged with your content       
-
-* **Offer & promotional email templates** - High converting ready-to-use templates for any occasion, events or holiday season.       
-
-* **New blogpost notification email templates** - Awesome templates that will encourage subscribers to read your blog post       
-
-* **List cleanup** - Free your list from fraudulent, invalid email addresses to ensure maximum deliverability rate.
-
-* **Spam testing** - Get your email’s subject line and content scanned thoroughly so that it reaches your subscriber’s inbox and not elsewhere.  
-
-* **Easy utm tracking** - Track success of your email marketing campaigns easily 
-
-* **Customize confirmation and unsubscribe page** - Communicate with subscribers. Redirect them to beautifully designed confirmation and unsubscribe pages on your website.
-
-**Get more benefits by using Email Subscribers with these free plugins**
-
-**Email Subscribers - Group Selector**
-
-[Email Subscribers - Group Selector](https://wordpress.org/plugins/email-subscribers-advanced-form/) will extend Email Subscribers Form functionality by providing an grouping option right next to the form. The user can then subscribe to whichever group most appeals to him.
-
-For example: Subscribe either to pop music or to rock music.
-
-**Get more form styles by using Rainmaker**
-
-Email subscribers easily integrates with another light weight plugin called [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/). This plugin provides you **multiple, beautiful form design templates**. It also **lets you redirect the user to another url as soon as they subscribe to your form**.
-
-Using Rainmaker, you can extend the core features of Email Subscribers making the forms even more useful and styles even more elegant.
-
-**Help Fellow WordPressers by Writing a Review**
-
-If you like Email Subscribers, please leave a [5 star](https://wordpress.org/support/view/plugin-reviews/email-subscribers?filter=5#postform) review on WordPress. That helps fellow website owners access Email Subscribers easily and benefit from it!
-
-**Translators**
-
-Translations inside plugin :
-
-* Catalan (ca) - Jordi Jorda
-* German (de_DE) - [Markus Buschmann](https://profiles.wordpress.org/spiderbuschi/)
-* Spanish (es_ES) - David Bravo (bohemme), Fernando Pérez
-* French (fr_FR) - [Serge](https://profiles.wordpress.org/kalyx)
-* Hungarian (hu_HU) - Zsolt Edelényi
-* Italian (it_IT) - Roberto Pavesi
-* Lithuanian (lt_LT) - Andrius
-* Norwegian (nb_NO) - Helge Rosseboe
-* Polish (pl_PL) - Witold
-* Portuguese-Brazil (pt_BR) - Marcelo de Meneses Guedes
-* Swedish (sv_SE) - Rune Svennelid
-* Turkish (tr_TR) - [Erkan ORUÇ](http://designerkan.com/)
-
-Translations on [translate.wordpress.org](https://translate.wordpress.org/) :
-
-* Dutch Nederlands - [Erwin](https://profiles.wordpress.org/erwindouwes/) , [mesan00](https://profiles.wordpress.org/mesan00) ([nl_NL](https://translate.wordpress.org/locale/nl/default/wp-plugins/email-subscribers))
-* Czech - Martin & Tomas ([cs_CZ](https://translate.wordpress.org/locale/cs/default/wp-plugins/email-subscribers))
-* Italian - [daepa](https://profiles.wordpress.org/daepa/) ([it_IT](https://translate.wordpress.org/locale/it/default/wp-plugins/email-subscribers))
-* Lithuanian - [kubandrius](https://profiles.wordpress.org/kubandrius/) ([lt_LT](https://translate.wordpress.org/locale/lt/default/wp-plugins/email-subscribers))
-* Russian - [ru_RU](https://translate.wordpress.org/locale/ru/default/wp-plugins/email-subscribers)
-
-You too can contribute to translations and make it 100% complete. Contribute from here - [Translate Email Subscribers into your language](https://translate.wordpress.org/projects/wp-plugins/email-subscribers)
-
-**Some of our other free plugins on WordPress.org**
-
-1. [Icegram](https://wordpress.org/plugins/icegram/) - Popups, Welcome Bar, Optins and Lead Generation Plugin
-2. [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) - Best Forms Plugin on WordPress
-3. [Email Subscribers – Group Selector](https://wordpress.org/plugins/email-subscribers-advanced-form/)
-4. [News Announcement Scroll](https://wordpress.org/plugins/news-announcement-scroll/)
-5. [Temporary Login Without Password](https://wordpress.org/plugins/temporary-login-without-password/)
+* [**Icegram Engage**](https://wordpress.org/plugins/icegram/) – Popups, welcome bars, slide-ins, opt-ins, and lead generation campaigns for WordPress.
+* [**Icegram Mailer**](https://wordpress.org/plugins/icegram-mailer/) – Zero-code, high-deliverability email sending service for WordPress and WooCommerce.
+* [**Icegram Collect**](https://wordpress.org/plugins/icegram-rainmaker/) – Lead capture, contact forms, and subscription forms with instant Icegram Express sync.
+* [**Temporary Login Without Password**](https://wordpress.org/plugins/temporary-login-without-password/) – Create self-expiring magic login links for developers, agencies, and support teams.
+* [**Smart Manager**](https://wordpress.org/plugins/smart-manager-for-wp-e-commerce/) – Bulk edit and manage WooCommerce products, orders, coupons, and WordPress posts in an Excel-like spreadsheet.
 
 == Installation ==
 
-Option 1:
+= Option 1: Install Directly from Your WordPress Dashboard (Recommended) =
 
-1. Go to WordPress Dashboard. Locate Plugins -> Add New
-2. Search Email Subscribers plugin using search option
-3. Find the plugin and click Install Now button
-4. After installation, click on Activate Plugin link to activate the plugin.
+1. Log in to your WordPress Admin Dashboard and navigate to **Plugins > Add New**.
+2. Search for **Email Subscribers** or **Icegram Express**.
+3. Click **Install Now** next to *Email Subscribers & Newsletters by Icegram Express*, then click **Activate**.
+4. Follow the guided 3-minute onboarding wizard under **Icegram Express** to create your first subscription form and default campaign.
 
-Option 2:
+= Option 2: Manual ZIP Upload =
 
-1. Download the plugin email-subscribers.zip
-2. Go to WordPress Dashboard. Locate Plugins -> Add New
-3. Click on Upload Plugin link from top
-4. Upload the downloaded email-subscribers.zip file and click on Install Now
-5. After installation, click on Activate Plugin link to activate the plugin.
+1. Download the `email-subscribers.zip` archive from the [WordPress.org plugin page](https://wordpress.org/plugins/email-subscribers/).
+2. In your WordPress Admin Dashboard, go to **Plugins > Add New** and click **Upload Plugin** at the top of the screen.
+3. Select the downloaded `email-subscribers.zip` file, click **Install Now**, and click **Activate Plugin**.
 
 == Frequently Asked Questions ==
 
-= 1. How to install and activate Email Subscribers on multisite installation? =
+= Is there a free WordPress newsletter plugin with no subscriber limit? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-install-and-activate-plugin-single-multisite/).
+Yes. Icegram Express lets you collect unlimited subscribers, create unlimited lists, and send unlimited newsletters and post notifications in the free version, with no per-subscriber fees.
 
-= 2. How to add subscription box to your website? =
+= Can I send newsletters from WordPress without Mailchimp? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-add-subscription-box-to-website/).
+Yes. Icegram Express sends from your own WordPress site using your host, an SMTP plugin, Icegram Mailer, or an API provider such as Amazon SES. Your subscriber data stays in your own database.
 
-= 3. How to modify the existing emails like emails like Confirmation, Welcome, Admin emails and Cron Settings and Assign User Roles? =
+= Does Icegram Express work with WooCommerce? =
 
-Refer [here](https://www.icegram.com/documentation/es-general-plugin-settings/).
+Yes. The free version adds customers to lists at checkout and lets you segment buyers. Max adds abandoned cart recovery, order-status triggers, and dynamic coupons.
 
-= 4. How does Sync work? =
+= Is there any limit on subscribers, lists, or emails in the free version? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-does-sync-work/).
+No. Unlike SaaS tools or capped plugins, the free version of Icegram Express lets you collect **unlimited email subscribers**, create **unlimited lists**, and send **unlimited newsletters and automated post notifications** without mandatory monthly fees.
 
-= 5. How to Import and export email address? =
+= How does Icegram Express compare to MailPoet, Newsletter, FluentCRM, or Mailchimp? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-import-or-export-email-address-to-subscriber-list/).
+Mailchimp and MailPoet restrict free users to 500–1,000 subscribers before requiring recurring monthly subscriptions, and The Newsletter Plugin requires a paid add-on for automated blog post notifications. Icegram Express includes unlimited subscribers, drag-and-drop email building, and automated post notifications 100% free inside WordPress, with a predictable flat-rate [Icegram Express Max upgrade](https://www.icegram.com/express/pricing/) when you need advanced WooCommerce automation.
 
-= 6. How to change/update/translate any strings from the plugin? =
+= Will storing subscribers and sending emails slow down my WordPress website? =
 
-Refer steps from [here](https://www.icegram.com/documentation/es-how-to-change-update-translate-any-texts-from-email-subscribers/).
+No. Icegram Express stores subscriber, list, campaign, and analytics records in optimized custom database tables and processes outgoing emails in background batches via cron throttling, keeping your frontend pages fast and cache-friendly.
 
-= 7. How to add unsubscribe link in emails? =
+= Is Icegram Express compliant with Gmail, Yahoo, and GDPR requirements? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-add-unsubscribe-link-in-emails/).
+Yes. Icegram Express supports single and double opt-in, explicit GDPR consent checkboxes, optional IP anonymization, and mandatory one-click `List-Unsubscribe` headers required by Gmail and Yahoo bulk-sender policies. Read our full [GDPR compliance documentation](https://www.icegram.com/docs/express/gdpr-commitment/) for details.
 
-= 8. How to Create and Send Newsletter Emails? =
+= How do I add a newsletter subscription form to my website? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-create-and-send-newsletter-emails/).
+Go to **Icegram Express > Forms** to customize your form, then embed it anywhere using the **Icegram Express Form** Gutenberg block, the form shortcode, the WordPress sidebar/footer widget, or a triggered popup. No coding is required. See the step-by-step guides in our [Icegram Express Documentation](https://www.icegram.com/docs/express/?utm_source=ig_express_wp_readme&utm_medium=faq).
 
-= 9. What are the available keywords in the Newsletters? =
+= How do I create and send a Broadcast Newsletter? =
 
-Refer [here](https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-newsletters/).
+Navigate to **Icegram Express > Campaigns**, click **Create Campaign > Broadcast**, choose a responsive template from the [Email Templates gallery](https://www.icegram.com/docs/express/email-templates/?utm_source=ig_express_wp_readme&utm_medium=faq) or start from scratch in the drag-and-drop or Gutenberg editor, select your recipient list(s), and send immediately or schedule for a future date.
 
-= 10. How to Create and Send Post Notification Emails when new posts are published? =
+= How do I automatically send Post Notification emails when a new blog post is published? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-create-and-send-post-notification-emails-when-new-posts-are-published/).
+Go to **Icegram Express > Campaigns**, create a **Post Notification** campaign, select which post categories or custom post types should trigger the alert, and choose your email template. Whenever you publish a matching post, Icegram Express automatically queues and sends the notification to your subscribers.
 
-= 11. What are the available keywords in the Post Notifications? =
+= Why are my subscribers not receiving emails (or why are emails landing in spam)? =
 
-Refer [here](https://www.icegram.com/documentation/es-what-are-the-available-keywords-in-the-post-notifications/).
+Email delivery issues are almost always caused by web hosts blocking default PHP `wp_mail()` or missing SPF/DKIM authentication rather than a plugin bug. For reliable inbox placement, connect [Icegram Mailer](https://wordpress.org/plugins/icegram-mailer/) or an authenticated SMTP/API provider (such as Amazon SES, SendGrid, Mailgun, or Postmark) under **Icegram Express > Settings > Email Sending**, then use the **Send Test** button to verify delivery.
 
-= 12. How to send a sample new post notification email to testgroup/myself? =
+= How do I import and export email subscribers? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-send-a-sample-new-post-notification-email-to-testgroup-myself/).
+Go to **Icegram Express > Audience** and click **Import** or **Export**. You can upload a CSV file (and map custom columns to lists and statuses), import directly from existing WordPress users, WooCommerce customers, or Mailchimp, or export your filtered contacts to CSV.
 
-= 13. How to check sent emails reports? =
+= Does Icegram Express work on WordPress Multisite installations? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-check-sent-emails/).
+Yes. Icegram Express supports both network-wide activation and single-site activation on WordPress Multisite networks. Each sub-site manages its own independent subscriber lists, forms, and email campaigns.
 
-= 14. How to Add/Update Existing Subscribers Group & Status? =
+= How do I customize or reposition the unsubscribe link in emails? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-add-update-existing-subscribers-group/).
+Every campaign template includes a compliant one-click unsubscribe link via the `{{UNSUBSCRIBE-LINK}}` merge tag by default. You can restyle or reposition it anywhere in the email footer using the campaign editor or customize system messages under **Icegram Express > Settings**.
 
-= 15. Subscribers are not receiving Emails =
+= How do I display a subscription form inside a popup? =
 
-Check steps from [here](https://www.icegram.com/documentation/es-subscribers-are-not-receiving-emails/).
+When creating or editing a form under **Icegram Express > Forms**, set the display type to **Popup** (or pair it with [Icegram Engage](https://wordpress.org/plugins/icegram/)) and configure your custom popup title and display trigger.
 
-= 16. How to show subscribe form inside a popup? =
+= How do I modify Confirmation, Welcome, and Admin notification emails or assign User Roles? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-show-subscribe-form-inside-a-popup/).
+Navigate to **Icegram Express > Settings** to edit default double opt-in confirmation emails, welcome messages, admin signup alerts, cron batch intervals, and role-based access permissions (Max) for editors or team members.
 
-= 17. How to use Rainmaker’s form in Email Subscribers? =
+= How does Audience Sync work with WordPress Users and WooCommerce? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-use-rainmakers-form-in-email-subscribers/).
+Audience Sync automatically keeps your subscriber lists updated when users register on your WordPress site, leave a blog comment, or complete a WooCommerce purchase, eliminating manual CSV updates.
 
-= 18. How to Redirect Subscribers to a new page/url after successful sign up? =
+= How can I translate or change text strings in the plugin? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-redirect-subscribers-to-a-new-page-url-after-successful-sign-up/).
+Icegram Express is 100% translation-ready. You can customize or localize any frontend form label or system string using a plugin like Loco Translate or contribute translations via GlotPress on WordPress.org.
 
-= 19. How to add captcha in Subscribe form of Email Subscribers? =
+= What merge tags (keywords) are available for Newsletters? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-add-captcha-in-subscribe-form-of-email-subscribers/).
+Broadcast and sequence emails support dynamic subscriber tags including `{{FIRSTNAME}}`, `{{LASTNAME}}`, `{{NAME}}`, `{{EMAIL}}`, `{{LIST}}`, `{{TOTAL-CONTACTS}}`, and custom field merge tags to personalize every message.
 
-= 20. How to Schedule Cron Emails/auto emails? =
+= What merge tags (keywords) are available for Post Notifications and Post Digests? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-schedule-cron-emails/).
+Post Notification and Post Digest campaigns support `{{POSTTITLE}}`, `{{POSTLINK}}`, `{{POSTLINK-ONLY}}`, `{{POSTLINK-WITHTITLE}}`, `{{POSTIMAGE}}`, `{{POSTIMAGE-URL}}`, `{{POSTEXCERPT}}`, `{{POSTCONTENT}}`, `{{POSTAUTHOR}}`, `{{POSTDATE}}`, `{{POSTCATS}}`, `{{POSTMORETAG}}`, and `{{POSTID}}`.
 
-= 21. How to Schedule Cron Emails in cPanel? =
+= How do I send a test email before launching a campaign? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-schedule-cron-emails-in-cpanel/).
+On any Broadcast, Post Notification, or Sequence editing screen, enter your email address in the **Send Test** box to preview the exact layout, images, and merge tag rendering in your inbox before activating the campaign.
 
-= 22. How to Schedule Cron Emails in Parallels Plesk? =
+= Where can I check open, click, bounce, and unsubscribe reports? =
 
-Refer [here](https://www.icegram.com/documentation/es-how-to-schedule-cron-emails-in-parallels-plesk/).
+Go to **Icegram Express > Reports** to inspect real-time delivery status, open rates, link click tracking, bounce counts, and unsubscribes for every sent campaign, or pause/resume active dispatches.
 
-= 23. What to do if Hosting doesn’t support Cron Jobs? =
+= How do I bulk-update existing subscribers' lists or subscription statuses? =
 
-Refer [here](https://www.icegram.com/documentation/es-what-to-do-if-hosting-doesnt-support-cron-jobs/).
+In **Icegram Express > Audience**, filter or select multiple contacts using the checkboxes and use the **Bulk Actions** dropdown to change their status (*Subscribed*, *Unconfirmed*, *Unsubscribed*), move or add them to another list, or resend confirmation emails.
 
-= 24. CSS Help =
+= How do I redirect subscribers to a Thank-You page or lead magnet after signup? =
 
-Refer [here](https://www.icegram.com/documentation/es-css-help/).
+Edit your form under **Icegram Express > Forms** and enter your destination URL in the **Redirect URL after subscription** setting to send new subscribers straight to a custom thank-you page or downloadable resource.
 
-= 25. Email Subscribers FAQ =
+= How do I protect my subscription forms from spam bots with CAPTCHA? =
 
-Refer [here](https://www.icegram.com/documentation/es-faq/).
+Enable CAPTCHA protection under your form's security settings in **Icegram Express > Forms** (supports Google reCAPTCHA and built-in honeypot protection without breaking page caching).
 
-= 26. How to allow user to select the group when subscribing via subscribe form? =
+= How do I schedule automated Cron emails in cPanel, Plesk, or hosts without server Cron? =
 
-Use our free plugin [Email Subscribers - Group Selector](https://wordpress.org/plugins/email-subscribers-advanced-form/).
+Copy your unique Cron URL from **Icegram Express > Settings > Email Sending**. In **cPanel** (*Cron Jobs*) or **Plesk** (*Tools & Settings > Scheduled Tasks*), schedule a job calling that URL every 5–15 minutes. If your hosting provider does not offer server cron, Icegram Express can use WordPress cron or an external pinger service. Full server cron setup instructions are available in the [Icegram Express Documentation](https://www.icegram.com/docs/express/).
 
 == Screenshots ==
 
-1. Front Page - Subscription Form
-
-2. Admin page - Subscribers
-
-3. Admin page - Create Email
-
-4. Admin page - Post Notifications
-
-5. Admin page - Newsletters
-
-6. Admin page - Settings Tab 1 - Admin related Settings
-
-7. Admin page - Settings Tab 2 - Signup Confirmation related Settings
-
-8. Admin page - Settings Tab 3 - User Roles related Settings
-
-9. Admin page - Settings Tab 4 - Cron Job (Schedule Email) related Settings
-
-10. Admin page - Reports of all Newsletter & Post Notification emails sent
-
-11. Admin page - Delivery Report of emails i.e. email sent, opened, viewed status, viewed date
+1. Grow your audience – High-converting subscription forms, popups, unlimited lists, and GDPR-ready opt-ins.
+2. Drag & Drop + Gutenberg email design – Build responsive campaigns with visual blocks and dynamic merge tags.
+3. All-in-one Campaigns – Broadcast newsletters, automated new post notifications, autoresponders, and triggered workflows.
+4. Responsive Email Templates – Pre-built templates for blog updates, seasonal sales, digests, and announcements.
+5. WooCommerce & Promotional Designs – Conversion-focused layouts for product launches, abandoned carts, and coupons.
+6. Audience Insights & List Hygiene – Engagement scores, subscriber growth charts, bounce tracking, and list cleanup.
+7. One-Click Migration & Sync – Import via CSV, Mailchimp, WordPress users, and WooCommerce customers.
+8. Comprehensive Campaign Analytics – Track opens, link clicks, deliveries, unsubscribes, and activity logs.
+9. Flexible Email Delivery Control – Connect Icegram Mailer, Amazon SES, SendGrid, Mailgun, Postmark, Outlook, or any SMTP.
 
 == Changelog ==
 
-= 3.5.10 (17.09.2018) =
-
-* Fix: Prevent spam signups
-
-= 3.5.9 (11.09.2018) =
-
-* Fix: Opt-In Confirmation and Unsubscribe link not working after server migration.
-
-= 3.5.8 (05.09.2018) =
-
-* Update: Added "Test Email" functionality to confirm email deliverability.
-
-= 3.5.7 (30.08.2018) =
-
-* Fix: Post notification sent to multiple times.
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.6 (09.08.2018) =
-
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.5 (06.08.2018) =
-
-* Enhancement : Improved onboarding 
-* Fix: "Notice: get_currentuserinfo is deprecated"
-* Fix: Import CSV not working if list contains only one record
-
-= 3.5.4 (23.07.2018) =
-
-* New: Added option to disable cron email sent to Admin
-* Fix: 'Optimize Table & Delete Records' button not deleting any reports
-* Fix: 'In Queue' notice showing multiple times on Reports tab
-* Update: Sent Report email will be now sent only if sending email immediately
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.3 (02.07.2018) =
-
-* Fix: Notices on Subscribers -> Sync page (Illegal string offset ‘es_registered’ & ‘es_registered_group’)
-* Update: Use of $wpdb->prepare for direct queries to the database
-* Update: Text improvements while creating/editing post notification
-* Update: POT file
-* Localization: Translation for Swedish (sv_SE) language updated (Thanks to Rune Svennelid)
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.2 (18.06.2018) =
-
-* Update: Show list of available keywords based on template type while editing a template
-* Update: Increased 'maxlength' for name and email field in the subscription form
-* Update: Single subscription form for widget, shortcode and php code
-* Update: Added text domain for missing texts
-* Update: POT file
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Zero & Markus Buschmann)
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.1 (23.05.2018) =
-
-* Update: Privacy Policy page link on Help & Info page
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-* Localization: Translation for Lithuanian (lt_LT) language removed
-* Tweak: Notice for admin on Reports page if Cron job is 'In Queue'
-
-= 3.5.0 (17.05.2018) =
-
-* New: [GDPR] Provision for consent checkbox in the subscription form [Steps to enable it](https://www.icegram.com/documentation/es-gdpr-how-to-enable-consent-checkbox-in-the-subscription-form/)
-* New: Keyword {{POSTEXCERPT}} for showing Post Excerpt in Post Notification emails
-* Fix: Missing santization in preview template (Thanks to Chris Liu)
-* Update: Doc links in plugin on Help & Info page
-* Update: POT file
-* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Translation for Italian (it_IT) language updated (Thanks to Roberto Pavesi)
-* Localization: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Localization: Made all translation files up-to-date with latest POT file
-* Localization: Translation for Czech (cs_CZ) language removed
-
-= 3.4.12 (17.04.2018) =
-
-* Fix: Some users getting 'Invalid email address' for valid email address during form submission
-* Fix: Empty email field not showing validation errors during form submission
-* Update: Make email field required in the subscribe form
-* Update: Remove extra error notices
-* Update: POT file
-* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.4.11 (05.04.2018) =
-
-* Fix: Special characters in the post title showing as html entities when using {{POSTTITLE}} keyword [due to `get_the_title($post)`]
-* Fix: 'Oops.. Unexpected error occurred 0.' in Email Subscribers - Group Selector form when subscriber status is unconfirmed or unsubscribed
-
-= 3.4.10 (03.04.2018) =
-
-* New: Improvements in the subscribe form
-* New: Improvements in the form submission process
-* Fix: Prevent spam signups
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.4.9 (27.03.2018) =
-
-* New: Show Viewed email count from total sent emails in Delivery Reports
-* New: Use `get_the_title($post)` for getting post title to make it extendable
-* New: Inform users that default post notifications are enabled by default
-* Fix: Prevent spam signups
-* Fix: Double header MIME Type and X-Mailer in wp_mail() causing email to bounce in some cases
-* Update: Text improvements in unsubscribe link (New users only)
-* Update: Show upgrade notice for Pro plugin only if Pro plugin is not activated
-* Update: POT file
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Made all other translation files up-to-date with latest POT file
-
-= 3.4.8 (19.01.2018) =
-
-* Fix: Security vulnerability (Thanks to Dominykas Gelucevicius from [ThreatPress Security](https://profiles.wordpress.org/threatpress))
-* Update: Only site administrator will be able to export list of subscribers
-* Update: POT file
-* Localization: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Made all other translation files up-to-date with latest POT file
-* Tweak: Doc link addition for newsletter keywords while creating/updating a template
-
-= 3.4.7 (16.01.2018) =
-
-* Fix: Empty email with only unsubscribe links sent to subscribers
-* Fix: Remove usage of rawurlencode() to prevent broken subscribe & unsubscribe links
-* Update: Removed the functionality to subscribe emails with special characters
-* Update: Change in logic for updating subscribers information in subscribers dashboard
-* Update: POT file
-* Localization: Translation for Italian (it_IT) language added (Thanks to  Roberto Pavesi)
-* Localization: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Made all other translation files up-to-date with latest POT file
-
-= 3.4.6 (19.12.2017) =
-
-* Fix: Fatal error while accessing subscribers export screen
-
-= 3.4.5 (15.12.2017) =
-
-* Fix: Not throwing 'Invalid Email' error for sanitized emails
-* Fix: Showing 'Resend Confirmation' for confirmed emails
-* Fix: '\n' showing in alert notice
-* Update: Use term 'Templates' instead of 'Compose' in plugin
-* Update: Code cleanup
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.4.4 (21.11.2017) =
-
-* New: Introducing [Email Subscribers Pro](https://www.icegram.com/email-subscribers-pricing/) plan
-* Update: Change in logic for showing subscribers in subscribers dashboard
-
-= 3.4.3 (17.11.2017) =
-
-* Fix: Templates showing up in frontend search results
-* Update: Documentation links on Help & Info page
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.4.2 (31.10.2017) =
-
-* Fix: User roles not working
-* Fix: Viewed Status in Reports not updating after an email is opened
-* Fix: Preview Template button not redirecting to correct page while previewing
-* Update: Keyword structure display for Name & Email in preview
-* Update: Thumbnail image on Templates
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-* Localization: Translation for Portuguese-Brazil (pt_BR) language added (Thanks to Marcelo de Meneses Guedes)
-
-= 3.4.1 (18.10.2017) =
-
-* Fix: Fatal error: Can’t use function return value in write context
-
-= 3.4.0 (17.10.2017) =
-
-* New: Old keyword structure ###KEYWORD### converted to {{KEYWORD}}
-* New: 2 new keywords - {{NAME}} & {{EMAIL}} - for Newsletter
-* New: Improved the UI for Compose and renamed it to Templates
-* New: Replace the keyword with actual content from last blog post while previewing Post Notification
-* New: You can set featured thumbnail for the Templates
-* Update: Footer text
-* Update: POT file
-* Localization: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Translation for Spanish (es_ES) language updated (Thanks to Fernando Pérez)
-
-= 3.3.7 (08.09.2017) =
-
-* Fix: Keywords ###NAME### and ###EMAIL### not showing correct details while sending post notifications emails (in HTML type only)
-
-= 3.3.6 (07.09.2017) =
-
-* New: Allow emails with special characters to get subscribed
-* New: Show groups in dropdown while creating subscribe form via widget
-* New: Show Preview button above the WordPress editor at the time of editing a composed Newletter / Post Notification
-* Fix: Extra line breaks (`<br>` tags) removed when sending HTML emails
-* Fix: Remove hardcoded ENGINE while creating default tables for new users
-* Fix: Remove hardcoded Collation while creating default tables for new users
-* Update: Only one line break while auto inserting unsubscribe link in the emails
-* Update: Improvements in logic to create default tables on first activation
-* Update: Email preview page after an email is composed or sent
-* Update: Show Preview in new column on Compose screen with a search dashicon
-* Update: Footer text
-* Update: POT file
-* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
-* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Update: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)
-
-= 3.3.5 (21.08.2017) =
-
-* New: UI & structure for Help & Info page
-* Fix: Some users were getting error - Cannot modify header information – headers already sent - when publishing/accessing a post
-* Fix: Unable to select Opt In type from Settings
-* Fix: In-built translations were not loading
-* Fix: CSS getting included in all admin pages
-* Fix: Missing `</span>` tag on Help & Info menu
-* Fix: Enable to translate 'Add Subscription Form' FAQ on Help & Info page
-* Update: Improvement in logic to get post author name for keyword ###POSTAUTHOR###
-* Update: Improved default content for welcome email
-* Update: Do not include ###GROUP### name by default in welcome email. Admin can add ###GROUP### name manually using keyword (New users only)
-* Update: Text improvement at few places
-* Update: POT file
-* Tweak: Show Cron menu before User Roles menu in Email Subscribers -> Settings for better accessibility
-* Tweak: Use email dashicon instead of mail image for Email Subscribers menu
-* Tweak: Use search dashicon instead of preview image for Reports menu
-* Tweak: Use no dashicon instead of delete image for Reports menu
-
-= 3.3.4 (26.07.2017) =
-
-* New: Keyword ###POSTAUTHOR### to display Post Author name in Post Notification emails
-* New: Improvements in default settings and the email content created on first install of plugin (New users only)
-* New: Display Blog Name in FROM name instead of Admin (New users only)
-* Update: POT file
-* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Tweak: Do not highlight 'Reports' menu in Grey color
-* Tweak: Documentation links
-
-= 3.3.3 (11.07.2017) =
-
-* Fix: Settings used to get reset to default values when upgraded to a version higher than version 3.3
-
-= 3.3.2 (10.07.2017) =
-
-* New: Improvements in default Post Notification & Newsletter templates created on first install of plugin (New users only)
-* Update: Mention while creating emails (under Compose) that Available Keywords are for Post Notifications only
-* Update: POT file
-* New: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
-* Update: Translation for Swedish (sv_SE) language updated (Thanks to Rune Svennelid)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-
-= 3.3.1 (19.06.2017) =
-
-* New: Admin can now include user subscribed group name in the Welcome Email (Email Subscribers v3.3.1+)
-* Update: Documentation links
-* Update: POT file
-* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-
-= 3.3 (13.06.2017) =
-
-* New: Merged Roles and Cron menu into Settings
-* New: Tab structure for Settings
-* Fix: Javacript error on saving composed email template
-* Update: Moved settings data from custom table to WordPress options table
-* Update: Do not allow to assign roles for Help & Info and Settings menu
-* Update: Text correction at few places
-* Update: POT file
-
-= 3.2.11 (05.06.2017) =
-
-* Fix: Export filters was not generating correct data
-* Update: POT file
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Tweak: Do not show confirm notice while exporting subscribers
-
-= 3.2.10 (11.05.2017) =
-
-* New: Admin can now include user subscribed group name in the Welcome Email (Email Subscribers v3.2.10+)
-* New: Show recently subscribed subscribers on top of the Subscribers page
-* New: Show submission time of subscribers on Subscribers page
-* New: Show count of total & active subscribers on Subscribers page (for admin view only)
-* New: Now you can export list of all & inactive subscribers
-* Fix: Custom attribute in the subscribe form was throwing error with HTML validator
-* Update: Increase the count of viewing the number of subscribers on Subscribers page
-* Update: Increased limit of Display All subscribers
-* Update: POT file
-* New: Translation for German (de_DE) language added (Thanks to Markus Buschmann)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
-* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-
-= 3.2.9 (23.03.2017) =
-
-* New: Use [Icegram](https://wordpress.org/plugins/icegram/) to increase Subscribers list
-* Fix: Multiple subscribe forms were not working on same page
-* Update: Form submission process
-* Update: POT file
-* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
-
-= 3.2.8 (20.03.2017) =
-
-* New: Added label tags to subscribe form
-* New: Show success / error messages below subscribe form instead of above
-* Fix: Single Opt In was sometimes giving 'Please try after some time' error
-* Fix: Re-subscribing same subscriber was not giving 'Email Address already exists' error incase of Single Opt In
-* Fix: Name field was not clearing on successful sign up from subscribe form
-* Fix: Show 'sent reports time' in site's timezone instead of UTC
-* Fix: Show only active (Confirmed & Single Opt In) subscribers while exporting subscribers list
-* Fix: Made few strings translatable
-* Update: Security check in files
-* Update: Code improvements when using $wpdb->prefix for queries
-* Update: Text correction & improvements
-* Update: POT file
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-
-= 3.2.7 (02.03.2017) =
-
-* Fix: Special characters in the post category name was not saving while creating Post Notifications
-* Fix: Post Notification emails were not sent for post categories with special characters in the category name
-* Fix: Multiple confirmation emails were sent when a subscriber subscribed to more than one group
-* Fix: esc_attr when sanitizing input fields submitted via form
-* Update: Renamed a few terms in Compose & Reports page for better accessibility
-* Update: Text correction & improvements
-* Update: POT file
-* New: Translation for Swedish (sv_SE) language added (Thanks to Rune Svennelid)
-* New: Translation for Hungarian (hu_HU) language added (Thanks to Zsolt Edelényi)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
-* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Russian (ru_RU) language removed
-* Tweak: Don't show Database id of subscribers on Delivery Report page
-
-= 3.2.6 (18.01.2017) =
-
-* New: WordPress 4.7.1 compatible
-* New: Changed terminologies of admin menus for better accessibility
-* Fix: Sanitize input fields while submitting subscribe form - Thanks to [Callibrator Pentester](http://hackholics.com/)
-* Fix: Made all admin success notices to be dismissible
-* Update: UI improvements
-* Update: Text correction & improvements
-* Update: POT file
-
-= 3.2.5 (05.01.2017) =
-
-* New: Added action 'es_message_head' for developers to insert custom CSS into subscribe and unsubscribe message
-* Fix: Exporting subscribers was giving 'Unexpected url submit has been detected' error
-* New: Translation for Catalan (ca) language added (Thanks to Jordi)
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Tomas & Martin)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Dutch (nl_NL) language removed
-* Update: Translation for Serbian (sr_RS) language removed
-
-= 3.2.4 (08.12.2016) =
-
-* New: Bulk update Subscribers Status
-* Fix: Single Opt In subscribers also showing Resend Confirmation link on Subscribers page
-* Fix: Incorrect documentation links
-* Update: Tested upto WordPress 4.7
-* Update: POT file
-* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
-* Tweak: Show only one notice while deleting subscribers
-
-= 3.2.3 (27.10.2016) =
-
-* New: New contributor name has been added
-* Update: Documentation links
-* Update: POT file
-* New: Translation for Lithuanian (lt_LT) language added (Thanks to Andrius)
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-
-= 3.2.2 (06.10.2016) =
-
-* Fix: Illegal string offset 'es_registered' when syncing existing WordPress Subscribers
-* Fix: Confirmation text for static newsletters on Send Mail page
-* New: Translation for French (fr_FR) language added (Thanks to Serge)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-
-= 3.2.1 (29.09.2016) =
-
-* Fix: Optimize Table & Delete Records button not working
-* Update: Translation for German (de_DE) language removed
-* Update: Translation for Ukrainian (uk) language removed
-
-= 3.2 (26.09.2016) =
-
-* New: Show the recipients count while sending static newsletters from Send Mail page
-* New: Show Submission Date of subscribers on View Subscribers page
-* New: Improved UI for Admin pages (Subscribers, Compose, Notification, Send Mail, Roles)
-* New: Improved UI & Revised FAQ links for Help & Info page
-* Fix: Security Check Failed error while sending static newsletters from Send Mail page
-* Fix: Apostrophe in FROM name contains backslash escape character in emails
-* Fix: Unable to update Subscribers group while editing Notification
-* Fix: Failed to delete buffer while exporting the Subscriber list
-* Fix: Use wp_get_referer() instead of $_SERVER['HTTP_REFERER'] while exporting email addresses ($_SERVER['HTTP_REFERER'] was not set on some servers)
-* Fix: Presence of two content-type in email header was resulting in emails to bounce back in some cases
-* Fix: Success notice was not visible when admin was saving / updating Roles
-* Fix: Uncaught TypeError: Cannot read property 'es_email_mail' of undefined in Admin Roles page while updating Roles
-* Fix: Made few strings translatable
-* Update: Added pagination links on top in Sent Mail and Delivery Report page
-* Update: Show 15 reports of emails sent on one page of Sent Mail page
-* Update: Show 100 entries of subscribers on one page of Delivery Report page
-* Update: Changed the confirmation text shown after subscriber successfully subscribes for Double Opt-In
-* Update: Made text correction & improvements in many places
-* Update: Removed A-Z & 0-9 listings from View Subscriber & Send Mail page
-* Update: Removed listing all subscribers emails on Send Mail page
-* Update: Removed showing Database Id on View Subscribers page
-* Update: Removed comments sync option from Sync Email page
-* Update: Removed unnecessary view-group.js, roles.js & settings.js files
-* Update: POT file
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Russian (ru_RU) language updated (Thanks to Grishin Alexander)
-* Update: Translation for Dutch (nl_NL) language updated (Thanks to Maurice)
-* Update: Code Indentation & Code Improvements
-
-= 3.1.5 (21.07.2016) =
-
-* New: Changed Notification Layout
-* New: Created Check,Uncheck All Buttons while selecting categories on the Notification page
-* New: Translation for Czech (cs_CZ) language added (Thanks to Martin)
-* Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
-* Fix: Made few strings translatable
-* Update: Text correction in few places
-* Update: POT file
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Russian (ru_RU) language updated (Thanks to Grishin Alexander)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Update: Translation for Tamil (ta) language deleted
-* Update: Code Indentation & Code Improvements
-* Tweak: Added div class for the subscribe, unsubscribe messages shown via emails
-
-= 3.1.4 (02.06.2016) =
-
-* New: Use [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) form to collect Subscribers
-* New: Setting to select featured image size when using ###POSTIMAGE### shortlink
-* New: Translation for Spanish (es_ES) language added (Thanks to bohemme)
-* Fix: Made few strings translatable
-* Fix: Incorrect text domain in few places
-* Update: Revised FAQ links in Help & Info page inside plugin
-* Update: POT file
-* Update: Translation for Russian (ru_RU) language updated (Thanks to Alexander)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUC)
-* Update: Text correction in few places
-* Update: Code Indentation
-* Update: Code improvements when using wp_enqueue_script
-* Tweak: Do not allow admin to edit sample cron job url from Cron Mail Settings
-* Tweak: CSS changes in Help & Info page inside plugin
-
-= 3.1.3 (27.04.2016) =
-
-* New: Added form tag to subscribe form
-* Fix: Added missing charset to meta tag
-* Update: Moved javascripts to footer
-* Update: Translation for Serbian (sr_RS) language updated (Thanks to Ogi Djuraskovic)
-* Update: POT file
-
-= 3.1.2 (22.03.2016) =
-
-* New: You can now include Unsubscribe link in Welcome Email (Email Subscribers v3.1.2+)
-* New: Welcome Page on activating Email Subscribers
-* Fix: Shortcode not showing error messages upon user subscription
-* Fix: Show full sized featured image when using ###POSTIMAGE### shortlink
-* Fix: Can't edit settings in admin panel if SSL is enabled
-* Update: Revised the FAQ's in Help & Info page inside plugin
-* Update: Text correction in few places
-* Update: POT file
-* Tweak: Do not allow admin to edit Subscribe, Unsubscribe link in admin settings
-
-= 3.1.1 (08.03.2016) =
-
-* Fix: call_user_func_array() expects parameter 1 to be a valid callback, function 'es_admin_option' not found or invalid function name
-* Fix: Incorrect plugin name in admin dashboard
-* Fix: Warnings in console on submitting subscription form in Chrome
-* Update: Revised Help & Info page inside plugin
-* Update: Added translation for missing texts
-* Update: POT file
-* Tweak: Minor tweaks
-
-= 3.1 (09.02.2016) =
-
-* New: Scripts and styles are now localized and can be translated
-* Fix: Subscribe button not visible correctly in Chrome
-* Update: Added POT file
-
-= 3.0.1 (16.12.2015) =
-
-* New contributor name has been added successfully.
-
-= Earlier Versions =
-
-For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
+= 5.9.47 (17.12.2026) = 
+* Improvement: Audience page now displays contacts by default, making contact management easier
+* Improvement: Reduced campaign editor loading time for a smoother editing experience
+* Improvement: Campaign confirmation popup now displays key campaign details before sending
+* Fix: Resolved number formatting issues in dashboard statistics for certain site locales
+* Fix: Fixed UI issues in the Advanced Filter popup
+* Fix: Resolved styling issues in the campaign preview for duplicated campaigns
+
+= 5.9.45 (02.12.2026) = 
+* New: Added "EU (Stockholm)" region for Amazon SES [MAX]
+* Improvement: Improved the CAPTCHA field in Forms [MAX]
+* Improvement: Template save checks now run only when saving email templates
+* Fix: Plugins page now shows the correct version after updating [MAX]
+* Fix: Form custom CSS was not saved properly in some cases
+
+= 5.9.44 (18.11.2026) = 
+* Improvement: Minor UI improvements
+
+= 5.9.43 (13.11.2026) = 
+* Fix: Fixed PHP warning "must be passed by reference" when sending emails through Amazon SES [MAX]
+
+= 5.9.42 (12.11.2026) = 
+* Improvement: Improved duplicate template functionality
+
+= 5.9.41 (05.11.2026) = 
+* New: Added "Update existing contacts" option to "Add to list" workflow action
+* Improvement: Contact list export files now include the date and time of export in the file name
+
+= 5.9.40 (22.10.2026) = 
+* Improvement: Improved spam protection for subscription forms
+* Fix: Fixed "No Lists" appearing on the campaigns list page for some older campaigns
+
+= 5.9.39 (14.10.2026) =
+* Improvement: Show subscriber IP addresses when Track IP Address setting is enabled [MAX]
+* Improvement: Added pause/resume controls for campaigns on the Reports page
+* Fix: Resolved campaign processing stability edge cases
+
+= 5.9.38 (01.10.2026) =
+* Improvement: Optimized Reports page analytics queries for better performance
+* Fix: Fixed subscription form widget compatibility with "Page Builder by SiteOrigin"
+* Fix: Resolved an issue where editing a form created a new form
+
+= 5.9.37 (23.09.2026) =
+* Fix: Fixed an issue with email link tracking
+
+= 5.9.36.1 (16.09.2026) =
+* Fix: Fixed "This link is invalid or has expired." error when subscribing
+
+= 5.9.35 (14.09.2026) =
+* Improvement: Enhanced onboarding experience and default campaign setup
+* Improvement: Improved validation for subscribe, unsubscribe, open, and click events
+* Update: Tested up to WordPress 7.1
+* Fix: Fixed PHP deprecation warning "WPCF7_TagGenerator::add(): Use of tag generator instances older than version 2 is deprecated"
+* Fix: Fixed incorrect campaign recipient counts for non-English sites
+
+= 5.9.34 (26.08.2026) =
+* Improvement: Optimized link-related queries on Reports page
+* Fix: Fixed site caching being disabled when form CAPTCHA security is on [MAX]
+
+= 5.9.33 (06.08.2026) =
+* Improvement: Enhanced translation support for deactivation survey
+
+= 5.9.32 (30.07.2026) =
+* Improvement: Improved localization support
+
+= 5.9.31 (23.07.2026) =
+* Fix: Disabled editing options for sent campaigns
+* Fix: Resolved UI issues in WP 7.0
+
+= 5.9.30 (16.07.2026) =
+* Improvement: Added an option to "Resend" failed campaigns
+* Fix: Resolved page caching compatibility issue [MAX]
+* Fix: Form editor now shows updated list names after renaming
+
+= 5.9.29 (02.07.2026) =
+* New: Send emails using "Microsoft Outlook" API [MAX]
+* Improvement: Contacts can now be sorted using "Last Opened" column in the Audience page
+* Fix: Fixed report deletion issue on sites using RTL language
+
+= 5.9.28 (24.06.2026) =
+* New: Show unsubscribe stats in the audience dashboard
+* New: Option to set title for "Popup form"
+* Fix: Broadcast campaigns were showing the incorrect sent date in report
 
 == Upgrade Notice ==
 
-= 3.5.6 (09.08.2018) =
-
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.5 (06.08.2018) =
-
-* Enhancment : Improved onboarding 
-* Fix: "Notice: get_currentuserinfo is deprecated"
-* Fix: Import CSV not working if list contains only one record
-
-= 3.5.4 (23.07.2018) =
-
-* New: Added option to disable cron email sent to Admin
-* Fix: 'Optimize Table & Delete Records' button not deleting any reports
-* Fix: 'In Queue' notice showing multiple times on Reports tab
-* Update: Sent Report email will be now sent only if sending email immediately
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.3 (02.07.2018) =
-
-* Fix: Notices on Subscribers -> Sync page (Illegal string offset ‘es_registered’ & ‘es_registered_group’)
-* Update: Use of $wpdb->prepare for direct queries to the database
-* Update: Text improvements while creating/editing post notification
-* Update: POT file
-* Localization: Translation for Swedish (sv_SE) language updated (Thanks to Rune Svennelid)
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.2 (18.06.2018) =
-
-* Update: Show list of available keywords based on template type while editing a template
-* Update: Increased 'maxlength' for name and email field in the subscription form
-* Update: Single subscription form for widget, shortcode and php code
-* Update: Added text domain for missing texts
-* Update: POT file
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Zero & Markus Buschmann)
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.5.1 (23.05.2018) =
-
-* Update: Privacy Policy page link on Help & Info page
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-* Localization: Translation for Lithuanian (lt_LT) language removed
-* Tweak: Notice for admin on Reports page if Cron job is 'In Queue'
-
-= 3.5.0 (17.05.2018) =
-
-* New: [GDPR] Provision for consent checkbox in the subscription form [Steps to enable it](https://www.icegram.com/documentation/es-gdpr-how-to-enable-consent-checkbox-in-the-subscription-form/)
-* New: Keyword {{POSTEXCERPT}} for showing Post Excerpt in Post Notification emails
-* Fix: Missing santization in preview template (Thanks to Chris Liu)
-* Update: Doc links in plugin on Help & Info page
-* Update: POT file
-* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Translation for Italian (it_IT) language updated (Thanks to Roberto Pavesi)
-* Localization: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Localization: Made all translation files up-to-date with latest POT file
-* Localization: Translation for Czech (cs_CZ) language removed
-
-= 3.4.12 (17.04.2018) =
-
-* Fix: Some users getting 'Invalid email address' for valid email address during form submission
-* Fix: Empty email field not showing validation errors during form submission
-* Update: Make email field required in the subscribe form
-* Update: Remove extra error notices
-* Update: POT file
-* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.4.11 (05.04.2018) =
-
-* Fix: Special characters in the post title showing as html entities when using {{POSTTITLE}} keyword [due to `get_the_title($post)`]
-* Fix: 'Oops.. Unexpected error occurred 0.' in Email Subscribers - Group Selector form when subscriber status is unconfirmed or unsubscribed
-
-= 3.4.10 (03.04.2018) =
-
-* New: Improvements in the subscribe form
-* New: Improvements in the form submission process
-* Fix: Prevent spam signups
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.4.9 (27.03.2018) =
-
-* New: Show Viewed email count from total sent emails in Delivery Reports
-* New: Use `get_the_title($post)` for getting post title to make it extendable
-* New: Inform users that default post notifications are enabled by default
-* Fix: Prevent spam signups
-* Fix: Double header MIME Type and X-Mailer in wp_mail() causing email to bounce in some cases
-* Update: Text improvements in unsubscribe link (New users only)
-* Update: Show upgrade notice for Pro plugin only if Pro plugin is not activated
-* Update: POT file
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Translation for German Deutsch (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Made all other translation files up-to-date with latest POT file
-
-= 3.4.8 (19.01.2018) =
-
-* Fix: Security vulnerability (Thanks to Dominykas Gelucevicius from [ThreatPress Security](https://profiles.wordpress.org/threatpress))
-* Update: Only site administrator will be able to export list of subscribers
-* Update: POT file
-* Localization: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Made all other translation files up-to-date with latest POT file
-* Tweak: Doc link addition for newsletter keywords while creating/updating a template
-
-= 3.4.7 (16.01.2018) =
-
-* Fix: Empty email with only unsubscribe links sent to subscribers
-* Fix: Remove usage of rawurlencode() to prevent broken subscribe & unsubscribe links
-* Update: Removed the functionality to subscribe emails with special characters
-* Update: Change in logic for updating subscribers information in subscribers dashboard
-* Update: POT file
-* Localization: Translation for Italian (it_IT) language added (Thanks to  Roberto Pavesi)
-* Localization: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Made all other translation files up-to-date with latest POT file
-
-= 3.4.6 (19.12.2017) =
-
-* Fix: Fatal error while accessing subscribers export screen
-
-= 3.4.5 (15.12.2017) =
-
-* Fix: Not throwing 'Invalid Email' error for sanitized emails
-* Fix: Showing 'Resend Confirmation' for confirmed emails
-* Fix: '\n' showing in alert notice
-* Update: Use term 'Templates' instead of 'Compose' in plugin
-* Update: Code cleanup
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.4.4 (21.11.2017) =
-
-* New: Introducing [Email Subscribers Pro](https://www.icegram.com/email-subscribers-pricing/) plan
-* Update: Change in logic for showing subscribers in subscribers dashboard
-
-= 3.4.3 (17.11.2017) =
-
-* Fix: Templates showing up in frontend search results
-* Update: Documentation links on Help & Info page
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-
-= 3.4.2 (31.10.2017) =
-
-* Fix: User roles not working
-* Fix: Viewed Status in Reports not updating after an email is opened
-* Fix: Preview Template button not redirecting to correct page while previewing
-* Update: Keyword structure display for Name & Email in preview
-* Update: Thumbnail image on Templates
-* Update: POT file
-* Localization: Made all translation files up-to-date with latest POT file
-* Localization: Translation for Portuguese-Brazil (pt_BR) language added (Thanks to Marcelo de Meneses Guedes)
-
-= 3.4.1 (18.10.2017) =
-
-* Fix: Fatal error: Can’t use function return
-
-= 3.4.0 (17.10.2017) =
-
-* New: Old keyword structure ###KEYWORD### converted to {{KEYWORD}}
-* New: 2 new keywords - {{NAME}} & {{EMAIL}} - for Newsletter
-* New: Improved the UI for Compose and renamed it to Templates
-* New: Replace the keyword with actual content from last blog post while previewing Post Notification
-* New: You can set featured thumbnail for the Templates
-* Update: Footer text
-* Update: POT file
-* Localization: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Localization: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
-* Localization: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Localization: Translation for Spanish (es_ES) language updated (Thanks to Fernando Pérez)
-
-= 3.3.7 (08.09.2017) =
-
-* Fix: Keywords ###NAME### and ###EMAIL### not showing correct details while sending post notifications emails (in HTML type only)
-
-= 3.3.6 (07.09.2017) =
-
-* New: Allow emails with special characters to get subscribed
-* New: Show groups in dropdown while creating subscribe form via widget
-* New: Show Preview button above the WordPress editor at the time of editing a composed Newletter / Post Notification
-* Fix: Extra line breaks (`<br>` tags) removed when sending HTML emails
-* Fix: Remove hardcoded ENGINE while creating default tables for new users
-* Fix: Remove hardcoded Collation while creating default tables for new users
-* Update: Only one line break while auto inserting unsubscribe link in the emails
-* Update: Improvements in logic to create default tables on first activation
-* Update: Email preview page after an email is composed or sent
-* Update: Show Preview in new column on Compose screen with a search dashicon
-* Update: Footer text
-* Update: POT file
-* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
-* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Update: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)
-
-= 3.3.5 (21.08.2017) =
-
-* New: UI & structure for Help & Info page
-* Fix: Some users were getting error - Cannot modify header information – headers already sent - when publishing/accessing a post
-* Fix: Unable to select Opt In type from Settings
-* Fix: In-built translations were not loading
-* Fix: CSS getting included in all admin pages
-* Fix: Missing `</span>` tag on Help & Info menu
-* Fix: Enable to translate 'Add Subscription Form' FAQ on Help & Info page
-* Update: Improvement in logic to get post author name for keyword ###POSTAUTHOR###
-* Update: Improved default content for welcome email
-* Update: Do not include ###GROUP### name by default in welcome email. Admin can add ###GROUP### name manually using keyword (New users only)
-* Update: Text improvement at few places
-* Update: POT file
-* Tweak: Show Cron menu before User Roles menu in Email Subscribers -> Settings for better accessibility
-* Tweak: Use email dashicon instead of mail image for Email Subscribers menu
-* Tweak: Use search dashicon instead of preview image for Reports menu
-* Tweak: Use no dashicon instead of delete image for Reports menu
-
-= 3.3.4 (26.07.2017) =
-
-* New: Keyword ###POSTAUTHOR### to display Post Author name in Post Notification emails
-* New: Improvements in default settings and the email content created on first install of plugin (New users only)
-* New: Display Blog Name in FROM name instead of Admin (New users only)
-* Update: POT file
-* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-* Tweak: Do not highlight 'Reports' menu in Grey color
-* Tweak: Documentation links
-
-= 3.3.3 (11.07.2017) =
-
-* Fix: Settings used to get reset to default values when upgraded to a version higher than version 3.3
-
-= 3.3.2 (10.07.2017) =
-
-* New: Improvements in default Post Notification & Newsletter templates created on first install of plugin (New users only)
-* Update: Mention while creating emails (under Compose) that Available Keywords are for Post Notifications only
-* Update: POT file
-* New: Translation for Norwegian (nb_NO) language added (Thanks to Helge Rosseboe)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
-* Update: Translation for Swedish (sv_SE) language updated (Thanks to Rune Svennelid)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-
-= 3.3.1 (19.06.2017) =
-
-* New: Admin can now include user subscribed group name in the Welcome Email (Email Subscribers v3.3.1+)
-* Update: Documentation links
-* Update: POT file
-* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for German (de_DE) language updated (Thanks to Markus Buschmann)
-
-= 3.3 (13.06.2017) =
-
-* New: Merged Roles and Cron menu into Settings
-* New: Tab structure for Settings
-* Fix: Javacript error on saving composed email template
-* Update: Moved settings data from custom table to WordPress options table
-* Update: Do not allow to assign roles for Help & Info and Settings menu
-* Update: Text correction at few places
-* Update: POT file
-
-= 3.2.11 (05.06.2017) =
-
-* Fix: Export filters was not generating correct data
-* Update: POT file
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Tweak: Do not show confirm notice while exporting subscribers
-
-= 3.2.10 (11.05.2017) =
-
-* New: Admin can now include user subscribed group name in the Welcome Email (Email Subscribers v3.2.10+)
-* New: Show recently subscribed subscribers on top of the Subscribers page
-* New: Show submission time of subscribers on Subscribers page
-* New: Show count of total & active subscribers on Subscribers page (for admin view only)
-* New: Now you can export list of all & inactive subscribers
-* Fix: Custom attribute in the subscribe form was throwing error with HTML validator
-* Update: Increase the count of viewing the number of subscribers on Subscribers page
-* Update: Increased limit of Display All subscribers
-* Update: POT file
-* New: Translation for German (de_DE) language added (Thanks to Markus Buschmann)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
-* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-
-= 3.2.9 (23.03.2017) =
-
-* New: Use [Icegram](https://wordpress.org/plugins/icegram/) to increase Subscribers list
-* Fix: Multiple subscribe forms were not working on same page
-* Update: Form submission process
-* Update: POT file
-* Update: Translation for Hungarian (hu_HU) language updated (Thanks to Zsolt Edelényi)
-
-= 3.2.8 (20.03.2017) =
-
-* New: Added label tags to subscribe form
-* New: Show success / error messages below subscribe form instead of above
-* Fix: Single Opt In was sometimes giving 'Please try after some time' error
-* Fix: Re-subscribing same subscriber was not giving 'Email Address already exists' error incase of Single Opt In
-* Fix: Name field was not clearing on successful sign up from subscribe form
-* Fix: Show 'sent reports time' in site's timezone instead of UTC
-* Fix: Show only active (Confirmed & Single Opt In) subscribers while exporting subscribers list
-* Fix: Made few strings translatable
-* Update: Security check in files
-* Update: Code improvements when using $wpdb->prefix for queries
-* Update: Text correction & improvements
-* Update: POT file
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-
-= 3.2.7 (02.03.2017) =
-
-* Fix: Special characters in the post category name was not saving while creating Post Notifications
-* Fix: Post Notification emails were not sent for post categories with special characters in the category name
-* Fix: Multiple confirmation emails were sent when a subscriber subscribed to more than one group
-* Fix: esc_attr when sanitizing input fields submitted via form
-* Update: Renamed a few terms in Compose & Reports page for better accessibility
-* Update: Text correction & improvements
-* Update: POT file
-* New: Translation for Swedish (sv_SE) language added (Thanks to Rune Svennelid)
-* New: Translation for Hungarian (hu_HU) language added (Thanks to Zsolt Edelényi)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for French (fr_FR) language updated (Thanks to Serge)
-* Update: Translation for Catalan (ca) language updated (Thanks to Jordi Jorda)
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Russian (ru_RU) language removed
-* Tweak: Don't show Database id of subscribers on Delivery Report page
-
-= 3.2.6 (18.01.2017) =
-
-* New: WordPress 4.7.1 compatible
-* New: Changed terminologies of admin menus for better accessibility
-* Fix: Sanitize input fields while submitting subscribe form - Thanks to [Callibrator Pentester](http://hackholics.com/)
-* Fix: Made all admin success notices to be dismissible
-* Update: UI improvements
-* Update: Text correction & improvements
-* Update: POT file
-
-= 3.2.5 (05.01.2017) =
-
-* New: Added action 'es_message_head' for developers to insert custom CSS into subscribe and unsubscribe message
-* Fix: Exporting subscribers was giving 'Unexpected url submit has been detected' error
-* New: Translation for Catalan (ca) language added (Thanks to Jordi)
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Tomas & Martin)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Lithuanian (lt_LT) language updated (Thanks to Andrius)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Dutch (nl_NL) language removed
-* Update: Translation for Serbian (sr_RS) language removed
-
-= 3.2.4 (08.12.2016) =
-
-* New: Bulk update Subscribers Status
-* Fix: Single Opt In subscribers also showing Resend Confirmation link on Subscribers page
-* Fix: Incorrect documentation links
-* Update: Tested upto WordPress 4.7
-* Update: POT file
-* Update: Translation for Czech (cs_CZ) language updated (inside plugin & on translate.wordpress.org) (Thanks to Tomas & Martin)
-* Tweak: Show only one notice while deleting subscribers
-
-= 3.2.3 (27.10.2016) =
-
-* New: New contributor name has been added
-* Update: Documentation links
-* Update: POT file
-* New: Translation for Lithuanian (lt_LT) language added (Thanks to Andrius)
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-
-= 3.2.2 (06.10.2016) =
-
-* Fix: Illegal string offset 'es_registered' when syncing existing WordPress Subscribers
-* Fix: Confirmation text for static newsletters on Send Mail page
-* New: Translation for French (fr_FR) language added (Thanks to Serge)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-
-= 3.2.1 (29.09.2016) =
-
-* Fix: Optimize Table & Delete Records button not working
-* Update: Translation for German (de_DE) language removed
-* Update: Translation for Ukrainian (uk) language removed
-
-= 3.2 (26.09.2016) =
-
-* New: Show the recipients count while sending static newsletters from Send Mail page
-* New: Show Submission Date of subscribers on View Subscribers page
-* New: Improved UI for Admin pages (Subscribers, Compose, Notification, Send Mail, Roles)
-* New: Improved UI & Revised FAQ links for Help & Info page
-* Fix: Security Check Failed error while sending static newsletters from Send Mail page
-* Fix: Apostrophe in FROM name contains backslash escape character in emails
-* Fix: Unable to update Subscribers group while editing Notification
-* Fix: Failed to delete buffer while exporting the Subscriber list
-* Fix: Use wp_get_referer() instead of $_SERVER['HTTP_REFERER'] while exporting email addresses ($_SERVER['HTTP_REFERER'] was not set on some servers)
-* Fix: Presence of two content-type in email header was resulting in emails to bounce back in some cases
-* Fix: Success notice was not visible when admin was saving / updating Roles
-* Fix: Uncaught TypeError: Cannot read property 'es_email_mail' of undefined in Admin Roles page while updating Roles
-* Fix: Made few strings translatable
-* Update: Added pagination links on top in Sent Mail and Delivery Report page
-* Update: Show 15 reports of emails sent on one page of Sent Mail page
-* Update: Show 100 entries of subscribers on one page of Delivery Report page
-* Update: Changed the confirmation text shown after subscriber successfully subscribes for Double Opt-In
-* Update: Made text correction & improvements in many places
-* Update: Removed A-Z & 0-9 listings from View Subscriber & Send Mail page
-* Update: Removed listing all subscribers emails on Send Mail page
-* Update: Removed showing Database Id on View Subscribers page
-* Update: Removed comments sync option from Sync Email page
-* Update: Removed unnecessary view-group.js, roles.js & settings.js files
-* Update: POT file
-* Update: Translation for Czech (cs_CZ) language updated (Thanks to Martin)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Russian (ru_RU) language updated (Thanks to Grishin Alexander)
-* Update: Translation for Dutch (nl_NL) language updated (Thanks to Maurice)
-* Update: Code Indentation & Code Improvements
-
-= 3.1.5 (21.07.2016) =
-
-* New: Changed Notification Layout
-* New: Created Check,Uncheck All Buttons while selecting categories on the Notification page
-* New: Translation for Czech (cs_CZ) language added (Thanks to Martin)
-* Fix: Subscribers subscribing via [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) were not receving confirmation emails
-* Fix: Made few strings translatable
-* Update: Text correction in few places
-* Update: POT file
-* Update: Translation for Spanish (es_ES) language updated (Thanks to David Bravo)
-* Update: Translation for Russian (ru_RU) language updated (Thanks to Grishin Alexander)
-* Update: Translation for Polish (pl_PL) language updated (Thanks to Witold)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUÇ)
-* Update: Translation for Tamil (ta) language deleted
-* Update: Code Indentation & Code Improvements
-* Tweak: Added div class for the subscribe, unsubscribe messages shown via emails
-
-= 3.1.4 (02.06.2016) =
-
-* New: Use [Rainmaker](https://wordpress.org/plugins/icegram-rainmaker/) form to collect Subscribers
-* New: Setting to select featured image size when using ###POSTIMAGE### shortlink
-* New: Translation for Spanish (es_ES) language added (Thanks to bohemme)
-* Fix: Made few strings translatable
-* Fix: Incorrect text domain in few places
-* Update: Revised FAQ links in Help & Info page inside plugin
-* Update: POT file
-* Update: Translation for Russian (ru_RU) language updated (Thanks to Alexander)
-* Update: Translation for Turkish (tr_TR) language updated (Thanks to Erkan ORUC)
-* Update: Text correction in few places
-* Update: Code Indentation
-* Update: Code improvements when using wp_enqueue_script
-* Tweak: Do not allow admin to edit sample cron job url from Cron Mail Settings
-* Tweak: CSS changes in Help & Info page inside plugin
-
-= 3.1.3 (27.04.2016) =
-
-* New: Added form tag to subscribe form
-* Fix: Added missing charset to meta tag
-* Update: Moved javascripts to footer
-* Update: Translation for Serbian (sr_RS) language updated (Thanks to Ogi Djuraskovic)
-* Update: POT file
-
-= 3.1.2 (22.03.2016) =
-
-* New: You can now include Unsubscribe link in Welcome Email (Email Subscribers v3.1.2+)
-* New: Welcome Page on activating Email Subscribers
-* Fix: Shortcode not showing error messages upon user subscription
-* Fix: Show full sized featured image when using ###POSTIMAGE### shortlink
-* Fix: Can't edit settings in admin panel if SSL is enabled
-* Update: Revised the FAQ's in Help & Info page inside plugin
-* Update: Text correction in few places
-* Update: POT file
-* Tweak: Do not allow admin to edit Subscribe, Unsubscribe link in admin settings
-
-= 3.1.1 (08.03.2016) =
-
-* Fix: call_user_func_array() expects parameter 1 to be a valid callback, function 'es_admin_option' not found or invalid function name
-* Fix: Incorrect plugin name in admin dashboard
-* Fix: Warnings in console on submitting subscription form in Chrome
-* Update: Revised Help & Info page inside plugin
-* Update: Added translation for missing texts
-* Update: POT file
-* Tweak: Minor tweaks
-
-= 3.1 (09.02.2016) =
-
-* New: Scripts and styles are now localized and can be translated
-* Fix: Subscribe button not visible correctly in Chrome
-* Update: Added POT file
-
-= 3.0.1 (16.12.2015) =
-
-* New contributor name has been added successfully.
-
-= Earlier Versions =
-
-For the changelog of earlier versions, please refer to the separate [changelog.txt](https://plugins.svn.wordpress.org/email-subscribers/trunk/changelog.txt) file.
+= 5.9.47 =
+* Improvement: Audience page now displays contacts by default, making contact management easier
+* Improvement: Reduced campaign editor loading time for a smoother editing experience
+* Improvement: Campaign confirmation popup now displays key campaign details before sending
+* Fix: Resolved number formatting issues in dashboard statistics for certain site locales
+* Fix: Fixed UI issues in the Advanced Filter popup
+* Fix: Resolved styling issues in the campaign preview for duplicated campaigns
